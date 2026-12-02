@@ -1,0 +1,134 @@
+build	group	name	path	n_intervals	bp	source
+hs37d5	strata	alldifficult	hs37d5/strata/alldifficult.bed	4825827	551047803	GIAB stratifications v3.6 Union/GRCh37_alldifficultregions.bed.gz
+hs37d5	strata	notdifficult	hs37d5/strata/notdifficult.bed	4825637	2307614901	GIAB stratifications v3.6 Union/GRCh37_notinalldifficultregions.bed.gz
+hs37d5	strata	lowmap_or_segdup	hs37d5/strata/lowmap_or_segdup.bed	523811	237154521	GIAB stratifications v3.6 Union/GRCh37_alllowmapandsegdupregions.bed.gz
+hs37d5	strata	segdups	hs37d5/strata/segdups.bed	7266	158256003	GIAB stratifications v3.6 SegmentalDuplications/GRCh37_segdups.bed.gz
+hs37d5	strata	lowmappability	hs37d5/strata/lowmappability.bed	657413	181034920	GIAB stratifications v3.6 Mappability/GRCh37_lowmappabilityall.bed.gz
+hs37d5	strata	tandemrepeats_homopolymers	hs37d5/strata/tandemrepeats_homopolymers.bed	4706430	185669874	GIAB stratifications v3.6 LowComplexity/GRCh37_AllTandemRepeatsandHomopolymers_slop5.bed.gz
+hs37d5	strata	gc_lt25_or_gt65	hs37d5/strata/gc_lt25_or_gt65.bed	617052	190571944	GIAB stratifications v3.6 GCcontent/GRCh37_gclt25orgt65_slop50.bed.gz
+hs37d5	strata	MHC	hs37d5/strata/MHC.bed	1	4970557	GIAB stratifications v3.6 OtherDifficult/GRCh37_MHC.bed.gz
+hs37d5	strata	KIR	hs37d5/strata/KIR.bed	1	155000	GIAB stratifications v3.6 OtherDifficult/GRCh37_KIR.bed.gz
+hs37d5	strata	VDJ	hs37d5/strata/VDJ.bed	9	4508419	GIAB stratifications v3.6 OtherDifficult/GRCh37_VDJ.bed.gz
+hs37d5	strata	refseq_cds	hs37d5/strata/refseq_cds.bed	199330	34153035	GIAB stratifications v3.6 Functional/GRCh37_refseq_cds.bed.gz
+hs37d5	strata	chrX_PAR	hs37d5/strata/chrX_PAR.bed	8	2669035	GIAB stratifications v3.6 XY/GRCh37_chrX_PAR.bed.gz
+hs37d5	strata	CMRG_falselyduplicatedgenes	hs37d5/strata/CMRG_falselyduplicatedgenes.bed	2	130650	GIAB stratifications v3.6 FunctionalTechnicallyDifficult/GRCh37_CMRGv1.00_falselyduplicatedgenes.bed.gz
+hs37d5	strata	CMRG_KMT2C_duplication	hs37d5/strata/CMRG_KMT2C_duplication.bed	1	16999	GIAB stratifications v3.6 FunctionalTechnicallyDifficult/GRCh37_CMRGv1.00_duplicationinKMT2C.bed.gz
+hs37d5	strata	hs37d5_decoy_alignments	hs37d5/strata/hs37d5_decoy_alignments.bed	26781	49243348	GIAB stratifications v3.6 OtherDifficult/GRCh37_hs37d5_decoy_alignments.bed.gz
+hs37d5	strata	missing_or_multiple_in_GRCh38	hs37d5/strata/missing_or_multiple_in_GRCh38.bed	866	17979597	GIAB stratifications v3.6 OtherDifficult/GRCh37_missing_and_multiple_alignments_of_GRCh38.bed.gz
+grch38	strata	alldifficult	grch38/strata/alldifficult.bed	4841150	624829623	GIAB stratifications v3.6 Union/GRCh38_alldifficultregions.bed.gz
+grch38	strata	notdifficult	grch38/strata/notdifficult.bed	4840633	2310050789	GIAB stratifications v3.6 Union/GRCh38_notinalldifficultregions.bed.gz
+grch38	strata	lowmap_or_segdup	grch38/strata/lowmap_or_segdup.bed	529528	305705758	GIAB stratifications v3.6 Union/GRCh38_alllowmapandsegdupregions.bed.gz
+grch38	strata	segdups	grch38/strata/segdups.bed	7432	166860344	GIAB stratifications v3.6 SegmentalDuplications/GRCh38_segdups.bed.gz
+grch38	strata	lowmappability	grch38/strata/lowmappability.bed	673815	248876839	GIAB stratifications v3.6 Mappability/GRCh38_lowmappabilityall.bed.gz
+grch38	strata	tandemrepeats_homopolymers	grch38/strata/tandemrepeats_homopolymers.bed	4688916	252347427	GIAB stratifications v3.6 LowComplexity/GRCh38_AllTandemRepeatsandHomopolymers_slop5.bed.gz
+grch38	strata	gc_lt25_or_gt65	grch38/strata/gc_lt25_or_gt65.bed	620184	191795155	GIAB stratifications v3.6 GCcontent/GRCh38_gclt25orgt65_slop50.bed.gz
+grch38	strata	MHC	grch38/strata/MHC.bed	1	4970557	GIAB stratifications v3.6 OtherDifficult/GRCh38_MHC.bed.gz
+grch38	strata	KIR	grch38/strata/KIR.bed	1	155043	GIAB stratifications v3.6 OtherDifficult/GRCh38_KIR.bed.gz
+grch38	strata	VDJ	grch38/strata/VDJ.bed	8	4872786	GIAB stratifications v3.6 OtherDifficult/GRCh38_VDJ.bed.gz
+grch38	strata	refseq_cds	grch38/strata/refseq_cds.bed	199427	34216490	GIAB stratifications v3.6 Functional/GRCh38_refseq_cds.bed.gz
+grch38	strata	chrX_PAR	grch38/strata/chrX_PAR.bed	7	2778692	GIAB stratifications v3.6 XY/GRCh38_chrX_PAR.bed.gz
+grch38	strata	CMRG_falselyduplicatedgenes	grch38/strata/CMRG_falselyduplicatedgenes.bed	3	93071	GIAB stratifications v3.6 FunctionalTechnicallyDifficult/GRCh38_CMRGv1.00_falselyduplicatedgenes.bed.gz
+grch38	strata	CMRG_KMT2C_duplication	grch38/strata/CMRG_KMT2C_duplication.bed	1	17000	GIAB stratifications v3.6 FunctionalTechnicallyDifficult/GRCh38_CMRGv1.00_duplicationinKMT2C.bed.gz
+grch38	strata	false_dup_correct_copy	grch38/strata/false_dup_correct_copy.bed	12	1237625	GIAB stratifications v3.6 OtherDifficult/GRCh38_false_duplications_correct_copy.bed.gz
+grch38	strata	false_dup_incorrect_copy	grch38/strata/false_dup_incorrect_copy.bed	10	972401	GIAB stratifications v3.6 OtherDifficult/GRCh38_false_duplications_incorrect_copy.bed.gz
+grch38	strata	collapsed_dup_FP	grch38/strata/collapsed_dup_FP.bed	223	8015146	GIAB stratifications v3.6 OtherDifficult/GRCh38_collapsed_duplication_FP_regions.bed.gz
+chm13	strata	alldifficult	chm13/strata/alldifficult.bed	4843316	802059367	GIAB stratifications v3.6 Union/CHM13_alldifficultregions.bed.gz
+chm13	strata	notdifficult	chm13/strata/notdifficult.bed	4843292	2312420594	GIAB stratifications v3.6 Union/CHM13_notinalldifficultregions.bed.gz
+chm13	strata	lowmap_or_segdup	chm13/strata/lowmap_or_segdup.bed	537291	479091204	GIAB stratifications v3.6 Union/CHM13_alllowmapandsegdupregions.bed.gz
+chm13	strata	segdups	chm13/strata/segdups.bed	6628	224607757	GIAB stratifications v3.6 SegmentalDuplications/CHM13_segdups.bed.gz
+chm13	strata	lowmappability	chm13/strata/lowmappability.bed	693679	419906114	GIAB stratifications v3.6 Mappability/CHM13_lowmappabilityall.bed.gz
+chm13	strata	tandemrepeats_homopolymers	chm13/strata/tandemrepeats_homopolymers.bed	4708862	420486966	GIAB stratifications v3.6 LowComplexity/CHM13_AllTandemRepeatsandHomopolymers_slop5.bed.gz
+chm13	strata	gc_lt25_or_gt65	chm13/strata/gc_lt25_or_gt65.bed	639924	223557300	GIAB stratifications v3.6 GCcontent/CHM13_gclt25orgt65_slop50.bed.gz
+chm13	strata	MHC	chm13/strata/MHC.bed	1	4920492	GIAB stratifications v3.6 OtherDifficult/CHM13_MHC.bed.gz
+chm13	strata	KIR	chm13/strata/KIR.bed	1	156418	GIAB stratifications v3.6 OtherDifficult/CHM13_KIR.bed.gz
+chm13	strata	VDJ	chm13/strata/VDJ.bed	6	5775743	GIAB stratifications v3.6 OtherDifficult/CHM13_VDJ.bed.gz
+chm13	strata	refseq_cds	chm13/strata/refseq_cds.bed	199953	34321595	GIAB stratifications v3.6 Functional/CHM13_refseq_cds.bed.gz
+chm13	strata	chrX_PAR	chm13/strata/chrX_PAR.bed	2	2728142	GIAB stratifications v3.6 XY/CHM13_chrX_PAR.bed.gz
+chm13	strata	rDNA	chm13/strata/rDNA.bed	5	8986220	GIAB stratifications v3.6 OtherDifficult/CHM13_rDNA.bed.gz
+chm13	strata	telomeres	chm13/strata/telomeres.bed	46	121190	GIAB stratifications v3.6 Telomere/CHM13_telomeres.bed.gz
+hs37d5	.	cds_named	hs37d5/cds_named.bed	773980	115567417	gencode.v35lift37.annotation.gtf.gz CDS (gene name col 4)
+hs37d5	strata	cds	hs37d5/strata/cds.bed	211194	35643885	gencode.v35lift37.annotation.gtf.gz CDS merged
+hs37d5	.	genes	hs37d5/genes.bed	62475	1982860555	gencode.v35lift37.annotation.gtf.gz gene spans (name|type)
+grch38	.	cds_named	grch38/cds_named.bed	774203	115755681	gencode.v35.annotation.gtf.gz CDS (gene name col 4)
+grch38	strata	cds	grch38/strata/cds.bed	211373	35703949	gencode.v35.annotation.gtf.gz CDS merged
+grch38	.	genes	grch38/genes.bed	60656	1983911488	gencode.v35.annotation.gtf.gz gene spans (name|type)
+chm13	.	cds_named	chm13/cds_named.bed	773109	115847151	annot/chm13/exons.bed (GENCODEv35 CAT/Liftoff CDS)
+chm13	strata	cds	chm13/strata/cds.bed	211535	35850895	annot/chm13/exons.bed (GENCODEv35 CAT/Liftoff CDS) merged
+chm13	.	genes	chm13/genes.bed	64213	1993330207	annot/chm13/genes.bed (name|type)
+cn1	.	cds_named	cn1/cds_named.bed	196139	34721276	annot/cn1/exons.bed (CN1v1.0.1 GRCh38-projected Liftoff GFF CDS)
+cn1	strata	cds	cn1/strata/cds.bed	194977	34544515	annot/cn1/exons.bed (CN1v1.0.1 GRCh38-projected Liftoff GFF CDS) merged
+cn1	.	genes	cn1/genes.bed	43733	1577932082	annot/cn1/genes.bed (name|type)
+hs37d5	.	cmrg_genes	hs37d5/cmrg_genes.bed	273	12418664	GIAB CMRG v1.00 GRCh37_CMRG_benchmark_gene_coordinates.bed
+hs37d5	strata	CMRG_smallvar_benchmark_regions	hs37d5/strata/CMRG_smallvar_benchmark_regions.bed	2575	11679803	GIAB CMRG v1.00 HG002_GRCh37_CMRG_smallvar_v1.00.bed
+grch38	.	cmrg_genes	grch38/cmrg_genes.bed	273	12361039	GIAB CMRG v1.00 GRCh38_CMRG_benchmark_gene_coordinates.bed
+grch38	strata	CMRG_smallvar_benchmark_regions	grch38/strata/CMRG_smallvar_benchmark_regions.bed	2614	11663057	GIAB CMRG v1.00 HG002_GRCh38_CMRG_smallvar_v1.00.bed
+chm13	.	cmrg_genes	chm13/cmrg_genes.bed	266	11801530	CMRG v1.00 gene names matched in chm13 gene annotation (266/273 found; repeated names = extra copies)
+cn1	.	cmrg_genes	cn1/cmrg_genes.bed	264	10067368	CMRG v1.00 gene names matched in cn1 gene annotation (263/273 found; repeated names = extra copies)
+chm13	strata	SD_T2T	chm13/strata/SD_T2T.bed	6771	227365796	chm13v2.0_SD.bed
+chm13	strata	censat	chm13/strata/censat.bed	110	451870401	chm13v2.0_censat_v2.1.bed
+chm13	strata	nonsyntenic_vs_hg38	chm13/strata/nonsyntenic_vs_hg38.bed	616	251346772	UCSC hs1 nonSyntenic (chm13v2 unique to hg38)
+chm13	strata	absent_from_hs37d5	chm13/strata/absent_from_hs37d5.bed	515	251551276	chains/chm13v2-hs37d5.commit_source.bed (CHM13 sequence with no hs37d5 counterpart, blocks >=5 kb)
+chm13	strata	absent_from_grch38	chm13/strata/absent_from_grch38.bed	1144	199544299	chains/chm13v2-grch38.commit_source.bed (CHM13 sequence with no grch38 counterpart, blocks >=5 kb)
+cn1	strata	absent_from_hs37d5	cn1/strata/absent_from_hs37d5.bed	1552	177367847	chains/cn1-hs37d5.selfbuilt.commit_source.bed
+cn1	strata	absent_from_grch38	cn1/strata/absent_from_grch38.bed	2350	106530172	chains/cn1-grch38.selfbuilt.commit_source.bed
+cn1	strata	absent_from_chm13	cn1/strata/absent_from_chm13.bed	2048	41956737	chains/cn1-chm13.selfbuilt.commit_source.bed
+chm13	strata	absent_from_cn1	chm13/strata/absent_from_cn1.bed	2641	121539042	chains/chm13-cn1.targetgaps.bed
+cn1	strata	MHC	cn1/strata/MHC.bed	1	4986309	CHM13 GIAB MHC interval projected through CN1->CHM13 minimap2 asm5 primary alignments (8 blocks; boundaries interpolated, approximate)
+hs37d5	.	clinvar_plp2star_sites	hs37d5/clinvar_plp2star_sites.bed	61594	61594	annot/clinvar_plp2star_sites.b37.bed (project ClinVar 2-star P/LP panel, GRCh37)
+hs37d5	.	clinvar_plp2star_gene_spans	hs37d5/clinvar_plp2star_gene_spans.bed	3116	121673135	annot/clinvar_plp2star_gene_spans.b37.bed (project ClinVar 2-star P/LP panel, GRCh37)
+hs37d5	strata_cds	cds_x_CMRG_KMT2C_duplication	hs37d5/strata_cds/cds_x_CMRG_KMT2C_duplication.bed	0	0	cds ∩ CMRG_KMT2C_duplication
+hs37d5	strata_cds	cds_x_CMRG_falselyduplicatedgenes	hs37d5/strata_cds/cds_x_CMRG_falselyduplicatedgenes.bed	30	4368	cds ∩ CMRG_falselyduplicatedgenes
+hs37d5	strata_cds	cds_x_CMRG_smallvar_benchmark_regions	hs37d5/strata_cds/cds_x_CMRG_smallvar_benchmark_regions.bed	3683	646043	cds ∩ CMRG_smallvar_benchmark_regions
+hs37d5	strata_cds	cds_x_KIR	hs37d5/strata_cds/cds_x_KIR.bed	60	8279	cds ∩ KIR
+hs37d5	strata_cds	cds_x_MHC	hs37d5/strata_cds/cds_x_MHC.bed	1534	270841	cds ∩ MHC
+hs37d5	strata_cds	cds_x_VDJ	hs37d5/strata_cds/cds_x_VDJ.bed	678	107775	cds ∩ VDJ
+hs37d5	strata_cds	cds_x_alldifficult	hs37d5/strata_cds/cds_x_alldifficult.bed	76928	9561703	cds ∩ alldifficult
+hs37d5	strata_cds	cds_x_chrX_PAR	hs37d5/strata_cds/cds_x_chrX_PAR.bed	140	23082	cds ∩ chrX_PAR
+hs37d5	strata_cds	cds_x_gc_lt25_or_gt65	hs37d5/strata_cds/cds_x_gc_lt25_or_gt65.bed	48877	6599955	cds ∩ gc_lt25_or_gt65
+hs37d5	strata_cds	cds_x_hs37d5_decoy_alignments	hs37d5/strata_cds/cds_x_hs37d5_decoy_alignments.bed	1186	216333	cds ∩ hs37d5_decoy_alignments
+hs37d5	strata_cds	cds_x_lowmap_or_segdup	hs37d5/strata_cds/cds_x_lowmap_or_segdup.bed	15851	2742739	cds ∩ lowmap_or_segdup
+hs37d5	strata_cds	cds_x_lowmappability	hs37d5/strata_cds/cds_x_lowmappability.bed	13895	1814510	cds ∩ lowmappability
+hs37d5	strata_cds	cds_x_missing_or_multiple_in_GRCh38	hs37d5/strata_cds/cds_x_missing_or_multiple_in_GRCh38.bed	1069	176775	cds ∩ missing_or_multiple_in_GRCh38
+hs37d5	strata_cds	cds_x_notdifficult	hs37d5/strata_cds/cds_x_notdifficult.bed	191247	26047327	cds ∩ notdifficult
+hs37d5	strata_cds	cds_x_segdups	hs37d5/strata_cds/cds_x_segdups.bed	12120	2491831	cds ∩ segdups
+hs37d5	strata_cds	cds_x_tandemrepeats_homopolymers	hs37d5/strata_cds/cds_x_tandemrepeats_homopolymers.bed	26088	1282633	cds ∩ tandemrepeats_homopolymers
+grch38	strata_cds	cds_x_CMRG_KMT2C_duplication	grch38/strata_cds/cds_x_CMRG_KMT2C_duplication.bed	0	0	cds ∩ CMRG_KMT2C_duplication
+grch38	strata_cds	cds_x_CMRG_falselyduplicatedgenes	grch38/strata_cds/cds_x_CMRG_falselyduplicatedgenes.bed	23	2955	cds ∩ CMRG_falselyduplicatedgenes
+grch38	strata_cds	cds_x_CMRG_smallvar_benchmark_regions	grch38/strata_cds/cds_x_CMRG_smallvar_benchmark_regions.bed	3656	643456	cds ∩ CMRG_smallvar_benchmark_regions
+grch38	strata_cds	cds_x_KIR	grch38/strata_cds/cds_x_KIR.bed	59	8280	cds ∩ KIR
+grch38	strata_cds	cds_x_MHC	grch38/strata_cds/cds_x_MHC.bed	1534	270766	cds ∩ MHC
+grch38	strata_cds	cds_x_VDJ	grch38/strata_cds/cds_x_VDJ.bed	710	115185	cds ∩ VDJ
+grch38	strata_cds	cds_x_alldifficult	grch38/strata_cds/cds_x_alldifficult.bed	78658	9666605	cds ∩ alldifficult
+grch38	strata_cds	cds_x_chrX_PAR	grch38/strata_cds/cds_x_chrX_PAR.bed	146	24117	cds ∩ chrX_PAR
+grch38	strata_cds	cds_x_collapsed_dup_FP	grch38/strata_cds/cds_x_collapsed_dup_FP.bed	171	42239	cds ∩ collapsed_dup_FP
+grch38	strata_cds	cds_x_false_dup_correct_copy	grch38/strata_cds/cds_x_false_dup_correct_copy.bed	136	19138	cds ∩ false_dup_correct_copy
+grch38	strata_cds	cds_x_false_dup_incorrect_copy	grch38/strata_cds/cds_x_false_dup_incorrect_copy.bed	101	13735	cds ∩ false_dup_incorrect_copy
+grch38	strata_cds	cds_x_gc_lt25_or_gt65	grch38/strata_cds/cds_x_gc_lt25_or_gt65.bed	48957	6621020	cds ∩ gc_lt25_or_gt65
+grch38	strata_cds	cds_x_lowmap_or_segdup	grch38/strata_cds/cds_x_lowmap_or_segdup.bed	15677	2735217	cds ∩ lowmap_or_segdup
+grch38	strata_cds	cds_x_lowmappability	grch38/strata_cds/cds_x_lowmappability.bed	13885	1808150	cds ∩ lowmappability
+grch38	strata_cds	cds_x_notdifficult	grch38/strata_cds/cds_x_notdifficult.bed	192654	26002885	cds ∩ notdifficult
+grch38	strata_cds	cds_x_segdups	grch38/strata_cds/cds_x_segdups.bed	11974	2492311	cds ∩ segdups
+grch38	strata_cds	cds_x_tandemrepeats_homopolymers	grch38/strata_cds/cds_x_tandemrepeats_homopolymers.bed	28283	1422311	cds ∩ tandemrepeats_homopolymers
+chm13	strata_cds	cds_x_KIR	chm13/strata_cds/cds_x_KIR.bed	69	9321	cds ∩ KIR
+chm13	strata_cds	cds_x_MHC	chm13/strata_cds/cds_x_MHC.bed	1527	270745	cds ∩ MHC
+chm13	strata_cds	cds_x_SD_T2T	chm13/strata_cds/cds_x_SD_T2T.bed	11519	2332375	cds ∩ SD_T2T
+chm13	strata_cds	cds_x_VDJ	chm13/strata_cds/cds_x_VDJ.bed	701	117387	cds ∩ VDJ
+chm13	strata_cds	cds_x_absent_from_cn1	chm13/strata_cds/cds_x_absent_from_cn1.bed	710	173550	cds ∩ absent_from_cn1
+chm13	strata_cds	cds_x_absent_from_grch38	chm13/strata_cds/cds_x_absent_from_grch38.bed	648	174626	cds ∩ absent_from_grch38
+chm13	strata_cds	cds_x_absent_from_hs37d5	chm13/strata_cds/cds_x_absent_from_hs37d5.bed	956	241547	cds ∩ absent_from_hs37d5
+chm13	strata_cds	cds_x_alldifficult	chm13/strata_cds/cds_x_alldifficult.bed	78970	9608830	cds ∩ alldifficult
+chm13	strata_cds	cds_x_censat	chm13/strata_cds/cds_x_censat.bed	13235	2328572	cds ∩ censat
+chm13	strata_cds	cds_x_chrX_PAR	chm13/strata_cds/cds_x_chrX_PAR.bed	145	23118	cds ∩ chrX_PAR
+chm13	strata_cds	cds_x_gc_lt25_or_gt65	chm13/strata_cds/cds_x_gc_lt25_or_gt65.bed	48987	6641590	cds ∩ gc_lt25_or_gt65
+chm13	strata_cds	cds_x_lowmap_or_segdup	chm13/strata_cds/cds_x_lowmap_or_segdup.bed	15596	2625581	cds ∩ lowmap_or_segdup
+chm13	strata_cds	cds_x_lowmappability	chm13/strata_cds/cds_x_lowmappability.bed	13948	1862479	cds ∩ lowmappability
+chm13	strata_cds	cds_x_nonsyntenic_vs_hg38	chm13/strata_cds/cds_x_nonsyntenic_vs_hg38.bed	951	242069	cds ∩ nonsyntenic_vs_hg38
+chm13	strata_cds	cds_x_notdifficult	chm13/strata_cds/cds_x_notdifficult.bed	193540	26206683	cds ∩ notdifficult
+chm13	strata_cds	cds_x_rDNA	chm13/strata_cds/cds_x_rDNA.bed	0	0	cds ∩ rDNA
+chm13	strata_cds	cds_x_segdups	chm13/strata_cds/cds_x_segdups.bed	11368	2304532	cds ∩ segdups
+chm13	strata_cds	cds_x_tandemrepeats_homopolymers	chm13/strata_cds/cds_x_tandemrepeats_homopolymers.bed	28888	1463439	cds ∩ tandemrepeats_homopolymers
+chm13	strata_cds	cds_x_telomeres	chm13/strata_cds/cds_x_telomeres.bed	0	0	cds ∩ telomeres
+cn1	strata_cds	cds_x_MHC	cn1/strata_cds/cds_x_MHC.bed	1124	191399	cds ∩ MHC
+cn1	strata_cds	cds_x_absent_from_chm13	cn1/strata_cds/cds_x_absent_from_chm13.bed	465	94507	cds ∩ absent_from_chm13
+cn1	strata_cds	cds_x_absent_from_grch38	cn1/strata_cds/cds_x_absent_from_grch38.bed	734	198036	cds ∩ absent_from_grch38
+cn1	strata_cds	cds_x_absent_from_hs37d5	cn1/strata_cds/cds_x_absent_from_hs37d5.bed	1143	306413	cds ∩ absent_from_hs37d5

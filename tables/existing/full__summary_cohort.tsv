@@ -1,0 +1,38 @@
+metric	n_libraries	median	min	max	n_ci_below_0	n_ci_above_0
+reads	24	77587032.0	10370325.0	325494602.0		
+pct_mapq25_chm13	24	62.58	1.4412	83.0386		
+pct_mapq25_chm13_to_grch38	24	62.4948	1.4401	82.9519		
+pct_mapq25_chm13_to_hs37d5	24	62.4241	1.4359	82.9405		
+pct_mapq25_cn1	24	62.5534	1.4409	83.0169		
+pct_mapq25_cn1_to_grch38	24	62.6708	1.4432	83.1378		
+pct_mapq25_cn1_to_hs37d5	24	62.5887	1.4379	83.1128		
+pct_mapq25_grch38	24	62.5258	1.4438	82.9514		
+pct_mapq25_hs37d5	24	62.4272	1.4338	82.9278		
+othermm_chm13_vs_hs37d5_ci95_high	24	-0.0012	-0.004	0.0007		
+othermm_cn1_vs_chm13_ci95_high	24	-0.0006	-0.0019	0.0021		
+othermm_cn1_vs_hs37d5_ci95_high	24	-0.0023	-0.0066	-0.0007		
+othermm_grch38_vs_hs37d5_ci95_high	24	-0.0003	-0.0005	0.0002		
+othermm_chm13_vs_hs37d5_ci95_low	24	-0.0026	-0.0055	-0.0006		
+othermm_cn1_vs_chm13_ci95_low	24	-0.0019	-0.0033	-0.0009		
+othermm_cn1_vs_hs37d5_ci95_low	24	-0.0039	-0.0081	-0.0018		
+othermm_grch38_vs_hs37d5_ci95_low	24	-0.0006	-0.0011	-0.0001		
+othermm_chm13_vs_hs37d5_rel_change_pct	24	-1.615	-4.46	-0.03	20.0	0.0
+othermm_cn1_vs_chm13_rel_change_pct	24	-0.975	-2.15	0.68	19.0	0.0
+othermm_cn1_vs_hs37d5_rel_change_pct	24	-2.865	-5.02	-0.51	24.0	0.0
+othermm_grch38_vs_hs37d5_rel_change_pct	24	-0.32	-0.63	0.04	22.0	0.0
+indels_chm13_vs_hs37d5_rel_change_pct	24	-8.2	-15.12	5.82		
+indels_cn1_vs_chm13_rel_change_pct	24	-1.18	-5.94	1.46		
+indels_cn1_vs_hs37d5_rel_change_pct	24	-9.605	-17.44	4.93		
+indels_grch38_vs_hs37d5_rel_change_pct	24	-3.455	-6.11	-0.61		
+pct_reads_chm13_absent_CN1	24	0.0388	0.0219	0.092		
+pct_reads_chm13_absent_hs37d5	24	0.2619	0.0967	0.9612		
+pct_reads_cn1_absent_CHM13	24	0.0624	0.0429	0.0877		
+pct_reads_cn1_absent_hs37d5	24	0.2125	0.0821	0.5168		
+grch38coords_different_locus	24	336.5	8.0	604.0		
+grch38coords_neither	24	1115838.0	503523.0	2957604.0		
+grch38coords_only_chm13	24	2878.5	75.0	5069.0		
+grch38coords_only_cn1	24	7814.5	163.0	12109.0		
+grch38coords_same_locus	24	1870521.5	43026.0	2484584.0		
+CtoT_5p_pos1	24	0.0118	0.0042	0.2699		
+GtoA_3p_pos1	24	0.0622	0.0222	0.2961		
+mean_len	24	70.5	42.76	80.07		

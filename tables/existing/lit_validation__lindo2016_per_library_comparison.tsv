@@ -1,0 +1,24 @@
+sample	paper_seq_sex	our_sex	y_ratio	sex_agreement	mt_agreement	paper_mean_depth	paper_ontarget	dedup_mapq25_reads	paper_mean_readlen	our_mean_readlen	paper_ContEst_pct	paper_ContEst_lo	paper_ContEst_hi	our_chrX_MoM	our_chrX_SE	CtoT_5p_pos1	GtoA_3p_pos1
+Lindo125		M	0.053	paper not assigned; ours M (osteology M)	not assessable (low mt coverage)	2.03	0.328	549161.0	68	71.9	0.6	0.4	0.7	0.031918	0.0219649	0.0055	0.0293
+Lindo158	XX	F	0.0008	consistent	consistent	5.26	0.536	3483060.0	72	66.0	0.4	0.3	0.5			0.0126	0.0807
+Lindo163	XY	M	0.0689	consistent	not assessable (low mt coverage)	1.76	0.066	63335.0	52	62.5	5.8	5.4	6.3	0.0	0.0	0.0093	0.0898
+Lindo167		M	0.0407	paper not assigned; ours M (osteology M)	not assessable (low mt coverage)	1.86	0.342	518704.0	68	75.4	0.8	0.7	0.9	0.059454	0.02428267	0.0114	0.0733
+Lindo168	XX	F	0.0006	consistent	consistent	12.85	0.842	13427779.0	70	61.4	0.8	0.8	0.9			0.0037	0.0315
+Lindo181	XX	F	0.0007	consistent	consistent	12.74	0.887	11351950.0	62	80.1	0.6	0.6	0.7			0.0053	0.034
+Lindo300	XX	F	0.0011	consistent	consistent	3.1	0.581	5325697.0	87	64.4	0.7	0.7	0.8			0.0082	0.0709
+Lindo302	XX	F	0.0003	consistent	consistent	33.12	0.913	10325166.0	83	69.4	0.8	0.6	1.0			0.0154	0.0824
+Lindo311		M	0.0534	paper not assigned; ours M (osteology M)	not assessable (low mt coverage)	3.82	0.666	2133222.0	71	79.7	1.4	1.1	1.6	0.011256	0.006291783	0.008	0.0474
+Lindo318		M	0.0539	paper not assigned; ours M (osteology M)	consistent	2.38	0.264	577114.0	78	55.7	0.4	0.4	0.5	-0.001715	0.001765536	0.0079	0.0705
+Lindo322		M	0.0644	paper not assigned; ours M (osteology M)	not assessable (low mt coverage)	2.78	0.529	1361850.0	64	66.7	0.7	0.7	0.9	0.018844	0.01163784	0.0123	0.0798
+Lindo357	XX	F	0.0005	consistent	consistent	10.01	0.772	7398096.0	59	66.3	0.5	0.5	0.6			0.018	0.1364
+Lindo365	XX	F	0.0005	consistent	consistent	13.26	0.852	10493559.0	68	73.8	0.8	0.8	0.9			0.0063	0.0458
+Lindo386		M	0.0686	paper not assigned; ours M (osteology M)	not assessable (low mt coverage)	1.67	0.326	293316.0	75	75.1	1.2	0.8	1.4	0.0	0.0	0.0098	0.0334
+Lindo406	XX	ambiguous	0.0072	paper XX; ours ambiguous (Y ratio 0.0072)	not assessable (low mt coverage)	2.71	0.477	1173905.0	68	78.6	0.8	0.8	0.9	0.025968	0.01042901	0.0542	0.0428
+Lindo412		M	0.0417	paper not assigned; ours M (osteology F)	consistent (macro-hg)	1.65	0.326	568051.0	81	67.8	0.4	0.4	0.5	0.032515	0.03778025	0.0086	0.0765
+Lindo413	XX	ambiguous	0.0144	paper XX; ours ambiguous (Y ratio 0.0144)	consistent	6.33	0.716	5078684.0	77	72.8	0.7	0.7	0.8	0.099403	0.01555638	0.017	0.0699
+Lindo443		M	0.0639	paper not assigned; ours M (osteology M)	consistent	27.23	0.865	23304735.0	86	71.7	0.9	0.6	1.2	0.025972	0.007194838	0.0152	0.0905
+Lindo468	XY	M	0.0881	consistent	consistent	17.9	0.914	18466683.0	63	76.0	0.8	0.8	0.9	-0.006258	0.001941378	0.006	0.0364
+Lindo470	XY	M	0.0906	consistent	consistent	15.2	0.929	18383951.0	71	80.1	0.5	0.4	0.6	0.000831	0.002939908	0.0086	0.0363
+Lindo507		M	0.0578	paper not assigned; ours M (osteology M)	consistent	2.79	0.603	1595755.0	76	75.7	0.9	0.7	1.1	0.000526	0.003870722	0.046	0.0336
+Lindo525		M	0.0865	paper not assigned; ours M (osteology M)	consistent	3.39	0.298	3047427.0	74	65.6	0.7	0.5	0.9	-0.003311	0.003375006	0.0301	0.3307
+Lindo532	XY	M	0.0899	consistent	consistent	4.35	0.702	5685178.0	81	67.1	0.8	0.7	1.0	0.002976	0.006073544	0.0086	0.0705

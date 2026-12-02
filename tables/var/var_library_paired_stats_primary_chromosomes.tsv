@@ -1,0 +1,9 @@
+build	library_subset	metric	arm_reference	arm_test	n_libraries	median_reference	median_test	median_paired_difference_test_minus_reference	hodges_lehmann_difference	ci95_low	ci95_high	wilcoxon_signed_rank_p	n_libraries_test_gt_reference	n_libraries_test_lt_reference
+hs37d5	primary24	n_passing_at_high_tier_sites_primary_chromosomes	hs37d5_direct	hs37d5_from_chm13	24	7379.5	7610.5	220.0	249.0	132.5	333.5	2.6666246149746306e-05	22	2
+hs37d5	primary24	pct_passing_known_1kg_high_tier_primary_chromosomes	hs37d5_direct	hs37d5_from_chm13	24	96.6678839330216	96.4270192566214	-0.11466905064091293	-0.04541110923775449	-0.19205534241001487	0.1690307111376157	0.5838061571121216	10	14
+hs37d5	primary24	n_passing_at_high_tier_sites_primary_chromosomes	hs37d5_direct	hs37d5_from_cn1	24	7379.5	7990.0	579.0	813.25	363.5	1226.5	2.384185791015625e-07	23	1
+hs37d5	primary24	pct_passing_known_1kg_high_tier_primary_chromosomes	hs37d5_direct	hs37d5_from_cn1	24	96.6678839330216	92.46995733370235	-3.8636389462140173	-3.738790802463761	-4.151622683851258	-3.291020622472516	9.083747863769531e-05	1	23
+grch38	primary24	n_passing_at_high_tier_sites_primary_chromosomes	grch38_direct	grch38_from_chm13	24	7382.0	7504.5	122.5	122.5	71.0	186.0	9.611365588731566e-05	21	3
+grch38	primary24	pct_passing_known_1kg_high_tier_primary_chromosomes	grch38_direct	grch38_from_chm13	24	90.0165204929539	89.82022845380322	0.024825159814845676	0.1789171946768704	-0.08952332180312084	0.5269232930738923	0.22918963432312012	14	10
+grch38	primary24	n_passing_at_high_tier_sites_primary_chromosomes	grch38_direct	grch38_from_cn1	24	7382.0	7776.0	408.0	559.0	258.5	757.5	2.6666246149746306e-05	22	2
+grch38	primary24	pct_passing_known_1kg_high_tier_primary_chromosomes	grch38_direct	grch38_from_cn1	24	90.0165204929539	87.10165563640714	-2.7991241581353847	-2.714916549350974	-3.0479250289747455	-2.2560601535704237	0.00010764598846435547	2	22
