@@ -1,0 +1,601 @@
+test_arm	ref_arm	region	metric	read_set	library_group	n_libraries	median_test	median_ref	median_diff	diff_ci95_low	diff_ci95_high	median_rel_diff_pct	rel_ci95_low	rel_ci95_high	wilcoxon_p	n_gain	n_loss	n_tie
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	114494.5	114059	402	107	1121	0.31614744	0.18701299	0.59482118	7.994113e-05	21	1	2
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	113063	112719	385	107	1121	0.30518369	0.18701299	0.59482118	0.00012267382	20	1	2
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	128619	127356	1263			0.99170828				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	461899	457811	4088			0.89294491				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	21756	21523	233			1.0825628				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	primary24	24	114050	114059	-39.5	-149	599	-0.018835462	-0.28595053	0.40716074	0.1702196	12	12	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	exome23	23	112782	112719	-81	-149	560	-0.070191249	-0.28595053	0.29714528	0.27351592	11	12	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	128875	127356	1519			1.1927196				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	461983	457811	4172			0.91129309				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	21813	21523	290			1.3473958				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	primary24	24	75871.5	114059	-36366.5	-64784	-27535	-35.347909	-39.240506	-33.739837	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	exome23	23	71532	112719	-37545	-64784	-27535	-35.468329	-39.240506	-33.963059	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	shotgun_Enoque65	1	94913	127356	-32443			-25.474261				0	1	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	329936	457811	-127875			-27.931832				0	1	0
+chm13_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	16738	21523	-4785			-22.232031				0	1	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	309769	309395.5	652	160	1589	0.13982717	0.081584841	0.20982444	2.2649765e-06	23	1	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	335745	335042	651	160	1327	0.1397544	0.093901032	0.20074946	4.529953e-06	22	1	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	138344	136755	1589			1.1619319				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	526830	521773	5057			0.96919542				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	28416	27934	482			1.7254958				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	308435.5	309395.5	-613.5	-2281	-227	-0.30296199	-0.41000981	-0.13580387	0.0028146505	5	19	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	334587	335042	-677	-3039	-455	-0.30597513	-0.41000981	-0.22064592	0.00073766708	4	19	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	138646	136755	1891			1.3827648				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	527068	521773	5295			1.0148091				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	28588	27934	654			2.3412329				1	0	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	primary24	24	184941	309395.5	-124454.5	-415746	-62407	-39.656897	-41.214216	-38.265909	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	exome23	23	202071	335042	-132971	-415746	-70354	-39.68786	-41.214216	-38.265909	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	102153	136755	-34602			-25.302183				0	1	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	378770	521773	-143003			-27.407129				0	1	0
+chm13_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	21273	27934	-6661			-23.845493				0	1	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	96077	95641.5	402	107	1121	0.37991595	0.22552429	0.65587524	7.994113e-05	21	1	2
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	93559	93215	385	107	1121	0.36903932	0.22552429	0.65587524	0.00012267382	20	1	2
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	111466	110245	1221			1.1075332				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	405040	401144	3896			0.9712223				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	18086	17883	203			1.1351563				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	primary24	24	95656.5	95641.5	-31	-100	692	-0.0099491969	-0.21077037	0.47938425	0.12802708	12	12	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	exome23	23	93326	93215	-64	-100	692	-0.05969147	-0.21077037	0.42607951	0.2111783	11	12	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	111722	110245	1477			1.3397433				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	405124	401144	3980			0.99216242				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	18147	17883	264			1.4762624				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	primary24	24	56520	95641.5	-36366.5	-64652	-27535	-41.55426	-47.640881	-39.051967	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	exome23	23	52362	93215	-37545	-64652	-27535	-41.759818	-47.640881	-39.578583	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	shotgun_Enoque65	1	77760	110245	-32485			-29.466189				0	1	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil2	1	273077	401144	-128067			-31.925443				0	1	0
+chm13_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil12	1	13072	17883	-4811			-26.902645				0	1	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	246888.5	246515	652	160	1492	0.15839308	0.093695386	0.25363822	2.2649765e-06	23	1	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	271593	270890	651	160	1327	0.15355153	0.11489293	0.2439421	4.529953e-06	22	1	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	120190	118698	1492			1.2569715				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	462249	457448	4801			1.0495182				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	23339	22887	452			1.9749203				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	245597.5	246515	-452.5	-1427	-227	-0.31229009	-0.38502196	-0.16796486	0.0039006472	5	19	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	270435	270890	-455	-2331	-377	-0.31267218	-0.38502196	-0.20777368	0.00097584724	4	19	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	120492	118698	1794			1.5113987				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	462487	457448	5039			1.101546				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	23556	22887	669			2.9230568				1	0	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	primary24	24	122103	246515	-124412	-415698	-62407	-47.916684	-48.582537	-45.203081	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	exome23	23	137919	270890	-132971	-415698	-70059	-47.976392	-49.086714	-45.758029	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	83999	118698	-34699			-29.233012				0	1	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	314189	457448	-143259			-31.317002				0	1	0
+chm13_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	16241	22887	-6646			-29.038319				0	1	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	17242	17221	0	0	42	0	0	0.13834202	0.011718686	8	0	16
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	17331	17331	0	0	0	0	0	0	0.017960478	7	0	16
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	17153	17111	42			0.24545614				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	56859	56667	192			0.33882154				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	3670	3640	30			0.82417582				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	primary24	24	17242	17221	-22.5	-85	0	-0.11495427	-0.55194805	0	0.021663317	5	12	7
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	exome23	23	17331	17331	-45	-85	0	-0.22990855	-0.55194805	0	0.019950178	4	12	7
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	17153	17111	42			0.24545614				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	56859	56667	192			0.33882154				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	3666	3640	26			0.71428571				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	primary24	24	17242	17221	-22.5	-85	0	-0.11495427	-0.55194805	0	0.021663317	5	12	7
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	exome23	23	17331	17331	-45	-85	0	-0.22990855	-0.55194805	0	0.019950178	4	12	7
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	shotgun_Enoque65	1	17153	17111	42			0.24545614				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil2	1	56859	56667	192			0.33882154				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil12	1	3666	3640	26			0.71428571				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	62880.5	62880.5	0	0	62	0	0	0.033842379	0.0076857941	9	0	15
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	64152	64152	0	0	44.45	0	0	0.014812479	0.011718686	8	0	15
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	18154	18057	97			0.53718779				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	64581	64325	256			0.39797901				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5077	5047	30			0.59441252				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	62838	62880.5	-66.5	-295	0	-0.045971145	-0.21982565	0	0.0020880929	3	14	7
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	64152	64152	-85	-295	0	-0.058166589	-0.21982565	0	0.0012278162	2	14	7
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	18154	18057	97			0.53718779				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	64581	64325	256			0.39797901				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	5032	5047	-15			-0.29720626				0	1	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	primary24	24	62838	62880.5	-66.5	-295	0	-0.045971145	-0.21982565	0	0.0020880929	3	14	7
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	exome23	23	64152	64152	-85	-295	0	-0.058166589	-0.21982565	0	0.0012278162	2	14	7
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	18154	18057	97			0.53718779				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	64581	64325	256			0.39797901				1	0	0
+chm13_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	5032	5047	-15			-0.29720626				0	1	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	38261.5	38053	270.5	97	485	0.27398496	0.15911393	0.62056738	4.0099648e-05	22	0	2
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	37839	37839	264	97	485	0.22515017	0.16989557	0.62056738	5.9569779e-05	21	0	2
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	419404	417802	1602			0.38343522				1	0	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1417742	1413701	4041			0.28584545				1	0	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	32472	31261	1211			3.8738364				1	0	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix2_PAR_patched_chain	primary24	24	35421.5	38053	-6727.5	-17139	-2591	-5.6599646	-31.845668	-5.0172259	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix2_PAR_patched_chain	exome23	23	34273	37839	-6024	-13756	-2591	-5.4238543	-13.726762	-5.0172259	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	379527	417802	-38275			-9.161038				0	1	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	1345534	1413701	-68167			-4.8218824				0	1	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	32031	31261	770			2.463133				1	0	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	lifted_original	primary24	24	35421.5	38053	-6727.5	-17139	-2591	-5.6599646	-31.845668	-5.0172259	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	lifted_original	exome23	23	34273	37839	-6024	-13756	-2591	-5.4238543	-13.726762	-5.0172259	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	lifted_original	shotgun_Enoque65	1	379527	417802	-38275			-9.161038				0	1	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	lifted_original	sensitivity_Brazil2	1	1345534	1413701	-68167			-4.8218824				0	1	0
+chm13_to_grch38	grch38	chrY	bp_ge1x	lifted_original	sensitivity_Brazil12	1	32031	31261	770			2.463133				1	0	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	70636	69927.5	388.5	138	723	0.1858757	0.15727804	0.40024014	4.0099648e-05	22	0	2
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	62909	62492	360	138	570	0.17950722	0.15727804	0.4220805	5.9569779e-05	21	0	2
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	453148	451367	1781			0.39457913				1	0	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1559823	1555345	4478			0.2879104				1	0	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	41736	39423	2313			5.8671334				1	0	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	44871	69927.5	-26190.5	-49549	-6566	-8.1101353	-36.355025	-6.039258	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	42524	62492	-25038	-49549	-6566	-7.5576326	-26.225697	-6.039258	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	392621	451367	-58746			-13.01513				0	1	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	1430666	1555345	-124679			-8.0161636				0	1	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	41191	39423	1768			4.4846917				1	0	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	primary24	24	44871	69927.5	-26190.5	-49549	-6566	-8.1101353	-36.355025	-6.039258	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	exome23	23	42524	62492	-25038	-49549	-6566	-7.5576326	-26.225697	-6.039258	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	392621	451367	-58746			-13.01513				0	1	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	1430666	1555345	-124679			-8.0161636				0	1	0
+chm13_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	41191	39423	1768			4.4846917				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	1457.5	1457.5	69	0	137	0.55043346	0	2.0451128	0.00098153975	14	0	10
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	1431	1431	68	0	137	0.51050138	0	1.5862944	0.0014737808	13	0	10
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	19270	18870	400			2.1197668				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	86291	85503	788			0.92160509				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	4304	4160	144			3.4615385				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	primary24	24	1457.5	1457.5	69	0	118	0.55043346	0	1.7859036	0.00098153975	14	0	10
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	exome23	23	1431	1431	68	0	100	0.51050138	0	1.5862944	0.0014737808	13	0	10
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	19207	18870	337			1.7859036				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	86160	85503	657			0.76839409				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	4294	4160	134			3.2211538				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	primary24	24	1457.5	1457.5	69	0	118	0.55043346	0	1.7859036	0.00098153975	14	0	10
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	exome23	23	1431	1431	68	0	100	0.51050138	0	1.5862944	0.0014737808	13	0	10
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	shotgun_Enoque65	1	19207	18870	337			1.7859036				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	86160	85503	657			0.76839409				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	4294	4160	134			3.2211538				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	1804	1787.5	87	0	138	0.34283731	0	2.0158827	0.00098153975	14	0	10
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	1670	1637	75	0	137	0.26855657	0	1.1655012	0.0014737808	13	0	10
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	19845	19445	400			2.0570841				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	89401	88556	845			0.95419847				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5151	5007	144			2.8759736				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	1804	1787.5	77.5	0	137	0.34283731	0	1.5273849	0.00098153975	14	0	10
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	1670	1637	75	0	136	0.26855657	0	1.1655012	0.0014737808	13	0	10
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	19742	19445	297			1.5273849				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	89241	88556	685			0.77352184				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	5082	5007	75			1.4979029				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	primary24	24	1804	1787.5	77.5	0	137	0.34283731	0	1.5273849	0.00098153975	14	0	10
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	exome23	23	1670	1637	75	0	136	0.26855657	0	1.1655012	0.0014737808	13	0	10
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	19742	19445	297			1.5273849				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	89241	88556	685			0.77352184				1	0	0
+chm13_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	5082	5007	75			1.4979029				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	15475.5	15475.5	66.5	0	108	0.12689092	0	0.41830188	0.00080527624	14	1	9
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	14838	14838	49	0	107	0.11378831	0	0.2419891	0.0012250235	13	1	9
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	75143	74804	339			0.45318432				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	282888	281855	1033			0.36650051				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5859	5625	234			4.16				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	primary24	24	14738	15475.5	-841	-1756	-434	-4.5553664	-22.896908	-4.0042147	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	exome23	23	14183	14838	-820	-1756	-434	-4.6963913	-6.1470026	-4.1040795	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	73323	74804	-1481			-1.9798407				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	275067	281855	-6788			-2.4083305				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	5818	5625	193			3.4311111				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	primary24	24	14738	15475.5	-841	-1756	-434	-4.5553664	-22.896908	-4.0042147	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	exome23	23	14183	14838	-820	-1756	-434	-4.6963913	-6.1470026	-4.1040795	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	shotgun_Enoque65	1	73323	74804	-1481			-1.9798407				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil2	1	275067	281855	-6788			-2.4083305				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil12	1	5818	5625	193			3.4311111				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	18092	18038.5	81.5	0	178	0.094723924	0	0.29616152	0.00098153975	14	0	10
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	17861	17861	79	0	107	0.061588076	0	0.28202934	0.0014737808	13	0	10
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	77900	77561	339			0.43707533				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	300605	299466	1139			0.38034368				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	8052	7582	470			6.1988921				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	17431	18038.5	-895.5	-2114	-617	-4.5108851	-29.287114	-3.7246272	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	17041	17861	-852	-2114	-617	-4.5910083	-6.1020742	-3.7424343	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	75893	77561	-1668			-2.1505654				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	291919	299466	-7547			-2.5201525				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	8011	7582	429			5.6581377				1	0	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	primary24	24	17431	18038.5	-895.5	-2114	-617	-4.5108851	-29.287114	-3.7246272	1.1920929e-07	0	24	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	exome23	23	17041	17861	-852	-2114	-617	-4.5910083	-6.1020742	-3.7424343	2.3841858e-07	0	23	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	75893	77561	-1668			-2.1505654				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	291919	299466	-7547			-2.5201525				0	1	0
+chm13_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	8011	7582	429			5.6581377				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	111860.5	110497.5	807.5	172	2743	0.86223231	0.4916222	1.649464	1.1920929e-06	23	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	111254	110353	714	172	2086	0.81647078	0.4916222	1.6333948	2.3841858e-06	22	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	124332	121589	2743			2.2559607				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	447163	436143	11020			2.5266942				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	21687	21150	537			2.5390071				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	primary24	24	111698	110497.5	520	45	2598	0.76827108	0.086745758	1.649464	0.00056755543	17	7	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	exome23	23	110929	110353	464	45	1876	0.73170732	0.086745758	1.4264066	0.0011184216	16	7	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	shotgun_Enoque65	1	124256	121589	2667			2.193455				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	446942	436143	10799			2.4760228				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	21441	21150	291			1.3758865				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	306543.5	305933	1717	403	3297	0.27096445	0.2087643	0.59567711	5.9604645e-07	23	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	330087	328960	1684	403	3297	0.24501608	0.22676027	0.58859633	1.1920929e-06	22	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	133630	130478	3152			2.4157329				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	509829	496860	12969			2.610192				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	28275	27486	789			2.8705523				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	primary24	24	306275	305933	401.5	-100	2053	0.071526946	-0.084792187	0.41160349	0.019441962	15	9	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	exome23	23	329910	328960	319	-168	1824	0.067824648	-0.084792187	0.28878891	0.035431385	14	9	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	133554	130478	3076			2.3574856				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	509569	496860	12709			2.5578634				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	27930	27486	444			1.6153678				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	93401	92077.5	807.5	172	2701	1.0337419	0.58039691	1.8695792	1.1920929e-06	23	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	91666	90765	714	172	2086	0.99267339	0.58039691	1.8223079	2.3841858e-06	22	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	107179	104478	2701			2.5852333				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	390304	379476	10828			2.8534084				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	17998	17491	507			2.8986336				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	primary24	24	93305	92077.5	659.5	150	2625	0.92402167	0.43238501	1.8695792	3.9339066e-06	21	3	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	exome23	23	91474	90765	610	150	2031	0.89534421	0.43238501	1.7564039	7.8678131e-06	20	3	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	shotgun_Enoque65	1	107103	104478	2625			2.5124907				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil2	1	390083	379476	10607			2.7951702				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil12	1	17840	17491	349			1.9953119				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	243713	243102.5	1685	272	3297	0.31464035	0.21720463	0.72261584	5.9604645e-07	23	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	265935	264808	1620	272	3297	0.29811151	0.21720463	0.64695119	1.1920929e-06	22	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	115476	112421	3055			2.7174638				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	445248	432535	12713			2.9391841				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	23185	22426	759			3.3844645				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	primary24	24	243624.5	243102.5	941	204	2979	0.26360348	0.10342467	0.63082276	3.9339066e-06	22	2	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	exome23	23	265758	264808	932	204	1974	0.21720463	0.10333585	0.58354199	7.8678131e-06	21	2	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	115400	112421	2979			2.6498608				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	444988	432535	12453			2.8790734				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	22995	22426	569			2.5372336				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	17242	17181.5	0	0	55	0	0	0.21001621	0.0050620321	10	0	14
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	17331	17252	0	0	55	0	0	0.20661157	0.0076857941	9	0	14
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	17153	17111	42			0.24545614				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	56859	56667	192			0.33882154				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	3689	3659	30			0.81989615				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	primary24	24	17242	17181.5	-102	-175	0	-0.49716588	-0.88999644	0	0.00062486501	3	16	5
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	exome23	23	17331	17252	-104	-175	-5	-0.52284403	-1.0194845	-0.016523463	0.00053567281	2	16	5
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	shotgun_Enoque65	1	17153	17111	42			0.24545614				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil2	1	56859	56667	192			0.33882154				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil12	1	3601	3659	-58			-1.5851325				0	1	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	62830.5	62830.5	22	0	79	0.017113947	0	0.056263438	0.0022090203	12	0	12
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	64152	64152	0	0	64	0	0	0.056263438	0.0033300139	11	0	12
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	18154	18057	97			0.53718779				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	64581	64325	256			0.39797901				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5090	5060	30			0.59288538				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	primary24	24	62650.5	62830.5	-393	-779.5	-100	-0.51266464	-0.87535514	-0.26996279	0.00021367	2	17	5
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	exome23	23	64152	64152	-426	-1115	-100	-0.53271058	-0.87535514	-0.32783904	0.00023322933	1	17	5
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	18154	18057	97			0.53718779				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	64581	64325	256			0.39797901				1	0	0
+chm13_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	4935	5060	-125			-2.4703557				0	1	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	36132.5	35969.5	302.5	156	612	0.36796568	0.2042987	1.5800204	4.005272e-05	22	0	2
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	34806	34480	279	156	612	0.36690808	0.2042987	1.5800204	5.9493267e-05	21	0	2
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	369302	367842	1460			0.39690954				1	0	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1320940	1316894	4046			0.30723809				1	0	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	31880	30660	1220			3.9791259				1	0	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	primary24	24	35271	35969.5	-1900	-4293	-1152	-2.2499079	-13.942757	-1.9285756	1.1920929e-07	0	24	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	exome23	23	34054	34480	-1709	-3184	-1152	-2.2813914	-4.7768468	-1.9285756	2.3841858e-07	0	23	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	shotgun_Enoque65	1	360907	367842	-6935			-1.8853203				0	1	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	sensitivity_Brazil2	1	1297936	1316894	-18958			-1.4395995				0	1	0
+chm13_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	sensitivity_Brazil12	1	31707	30660	1047			3.4148728				1	0	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	45589	45235	436.5	240	896	0.39215537	0.23615562	1.0680739	4.0099648e-05	22	0	2
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	43297	43095	367	240	896	0.38549669	0.23615562	1.0680739	5.9569779e-05	21	0	2
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	385853	384235	1618			0.42109646				1	0	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1417343	1413036	4307			0.30480469				1	0	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	41093	38691	2402			6.2081621				1	0	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	primary24	24	44608.5	45235	-5034.5	-9678.5	-2234	-2.5785032	-14.683018	-2.1128675	1.1920929e-07	0	24	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	exome23	23	42386	43095	-4452	-9173	-2234	-2.4777249	-5.4302673	-2.1128675	2.3841858e-07	0	23	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	373383	384235	-10852			-2.8243132				0	1	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	1378951	1413036	-34085			-2.412182				0	1	0
+chm13_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	40776	38691	2085			5.3888501				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	1481	1457.5	72.5	0	137	1.0378225	0	2.2947229	0.00043777719	16	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	1478	1431	70	0	137	0.79265374	0	2.1921444	0.00065495834	15	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	19279	18870	409			2.1674616				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	86365	85503	862			1.0081518				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	4304	4160	144			3.4615385				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	primary24	24	1481	1457.5	72.5	0	100	0.95931219	0	2.1921444	0.00043777719	16	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	exome23	23	1478	1431	70	0	96	0.63563318	0	2.1921444	0.00065495834	15	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	shotgun_Enoque65	1	19216	18870	346			1.8335983				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	86234	85503	731			0.85494076				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	4294	4160	134			3.2211538				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	1804	1787.5	94	0	180	0.99643161	0	2.4239116	0.00043777719	16	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	1670	1637	88	0	138	0.82736204	0	2.1307021	0.00065495834	15	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	19854	19445	409			2.1033685				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	89475	88556	919			1.0377614				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5151	5007	144			2.8759736				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	primary24	24	1804	1787.5	86	0	149.5	0.91763522	0	2.4102924	0.00043777719	16	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	exome23	23	1670	1637	84	0	138	0.66976927	0	2.1307021	0.00065495834	15	0	8
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	19751	19445	306			1.5736693				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	89315	88556	759			0.85708478				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	5082	5007	75			1.4979029				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	15445.5	15445.5	66.5	0	107	0.11562948	0	0.22381441	0.00098153975	14	0	10
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	14778	14778	49	0	94	0.080158179	0	0.22370438	0.0014737808	13	0	10
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	74219	73890	329			0.44525646				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	281266	280426	840			0.29954426				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5799	5612	187			3.3321454				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	primary24	24	14738	15445.5	-673.5	-1606	-221	-4.1917312	-5.0890585	-3.829278	2.7015948e-05	0	23	1
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	exome23	23	14183	14778	-595	-1606	-221	-4.2659405	-5.0890585	-3.829278	4.0099648e-05	0	22	1
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	shotgun_Enoque65	1	72870	73890	-1020			-1.3804304				0	1	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil2	1	274698	280426	-5728			-2.0426066				0	1	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil12	1	5758	5612	146			2.6015681				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	18092	18038.5	81.5	0	107	0.073195051	0	0.23122895	0.00098153975	14	0	10
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	17861	17861	79	0	94	0.054431781	0	0.15538291	0.0014737808	13	0	10
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	76916	76587	329			0.42957682				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	298528	297660	868			0.29160787				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	7881	7458	423			5.6717619				1	0	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	primary24	24	17431	18038.5	-747	-1763	-221	-3.8089064	-4.6428938	-3.2357308	4.0099648e-05	0	22	2
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	exome23	23	17041	17861	-674	-1763	-221	-3.8830033	-4.6428938	-3.3856547	5.9569779e-05	0	21	2
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	75440	76587	-1147			-1.4976432				0	1	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	291504	297660	-6156			-2.0681314				0	1	0
+chm13_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	7840	7458	382			5.1220166				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	115053	114059	804.5	189	1904	0.66237645	0.391298	1.0364041	4.0099648e-05	22	0	2
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	113511	112719	792	189	1904	0.62212069	0.391298	1.010294	5.9569779e-05	21	0	2
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	129763	127356	2407			1.8899777				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	463928	457811	6117			1.3361409				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	22381	21523	858			3.9864331				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	primary24	24	115008	114059	764.5	189	1637	0.63191767	0.391298	0.95841385	5.3003234e-05	21	1	2
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	exome23	23	113511	112719	737	189	1455	0.56120312	0.391298	0.86524028	7.9802219e-05	20	1	2
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	shotgun_Enoque65	1	129608	127356	2252			1.7682716				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	463612	457811	5801			1.2671168				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	22005	21523	482			2.2394648				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	310385.5	309395.5	1391.5	453	3029	0.27931688	0.14263862	0.33545353	4.0099648e-05	22	0	2
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	336480	335042	1347	453	4034	0.27434925	0.14263862	0.32361402	5.9569779e-05	21	0	2
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	139784	136755	3029			2.2149099				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	529518	521773	7745			1.484362				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	29324	27934	1390			4.9760149				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	primary24	24	310345.5	309395.5	1307.5	453	2866	0.25946673	0.14263862	0.32361402	4.612538e-05	21	1	2
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	exome23	23	336400	335042	1257	453	3510	0.24735712	0.14263862	0.32361402	6.8987511e-05	20	1	2
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	139621	136755	2866			2.0957186				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	529100	521773	7327			1.4042505				1	0	0
+cn1_to_grch38	grch38	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	28812	27934	878			3.1431231				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	96509	95641.5	730	73	1712	0.70537155	0.21935169	1.144479	4.0099648e-05	22	0	2
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	93801	93215	586	73	1359	0.62865419	0.21935169	1.0388513	5.9569779e-05	21	0	2
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	112532	110245	2287			2.0744705				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	407200	401144	6056			1.5096823				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	18719	17883	836			4.6748308				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	primary24	24	96509	95641.5	690	73	1561	0.59448053	0.21935169	1.0009129	6.0845442e-05	21	1	2
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	exome23	23	93801	93215	586	73	1149	0.56030688	0.21935169	0.94987042	9.2206133e-05	20	1	2
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	shotgun_Enoque65	1	112377	110245	2132			1.9338746				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil2	1	406884	401144	5740			1.4309076				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil12	1	18547	17883	664			3.7130235				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	247317	246515	1478.5	146	2407	0.17298001	0.12661116	0.35046338	4.0099648e-05	22	0	2
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	272348	270890	1458	146	2031	0.17259026	0.12661116	0.3071099	5.9569779e-05	21	0	2
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	121552	118698	2854			2.4044213				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	465093	457448	7645			1.6712282				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	24233	22887	1346			5.8810679				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	primary24	24	247277	246515	1438.5	146	2256	0.16640876	0.12661116	0.32847752	4.612538e-05	21	1	2
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	exome23	23	272268	270890	1378	146	1912	0.16624728	0.12661116	0.26619125	6.8987511e-05	20	1	2
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	121389	118698	2691			2.267098				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	464675	457448	7227			1.5798517				1	0	0
+cn1_to_grch38	grch38	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	24061	22887	1174			5.1295495				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	17304.5	17221	116	0	220	0.73534628	0	1.2586163	0.00039814247	16	3	5
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	17378	17331	112	0	225	0.7693893	0	1.461039	0.00062920383	15	3	5
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	17231	17111	120			0.70130326				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	56728	56667	61			0.10764643				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	3662	3640	22			0.6043956				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	primary24	24	17259.5	17221	95	0	206	0.73534628	0	1.0734769	0.00062486501	15	4	5
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	exome23	23	17288	17331	90	0	225	0.7693893	0	1.338185	0.0010088326	14	4	5
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	shotgun_Enoque65	1	17231	17111	120			0.70130326				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil2	1	56728	56667	61			0.10764643				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil12	1	3458	3640	-182			-5				0	1	0
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	63068.5	62880.5	134	0	308	0.23736777	0	0.64276323	0.0062102566	15	4	5
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	64132	64152	124	0	396	0.19549811	0	0.64276323	0.0084187736	14	4	5
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	18232	18057	175			0.96915324				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	64425	64325	100			0.15546055				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5091	5047	44			0.87180503				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	primary24	24	63068.5	62880.5	95	0	285.5	0.14292708	0	0.62783581	0.0079077366	14	5	5
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	exome23	23	64132	64152	90	0	396	0.11423349	0	0.62541067	0.010843698	13	5	5
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	18232	18057	175			0.96915324				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	64425	64325	100			0.15546055				1	0	0
+cn1_to_grch38	grch38	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	4751	5047	-296			-5.8648702				0	1	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	38816	38053	384.5	230	922.2375	0.7616356	0.48864388	1.7763361	1.1920929e-07	24	0	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	37918	37839	375	230	842	0.75879179	0.48872802	1.7763361	2.3841858e-07	23	0	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	421630	417802	3828			0.91622347				1	0	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1425443	1413701	11742			0.83058582				1	0	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	32535	31261	1274			4.0753655				1	0	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	lifted_original	primary24	24	35422.5	38053	-4205.5	-11374	-2435	-4.4298685	-19.035519	-3.5994468	1.1920929e-07	0	24	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	lifted_original	exome23	23	34696	37839	-3585	-10273	-2435	-4.3934456	-10.251165	-3.5994468	2.3841858e-07	0	23	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	lifted_original	shotgun_Enoque65	1	387195	417802	-30607			-7.3257189				0	1	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	lifted_original	sensitivity_Brazil2	1	1366753	1413701	-46948			-3.3209285				0	1	0
+cn1_to_grch38	grch38	chrY	bp_ge1x	lifted_original	sensitivity_Brazil12	1	32274	31261	1013			3.2404594				1	0	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	71648.5	69927.5	572.5	396	1583	0.72878708	0.33265956	1.0517126	1.1920929e-07	24	0	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	64351	62492	482	396	1329	0.65521137	0.26828754	0.86672667	2.3841858e-07	23	0	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	455388	451367	4021			0.89084935				1	0	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1568515	1555345	13170			0.84675747				1	0	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	41451	39423	2028			5.1442052				1	0	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	primary24	24	46026	69927.5	-18436	-34608	-5389	-6.8238574	-25.055977	-5.2864411	1.1920929e-07	0	24	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	exome23	23	44068	62492	-17761	-33295	-5389	-6.5731295	-20.576729	-5.2864411	2.3841858e-07	0	23	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	404088	451367	-47279			-10.474625				0	1	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	1466881	1555345	-88464			-5.6877413				0	1	0
+cn1_to_grch38	grch38	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	41157	39423	1734			4.3984476				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	1497	1457.5	134.5	0	279	2.7202665	0	5.3234501	0.00043777719	16	0	8
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	1431	1431	132	0	272	2.7069873	0	10.619745	0.00065495834	15	0	8
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	19776	18870	906			4.8012719				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	87471	85503	1968			2.3016736				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	4297	4160	137			3.2932692				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	primary24	24	1455	1457.5	81.5	0	279	2.0298262	0	3.6195019	0.0022821934	14	2	8
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	exome23	23	1431	1431	64	0	155	2.0049794	0	2.7606171	0.0037722396	13	2	8
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	shotgun_Enoque65	1	19553	18870	683			3.6195019				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	87214	85503	1711			2.0010994				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	4260	4160	100			2.4038462				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	1855.5	1787.5	134.5	0	279	1.8022998	0	4.6592954	0.00043777719	16	0	8
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	1694	1637	132	0	272	1.4820219	0	8.3272283	0.00065495834	15	0	8
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	20351	19445	906			4.6592954				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	90700	88556	2144			2.4210669				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5283	5007	276			5.5122828				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	primary24	24	1813.5	1787.5	78	0	279	0.83019679	0	2.2308022	0.0071697343	13	3	8
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	exome23	23	1694	1637	57	0	155	0.77836113	0	2.0142326	0.012453304	12	3	8
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	20037	19445	592			3.0444844				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	90414	88556	1858			2.0981074				1	0	0
+cn1_to_grch38	grch38	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	5246	5007	239			4.7733174				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	15475.5	15475.5	0	0	52	0	0	0.10862206	0.055532981	9	5	10
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	14838	14838	0	0	16	0	0	0.033203976	0.10052517	8	5	10
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	75266	74804	462			0.61761403				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	282722	281855	867			0.30760497				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5981	5625	356			6.3288889				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	primary24	24	14493.5	15475.5	-982	-2311	-578	-5.8805298	-7.3859769	-5.569967	1.1920929e-07	0	24	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	exome23	23	13986	14838	-852	-2311	-578	-5.990177	-7.3859769	-5.6508443	2.3841858e-07	0	23	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	shotgun_Enoque65	1	73187	74804	-1617			-2.1616491				0	1	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil2	1	273618	281855	-8237			-2.9224247				0	1	0
+cn1_to_grch38	grch38	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil12	1	5912	5625	287			5.1022222				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	18064.5	18038.5	0	0	94	0	0	0.095620483	0.035600712	9	6	9
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	17861	17861	0	0	52	0	0	0.067933001	0.064039291	8	6	9
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	78045	77561	484			0.62402496				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	300411	299466	945			0.3155617				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	8049	7582	467			6.1593247				1	0	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	primary24	24	17079	18038.5	-1051.5	-3113	-603	-6.0126661	-9.5527366	-4.9954792	1.1920929e-07	0	24	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	exome23	23	16689	17861	-931	-3113	-603	-6.2676353	-6.6980807	-5.5136851	2.3841858e-07	0	23	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	75849	77561	-1712			-2.2072949				0	1	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	290450	299466	-9016			-3.0106924				0	1	0
+cn1_to_grch38	grch38	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	7947	7582	365			4.8140332				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	112101	110497.5	967.5	431	3078	0.91609982	0.7234314	1.9558576	4.005272e-05	22	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	111396	110353	930	431	2786	0.88755669	0.69482438	1.689946	5.9569779e-05	21	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	124667	121589	3078			2.531479				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	447113	436143	10970			2.5152301				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	21776	21150	626			2.9598109				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	primary24	24	111471.5	110497.5	690.5	417	1830	0.78065901	0.62911746	1.0467329	3.0883947e-05	22	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	exome23	23	111085	110353	649	417	1973	0.77085255	0.62911746	1.0467329	4.612538e-05	21	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	123419	121589	1830			1.5050704				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	441278	436143	5135			1.1773661				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	21429	21150	279			1.3191489				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	primary24	24	101803	110497.5	-8505	-14724	-6580	-8.6457495	-9.2386121	-7.9787364	1.1920929e-07	0	24	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	exome23	23	100703	110353	-9271	-14724	-6790	-8.6873326	-9.2386121	-8.1073045	2.3841858e-07	0	23	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	shotgun_Enoque65	1	115009	121589	-6580			-5.4116738				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	406274	436143	-29869			-6.8484419				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	19849	21150	-1301			-6.1513002				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	307093.5	305933	2758	695	4651.8	0.47456409	0.36174831	0.54479443	4.0099648e-05	22	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	330399	328960	2346	695	6937	0.47270139	0.36174831	0.54104059	5.9569779e-05	21	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	134134	130478	3656			2.8020049				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	510047	496860	13187			2.6540675				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	28441	27486	955			3.4744961				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	306837	305933	1739	695	3960	0.38824397	0.29352711	0.47477254	3.0883947e-05	22	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	329886	328960	1299	695	4070	0.38424504	0.29352711	0.45273604	4.612538e-05	21	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	132833	130478	2355			1.804902				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	503054	496860	6194			1.2466288				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	27910	27486	424			1.5426035				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	primary24	24	274126.5	305933	-31806.5	-115676	-15894	-11.183591	-11.995483	-9.815288	1.1920929e-07	0	24	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	exome23	23	294462	328960	-34498	-115676	-20134	-11.584716	-12.241076	-9.815288	2.3841858e-07	0	23	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	123883	130478	-6595			-5.0544919				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	463620	496860	-33240			-6.6900133				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	25412	27486	-2074			-7.5456596				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	93538	92077.5	954.5	296	2836	0.98658563	0.73160797	2.0819145	4.0099648e-05	22	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	91609	90765	932	200	2215	0.98046703	0.44530154	1.763243	5.9569779e-05	21	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	107436	104478	2958			2.8312181				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	390385	379476	10909			2.8747536				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	18095	17491	604			3.4532045				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	primary24	24	92934	92077.5	594.5	233	1402	0.73795161	0.50342142	0.99270422	3.527453e-05	22	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	exome23	23	91298	90765	533	200	1402	0.71116809	0.44530154	0.9016599	5.3003234e-05	21	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	106188	104478	1710			1.6367082				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	384550	379476	5074			1.337107				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	17997	17491	506			2.8929164				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	primary24	24	83265.5	92077.5	-8513	-15295	-6700	-10.3859	-11.399018	-9.166384	1.1920929e-07	0	24	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	exome23	23	80916	90765	-9251	-15295	-7030	-10.657097	-11.399018	-9.3233946	2.3841858e-07	0	23	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	shotgun_Enoque65	1	97778	104478	-6700			-6.4128333				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil2	1	349546	379476	-29930			-7.8871918				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	bp_ge1x	lifted_original	sensitivity_Brazil12	1	16417	17491	-1074			-6.1403007				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	244025	243102.5	2253.5	460	3724	0.35245315	0.26232416	0.55096523	4.0099648e-05	22	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	266267	264808	2248	460	4168	0.32803983	0.26232416	0.52626847	5.9569779e-05	21	0	2
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	115902	112421	3481			3.0963966				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	445622	432535	13087			3.0256511				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	23337	22426	911			4.0622492				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	243768.5	243102.5	1438.5	450	2852	0.29433488	0.2105128	0.39975903	3.0883947e-05	22	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	265754	264808	1263	450	2852	0.29227609	0.2105128	0.39231533	4.612538e-05	21	1	1
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	114601	112421	2180			1.9391395				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	438629	432535	6094			1.4089033				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	23191	22426	765			3.4112191				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	primary24	24	211058	243102.5	-32044.5	-116598	-15930	-13.490349	-14.58579	-12.375176	1.1920929e-07	0	24	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	exome23	23	230330	264808	-34478	-116598	-20614	-13.606082	-14.694971	-12.658663	2.3841858e-07	0	23	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	105651	112421	-6770			-6.0220066				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	399195	432535	-33340			-7.7080467				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR1	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	20693	22426	-1733			-7.7276376				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	17285	17181.5	136	87	253.5	1.0635882	0.50428936	1.3237801	0.0001363408	19	3	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	17339	17252	152	87	308	1.1112483	0.50428936	1.5111966	0.00021416842	18	3	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	17231	17111	120			0.70130326				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	56728	56667	61			0.10764643				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	3681	3659	22			0.60125717				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	primary24	24	17259.5	17181.5	110	36	248.5	0.8623833	0.20867146	1.2810444	0.00018861547	19	3	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	exome23	23	17288	17252	100	36	308	0.90771176	0.20867146	1.5111966	0.00030026814	18	3	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	17231	17111	120			0.70130326				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	56728	56667	61			0.10764643				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	3432	3659	-227			-6.2038808				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	primary24	24	17259.5	17181.5	110	36	248.5	0.8623833	0.20867146	1.2810444	0.00018861547	19	3	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	exome23	23	17288	17252	100	36	308	0.90771176	0.20867146	1.5111966	0.00030026814	18	3	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	shotgun_Enoque65	1	17231	17111	120			0.70130326				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil2	1	56728	56667	61			0.10764643				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	bp_ge1x	lifted_original	sensitivity_Brazil12	1	3432	3659	-227			-6.2038808				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	63068.5	62830.5	488	152	752	0.79290026	0.56824536	0.99421335	4.612538e-05	21	1	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	64132	64152	496	152	922	0.77941447	0.38354167	0.99532395	6.8987511e-05	20	1	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	18232	18057	175			0.96915324				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	64425	64325	100			0.15546055				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5104	5060	44			0.86956522				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	63068.5	62830.5	488	124	752	0.75540975	0.55096345	0.99421335	4.612538e-05	21	1	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	64132	64152	496	124	922	0.75294905	0.36266625	0.99532395	6.8987511e-05	20	1	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	18232	18057	175			0.96915324				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	64425	64325	100			0.15546055				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	4719	5060	-341			-6.7391304				0	1	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	primary24	24	63068.5	62830.5	488	124	752	0.75540975	0.55096345	0.99421335	4.612538e-05	21	1	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	exome23	23	64132	64152	496	124	922	0.75294905	0.36266625	0.99532395	6.8987511e-05	20	1	2
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	18232	18057	175			0.96915324				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	64425	64325	100			0.15546055				1	0	0
+cn1_to_hs37d5	hs37d5	chrX_PAR2	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	4719	5060	-341			-6.7391304				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	36283.5	35969.5	752	380	2112	1.0595927	0.75516339	7.7638842	1.8197386e-05	24	0	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	34850	34480	743	380	1566	1.0460995	0.75516339	3.6233855	2.6987022e-05	23	0	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	372084	367842	4242			1.1532125				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1330078	1316894	13184			1.0011436				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	31961	30660	1301			4.2433138				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix2_PAR_patched_chain	primary24	24	35175	35969.5	-911.5	-2100	-168	-1.569458	-2.1142257	-0.63016186	0.00017547607	4	20	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix2_PAR_patched_chain	exome23	23	34060	34480	-865	-1937	-168	-1.5883306	-2.1142257	-1.0715953	0.00034928322	4	19	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	365524	367842	-2318			-0.63016186				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	1309345	1316894	-7549			-0.5732428				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	31799	30660	1139			3.714938				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	primary24	24	35175	35969.5	-911.5	-2100	-168	-1.569458	-2.1142257	-0.63016186	0.00017547607	4	20	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	exome23	23	34060	34480	-865	-1937	-168	-1.5883306	-2.1142257	-1.0715953	0.00034928322	4	19	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	shotgun_Enoque65	1	365524	367842	-2318			-0.63016186				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	sensitivity_Brazil2	1	1309345	1316894	-7549			-0.5732428				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	bp_ge1x	lifted_original	sensitivity_Brazil12	1	31799	30660	1139			3.714938				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	46384.5	45235	2154.5	836	4305	1.1055109	0.66852995	5.3505982	1.1920929e-07	24	0	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	44852	43095	1843	836	4522	1.0906138	0.57357939	4.497742	2.3841858e-07	23	0	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	388540	384235	4305			1.1204081				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	1427720	1413036	14684			1.0391809				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	40820	38691	2129			5.5025717				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	44649	45235	-909.5	-2154	-98	-1.2890712	-1.9021493	-0.09565639	0.012604833	7	17	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	42319	43095	-835	-2150	-98	-1.3157895	-1.9394361	-0.59498771	0.023324728	7	16	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	379648	384235	-4587			-1.1938007				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	1398554	1413036	-14482			-1.0248854				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	40594	38691	1903			4.9184565				1	0	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	primary24	24	44649	45235	-909.5	-2154	-98	-1.2890712	-1.9021493	-0.09565639	0.012604833	7	17	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	exome23	23	42319	43095	-835	-2150	-98	-1.3157895	-1.9394361	-0.59498771	0.023324728	7	16	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	379648	384235	-4587			-1.1938007				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	1398554	1413036	-14482			-1.0248854				0	1	0
+cn1_to_hs37d5	hs37d5	chrY	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	40594	38691	1903			4.9184565				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	1497	1457.5	115.5	0	279	2.5346739	0	5.3234501	0.00043777719	16	0	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	1431	1431	99	0	272	2.3510932	0	10.619745	0.00065495834	15	0	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	19830	18870	960			5.0874404				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	87481	85503	1978			2.3133691				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	4297	4160	137			3.2932692				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	primary24	24	1455	1457.5	60.5	0	279	2.1494392	0	3.9056704	0.0022821934	14	2	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	exome23	23	1431	1431	57	0	155	2.022293	0	2.823642	0.0037722396	13	2	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	19607	18870	737			3.9056704				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	87224	85503	1721			2.0127949				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	4260	4160	100			2.4038462				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	primary24	24	1455	1457.5	60.5	0	279	2.1494392	0	3.9056704	0.0022821934	14	2	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	exome23	23	1431	1431	57	0	155	2.022293	0	2.823642	0.0037722396	13	2	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	shotgun_Enoque65	1	19607	18870	737			3.9056704				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil2	1	87224	85503	1721			2.0127949				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	bp_ge1x	lifted_original	sensitivity_Brazil12	1	4260	4160	100			2.4038462				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	1855.5	1787.5	115.5	0	279	1.8347744	0	4.9370018	0.00043777719	16	0	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	1694	1637	99	0	272	1.6294135	0	8.3272283	0.00065495834	15	0	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	20405	19445	960			4.9370018				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	90710	88556	2154			2.4323592				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	5283	5007	276			5.5122828				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	1813.5	1787.5	53	0	279	0.86017054	0	2.4396912	0.0071697343	13	3	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	1694	1637	49	0	155	0.71475544	0	1.8161018	0.012453304	12	3	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	20091	19445	646			3.3221908				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	90424	88556	1868			2.1093997				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	5246	5007	239			4.7733174				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	primary24	24	1813.5	1787.5	53	0	279	0.86017054	0	2.4396912	0.0071697343	13	3	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	exome23	23	1694	1637	49	0	155	0.71475544	0	1.8161018	0.012453304	12	3	8
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	20091	19445	646			3.3221908				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	90424	88556	1868			2.1093997				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_XTR	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	5246	5007	239			4.7733174				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	primary24	24	15445.5	15445.5	34	0	130	0.11259189	0	0.45639177	0.0014737808	13	0	11
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	exome23	23	14778	14778	16	0	100	0.033141389	0	0.3853036	0.0022177215	12	0	11
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	74456	73890	566			0.76600352				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	281484	280426	1058			0.37728313				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	6002	5612	390			6.9493942				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	primary24	24	14424	15445.5	-1021.5	-2065	-219	-5.5498519	-6.2999053	-4.5641679	4.0253693e-05	2	21	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	exome23	23	13847	14778	-931	-2065	-219	-5.5594681	-6.2999053	-5.1875564	6.0845442e-05	2	20	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	shotgun_Enoque65	1	72693	73890	-1197			-1.6199756				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil2	1	273411	280426	-7015			-2.5015512				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	fix2_PAR_patched_chain	sensitivity_Brazil12	1	5933	5612	321			5.719886				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	primary24	24	14424	15445.5	-1021.5	-2065	-219	-5.5498519	-6.2999053	-4.5641679	4.0253693e-05	2	21	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	exome23	23	13847	14778	-931	-2065	-219	-5.5594681	-6.2999053	-5.1875564	6.0845442e-05	2	20	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	shotgun_Enoque65	1	72693	73890	-1197			-1.6199756				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil2	1	273411	280426	-7015			-2.5015512				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	bp_ge1x	lifted_original	sensitivity_Brazil12	1	5933	5612	321			5.719886				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	primary24	24	18064.5	18038.5	73.5	0	157	0.13166997	0	0.34743191	0.00098153975	14	0	10
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	exome23	23	17861	17861	54	0	122	0.11946165	0	0.28701254	0.0014737808	13	0	10
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	shotgun_Enoque65	1	77175	76587	588			0.76775432				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil2	1	298906	297660	1246			0.4185984				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix1_unliftable_reads_take_direct_record	sensitivity_Brazil12	1	7994	7458	536			7.1869134				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	primary24	24	17079	18038.5	-1091	-2595	-219	-5.3054376	-6.1660474	-4.4856118	4.0253693e-05	2	21	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	exome23	23	16689	17861	-1010	-2595	-219	-5.4173858	-6.1660474	-4.7740835	6.0845442e-05	2	20	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	shotgun_Enoque65	1	75355	76587	-1232			-1.6086281				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil2	1	290374	297660	-7286			-2.4477592				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	fix2_PAR_patched_chain	sensitivity_Brazil12	1	7892	7458	434			5.8192545				1	0	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	primary24	24	17079	18038.5	-1091	-2595	-219	-5.3054376	-6.1660474	-4.4856118	4.0253693e-05	2	21	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	exome23	23	16689	17861	-1010	-2595	-219	-5.4173858	-6.1660474	-4.7740835	6.0845442e-05	2	20	1
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	shotgun_Enoque65	1	75355	76587	-1232			-1.6086281				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil2	1	290374	297660	-7286			-2.4477592				0	1	0
+cn1_to_hs37d5	hs37d5	chrY_ampliconic	aligned_bases_bp	lifted_original	sensitivity_Brazil12	1	7892	7458	434			5.8192545				1	0	0

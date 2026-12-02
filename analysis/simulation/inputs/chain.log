@@ -1,0 +1,217 @@
+== 1. S1 gargammel Wed Dec  2 12:21:09 AM -03 2026
+00:52:39 MemFree 500 GiB ARC 292 GiB effective 759 GiB done 61/96 running 6
+01:02:39 MemFree 191 GiB ARC 600 GiB effective 758 GiB done 91/96 running 2
+01:04:21 finished: 96 ok, 0 failed; MemFree 191 GiB ARC 600 GiB effective 759 GiB
+2026-12-02_01:04:21	s1_garg_Slifted	MemFree_GiB=191.3	MemAvailable_GiB=188.8	ARC_GiB=600.0	effective_GiB=758.8	load1=31.21
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+2026-12-02_01:06:14	s1_garg_score	MemFree_GiB=178.3	MemAvailable_GiB=176.2	ARC_GiB=599.5	effective_GiB=745.7	load1=49.00
+Enoque65 untreated cn1_to_grch38 records 7984644 aligned 7923737 correct 7212475
+written 448 13720 1544
+Lindo300 none cn1_to_grch38 records 7998337 aligned 7945516 correct 7574268
+written 448 13432 1496
+Lindo300 user cn1_to_grch38 records 7998293 aligned 7944380 correct 7564982
+written 448 13880 1544
+total 2162
+drwxrwxr-x 2 test1 test1      14 Dec  2 01:27 .
+drwxrwxr-x 6 test1 test1       9 Dec  2 00:21 ..
+-rw-rw-r-- 1 test1 test1   72105 Dec  2 01:27 Enoque65.untreated.accuracy.tsv
+-rw-rw-r-- 1 test1 test1 2176269 Dec  2 01:27 Enoque65.untreated.by_stratum.tsv
+-rw-rw-r-- 1 test1 test1    1618 Dec  2 01:27 Enoque65.untreated.log
+-rw-rw-r-- 1 test1 test1  204157 Dec  2 01:27 Enoque65.untreated.paired.tsv
+-rw-rw-r-- 1 test1 test1   71153 Dec  2 01:27 Lindo300.none.accuracy.tsv
+-rw-rw-r-- 1 test1 test1 2111047 Dec  2 01:27 Lindo300.none.by_stratum.tsv
+-rw-rw-r-- 1 test1 test1    1573 Dec  2 01:27 Lindo300.none.log
+-rw-rw-r-- 1 test1 test1  189242 Dec  2 01:27 Lindo300.none.paired.tsv
+-rw-rw-r-- 1 test1 test1   71199 Dec  2 01:27 Lindo300.user.accuracy.tsv
+-rw-rw-r-- 1 test1 test1 2188403 Dec  2 01:27 Lindo300.user.by_stratum.tsv
+-rw-rw-r-- 1 test1 test1    1579 Dec  2 01:27 Lindo300.user.log
+-rw-rw-r-- 1 test1 test1  196025 Dec  2 01:27 Lindo300.user.paired.tsv
+2026-12-02_01:27:15	s1_garg_done	MemFree_GiB=246.3	MemAvailable_GiB=244.4	ARC_GiB=600.2	effective_GiB=814.6	load1=9.92
+tmpfs           481G   29G  452G   7% /dev
+== 2. S2 user Wed Dec  2 01:27:20 AM -03 2026
+Number of retained nucleotides	2875978492
+Number of discarded mate 1 reads	77007
+Number of retained reads	37516011
+total 1543064
+drwxrwxr-x 3 test1 test1       120 Dec  2 01:35 .
+drwxr-xr-x 3 test1 test1        60 Dec  2 01:27 ..
+-rw-rw-r-- 1 test1 test1 628302014 Dec  2 01:34 batch_00.fq.gz
+-rw-rw-r-- 1 test1 test1 630436838 Dec  2 01:35 batch_01.fq.gz
+-rw-rw-r-- 1 test1 test1 321349114 Dec  2 01:35 batch_02.fq.gz
+drwxrwxr-x 3 test1 test1        60 Dec  2 01:27 red
+2026-12-02_01:35:12	s2_user_map_batch_00	MemFree_GiB=304.5	MemAvailable_GiB=302.6	ARC_GiB=599.9	effective_GiB=872.5	load1=8.41
+01:45:41 MemFree 311 GiB ARC 600 GiB effective 879 GiB done 12/32 running 6
+01:53:38 finished: 32 ok, 0 failed; MemFree 329 GiB ARC 599 GiB effective 896 GiB
+2026-12-02_01:54:00	s2_user_map_batch_01	MemFree_GiB=335.6	MemAvailable_GiB=333.7	ARC_GiB=599.4	effective_GiB=903.1	load1=14.97
+02:04:28 MemFree 312 GiB ARC 599 GiB effective 880 GiB done 12/32 running 6
+02:12:25 finished: 32 ok, 0 failed; MemFree 325 GiB ARC 599 GiB effective 893 GiB
+2026-12-02_02:12:47	s2_user_map_batch_02	MemFree_GiB=332.1	MemAvailable_GiB=330.2	ARC_GiB=599.4	effective_GiB=899.6	load1=14.72
+02:23:01 MemFree 325 GiB ARC 599 GiB effective 892 GiB done 20/24 running 1
+02:24:31 finished: 24 ok, 0 failed; MemFree 326 GiB ARC 599 GiB effective 894 GiB
+total 11001280
+drwxrwxr-x 2 test1 test1        280 Dec  2 02:27 .
+drwxrwxr-x 3 test1 test1         60 Dec  2 01:27 ..
+-rw-rw-r-- 1 test1 test1 1875313603 Dec  2 02:26 HG002anc_user.chm13_to_grch38-final.bam
+-rw-rw-r-- 1 test1 test1    3545152 Dec  2 02:26 HG002anc_user.chm13_to_grch38-final.bam.bai
+-rw-rw-r-- 1 test1 test1 1874618270 Dec  2 02:25 HG002anc_user.chm13_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1    3521376 Dec  2 02:25 HG002anc_user.chm13_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 1877964713 Dec  2 02:27 HG002anc_user.cn1_to_grch38-final.bam
+-rw-rw-r-- 1 test1 test1    3542976 Dec  2 02:27 HG002anc_user.cn1_to_grch38-final.bam.bai
+-rw-rw-r-- 1 test1 test1 1877172883 Dec  2 02:26 HG002anc_user.cn1_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1    3529680 Dec  2 02:26 HG002anc_user.cn1_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 1868056881 Dec  2 02:25 HG002anc_user.grch38.bam
+-rw-rw-r-- 1 test1 test1    3545320 Dec  2 02:25 HG002anc_user.grch38.bam.bai
+-rw-rw-r-- 1 test1 test1 1870935351 Dec  2 02:25 HG002anc_user.hs37d5.bam
+-rw-rw-r-- 1 test1 test1    3539376 Dec  2 02:25 HG002anc_user.hs37d5.bam.bai
+tmpfs           481G   11G  470G   3% /dev
+user calibration: [(1.0, 26.87), (0.5, 14.55), (0.25, 7.59), (0.12, 3.73), (0.06, 1.88), (0.03, 0.95), (0.015, 0.48)] -> {'full': 1.0, '20x': 0.7162999795269055, '10x': 0.3353503690562139, '5x': 0.1624277698609, '2x': 0.06387598204841265}
+calls ok: 30 / 30
+benchmarks ok: 180 / 180
+2026-12-02_03:08:42	s2_user_done	MemFree_GiB=328.6	MemAvailable_GiB=326.9	ARC_GiB=600.3	effective_GiB=897.2	load1=30.57
+701K	$WORKSPACE/s2/user/vc
+== 3. S2 user, second half of the pairs, merged with the first half -> all pairs Wed Dec  2 03:08:42 AM -03 2026
+Number of retained nucleotides	2876553876
+Number of discarded mate 1 reads	76804
+Number of retained reads	37523566
+total 1543512
+drwxrwxr-x 3 test1 test1       120 Dec  2 03:19 .
+drwxr-xr-x 4 test1 test1        80 Dec  2 03:08 ..
+-rw-rw-r-- 1 test1 test1 628438267 Dec  2 03:19 batch_00.fq.gz
+-rw-rw-r-- 1 test1 test1 630454233 Dec  2 03:19 batch_01.fq.gz
+-rw-rw-r-- 1 test1 test1 321657545 Dec  2 03:19 batch_02.fq.gz
+drwxrwxr-x 3 test1 test1        60 Dec  2 03:08 red
+2026-12-02_03:19:50	s2_user_map_batch_00	MemFree_GiB=328.2	MemAvailable_GiB=326.5	ARC_GiB=599.9	effective_GiB=896.4	load1=7.76
+03:30:18 MemFree 306 GiB ARC 599 GiB effective 873 GiB done 12/32 running 6
+03:38:24 finished: 32 ok, 0 failed; MemFree 317 GiB ARC 599 GiB effective 885 GiB
+2026-12-02_03:38:47	s2_user_map_batch_01	MemFree_GiB=322.5	MemAvailable_GiB=320.8	ARC_GiB=599.4	effective_GiB=890.2	load1=15.78
+03:49:14 MemFree 296 GiB ARC 599 GiB effective 863 GiB done 12/32 running 6
+03:57:53 finished: 32 ok, 0 failed; MemFree 314 GiB ARC 599 GiB effective 881 GiB
+2026-12-02_03:58:15	s2_user_map_batch_02	MemFree_GiB=318.8	MemAvailable_GiB=317.1	ARC_GiB=599.4	effective_GiB=886.5	load1=19.86
+04:08:29 MemFree 315 GiB ARC 599 GiB effective 883 GiB done 21/24 running 1
+04:09:50 finished: 24 ok, 0 failed; MemFree 315 GiB ARC 599 GiB effective 883 GiB
+total 21410040
+drwxrwxr-x 2 test1 test1        280 Dec  2 04:17 .
+drwxrwxr-x 3 test1 test1         60 Dec  2 03:08 ..
+-rw-rw-r-- 1 test1 test1 3652743691 Dec  2 04:16 HG002anc_user.chm13_to_grch38-final.bam
+-rw-rw-r-- 1 test1 test1    3300696 Dec  2 04:17 HG002anc_user.chm13_to_grch38-final.bam.bai
+-rw-rw-r-- 1 test1 test1 3651285138 Dec  2 04:15 HG002anc_user.chm13_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1    3325904 Dec  2 04:15 HG002anc_user.chm13_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 3657793303 Dec  2 04:17 HG002anc_user.cn1_to_grch38-final.bam
+-rw-rw-r-- 1 test1 test1    3300696 Dec  2 04:18 HG002anc_user.cn1_to_grch38-final.bam.bai
+-rw-rw-r-- 1 test1 test1 3656205945 Dec  2 04:16 HG002anc_user.cn1_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1    3330976 Dec  2 04:16 HG002anc_user.cn1_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 3640164487 Dec  2 04:14 HG002anc_user.grch38.bam
+-rw-rw-r-- 1 test1 test1    3298872 Dec  2 04:14 HG002anc_user.grch38.bam.bai
+-rw-rw-r-- 1 test1 test1 3645773534 Dec  2 04:13 HG002anc_user.hs37d5.bam
+-rw-rw-r-- 1 test1 test1    3330448 Dec  2 04:13 HG002anc_user.hs37d5.bam.bai
+tmpfs           481G   21G  460G   5% /dev
+user calibration: [(1.0, 46.62), (0.5, 26.88), (0.25, 14.55), (0.12, 7.3), (0.06, 3.73), (0.03, 1.88), (0.015, 0.95)] -> {'full': 1.0, '20x': 0.35807194635559525, '10x': 0.16773652928427094, '5x': 0.08119355876722884, '2x': 0.03193799102420632}
+calls ok: 30 / 30
+benchmarks ok: 270 / 270
+2026-12-02_05:18:09	s2_user_done	MemFree_GiB=319.4	MemAvailable_GiB=317.8	ARC_GiB=599.5	effective_GiB=887.3	load1=27.48
+941K	$WORKSPACE/s2full/user/vc
+== 4. S2 none + S3 Wed Dec  2 05:18:14 AM -03 2026
+Number of retained nucleotides	1437966910
+Number of discarded mate 1 reads	37820
+Number of retained reads	18757279
+total 789860
+drwxrwxr-x 3 test1 test1       100 Dec  2 05:20 .
+drwxr-xr-x 4 test1 test1        80 Dec  2 05:18 ..
+-rw-rw-r-- 1 test1 test1 644341335 Dec  2 05:20 batch_00.fq.gz
+-rw-rw-r-- 1 test1 test1 164472817 Dec  2 05:20 batch_01.fq.gz
+drwxrwxr-x 3 test1 test1        60 Dec  2 05:18 red
+2026-12-02_05:20:28	s2_none_map_batch_00	MemFree_GiB=333.1	MemAvailable_GiB=331.4	ARC_GiB=599.2	effective_GiB=900.6	load1=13.87
+05:30:57 MemFree 316 GiB ARC 599 GiB effective 883 GiB done 8/23 running 4
+05:40:03 finished: 23 ok, 0 failed; MemFree 334 GiB ARC 599 GiB effective 901 GiB
+2026-12-02_05:40:23	s2_none_map_batch_01	MemFree_GiB=338.4	MemAvailable_GiB=336.7	ARC_GiB=599.2	effective_GiB=905.9	load1=8.47
+05:40:30 MemFree 338 GiB ARC 599 GiB effective 906 GiB done 0/11 running 0
+05:47:06 finished: 11 ok, 0 failed; MemFree 336 GiB ARC 599 GiB effective 903 GiB
+total 2811364
+drwxrwxr-x 2 test1 test1       160 Dec  2 05:47 .
+drwxrwxr-x 3 test1 test1        60 Dec  2 05:18 ..
+-rw-rw-r-- 1 test1 test1 955954867 Dec  2 05:47 HG002anc_none.chm13_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1   3979280 Dec  2 05:47 HG002anc_none.chm13_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 957238326 Dec  2 05:47 HG002anc_none.cn1_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1   3987744 Dec  2 05:47 HG002anc_none.cn1_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 953661635 Dec  2 05:47 HG002anc_none.hs37d5.bam
+-rw-rw-r-- 1 test1 test1   4003808 Dec  2 05:47 HG002anc_none.hs37d5.bam.bai
+tmpfs           481G  2.7G  478G   1% /dev
+none calibration: [(1.0, 14.55), (0.5, 7.59), (0.25, 3.88), (0.12, 1.89), (0.06, 0.95), (0.03, 0.47), (0.015, 0.24)] -> {'full': 1.0, '10x': 0.6707007381124278, '5x': 0.3248733904276134, '2x': 0.1271311354916602}
+calls ok: 12 / 12
+benchmarks ok: 108 / 108
+2026-12-02_06:08:35	s2_none_done	MemFree_GiB=337.8	MemAvailable_GiB=336.1	ARC_GiB=599.2	effective_GiB=905.3	load1=18.15
+400K	$WORKSPACE/s2/none/vc
+== 5. S2 untreated Wed Dec  2 06:08:36 AM -03 2026
+Number of retained nucleotides	795571734
+Number of discarded mate 1 reads	308745
+Number of retained reads	18486354
+total 577340
+drwxrwxr-x 3 test1 test1       100 Dec  2 06:12 .
+drwxr-xr-x 3 test1 test1        60 Dec  2 06:08 ..
+-rw-rw-r-- 1 test1 test1 478281493 Dec  2 06:12 batch_00.fq.gz
+-rw-rw-r-- 1 test1 test1 112911812 Dec  2 06:12 batch_01.fq.gz
+drwxrwxr-x 3 test1 test1        60 Dec  2 06:08 red
+2026-12-02_06:12:29	s2_untreated_map_batch_00	MemFree_GiB=340.3	MemAvailable_GiB=338.6	ARC_GiB=599.2	effective_GiB=907.8	load1=9.00
+06:22:50 MemFree 314 GiB ARC 599 GiB effective 881 GiB done 12/23 running 6
+06:26:14 finished: 23 ok, 0 failed; MemFree 335 GiB ARC 599 GiB effective 902 GiB
+2026-12-02_06:26:29	s2_untreated_map_batch_01	MemFree_GiB=338.7	MemAvailable_GiB=337.0	ARC_GiB=599.2	effective_GiB=906.2	load1=9.09
+06:26:34 MemFree 339 GiB ARC 599 GiB effective 906 GiB done 0/11 running 0
+06:32:01 finished: 11 ok, 0 failed; MemFree 336 GiB ARC 599 GiB effective 904 GiB
+total 2166236
+drwxrwxr-x 2 test1 test1       160 Dec  2 06:32 .
+drwxrwxr-x 3 test1 test1        60 Dec  2 06:08 ..
+-rw-rw-r-- 1 test1 test1 735959733 Dec  2 06:32 HG002anc_untreated.chm13_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1   4411816 Dec  2 06:32 HG002anc_untreated.chm13_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 736587504 Dec  2 06:32 HG002anc_untreated.cn1_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1   4420064 Dec  2 06:32 HG002anc_untreated.cn1_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 732393748 Dec  2 06:32 HG002anc_untreated.hs37d5.bam
+-rw-rw-r-- 1 test1 test1   4438968 Dec  2 06:32 HG002anc_untreated.hs37d5.bam.bai
+tmpfs           481G  2.1G  479G   1% /dev
+untreated calibration: [(1.0, 6.91), (0.5, 3.6), (0.25, 1.84), (0.12, 0.9), (0.06, 0.45), (0.03, 0.23), (0.015, 0.11)] -> {'full': 1.0, '5x': 0.7089780837873225, '2x': 0.27248213276916944}
+calls ok: 9 / 9
+benchmarks ok: 81 / 81
+2026-12-02_06:44:32	s2_untreated_done	MemFree_GiB=338.5	MemAvailable_GiB=336.8	ARC_GiB=599.2	effective_GiB=906.0	load1=25.21
+310K	$WORKSPACE/s2/untreated/vc
+== 6. S2 own-ancientiser cross-check Wed Dec  2 06:44:33 AM -03 2026
+Number of retained nucleotides	1437768370
+Number of discarded mate 1 reads	38300
+Number of retained reads	18756799
+total 805632
+drwxrwxr-x 3 test1 test1       100 Dec  2 06:47 .
+drwxr-xr-x 3 test1 test1        60 Dec  2 06:44 ..
+-rw-rw-r-- 1 test1 test1 657047365 Dec  2 06:47 batch_00.fq.gz
+-rw-rw-r-- 1 test1 test1 167919562 Dec  2 06:47 batch_01.fq.gz
+drwxrwxr-x 3 test1 test1        60 Dec  2 06:44 red
+2026-12-02_06:47:23	s2_user_map_batch_00	MemFree_GiB=340.1	MemAvailable_GiB=338.4	ARC_GiB=599.3	effective_GiB=907.7	load1=8.09
+06:57:52 MemFree 313 GiB ARC 599 GiB effective 881 GiB done 12/23 running 6
+07:02:19 finished: 23 ok, 0 failed; MemFree 333 GiB ARC 599 GiB effective 901 GiB
+2026-12-02_07:02:39	s2_user_map_batch_01	MemFree_GiB=338.0	MemAvailable_GiB=336.5	ARC_GiB=599.3	effective_GiB=905.8	load1=10.83
+07:02:47 MemFree 338 GiB ARC 599 GiB effective 906 GiB done 0/11 running 0
+07:08:38 finished: 11 ok, 0 failed; MemFree 335 GiB ARC 599 GiB effective 903 GiB
+total 2894504
+drwxrwxr-x 2 test1 test1       160 Dec  2 07:09 .
+drwxrwxr-x 3 test1 test1        60 Dec  2 06:44 ..
+-rw-rw-r-- 1 test1 test1 984414385 Dec  2 07:09 HG002anc_user.chm13_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1   3975472 Dec  2 07:09 HG002anc_user.chm13_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 985684983 Dec  2 07:09 HG002anc_user.cn1_to_hs37d5-final.bam
+-rw-rw-r-- 1 test1 test1   3986712 Dec  2 07:09 HG002anc_user.cn1_to_hs37d5-final.bam.bai
+-rw-rw-r-- 1 test1 test1 981898074 Dec  2 07:08 HG002anc_user.hs37d5.bam
+-rw-rw-r-- 1 test1 test1   3998128 Dec  2 07:08 HG002anc_user.hs37d5.bam.bai
+tmpfs           481G  2.8G  478G   1% /dev
+user calibration: [(1.0, 14.54), (0.5, 7.59), (0.25, 3.88), (0.12, 1.89), (0.06, 0.95), (0.03, 0.47), (0.015, 0.24)] -> {'full': 1.0, '10x': 0.67090911387197, '5x': 0.3248733904276134, '2x': 0.1271311354916602}
+calls ok: 12 / 12
+benchmarks ok: 108 / 108
+2026-12-02_07:26:42	s2_user_done	MemFree_GiB=344.4	MemAvailable_GiB=343.0	ARC_GiB=599.3	effective_GiB=912.3	load1=23.52
+400K	$WORKSPACE/s2own/user/vc
+== chain done Wed Dec  2 07:26:43 AM -03 2026

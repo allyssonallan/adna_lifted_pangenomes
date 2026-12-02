@@ -1,0 +1,18 @@
+bwa 0.7.18-r1243-dirty
+samtools 1.21
+bcftools 1.21
+leviosam2 0.5.0
+AdapterRemoval 2.3.4
+bamUtil 1.0.15
+mosdepth 0.3.10
+bedtools v2.31.1
+CrossMap 0.7.3
+rtg-tools 3.13
+ART 2.5.8
+art-2016.06.05-h0704011_13.json
+bamtools-2.5.3-he132191_0.json
+gargammel-1.1.4-hb66fcc3_0.json
+mapDamage 2.2.3
+Python 3.11.9
+numpy 1.26.4 pandas 2.3.3
+time (GNU Time) UNKNOWN
