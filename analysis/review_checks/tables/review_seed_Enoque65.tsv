@@ -1,0 +1,5 @@
+reference	q25_l1024	q25_l32	pct_change	lost	gained	moved	lost_deam_per_read	shared_deam_per_read	lost_other_per_read	shared_other_per_read	lost_pct_ge2_deam	shared_pct_ge2_deam	lost_pct_ge1_other	shared_pct_ge1_other	lost_mean_len	shared_mean_len	shared_deam_per_read_l1024_total	deam_per_read_l32_total
+hs37d5	144699	143939	-0.525	1048	288	25	2.26	0.337	0.734	0.083	72.3	6.1	41.2	6.8	45.685	42.775	0.3508	0.3387
+grch38	145649	144976	-0.462	1199	526	26	2.085	0.337	0.968	0.087	65.5	6.1	48.3	7.0	45.837	42.794	0.3518	0.34
+chm13	145507	144744	-0.524	1039	276	28	2.277	0.336	0.725	0.082	73.0	6.1	40.4	6.7	45.658	42.788	0.3494	0.3376
+cn1	145519	144759	-0.522	1042	282	22	2.279	0.335	0.724	0.08	72.5	6.1	40.3	6.5	45.67	42.782	0.3494	0.3376

@@ -1,0 +1,5 @@
+lift	libraries	net_reads	only_lifted	only_direct	pct_only_lifted_amb_all3	amb_all3_minus_net_pct_of_net	pct_only_lifted_target_mapq0	pct_only_lifted_segdup_or_lowmap	pct_only_lifted_in_defer	only_lifted_unique5p	net_if_amb_all3_removed	libs_net_gt0	libs_net_gt0_without_amb
+chm13_to_grch38	24	-704740	1612442	2317182	43.77	-100.13	17.88	66.66	0.1	301381	-1410429	5	0
+chm13_to_hs37d5	24	-245251	1772798	2018049	38.99	-281.87	20.4	69.11	0.06	322861	-936536	10	3
+cn1_to_grch38	24	2509412	4392609	1883197	68.06	119.14	49.07	87.44	0.08	635693	-480273	23	2
+cn1_to_hs37d5	24	2823015	4683673	1860658	62.98	104.48	48.19	87.37	0.07	679281	-126550	24	5

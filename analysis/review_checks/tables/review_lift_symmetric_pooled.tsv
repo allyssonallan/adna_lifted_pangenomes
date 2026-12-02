@@ -1,0 +1,5 @@
+lift	only_lifted	only_lifted_amb_others	only_direct	only_direct_amb_others	net	net_sym	libs_net_gt0	libs_netsym_gt0	pct_l_amb	pct_d_amb	netsym_pct_of_net
+chm13_to_grch38	1612442	705689	2317182	354962	-704740	-1055467	5	1	43.8	15.3	149.8
+chm13_to_hs37d5	1772798	691285	2018049	872223	-245251	-64313	10	11	39.0	43.2	26.2
+cn1_to_grch38	4392609	2989685	1883197	480110	2509412	-163	23	15	68.1	25.5	-0.0
+cn1_to_hs37d5	4683673	2949565	1860658	260932	2823015	134382	24	19	63.0	14.0	4.8

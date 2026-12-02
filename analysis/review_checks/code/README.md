@@ -10,4 +10,7 @@ Scripts of the review checks; see `../README.md` for inputs, order of execution 
 | `join_div.py` | divergence with and without duplicate removal, normal and block-bootstrap CIs |
 | `join_lift.py` | decomposition of lifted-only and direct-only confident reads per lift route |
 | `lindo125_checks.py` | chr17, *KRT14*, *CFH* and ClinVar read-level checks in one library |
+| `join_lift_sym.py` | symmetric lifted-only / direct-only test and single-reference confident reads |
+| `summarize_lift.py` | pools `join_lift.py` outputs |
+| `seed_compare.py` | compares the two seed settings |
 | `run_seed.sh` | bwa aln seed length 32 versus 1024 on an untreated shotgun subsample |
