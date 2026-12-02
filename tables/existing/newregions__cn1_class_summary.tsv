@@ -1,0 +1,16 @@
+seq_class	status	loci	dedup_reads	Mb	mean_samples	c5_CtoT	g3_GtoA	mean_len
+CDS	gained_both	59	22720	0.182	8.9153	0.0697	0.1199	75.5037
+CDS	gained_grch38_only	21	36200	0.479	13.9048	0.0726	0.0546	75.5533
+CDS	gained_hs37d5_only	25	13098	0.229	14.92	0.0119	0.066	73.7937
+CDS	placed_in_GRC_chromosome	58	73145	0.501	16.6034	0.0394	0.06	78.4915
+CDS	placed_in_GRC_decoy	26	19397	0.642	18.7308	0.0191	0.0914	73.2777
+gene (non-CDS)	gained_both	207	10947	0.341	5.7585	0.0755	0.1179	73.0281
+gene (non-CDS)	gained_grch38_only	118	29484	0.57	8.5169	0.0405	0.1325	77.0026
+gene (non-CDS)	gained_hs37d5_only	70	19180	0.718	6.0286	0.009	0.1078	79.5384
+gene (non-CDS)	placed_in_GRC_chromosome	180	33334	0.723	6.3056	0.0421	0.1068	75.292
+gene (non-CDS)	placed_in_GRC_decoy	44	24216	0.798	14.8409	0.0291	0.0984	70.4143
+other	gained_both	6188	75120	6.177	2.7014	0.0627	0.1187	79.5985
+other	gained_grch38_only	1773	83523	4.427	3.643	0.051	0.1226	81.1455
+other	gained_hs37d5_only	790	34609	1.909	3.2468	0.0574	0.1263	76.7516
+other	placed_in_GRC_chromosome	566	34066	1.24	5.311	0.0359	0.1124	75.9177
+other	placed_in_GRC_decoy	677	100809	4.342	6.0458	0.0437	0.1285	76.8412

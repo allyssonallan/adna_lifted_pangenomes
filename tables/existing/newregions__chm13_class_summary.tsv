@@ -1,0 +1,78 @@
+seq_class	status	loci	dedup_reads	Mb	mean_samples	c5_CtoT	g3_GtoA	mean_len
+CDS	gained_both	63	14331	0.074	7.4603	0.0652	0.129	74.1246
+CDS	gained_grch38_only	7	13873	0.123	16.8571	0.0323	0.0753	68.8356
+CDS	gained_hs37d5_only	12	7673	0.144	18.9167	0.0109	0.1125	78.819
+CDS	placed_in_GRC_chromosome	56	134103	0.869	15.6071	0.0465	0.0917	74.3091
+CDS	placed_in_GRC_decoy	24	25384	0.771	18.875	0.0253	0.0826	72.1485
+censat:bsat	gained_both	369	26525	0.898	4.645	0.0564	0.1059	77.1534
+censat:bsat	gained_grch38_only	146	49065	1.134	6.3493	0.0436	0.054	80.1091
+censat:bsat	gained_hs37d5_only	24	1511	0.046	5.3333	0.0187	0.1603	78.473
+censat:bsat	placed_in_GRC_chromosome	16	2258	0.058	6.125	0.0241	0.0261	84.0318
+censat:bsat	placed_in_GRC_decoy	3	12	0.003	2.3333		0.0	54.5333
+censat:censat	gained_both	184	4084	0.174	4.8478	0.0929	0.0796	74.3328
+censat:censat	gained_grch38_only	55	6112	0.138	5.9636	0.0756	0.0589	74.3238
+censat:censat	gained_hs37d5_only	42	254	0.02	3.0952	0.0338	0.0312	80.4104
+censat:censat	placed_in_GRC_chromosome	55	3464	0.125	4.1818	0.1105	0.075	76.9027
+censat:censat	placed_in_GRC_decoy	22	3750	0.074	8.2727	0.0612	0.2101	76.8548
+censat:ct	gained_both	1106	30717	1.227	3.9675	0.0356	0.1221	76.178
+censat:ct	gained_grch38_only	422	52772	1.202	5.2725	0.0334	0.1063	78.235
+censat:ct	gained_hs37d5_only	529	37445	1.125	5.2552	0.0505	0.1196	77.4847
+censat:ct	placed_in_GRC_chromosome	545	17113	0.503	4.0147	0.0395	0.1135	77.3375
+censat:ct	placed_in_GRC_decoy	422	94407	2.023	7.173	0.0378	0.1111	78.6416
+censat:dhor	gained_both	33	533	0.071	3.5455	0.0556	0.0385	75.6876
+censat:dhor	gained_grch38_only	29	2995	0.343	6.8276	0.0245	0.1053	72.1767
+censat:dhor	gained_hs37d5_only	11	230	0.029	4.9091	0.0044	0.016	76.1768
+censat:dhor	placed_in_GRC_chromosome	4	27	0.006	2.75	0.0	0.25	76.8793
+censat:dhor	placed_in_GRC_decoy	34	14791	0.825	10.2059	0.0371	0.132	73.2228
+censat:gsat	gained_both	3	31	0.004	4.0	0.0	0.1	77.2989
+censat:gsat	gained_grch38_only	1	6	0.002	4.0	0.0	0.0	59.4286
+censat:gsat	gained_hs37d5_only	2	79	0.009	11.0	0.0	0.119	77.2733
+censat:gsat	placed_in_GRC_chromosome	4	21	0.003	2.75	0.0	0.0	71.7812
+censat:hor	gained_both	1380	3228	0.412	1.6754	0.1301	0.1404	73.0057
+censat:hor	gained_grch38_only	199	1053	0.15	2.6231	0.0566	0.1926	70.9639
+censat:hor	gained_hs37d5_only	402	876	0.114	1.6965	0.0845	0.1328	74.3372
+censat:hor	placed_in_GRC_chromosome	15	72	0.007	1.9333	0.1429	0.0	71.8921
+censat:hor	placed_in_GRC_decoy	86	562	0.089	2.9186	0.0709	0.1304	75.0428
+censat:hsat1A	gained_both	140	285	0.054	1.45	0.0	0.2396	75.3562
+censat:hsat1A	gained_grch38_only	20	67	0.018	1.8	0.1111	0.375	70.2071
+censat:hsat1A	gained_hs37d5_only	17	26	0.005	1.3529	0.3333	0.3333	83.7667
+censat:hsat1A	placed_in_GRC_decoy	3	6	0.002	2.0	0.0	0.0	88.4167
+censat:hsat1B	gained_both	119	266	0.035	1.7395	0.0606	0.1667	75.2063
+censat:hsat1B	gained_grch38_only	26	113	0.018	2.1538	0.0208	0.2024	74.064
+censat:hsat1B	gained_hs37d5_only	1	2	0.0	1.0			97.0
+censat:hsat1B	placed_in_GRC_chromosome	2	3	0.0	1.5			58.5
+censat:hsat1B	placed_in_GRC_decoy	1	3	0.0	2.0		0.0	73.3333
+censat:hsat2	gained_both	735	5274	0.36	2.0245	0.0987	0.1066	75.2866
+censat:hsat2	gained_grch38_only	91	2278	0.151	2.9121	0.0888	0.2215	76.7044
+censat:hsat2	gained_hs37d5_only	62	6066	0.369	4.129	0.0187	0.1247	75.3675
+censat:hsat2	placed_in_GRC_chromosome	18	35	0.004	1.7222	0.0	0.5	79.875
+censat:hsat2	placed_in_GRC_decoy	26	9825	0.46	8.6923	0.0286	0.2025	80.0706
+censat:hsat3	gained_both	2785	34930	4.299	2.8248	0.0426	0.104	83.3301
+censat:hsat3	gained_grch38_only	651	20826	1.818	3.1459	0.0461	0.1119	85.4521
+censat:hsat3	gained_hs37d5_only	136	3172	0.413	2.1176	0.065	0.1329	82.8663
+censat:hsat3	placed_in_GRC_chromosome	73	431	0.085	2.9315	0.1	0.1056	84.2733
+censat:hsat3	placed_in_GRC_decoy	75	10577	0.81	3.5067	0.0214	0.1244	85.4517
+censat:mon	gained_both	187	1240	0.189	2.4652	0.0642	0.087	74.7105
+censat:mon	gained_grch38_only	167	9383	0.61	3.6647	0.0321	0.162	76.5539
+censat:mon	gained_hs37d5_only	76	9296	0.473	5.4474	0.0344	0.1723	80.5962
+censat:mon	placed_in_GRC_chromosome	63	462	0.063	2.7937	0.0628	0.139	75.4989
+censat:mon	placed_in_GRC_decoy	191	24881	1.873	5.4921	0.0457	0.1329	76.9216
+censat:rDNA	gained_both	59	573	0.022	4.339	0.0995	0.2305	69.8268
+censat:rDNA	gained_grch38_only	25	427	0.011	5.72	0.0229	0.2046	83.5408
+censat:rDNA	gained_hs37d5_only	10	430	0.013	8.5	0.0175	0.2083	74.6286
+censat:rDNA	placed_in_GRC_chromosome	5	12	0.001	2.0	0.0		71.5
+gene (non-CDS)	gained_both	250	12018	0.228	4.696	0.0697	0.123	76.1028
+gene (non-CDS)	gained_grch38_only	76	13019	0.395	8.3026	0.0168	0.0928	71.1505
+gene (non-CDS)	gained_hs37d5_only	65	3873	0.105	6.0615	0.0312	0.1596	75.3163
+gene (non-CDS)	placed_in_GRC_chromosome	226	25489	0.52	4.8584	0.048	0.14	73.8839
+gene (non-CDS)	placed_in_GRC_decoy	35	13269	0.389	14.6286	0.0367	0.1137	73.5835
+other	gained_both	25	624	0.031	4.32	0.0058	0.0423	64.6543
+other	gained_grch38_only	43	8778	0.287	13.3953	0.0682	0.1152	68.0688
+other	gained_hs37d5_only	10	5014	0.366	10.0	0.0185	0.0623	69.6366
+other	placed_in_GRC_chromosome	57	6558	0.555	9.2807	0.0338	0.1395	66.2782
+other	placed_in_GRC_decoy	42	14670	0.647	15.0476	0.026	0.1055	67.8884
+segdup	gained_both	216	5827	0.214	3.463	0.09	0.1286	74.742
+segdup	gained_grch38_only	56	3197	0.15	5.0357	0.0703	0.08	72.052
+segdup	gained_hs37d5_only	47	8613	0.263	5.8298	0.0102	0.1618	76.2539
+segdup	placed_in_GRC_chromosome	132	9648	0.565	4.6136	0.0135	0.135	74.5824
+segdup	placed_in_GRC_decoy	11	2455	0.102	6.4545	0.0129	0.0485	64.9859

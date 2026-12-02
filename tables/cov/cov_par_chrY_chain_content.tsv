@@ -1,0 +1,445 @@
+chain	chain_file	record	side	source_category	target_category	bp	nonN_bp	note
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	source	chrX_PAR1		2394410	2394410.0	chrX:0-2394410
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	source	chrX_PAR2		333732	333732.0	chrX:153925834-154259566
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	source	chrY_PAR1		2458320	0.0	chrY:0-2458320
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	source	chrY_PAR2		337220	0.0	chrY:62122809-62460029
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	source	chrY_XTR		3387391	3387391.0	chrY:2727072-5914561; chrY:6200973-6400875
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	target		chrX_PAR1	2639519	2339519.0	X:60001-2699520
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	target		chrX_PAR2	329516	329516.0	X:154931044-155260560
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	target		chrY_PAR1	2739806	100286.0	Y:10000-2749806
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	target		chrY_PAR2	230096	0.0	Y:59133470-59363566
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	target		chrY_XTR	3400874	3400874.0	Y:2918085-6103152; Y:6400947-6616754
+chm13_to_hs37d5	chm13v2-hs37d5	region_size	target		chrY_ampliconic	9688194	9688194.0	Y:6103152-6400947; Y:7442522-8914955; Y:8964955-9241322; Y:9291322-10104553; Y:16096353-16170613; Y:17986973-18017094; Y:18271675-18537845; Y:19568146-20143885; Y:20193885-21032220; Y:23467839-23901428; Y:23951428-28561582
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrX_PAR1	2203939		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	any	2203940		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrX_nonPAR	1		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrX_PAR2	327450		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	any	328205		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrX_nonPAR	755		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_PAR2	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrY_PAR1	2255115		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	any	2255115		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrY_PAR2	228038		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	any	328189		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_PAR2	chrY_other	100151		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrY_XTR	3384143		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrY_ampliconic	19		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	any	3384289		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_XTR	chrY_other	127		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	any	147732172		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrX_nonPAR	147732172		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrX_nonPAR	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrY_PAR1	100274		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrY_XTR	690		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrY_ampliconic	9220848		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	any	18934838		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	chain_blocks		chrY_other	chrY_other	9613026		bp of the source category inside chain blocks that map to the target category
+chm13_to_hs37d5	chm13v2-hs37d5	commit_source_bed	source	chrX_PAR1		145309		bp of the category inside chm13v2-hs37d5.commit_source.bed
+chm13_to_hs37d5	chm13v2-hs37d5	commit_source_bed	source	chrX_PAR2		0		bp of the category inside chm13v2-hs37d5.commit_source.bed
+chm13_to_hs37d5	chm13v2-hs37d5	commit_source_bed	source	chrY_PAR1		141052		bp of the category inside chm13v2-hs37d5.commit_source.bed
+chm13_to_hs37d5	chm13v2-hs37d5	commit_source_bed	source	chrY_PAR2		5948		bp of the category inside chm13v2-hs37d5.commit_source.bed
+chm13_to_hs37d5	chm13v2-hs37d5	commit_source_bed	source	chrY_XTR		0		bp of the category inside chm13v2-hs37d5.commit_source.bed
+chm13_to_hs37d5	chm13v2-hs37d5	commit_source_bed	source	chrX_all		3532044		bp of the whole contig inside chm13v2-hs37d5.commit_source.bed
+chm13_to_hs37d5	chm13v2-hs37d5	commit_source_bed	source	chrY_all		36853121		bp of the whole contig inside chm13v2-hs37d5.commit_source.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrX_PAR1	166426		bp of the category inside chm13v2-hs37d5.defer_target.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrX_PAR2	5665		bp of the category inside chm13v2-hs37d5.defer_target.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrY_PAR1	272183		bp of the category inside chm13v2-hs37d5.defer_target.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrY_PAR2	4645		bp of the category inside chm13v2-hs37d5.defer_target.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrY_XTR	114819		bp of the category inside chm13v2-hs37d5.defer_target.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrY_ampliconic	50083		bp of the category inside chm13v2-hs37d5.defer_target.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrX_all	1329976		bp of the whole contig inside chm13v2-hs37d5.defer_target.bed
+chm13_to_hs37d5	chm13v2-hs37d5	defer_target_bed	target		chrY_all	602954		bp of the whole contig inside chm13v2-hs37d5.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	region_size	source	chrX_PAR1		2394410	2394410.0	chrX:0-2394410
+chm13_to_grch38	chm13v2-grch38	region_size	source	chrX_PAR2		333732	333732.0	chrX:153925834-154259566
+chm13_to_grch38	chm13v2-grch38	region_size	source	chrY_PAR1		2458320	0.0	chrY:0-2458320
+chm13_to_grch38	chm13v2-grch38	region_size	source	chrY_PAR2		337220	0.0	chrY:62122809-62460029
+chm13_to_grch38	chm13v2-grch38	region_size	source	chrY_XTR		3387391	3387391.0	chrY:2727072-5914561; chrY:6200973-6400875
+chm13_to_grch38	chm13v2-grch38	region_size	target		chrX_PAR1	2771479	2449180.0	chrX:10000-2781479
+chm13_to_grch38	chm13v2-grch38	region_size	target		chrX_PAR2	329512	329512.0	chrX:155701383-156030895
+chm13_to_grch38	chm13v2-grch38	region_size	target		chrY_PAR1	2771478	0.0	chrY:10001-2781479
+chm13_to_grch38	chm13v2-grch38	region_size	target		chrY_PAR2	329513	0.0	chrY:56887902-57217415
+chm13_to_grch38	chm13v2-grch38	region_size	target		chrY_XTR	3400874	3400874.0	chrY:3050044-6235111; chrY:6532906-6748713
+chm13_to_grch38	chm13v2-grch38	region_size	target		chrY_ampliconic	9754492	9754492.0	chrY:6235111-6532906; chrY:7574481-9046914; chrY:9055174-9057608; chrY:9107608-9111868; chrY:9112715-9114319; chrY:9116371-9403713; chrY:9453713-10266944; chrY:13984473-14058733; chrY:15875093-15905214; chrY:16159795-16425965; chrY:17456266-18870334; chrY:21305953-21739542; chrY:21741441-21747863; c
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrX_PAR1	1402930		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	any	1402930		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrX_PAR2	327451		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	any	328206		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrX_nonPAR	755		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_PAR2	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrX_PAR1	1735758		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	any	1735758		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	any	763		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_PAR2	chrY_other	763		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrY_XTR	3384143		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrY_ampliconic	19		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	any	3384289		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_XTR	chrY_other	127		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	any	149006947		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrX_nonPAR	149006947		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrX_nonPAR	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrY_XTR	690		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrY_ampliconic	9248010		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	other_contigs	27255		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	any	19611202		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	chain_blocks		chrY_other	chrY_other	10335247		bp of the source category inside chain blocks that map to the target category
+chm13_to_grch38	chm13v2-grch38	commit_source_bed	source	chrX_PAR1		835061		bp of the category inside chm13v2-grch38.commit_source.bed
+chm13_to_grch38	chm13v2-grch38	commit_source_bed	source	chrX_PAR2		0		bp of the category inside chm13v2-grch38.commit_source.bed
+chm13_to_grch38	chm13v2-grch38	commit_source_bed	source	chrY_PAR1		5594		bp of the category inside chm13v2-grch38.commit_source.bed
+chm13_to_grch38	chm13v2-grch38	commit_source_bed	source	chrY_PAR2		0		bp of the category inside chm13v2-grch38.commit_source.bed
+chm13_to_grch38	chm13v2-grch38	commit_source_bed	source	chrY_XTR		0		bp of the category inside chm13v2-grch38.commit_source.bed
+chm13_to_grch38	chm13v2-grch38	commit_source_bed	source	chrX_all		2886192		bp of the whole contig inside chm13v2-grch38.commit_source.bed
+chm13_to_grch38	chm13v2-grch38	commit_source_bed	source	chrY_all		36024599		bp of the whole contig inside chm13v2-grch38.commit_source.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrX_PAR1	48848		bp of the category inside chm13v2-grch38.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrX_PAR2	536		bp of the category inside chm13v2-grch38.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrY_PAR1	0		bp of the category inside chm13v2-grch38.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrY_PAR2	0		bp of the category inside chm13v2-grch38.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrY_XTR	119041		bp of the category inside chm13v2-grch38.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrY_ampliconic	70025		bp of the category inside chm13v2-grch38.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrX_all	1036394		bp of the whole contig inside chm13v2-grch38.defer_target.bed
+chm13_to_grch38	chm13v2-grch38	defer_target_bed	target		chrY_all	361288		bp of the whole contig inside chm13v2-grch38.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	source	chrX_PAR1		2641278	2641278.0	chrX:0-2641278
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	source	chrX_PAR2		339020	339020.0	chrX:157024725-157363745
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	source	chrY_PAR1		2404321	0.0	chrY:0-2404321
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	source	chrY_PAR2		336350	0.0	chrY:65325839-65662189
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	target		chrX_PAR1	2639519	2339519.0	X:60001-2699520
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	target		chrX_PAR2	329516	329516.0	X:154931044-155260560
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	target		chrY_PAR1	2739806	100286.0	Y:10000-2749806
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	target		chrY_PAR2	230096	0.0	Y:59133470-59363566
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	target		chrY_XTR	3400874	3400874.0	Y:2918085-6103152; Y:6400947-6616754
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	region_size	target		chrY_ampliconic	9688194	9688194.0	Y:6103152-6400947; Y:7442522-8914955; Y:8964955-9241322; Y:9291322-10104553; Y:16096353-16170613; Y:17986973-18017094; Y:18271675-18537845; Y:19568146-20143885; Y:20193885-21032220; Y:23467839-23901428; Y:23951428-28561582
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrX_PAR1	2075268		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	any	2075268		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrX_PAR2	327551		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	any	327551		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_PAR2	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrX_PAR1	2194000		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	any	2194000		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrX_PAR2	327527		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	any	328290		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrX_nonPAR	614		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_PAR2	chrY_other	149		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	any	153165124		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrX_nonPAR	153165124		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrX_nonPAR	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrY_PAR1	100268		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrY_XTR	3398468		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrY_ampliconic	9452151		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	other_contigs	24680		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	any	41649009		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	chain_blocks		chrY_other	chrY_other	28673442		bp of the source category inside chain blocks that map to the target category
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	commit_source_bed	source	chrX_PAR1		511193		bp of the category inside cn1-hs37d5.selfbuilt.commit_source.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	commit_source_bed	source	chrX_PAR2		8466		bp of the category inside cn1-hs37d5.selfbuilt.commit_source.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	commit_source_bed	source	chrY_PAR1		152061		bp of the category inside cn1-hs37d5.selfbuilt.commit_source.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	commit_source_bed	source	chrY_PAR2		5029		bp of the category inside cn1-hs37d5.selfbuilt.commit_source.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	commit_source_bed	source	chrX_all		1417659		bp of the whole contig inside cn1-hs37d5.selfbuilt.commit_source.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	commit_source_bed	source	chrY_all		20728654		bp of the whole contig inside cn1-hs37d5.selfbuilt.commit_source.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrX_PAR1	166426		bp of the category inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrX_PAR2	5665		bp of the category inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrY_PAR1	272183		bp of the category inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrY_PAR2	4645		bp of the category inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrY_XTR	114819		bp of the category inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrY_ampliconic	50083		bp of the category inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrX_all	1329976		bp of the whole contig inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_hs37d5	cn1-hs37d5.selfbuilt	defer_target_bed	target		chrY_all	602954		bp of the whole contig inside cn1-hs37d5.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	source	chrX_PAR1		2641278	2641278.0	chrX:0-2641278
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	source	chrX_PAR2		339020	339020.0	chrX:157024725-157363745
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	source	chrY_PAR1		2404321	0.0	chrY:0-2404321
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	source	chrY_PAR2		336350	0.0	chrY:65325839-65662189
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	target		chrX_PAR1	2771479	2449180.0	chrX:10000-2781479
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	target		chrX_PAR2	329512	329512.0	chrX:155701383-156030895
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	target		chrY_PAR1	2771478	0.0	chrY:10001-2781479
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	target		chrY_PAR2	329513	0.0	chrY:56887902-57217415
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	target		chrY_XTR	3400874	3400874.0	chrY:3050044-6235111; chrY:6532906-6748713
+cn1_to_grch38	cn1-grch38.selfbuilt	region_size	target		chrY_ampliconic	9754492	9754492.0	chrY:6235111-6532906; chrY:7574481-9046914; chrY:9055174-9057608; chrY:9107608-9111868; chrY:9112715-9114319; chrY:9116371-9403713; chrY:9453713-10266944; chrY:13984473-14058733; chrY:15875093-15905214; chrY:16159795-16425965; chrY:17456266-18870334; chrY:21305953-21739542; chrY:21741441-21747863; c
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrX_PAR1	2489402		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	any	2489402		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrX_PAR2	327552		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	any	327552		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_PAR2	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrX_PAR1	2302576		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	any	2302576		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrX_PAR2	327528		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	any	328291		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrX_nonPAR	614		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_PAR2	chrY_other	149		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	any	153642605		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrX_nonPAR	153642605		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrX_nonPAR	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrY_XTR	3398468		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrY_ampliconic	9454333		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	any	41989370		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	chain_blocks		chrY_other	chrY_other	29136569		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38	cn1-grch38.selfbuilt	commit_source_bed	source	chrX_PAR1		77630		bp of the category inside cn1-grch38.selfbuilt.commit_source.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	commit_source_bed	source	chrX_PAR2		8466		bp of the category inside cn1-grch38.selfbuilt.commit_source.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	commit_source_bed	source	chrY_PAR1		34082		bp of the category inside cn1-grch38.selfbuilt.commit_source.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	commit_source_bed	source	chrY_PAR2		5029		bp of the category inside cn1-grch38.selfbuilt.commit_source.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	commit_source_bed	source	chrX_all		485557		bp of the whole contig inside cn1-grch38.selfbuilt.commit_source.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	commit_source_bed	source	chrY_all		20281842		bp of the whole contig inside cn1-grch38.selfbuilt.commit_source.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrX_PAR1	48848		bp of the category inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrX_PAR2	536		bp of the category inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrY_PAR1	0		bp of the category inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrY_PAR2	0		bp of the category inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrY_XTR	119041		bp of the category inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrY_ampliconic	70025		bp of the category inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrX_all	1036394		bp of the whole contig inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38	cn1-grch38.selfbuilt	defer_target_bed	target		chrY_all	361288		bp of the whole contig inside cn1-grch38.selfbuilt.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	source	chrX_PAR1		2641278	2641278.0	chrX:0-2641278
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	source	chrX_PAR2		339020	339020.0	chrX:157024725-157363745
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	source	chrY_PAR1		2404321	0.0	chrY:0-2404321
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	source	chrY_PAR2		336350	0.0	chrY:65325839-65662189
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	target		chrX_PAR1	2771479	2449180.0	chrX:10000-2781479
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	target		chrX_PAR2	329512	329512.0	chrX:155701383-156030895
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	target		chrY_PAR1	2771478	0.0	chrY:10001-2781479
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	target		chrY_PAR2	329513	0.0	chrY:56887902-57217415
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	target		chrY_XTR	3400874	3400874.0	chrY:3050044-6235111; chrY:6532906-6748713
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	region_size	target		chrY_ampliconic	9754492	9754492.0	chrY:6235111-6532906; chrY:7574481-9046914; chrY:9055174-9057608; chrY:9107608-9111868; chrY:9112715-9114319; chrY:9116371-9403713; chrY:9453713-10266944; chrY:13984473-14058733; chrY:15875093-15905214; chrY:16159795-16425965; chrY:17456266-18870334; chrY:21305953-21739542; chrY:21741441-21747863; c
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrX_PAR1	2356390		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrX_PAR2	118		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	any	2356508		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR1	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrX_PAR2	326102		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	any	326102		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_PAR2	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrY_PAR1	2305700		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	any	2305701		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR1	chrY_other	1		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrY_PAR2	327164		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	any	327927		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_PAR2	chrY_other	763		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrY_XTR	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrY_ampliconic	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	other_contigs	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	any	149856447		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrX_nonPAR	149856447		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrX_nonPAR	chrY_other	0		bp of the source category inside chain blocks that map to the target category (CN1 chrX PAR boundaries derived from this chain)
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrX_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrX_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrY_PAR1	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrY_PAR2	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrY_XTR	3394468		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrY_ampliconic	9676653		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	other_contigs	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	any	23386113		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrX_nonPAR	0		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	chain_blocks		chrY_other	chrY_other	10314992		bp of the source category inside chain blocks that map to the target category
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	commit_source_bed	source	chrX_PAR1		198592		bp of the category inside cn1-grch38.official.commit_source.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	commit_source_bed	source	chrX_PAR2		0		bp of the category inside cn1-grch38.official.commit_source.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	commit_source_bed	source	chrY_PAR1		29344		bp of the category inside cn1-grch38.official.commit_source.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	commit_source_bed	source	chrY_PAR2		5203		bp of the category inside cn1-grch38.official.commit_source.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	commit_source_bed	source	chrX_all		1736552		bp of the whole contig inside cn1-grch38.official.commit_source.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	commit_source_bed	source	chrY_all		39252674		bp of the whole contig inside cn1-grch38.official.commit_source.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrX_PAR1	48848		bp of the category inside cn1-grch38.official.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrX_PAR2	536		bp of the category inside cn1-grch38.official.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrY_PAR1	0		bp of the category inside cn1-grch38.official.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrY_PAR2	0		bp of the category inside cn1-grch38.official.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrY_XTR	119041		bp of the category inside cn1-grch38.official.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrY_ampliconic	70025		bp of the category inside cn1-grch38.official.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrX_all	1036394		bp of the whole contig inside cn1-grch38.official.defer_target.bed
+cn1_to_grch38_official_chain_NOT_USED	cn1-grch38.official	defer_target_bed	target		chrY_all	361288		bp of the whole contig inside cn1-grch38.official.defer_target.bed
