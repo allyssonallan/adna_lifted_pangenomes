@@ -1,0 +1,13 @@
+only_cn1_to_hs37d5 4859
+chr17 only-lifted with hs37d5 MAPQ=0: 555
+by Mb (lifted pos): [(4, 9), (15, 3), (18, 112), (20, 127), (21, 8), (34, 1), (43, 20), (44, 269), (54, 1), (56, 3), (61, 1), (66, 1)]
+  of these MAPQ=0 in CHM13: 524  MAPQ=37 in CN1: 548  MAPQ=0 in GRCh38: 545
+  hs37d5 direct placement Mb of these: [(('17', 44), 277), (('17', 18), 112), (('17', 20), 81), (('17', 19), 47), (('17', 43), 12), (('hs37d5', 11), 5), (('17', 21), 5), (('hs37d5', 26), 3)]
+  CN1 placement Mb: [(('chr17', 47), 269), (('chr17', 20), 127), (('chr17', 19), 92), (('chr17', 18), 20), (('chr17', 46), 20), (('chr17', 4), 9), (('chr17', 21), 8), (('chr17', 15), 2)]
+  CHM13 placement Mb: [(('chr17', 47), 280), (('chr17', 18), 109), (('chr17', 19), 49), (('chr17', 20), 46), (('chr17', 16), 36), (('chr17', 4), 9), (('chr17', 46), 9), (('chr17', 21), 8)]
+KRT14 conf reads: direct 23 chm13_lift 52 cn1_lift 23 | chm13_lift-only: 29 their hs37d5 direct placement: [(('17', 16.7, 'MAPQ>=25'), 25), (('17', 16.7, 'MAPQ1-24'), 4)]
+CFH_exon22-23 conf reads: direct 2 chm13_lift 7 cn1_lift 2 | chm13_lift-only: 5 their hs37d5 direct placement: [(('1', 196.7, 'MAPQ0'), 5)]
+CFH_gene conf reads: direct 47 chm13_lift 52 cn1_lift 47 | chm13_lift-only: 5 their hs37d5 direct placement: [(('1', 196.7, 'MAPQ0'), 5)]
+ClinVar hs37d5 site-reads 87032 unique reads 41925 ratio 2.076 unique 5p positions (molecules) 19842 site-reads per molecule 4.39
+ClinVar chm13_to_hs37d5-final site-reads 87112 unique reads 41977 ratio 2.075 unique 5p positions (molecules) 19861 site-reads per molecule 4.39
+ClinVar cn1_to_hs37d5-final site-reads 87063 unique reads 41956 ratio 2.075 unique 5p positions (molecules) 19853 site-reads per molecule 4.39
