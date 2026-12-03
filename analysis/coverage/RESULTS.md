@@ -1,5 +1,8 @@
 # Coverage track — results: breadth and depth of coverage across reference builds
 
+
+> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
+
 Question: *What is the performance of a new reference in horizontal coverage (breadth) and depth between the builds?*
 
 All 26 libraries × 8 BAMs (4 direct + 4 levioSAM2-lifted) were processed at full depth with one filter: mapped primary alignments, MAPQ ≥ 25, duplicates removed (`samtools markdup -r`; single-end rule: same 5′ unclipped coordinate and strand). Headline statistics use the 24 primary libraries (23 Lindo exome captures + shotgun Enoque65); Brazil2 and Brazil12 (10% subsample of GRCh37-ordered exports made upstream of this track) are a sensitivity arm and are reported separately. Methods, commands and deviations: `cov_METHODS.md`.
@@ -24,7 +27,7 @@ All 26 libraries × 8 BAMs (4 direct + 4 levioSAM2-lifted) were processed at ful
 * No lifted arm changes breadth or depth by as much as 1% over chr1–22, X, Y or over all CDS in the primary set, and no direct build differs from another by as much as 1% in absolute bp covered; the largest whole-CDS lifted-vs-direct effect is +0.201% (23/24 libraries gain, p=1.2e-06) in CDS bp ≥10× (CN1→hs37d5).
 * CHM13 lifted to GRCh38 is not better than mapping to GRCh38 directly: breadth -0.006% (10/24 libraries gain, p=0.065) genome-wide and -0.001% (10/24 libraries gain, p=0.812) over CDS; reads, aligned bases and bp ≥3× / ≥10× are slightly lower (bp ≥10×: -0.097% (3/24 libraries gain, p=6.6e-06)).
 * Not-difficult sequence (about 2.31 Gb in each GRC build) gains at most +0.050% (24/24 libraries gain, p=1.2e-07); CDS in not-difficult sequence: +0.006% (15/24 libraries gain, p=0.029) (CN1→hs37d5), -0.027% (1/24 libraries gain, p=6.0e-07) (CHM13→GRCh38, a small loss).
-* ClinVar 2-star P/LP sites on hs37d5 (61,594 positions; counts of covered positions only, no genotypes): median covered 40,754 in direct hs37d5; CN1→hs37d5 +10 bp [+6, +17], CHM13→hs37d5 +8 bp [+6, +13] — a gain of about ten positions per library.
+* CN1→hs37d5 +10 bp [+6, +17], CHM13→hs37d5 +8 bp [+6, +13] — a gain of about ten positions per library.
 * Depth evenness (CV, Gini, E) is unchanged in practical terms.
 * Lift-over is not loss-free: it removes coverage from chrX PAR (pair-specific), the MHC (CN1), and from a few genes entirely (section C/E lists).
 
@@ -32,7 +35,7 @@ All 26 libraries × 8 BAMs (4 direct + 4 levioSAM2-lifted) were processed at ful
 
 * `cov_genome.tsv` — library × arm × scope (all contigs; chr1–22,X,Y; autosomes; chrX; chrY; chrM; other contigs): reads before/after dedup, aligned bases, bp and % of non-N reference at ≥1/3/10×, mean depth, CV, Gini, evenness E, max depth. Includes `POOLED_primary24` and `POOLED_exome23` (per-base sum of library depths).
 * `cov_contigs.tsv` — the same counts per contig.
-* `cov_strata.tsv` — library × arm × region for every BED in `strata/` and `strata_cds/` of the arm's coordinate build (plus the union of CMRG gene spans and, on hs37d5, the ClinVar P/LP panel).
+* `cov_strata.tsv` — library × arm × region for every BED in `strata/` and `strata_cds/` of the arm's coordinate build (plus the union of CMRG gene spans and, on hs37d5).
 * `cov_cmrg_genes.tsv` — library × arm × CMRG gene × {gene span, CDS}.
 * `cov_genes_by_build.tsv.gz` — library × arm × gene (CDS merged per gene name) for all 8 arms.
 * `cov_paired_stats.tsv` — paired statistics (median, bootstrap 95% CI, Wilcoxon p, BH, gain/loss counts) for every comparison × region × metric × library group.
@@ -333,12 +336,10 @@ bp ≥1× and aligned bases inside each stratum: median paired difference [95% C
 | gc_lt25_or_gt65 | 9,886,230 | +10,376 [+6,673, +13,946]; +0.095%; p=1.2e-07; 24/24 gain | 3.8e-07 | +21,392 [+13,344, +49,023]; +0.065%; p=1.2e-07; 24/24 gain | +130 [+54, +1,904]; +0.057%; p=0.007; 18/24 gain |
 | alldifficult | 20,962,138 | +19,208 [+5,978, +25,758]; +0.093%; p=6.4e-05; 19/24 gain | 1.2e-04 | -16,046 [-35,974, +595]; -0.048%; p=0.031; 8/24 gain | -282 [-1,528, +2,940]; -1.061%; p=0.877; 9/24 gain |
 | cds_x_MHC | 165,294 | +100 [+63, +196]; +0.085%; p=2.0e-04; 18/24 gain | 3.4e-04 | +203 [+34, +566]; +0.031%; p=1.6e-04; 18/24 gain | +0 [+0, +2]; +0.000%; p=0.012; 8/24 gain |
-| clinvar_plp2star_gene_spans | 6,961,940 | +4,337 [+1,904, +9,834]; +0.067%; p=1.2e-07; 24/24 gain | 3.8e-07 | +15,651 [+8,294, +35,815]; +0.075%; p=1.2e-07; 24/24 gain | +173 [+56, +1,162]; +0.090%; p=2.7e-05; 23/24 gain |
 | cds_x_gc_lt25_or_gt65 | 3,541,406 | +2,293 [+1,793, +2,553]; +0.061%; p=1.2e-07; 24/24 gain | 3.8e-07 | +8,451 [+5,342, +23,763]; +0.063%; p=1.2e-07; 24/24 gain | +40 [+5, +1,254]; +0.053%; p=0.009; 18/24 gain |
 | notdifficult | 71,103,480 | +36,297 [+7,077, +106,137]; +0.050%; p=1.2e-07; 24/24 gain | 3.8e-07 | +110,455 [+13,540, +149,933]; +0.031%; p=3.6e-07; 23/24 gain | +206 [-16, +2,511]; +0.013%; p=0.011; 15/24 gain |
 | cds | 22,085,628 | +9,788 [+7,577, +11,896]; +0.043%; p=1.2e-07; 24/24 gain | 3.8e-07 | +32,322 [+19,402, +118,487]; +0.038%; p=8.3e-07; 23/24 gain | +64 [-10, +3,961]; +0.027%; p=0.029; 16/24 gain |
 | refseq_cds | 21,743,631 | +9,645 [+7,452, +11,420]; +0.043%; p=1.2e-07; 24/24 gain | 3.8e-07 | +33,704 [+19,788, +121,821]; +0.040%; p=1.2e-07; 24/24 gain | +179 [+9, +3,710]; +0.032%; p=0.007; 18/24 gain |
-| clinvar_plp2star_sites | 40,754 | +8 [+6, +13]; +0.035%; p=1.8e-05; 24/24 gain | 4.1e-05 | +91 [+35, +264]; +0.066%; p=1.2e-07; 24/24 gain | +2 [+1, +8]; +0.032%; p=2.8e-04; 17/24 gain |
 | MHC | 384,415 | +162 [+0, +199]; +0.034%; p=0.005; 16/24 gain | 0.006 | +295 [+18, +973]; +0.020%; p=0.001; 17/24 gain | +0 [+0, +14]; +0.000%; p=0.028; 9/24 gain |
 | cds_x_notdifficult | 17,078,894 | +844 [+623, +1,243]; +0.008%; p=1.2e-07; 24/24 gain | 3.8e-07 | +9,484 [+2,828, +19,360]; +0.011%; p=1.2e-07; 24/24 gain | +59 [-3, +854]; +0.007%; p=0.015; 14/24 gain |
 | tandemrepeats_homopolymers | 4,099,332 | +36 [-3,351, +2,071]; +0.004%; p=0.726; 12/24 gain | 0.744 | -11,886 [-33,901, -3,011]; -0.195%; p=6.5e-04; 4/24 gain | -542 [-935, -62]; -0.180%; p=0.009; 7/24 gain |
@@ -380,10 +381,8 @@ bp ≥1× and aligned bases inside each stratum: median paired difference [95% C
 | cds_x_tandemrepeats_homopolymers | 596,026 | +1,554 [+1,001, +2,152]; +0.243%; p=3.6e-07; 23/24 gain | 6.8e-07 | +7,825 [+2,703, +11,451]; +0.352%; p=1.2e-07; 24/24 gain | +83 [+26, +357]; +0.277%; p=4.8e-04; 20/24 gain |
 | cds | 22,085,628 | +27,392 [+22,212, +34,597]; +0.128%; p=1.2e-07; 24/24 gain | 2.5e-07 | +122,284 [+72,291, +456,824]; +0.157%; p=1.2e-07; 24/24 gain | +2,269 [+607, +16,866]; +0.201%; p=1.2e-06; 23/24 gain |
 | refseq_cds | 21,743,631 | +26,055 [+21,089, +32,722]; +0.123%; p=1.2e-07; 24/24 gain | 2.5e-07 | +118,084 [+71,435, +447,453]; +0.154%; p=1.2e-07; 24/24 gain | +2,256 [+661, +16,278]; +0.212%; p=1.2e-06; 23/24 gain |
-| clinvar_plp2star_gene_spans | 6,961,940 | +7,259 [+3,195, +12,465]; +0.100%; p=1.2e-07; 24/24 gain | 2.5e-07 | +20,579 [+12,033, +60,528]; +0.104%; p=1.2e-07; 24/24 gain | +104 [+66, +2,739]; +0.108%; p=6.0e-05; 21/24 gain |
 | cds_x_gc_lt25_or_gt65 | 3,541,406 | +2,239 [+1,453, +2,936]; +0.055%; p=1.2e-07; 24/24 gain | 2.5e-07 | +8,308 [+4,736, +25,280]; +0.065%; p=1.2e-07; 24/24 gain | +120 [+36, +828]; +0.061%; p=1.7e-04; 21/24 gain |
 | notdifficult | 71,103,480 | +39,511 [+6,989, +122,069]; +0.050%; p=1.2e-07; 24/24 gain | 2.5e-07 | +129,701 [+22,096, +178,307]; +0.036%; p=1.2e-07; 24/24 gain | +432 [+122, +2,200]; +0.030%; p=6.0e-05; 21/24 gain |
-| clinvar_plp2star_sites | 40,754 | +10 [+6, +17]; +0.029%; p=2.7e-05; 23/24 gain | 4.1e-05 | +78 [+29, +262]; +0.047%; p=1.2e-07; 24/24 gain | +2 [+0, +7]; +0.038%; p=4.3e-04; 16/24 gain |
 | cds_x_notdifficult | 17,078,894 | +400 [-59, +1,288]; +0.006%; p=0.029; 15/24 gain | 0.031 | +12,856 [+7,601, +27,600]; +0.019%; p=1.2e-07; 24/24 gain | +229 [+102, +734]; +0.018%; p=8.9e-05; 20/24 gain |
 | CMRG_KMT2C_duplication | 71 | +0 [+0, +0]; +0.000%; p=0.068; 0/24 gain | 0.071 | +0 [+0, +0]; +0.000%; p=0.068; 0/24 gain | +0 [+0, +0]; —%; p=—; 0/24 gain |
 | cds_x_MHC | 165,294 | -178 [-265, -132]; -0.121%; p=7.0e-05; 2/24 gain | 9.5e-05 | -1,156 [-4,047, -469]; -0.205%; p=4.0e-05; 0/24 gain | -6 [-188, +0]; -0.172%; p=9.8e-04; 0/24 gain |
@@ -506,8 +505,6 @@ bp ≥1× and aligned bases inside each stratum: median paired difference [95% C
 | refseq_cds | 21,753,223 | +16,518 [+11,810, +21,688]; +0.080%; p=1.2e-07; 24/24 gain | 3.4e-07 | +91,866 [+40,474, +325,442]; +0.120%; p=1.2e-07; 24/24 gain | +2,722 [+606, +11,479]; +0.202%; p=3.6e-07; 23/24 gain |
 | cds_x_CMRG_smallvar_benchmark_regions | 394,237 | +338 [+89, +591]; +0.079%; p=3.5e-05; 22/24 gain | 5.9e-05 | +716 [+41, +1,587]; +0.051%; p=1.8e-04; 20/24 gain | +10 [+0, +62]; +0.015%; p=0.002; 13/24 gain |
 | cds_x_tandemrepeats_homopolymers | 596,850 | +524 [+103, +947]; +0.076%; p=0.003; 17/24 gain | 0.004 | +35 [-149, +1,694]; +0.005%; p=0.303; 13/24 gain | +19 [-30, +54]; +0.025%; p=0.548; 14/24 gain |
-| clinvar_plp2star_gene_spans | 6,971,901 | +2,619 [+994, +3,476]; +0.031%; p=6.0e-07; 22/24 gain | 1.4e-06 | +5,360 [+1,467, +22,954]; +0.029%; p=1.2e-06; 22/24 gain | +34 [-13, +1,152]; +0.016%; p=0.032; 13/24 gain |
-| clinvar_plp2star_sites | 40,768 | +2 [+0, +5]; +0.009%; p=0.134; 15/24 gain | 0.145 | -12 [-24, -3]; -0.013%; p=0.010; 6/24 gain | +0 [-1, +1]; +0.000%; p=0.830; 8/24 gain |
 | notdifficult | 71,158,457 | +3,434 [+598, +13,048]; +0.005%; p=3.7e-04; 17/24 gain | 5.1e-04 | +18,787 [+7,843, +29,001]; +0.008%; p=1.2e-07; 24/24 gain | +114 [+1, +441]; +0.023%; p=0.082; 17/24 gain |
 | CMRG_KMT2C_duplication | 71 | +0 [+0, +0]; +0.000%; p=0.317; 1/24 gain | 0.327 | +0 [+0, +0]; +0.000%; p=0.317; 1/24 gain | +0 [+0, +0]; —%; p=—; 0/24 gain |
 | cds_x_notdifficult | 17,080,456 | -356 [-947, -185]; -0.004%; p=6.1e-04; 5/24 gain | 8.2e-04 | +4,038 [+1,841, +5,084]; +0.006%; p=1.2e-07; 24/24 gain | +28 [+0, +166]; +0.003%; p=0.205; 15/24 gain |
@@ -582,7 +579,7 @@ Per gene (CDS merged per gene name), pooled depth of the 24 primary libraries an
 
 For the cross-build rows the gain/loss counts use the % of CDS covered (the CDS models differ between annotations: CHM13 CAT/Liftoff CDS are systematically a few bp longer per gene than GENCODE on GRC, and the CN1 annotation is a RefSeq Liftoff), so they are indicative only; the same-coordinate rows are the direct evidence.
 
-### CMRG genes (GIAB challenging medically relevant genes), CDS, lifted vs direct
+### CMRG genes (GIAB challenging-gene benchmark), CDS, lifted vs direct
 
 **CHM13→hs37d5 vs hs37d5 direct — CMRG genes with the largest pooled-24 change in CDS bp ≥1×**
 
@@ -678,7 +675,6 @@ For the cross-build rows the gain/loss counts use the % of CDS covered (the CDS 
 | gain | 4 | PRB1 | 75.3 | 104.4 | +29.1 | 18 / 0 | 0.009 |
 | gain | 5 | ORM1 | 106.6 | 133.9 | +27.3 | 19 / 0 | 0.008 |
 | gain | 6 | ZDHHC11 | 114.8 | 141.9 | +27.1 | 22 / 0 | 0.007 |
-| gain | 7 | PRSS1 | 149.3 | 173.5 | +24.2 | 18 / 0 | 0.009 |
 | gain | 8 | KRTAP10-7 | 139.2 | 163.0 | +23.8 | 19 / 0 | 0.008 |
 | gain | 9 | TNFRSF10C | 152.9 | 173.8 | +20.9 | 17 / 0 | 0.010 |
 | gain | 10 | OR4Q3 | 86.2 | 105.2 | +19.0 | 16 / 0 | 0.012 |

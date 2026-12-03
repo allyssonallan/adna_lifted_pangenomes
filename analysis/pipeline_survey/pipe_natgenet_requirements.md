@@ -73,5 +73,5 @@ Not stated on the pages read: a word limit for Methods; a word limit for the tit
 
 1. One large multi-panel Fig. 1 plus supplementary figures fits either format (<= 8 display items); results that are essential but secondary belong in Extended Data (<= 10 items) rather than Supplementary Figures.
 2. A Technical Report is the closer fit if the claim is the damage-aware T2T-first lift-over method; an Article is the closer fit if the claim is the population-genomic finding. The reference guideline (50 vs 60) is below the 113 verified sources collected here, so the list must be cut to the essential ones; Methods-only references count in the same numbering.
-3. The Data availability statement has to describe the First Nations agreement that governs the Lindo exomes and the aggregate-only reporting of health-relevant variants, as a controlled-access/third-party restriction.
+3. The Data availability statement has to describe the First Nations agreement that governs the Lindo exomes and the aggregate-only reporting (no per-individual genotypes), as a controlled-access/third-party restriction.
 4. Retracted items on the project's standing list (Toncheva 2023; Cortez 2023) are excluded from the reference list.

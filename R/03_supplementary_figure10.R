@@ -5,7 +5,7 @@ arm_src <- c(chm13_to_hs37d5 = "T2T-CHM13", cn1_to_hs37d5 = "T2T-CN1", chm13_to_
 slog <- scales::pseudo_log_trans(sigma = 0.05, base = 10)
 
 # ---- a: duplicate-rule sensitivity (all primary-library comparisons)
-t36 <- rd("wb/T36_dedup_sensitivity.tsv") %>% filter(library_group == "primary24")
+t36 <- rd(wbs("dedup_sensitivity")) %>% filter(library_group == "primary24")
 ds <- t36 %>%
   select(metric, verdict, markdup = median_rel_diff_pct_markdup, `No duplicate removal` = median_rel_diff_pct_nodedup, `Fragment-level (start and end)` = median_rel_diff_pct_fragdedup) %>%
   pivot_longer(c(`No duplicate removal`, `Fragment-level (start and end)`), names_to = "rule", values_to = "alt") %>%

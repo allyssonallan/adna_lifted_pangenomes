@@ -1,5 +1,8 @@
 # Variants track — results (`var_RESULTS.md`)
 
+
+> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
+
 All numbers are read from the tables named in brackets. Unless stated otherwise: 24 primary libraries, high tier (site passes the per-genotype QC in ≥ 2 libraries). Brazil2/Brazil12 are a sensitivity arm and are not in any headline number. There is no truth set: "known" = allele present in the 1000 Genomes site list for that build, "novel" = absent; nothing is called true or error.
 
 ## 0. What was run
@@ -37,10 +40,8 @@ All numbers are read from the tables named in brackets. Unless stated otherwise:
 
 [`var_private_sites_by_contig_class.tsv`, `var_private_site_proxies.tsv`]
 
-* **Removed.** 61% of the sites removed by CHM13-lifting (57% for CN1) are calls on the hs37d5 decoy contig and 11% (14%) on unplaced contigs — positions where no known site can exist and which are not used downstream. On the chromosomes the lift removes 558 (CHM13) / 468 (CN1) sites that are mostly novel (31.7% / 49.8% known), in segdups (77% / 73%) and carry the excess-heterozygosity signature (68% / 44% vs 12.7% at shared sites).
-  Read tracing: at 92.9% (CHM13) / 86.8% (CN1) of removed sites the supporting reads are unmapped in the lifted BAM; on the T2T reference 93.6% / 89.5% of all traced reads lie in T2T sequence that has no GRCh37 counterpart (37.7% / 41.2% with MAPQ ≥ 25 there). These calls come from reads of sequence missing in GRCh37 that direct mapping places on a GRCh37 paralogue or the decoy [`var_private_site_read_trace.tsv`, `var_removed_site_reads_on_T2T.tsv`].
-* **Added.** CHM13-lifting adds 1,453 chromosomal sites, 60.6% known, 72% in segdups, EXHET 24.8%. By read fate: reads were at the same position with MAPQ < 25 in direct mapping for 25.1% of sites (86% known), at the same position with MAPQ ≥ 25 for 27.9% (74% known; the direct genotype failed QC or passed in one library), confidently elsewhere for 30.1% (25% known) and elsewhere with MAPQ < 25 for 16.4% (51% known). The sites gained by MAPQ rescue look like ordinary polymorphisms; the sites built from relocated reads are mostly novel.
-  CN1-lifting adds 4,432 chromosomal sites of which only 30.4% are known and 89% are in segdups; 73% of them are built from reads that direct mapping places elsewhere (10% / 19% known for the MAPQ ≥ 25 / < 25 groups), and 42% of the relocated reads come from the hs37d5 decoy contig [`var_moved_read_locations.tsv`]. Sites private to both lifted arms (727) are 73.2% known with Ts/Tv 2.51; sites private to the CN1 lift (3,719) are 22.0% known, 92% in segdups and 79% in low-mappability sequence.
+* **Removed.** 61% of the sites removed by CHM13-lifting (57% for CN1) are calls on the hs37d5 decoy contig and 11% (14%) on unplaced contigs — positions where no known site can exist and which are not used downstream. On the chromosomes the lift removes 558 (CHM13) / 468 (CN1) sites that are mostly novel (31.7% / 49.8% known), in segdups (77% / 73%) and carry the excess-heterozygosity signature (68% / 44% vs 12.7% at shared sites). Read tracing: at 92.9% (CHM13) / 86.8% (CN1) of removed sites the supporting reads are unmapped in the lifted BAM; on the T2T reference 93.6% / 89.5% of all traced reads lie in T2T sequence that has no GRCh37 counterpart (37.7% / 41.2% with MAPQ ≥ 25 there). These calls come from reads of sequence missing in GRCh37 that direct mapping places on a GRCh37 paralogue or the decoy [`var_private_site_read_trace.tsv`, `var_removed_site_reads_on_T2T.tsv`].
+* **Added.** CHM13-lifting adds 1,453 chromosomal sites, 60.6% known, 72% in segdups, EXHET 24.8%. By read fate: reads were at the same position with MAPQ < 25 in direct mapping for 25.1% of sites (86% known), at the same position with MAPQ ≥ 25 for 27.9% (74% known; the direct genotype failed QC or passed in one library), confidently elsewhere for 30.1% (25% known) and elsewhere with MAPQ < 25 for 16.4% (51% known). The sites gained by MAPQ rescue look like ordinary polymorphisms; the sites built from relocated reads are mostly novel. CN1-lifting adds 4,432 chromosomal sites of which only 30.4% are known and 89% are in segdups; 73% of them are built from reads that direct mapping places elsewhere (10% / 19% known for the MAPQ ≥ 25 / < 25 groups), and 42% of the relocated reads come from the hs37d5 decoy contig [`var_moved_read_locations.tsv`]. Sites private to both lifted arms (727) are 73.2% known with Ts/Tv 2.51; sites private to the CN1 lift (3,719) are 22.0% known, 92% in segdups and 79% in low-mappability sequence.
 * **Moved.** Few calls are merely relocated: 47 of the 1,503 CHM13-added sites and 224 of the 4,446 CN1-added sites are built from reads that supported a removed site in direct mapping. Removal and addition are largely independent events.
 
 ### 1.3 Library-level paired statistics (lifted − direct, n = 24)
@@ -82,65 +83,41 @@ Same pattern: 97.2% / 97.6% of direct sites shared with the CHM13 / CN1 lift, ge
 
 CHM13 high tier: 61,309 sites (FULL_RUN.md reported 61,360 with the 26-library tier; 61,360 reproduced here). hs37d5 direct high tier: 65,826. CrossMap lifted 158,940 of the 194,934 CHM13 pass sites, dropped 34,157 because GRCh37 carries the called allele and 1,837 as unmappable [`var_chm13_vs_hs37d5_classes.tsv`].
 
-| class | CHM13 sites | % | % known | EXHET % | HIGH / MODERATE impact | ClinVar P/LP | hs37d5 sites | % | % known | EXHET % | HIGH / MODERATE impact | ClinVar P/LP |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| shared | 47,208 | 77.0 | 95.9 | 17.7 | 125 / 6,391 | 3 | 47,208 | 71.7 | 97.0 | 17.8 | 128 / 6,391 | 2 |
-| reference-allele flip | 11,188 | 18.2 | 93.0 | 1.3 | 35 / 1,333 | 0 | 14,776 | 22.4 | 97.4 | 0.9 | 98 / 1,696 | 0 |
-| paralogue / segdup | 1,165 | 1.9 | 49.8 | 60.0 | 10 / 155 | 3 | 1,606 | 2.4 | 27.5 | 58.1 | 17 / 123 | 0 |
-| sequence absent from the other assembly | 607 | 1.0 | 76.0 | 32.9 | 2 / 7 | 0 | 1,499 | 2.3 | 9.3 | 42.5 | 2 / 23 | 0 |
-| not liftable | 184 | 0.3 | 55.4 | 12.7 | 1 / 26 | 0 | 0 | – | – | – | – | – |
-| other | 957 | 1.6 | 16.1 | 20.7 | 8 / 67 | 0 | 737 | 1.1 | 65.1 | 29.1 | 10 / 54 | 0 |
+| class | CHM13 sites | % | % known | EXHET % | HIGH / MODERATE impact | hs37d5 sites | % | % known | EXHET % | HIGH / MODERATE impact |
+|---|---|---|---|---|---|---|---|---|---|---|
+| shared | 47,208 | 77.0 | 95.9 | 17.7 | 125 / 6,391 | 47,208 | 71.7 | 97.0 | 17.8 | 128 / 6,391 |
+| reference-allele flip | 11,188 | 18.2 | 93.0 | 1.3 | 35 / 1,333 | 14,776 | 22.4 | 97.4 | 0.9 | 98 / 1,696 |
+| paralogue / segdup | 1,165 | 1.9 | 49.8 | 60.0 | 10 / 155 | 1,606 | 2.4 | 27.5 | 58.1 | 17 / 123 |
+| sequence absent from the other assembly | 607 | 1.0 | 76.0 | 32.9 | 2 / 7 | 1,499 | 2.3 | 9.3 | 42.5 | 2 / 23 |
+| not liftable | 184 | 0.3 | 55.4 | 12.7 | 1 / 26 | 0 | – | – | – | – |
+| other | 957 | 1.6 | 16.1 | 20.7 | 8 / 67 | 737 | 1.1 | 65.1 | 29.1 | 10 / 54 |
 
-(% known: 1000 Genomes T2T recall for CHM13 sites, phase 3 for hs37d5 sites. Impact: VEP `--pick`, CAT/Liftoff GENCODE v35 on CHM13, GENCODE v35lift37 on hs37d5. ClinVar: 2022-03-13 CHM13 lift vs 2026-11-29 GRCh37 release — compare within a column group only.)
+(% known: 1000 Genomes T2T recall for CHM13 sites, phase 3 for hs37d5 sites. Impact: VEP `--pick`, CAT/Liftoff GENCODE v35 on CHM13, GENCODE v35lift37 on hs37d5. )
 
 * **Shared:** 47,208 sites (77.0% of CHM13, 71.7% of hs37d5): 33,496 with the same alleles and 13,712 where the two references carry different alleles and both alleles occur among the libraries (each reference reports the other allele).
 * **Reference-allele flip is the main cause of difference in both directions:** 11,188 CHM13 sites (18.2%) are positions where GRCh37 already carries the called allele, and 14,776 hs37d5 sites (22.4%) are positions where CHM13 does. These sites are known polymorphisms (93.0% / 97.4% known, EXHET 1.3% / 0.9%): a difference of reference, not of evidence. The hs37d5-only flips include 98 HIGH-impact and 1,696 MODERATE-impact annotations against 35 and 1,333 for the CHM13-only flips (different gene models; indicative only).
-* **Paralogue/segdup:** 1,165 CHM13-only and 1,606 hs37d5-only sites, about half or less known (49.8% / 27.5%) with EXHET 60% / 58%. Each reference has its own set of suspect paralogue calls; the three ClinVar P/LP sites in the CHM13 class are CFH p.Ser1191Leu, CFH p.Val1197Ala and KRT14 p.Arg388Cys (§3).
-* **Sequence absent from the other assembly:** 607 CHM13 sites lie in CHM13 sequence without GRCh37 counterpart (76.0% known in the T2T recall, 85% in segdups, 2.8% in CDS; 2 HIGH and 7 MODERATE impact, no ClinVar record). 1,499 hs37d5 sites have no CHM13 image: 1,269 on the decoy contig, 20 on unplaced contigs and 210 on chromosomes.
+* **Paralogue/segdup:** 1,165 CHM13-only and 1,606 hs37d5-only sites, about half or less known (49.8% / 27.5%) with EXHET 60% / 58%.
+* **Sequence absent from the other assembly:** 607 CHM13 sites lie in CHM13 sequence without GRCh37 counterpart (76.0% known in the T2T recall, 85% in segdups, 2.8% in CDS; 2 HIGH and 7 MODERATE impact). 1,499 hs37d5 sites have no CHM13 image: 1,269 on the decoy contig, 20 on unplaced contigs and 210 on chromosomes.
 * **Not liftable / other:** 184 + 957 CHM13 and 737 hs37d5 sites (1.6% / 1.1%), mainly indel representation, a different allele at the position, or a call that passes in one library or fails QC on the other reference (subclasses in the table).
-* **ClinVar status by class:** of the 9,400 CHM13 high-tier sites with a ClinVar record, 9,199 are benign/likely benign, 73 VUS, 49 conflicting and 6 P/LP (3 shared: BCS1L, CPT1A, IL4R; 3 paralogue class). hs37d5: 11,419 B/LB, 131 VUS, 66 conflicting, 2 P/LP (BCS1L, CPT1A; IL4R p.Ile75Val is Uncertain significance in the 2026 release). No P/LP record falls in a flip, absent-sequence or not-liftable class.
 
-## 3. ClinVar 2-star P/LP panel and earlier findings (Part D)
+## 3. Paralogue-artefact loci and HLA-DQA1 (Part D, reduced)
 
-### 3.1 Panel by arm (aggregate)
+The ClinVar panel and the other earlier health-related findings were removed from the study (December 2026). Two loci are kept as examples of reference-created paralogue artefacts, and the HLA-DQA1 SNPs as a reference-bias example.
 
-| arm | panel positions with coordinates | covered ≥3 reads in ≥1 library | % | median positions ≥3 reads per library | variants with non-ref genotype before QC | variants with QC-passing carrier | carrier genotypes (het / hom) | variants with ≥2 carriers |
-|---|---|---|---|---|---|---|---|---|
-| hs37d5_direct | 61,594 | 57,971 | 94.12 | 19,262.5 | 2,283 | 170 | 176 (168 / 8) | 2 |
-| hs37d5_from_chm13 | 61,594 | 57,978 | 94.13 | 19,271.5 | 2,281 | 171 | 182 (172 / 10) | 3 |
-| hs37d5_from_cn1 | 61,594 | 57,985 | 94.14 | 19,275.0 | 2,279 | 170 | 176 (168 / 8) | 2 |
-| chm13_native | 61,587 | 57,976 | 94.14 | 19,285.0 | 2,277 | 171 | 187 (177 / 10) | 4 |
-| grch38_direct | 61,594 | 57,874 | 93.96 | 19,222.5 | 2,282 | 170 | 176 (168 / 8) | 2 |
-| grch38_from_chm13 | 61,594 | 57,878 | 93.97 | 19,228.0 | 2,279 | 171 | 182 (172 / 10) | 3 |
-| grch38_from_cn1 | 61,594 | 57,888 | 93.98 | 19,230.5 | 2,278 | 170 | 176 (168 / 8) | 2 |
+### 3.1 Paralogue-artefact loci by arm
 
-[`var_clinvar_by_arm.tsv`]
-
-* **Coverage of the panel is the same in every arm.** Per library the lifted arms cover a median of +7.0 (CHM13-lift; 95% CI +5.0 to +10.0) and +8.5 (CN1-lift; +5.5 to +12.5) more panel positions at ≥ 3 reads than direct hs37d5 mapping, out of a median 19,262.5; CHM13-native +12.0 (+6.5 to +16.5). The differences are consistent in sign (p < 0.001) and negligible in size (< 0.1%) [`var_clinvar_panel_coverage_paired_stats.tsv`].
-* **Carriers are the same in every arm except at three variants.** 172 panel variants have ≥ 1 QC-passing carrier in ≥ 1 arm; 3 differ between arms: BCKDHA, CFH, KRT14. On hs37d5 direct, 168 of the 170 variants have a single carrier; all 170 are C>T/G>A changes and 98% of the single carriers are heterozygous — the single-library, damage-type class that the project treats as unconfirmed. Before QC, 2,283 variants have a non-reference genotype (99.0% damage-type); the QC removes the same ones in all arms (most frequent reasons: fewer than 3 alternate reads, one strand, QUAL < 30).
-* No panel variant has CHM13 carrying the P/LP allele as its reference base (0 of 67,336 lifted variants), so no carrier is hidden by a reference flip on CHM13.
-
-### 3.2 Earlier findings by arm
-
-Aggregate over 24 primary libraries: QC-passing carriers (het/hom); pooled reads reference-type / variant allele; libraries with ≥ 3 reads [`var_prior_findings.tsv`].
+Aggregate over 24 primary libraries:
 
 | finding | hs37d5 direct | CHM13 → hs37d5 | CN1 → hs37d5 | CHM13 native | effect of T2T-first mapping |
 |---|---|---|---|---|---|
-| CPT1A p.Pro479Leu | 6 (1/5); 28/199; 12 | 6 (1/5); 28/199; 12 | 6 (1/5); 28/199; 12 | 6 (1/5); 28/199; 12 | **keeps** — identical evidence in every arm; confirmed finding stands |
-| IL4R p.Ile75Val | 6 (4/2); 103/132; 14 | 6 (4/2); 103/132; 14 | 6 (4/2); 103/132; 14 | 6 (4/2); 103/132; 14 | **keeps** — identical in every arm (common polymorphism) |
-| BCS1L p.Arg119Ter | 2 (2/0); 159/7; 10 | 2 (2/0); 159/7; 10 | 2 (2/0); 159/7; 10 | 2 (2/0); 159/7; 10 | **keeps** — identical in every arm; still two heterozygous damage-type calls, unconfirmed |
-| CFH p.Ser1191Leu | 0 (0/0); 141/0; 12 | 0 (0/0); 141/0; 12 | 0 (0/0); 141/0; 12 | 6 (6/0); 150/159; 16 | artefact exists **only on CHM13-native**; absent in direct GRC and in both lifted arms (lift **does not import** it) |
-| CFH p.Val1197Ala | 0 (0/0); 142/0; 11 | 0 (0/0); 142/0; 11 | 0 (0/0); 142/0; 11 | 4 (4/0); 187/184; 16 | as above — CHM13-native only; lifted arms identical to direct |
-| KRT14 p.Arg388Cys | 0 (0/0); 301/2; 13 | 6 (4/2); 307/211; 19 | 0 (0/0); 301/2; 13 | 6 (4/2); 302/220; 19 | **worsens with CHM13-first** (the CHM13 artefact is lifted into GRC coordinates); **unchanged with CN1-first** |
-| PRSS1 rs111033566 | 0 (0/0); 62/0; 8 | 0 (0/0); 165/0; 14 | 0 (0/0); 165/0; 14 | 0 (0/0); 166/0; 14 | not testable — no alternate read in any arm; lifted arms restore coverage that direct hs37d5 mapping loses |
-| ABCD1 rs201774661 | 0 (0/0); 237/0; 13 | 0 (0/0); 237/0; 13 | 0 (0/0); 237/0; 13 | 0 (0/0); 244/0; 13 | not testable — no alternate read in any arm; coverage unchanged |
+| CFH GRCh37 1:196716319 | 0 (0/0); 141/0; 12 | 0 (0/0); 141/0; 12 | 0 (0/0); 141/0; 12 | 6 (6/0); 150/159; 16 | artefact exists **only on CHM13-native**; absent in direct GRC and in both lifted arms (lift **does not import** it) |
+| CFH GRCh37 1:196716337 | 0 (0/0); 142/0; 11 | 0 (0/0); 142/0; 11 | 0 (0/0); 142/0; 11 | 4 (4/0); 187/184; 16 | as above — CHM13-native only; lifted arms identical to direct |
+| KRT14 GRCh37 17:39739599 | 0 (0/0); 301/2; 13 | 6 (4/2); 307/211; 19 | 0 (0/0); 301/2; 13 | 6 (4/2); 302/220; 19 | **worsens with CHM13-first** (the CHM13 artefact is lifted into GRC coordinates); **unchanged with CN1-first** |
 
-GRCh38 arms give the same picture (identical counts to the corresponding hs37d5 arms except PRSS1 coverage, which is already complete in direct GRCh38 mapping).
 
-* **CFH p.Ser1191Leu / p.Val1197Ala are artefacts of the CHM13 reference, not of GRC.** On CHM13 the two sites show 159 and 184 variant reads against 150 and 187 reference reads, with every library at depth ≥ 6 in the heterozygous range (0/11/0 and 0/14/0 hom-ref/het/hom-alt). Direct hs37d5 and GRCh38 mapping have 0 variant reads at both sites. The variant-carrying reads align to **CFHR1** on hs37d5 (167 reads, 99% of the variant reads at p.Ser1191Leu; 197 reads, 100% at p.Val1197Ala) [`var_prior_site_read_origin.tsv`]. CHM13 has no CFHR1 or CFHR3 gene model and the hs37d5 CFHR1 and CFHR3 loci have no chain image on CHM13 (0 of 201 and 0 of 202 sampled positions): this is consistent with CHM13 carrying the common CFHR3–CFHR1 deletion, so that CFHR1 reads align to CFH. The lifted arms do not carry the artefact (0 variant reads). p.Val1197Ala lies in the levioSAM2 defer-target BED [`var_prior_sites_in_defer_target.tsv`], which is consistent with reads over this exon taking their direct GRC record instead of the lifted one; the per-read route was not traced.
-* **KRT14 p.Arg388Cys is also a CHM13 artefact, and the CHM13 lift imports it.** Direct hs37d5: 2 variant reads of 303, no carrier. CHM13 native and CHM13 → hs37d5: 220 and 211 variant reads, 6 QC-passing carriers (4 het / 2 hom), and 14 of the 15 libraries with depth ≥ 6 in the heterozygous read-fraction range (1/14/0 hom-ref/het/hom-alt). The variant reads align to the pseudogene **KRT16P6** on hs37d5 (227 reads, 99%); only 52 of 209 sampled positions of the hs37d5 KRT16P6 locus have a chain image on CHM13. CN1 → hs37d5 is identical to direct (no carrier). The earlier statement that this variant is "common in 1000G" rests on the 1000 Genomes recall on CHM13, which shares the reference.
-* **CPT1A p.Pro479Leu, IL4R p.Ile75Val, BCS1L p.Arg119Ter:** read counts and carriers are identical in all seven arms (CPT1A 199 variant / 28 reference reads, 6 carriers, 5 homozygous; BCS1L 7 variant reads of 166). Reference choice neither strengthens nor weakens them. In the 2026-11-29 ClinVar release CFH p.Val1197Ala is "conflicting" and IL4R p.Ile75Val "uncertain significance".
-* **PRSS1 rs111033566 / ABCD1 rs201774661** (false positives of the earlier archaic-genome screen): no library has a variant read in any arm, so these artefacts do not occur in this data set and the effect of T2T-first mapping on them could not be tested. Coverage at the PRSS1 site: 62 reads / 8 libraries (≥ 3 reads) in direct hs37d5 against 165 / 14 in both lifted arms and 166 in direct GRCh38.
+* **CFH GRCh37 1:196716319 and 1:196716337 are artefacts of the CHM13 reference, not of GRC.** On CHM13 the two sites show 159 and 184 variant reads against 150 and 187 reference reads, with every library at depth ≥ 6 in the heterozygous range (0/11/0 and 0/14/0 hom-ref/het/hom-alt). Direct hs37d5 and GRCh38 mapping have 0 variant reads at both sites. The variant-carrying reads align to **CFHR1** on hs37d5 (167 reads, 99% of the variant reads at 1:196716319; 197 reads, 100% at 1:196716337) [`var_paralogue_artefact_read_origin.tsv`]. CHM13 has no CFHR1 or CFHR3 gene model and the hs37d5 CFHR1 and CFHR3 loci have no chain image on CHM13 (0 of 201 and 0 of 202 sampled positions): this is consistent with CHM13 carrying the common CFHR3–CFHR1 deletion, so that CFHR1 reads align to CFH. The lifted arms do not carry the artefact (0 variant reads). 1:196716337 lies in the levioSAM2 defer-target BED [`var_prior_sites_in_defer_target.tsv`], which is consistent with reads over this exon taking their direct GRC record instead of the lifted one; the per-read route was not traced.
+* The variant reads align to the pseudogene **KRT16P6** on hs37d5 (227 reads, 99%); only 52 of 209 sampled positions of the hs37d5 KRT16P6 locus have a chain image on CHM13. The earlier statement that this variant is "common in 1000G" rests on the 1000 Genomes recall on CHM13, which shares the reference.
+* Reference choice neither strengthens nor weakens them.
 * **Lindo 2016 HLA-DQA1 Table 4:**
 
 | SNP | paper PRH derived freq. | hs37d5 direct = both lifted arms: derived fraction (reads), libs ≥3 | CHM13 native: derived fraction (reads), libs ≥3 | CHM13 reference base |
@@ -159,18 +136,14 @@ GRCh38 arms give the same picture (identical counts to the corresponding hs37d5 
 
 ## 4. Answers
 
-1. *Does aligning to T2T and lifting to GRC change small-variant calls compared with direct GRC mapping?* For 97–98% of high-tier sites no, and genotypes at shared sites agree at 99.9%. The lift removes calls made from reads of sequence missing in GRC (decoy and paralogue placements) and adds calls in segdups. With the CHM13 chain the chromosomal call set grows by 895 sites (1.4%) at an unchanged known fraction; with the self-built CN1 chains it grows by 3,964 sites (6.2%) and the known fraction falls by 3.9 points. No clinically relevant conclusion of the project depends on the lifted arms, and one P/LP artefact (KRT14) is introduced by the CHM13 lift.
-2. *What do the CHM13 calls and annotations tell us against what was found before, and ClinVar?* CHM13 and hs37d5 agree on 47,208 high-tier sites; most of the remainder (11,188 and 14,776 sites) is the reference carrying the other allele. CHM13 contributes 607 sites in sequence absent from GRCh37, none with a ClinVar record. The ClinVar panel is covered equally by every arm and gives the same carriers, with the exceptions that matter: the CFH and KRT14 P/LP calls reported earlier as paralogue artefacts (CFH: every QC-passing carrier heterozygous; KRT14: 4 heterozygous and 2 homozygous carriers here, 16 heterozygous / 0 homozygous in the earlier ANGSD re-genotyping) are produced by the CHM13 reference itself (no CFHR1/CFHR3 sequence; KRT16P6 largely without counterpart) and are absent when the same reads are mapped to GRCh37 or GRCh38. CPT1A p.Pro479Leu is unaffected by the reference. The HLA-DQA1 discrepancy with Lindo 2016 is resolved on CHM13-native coordinates.
+1. *Does aligning to T2T and lifting to GRC change small-variant calls compared with direct GRC mapping?* For 97–98% of high-tier sites no, and genotypes at shared sites agree at 99.9%. The lift removes calls made from reads of sequence missing in GRC (decoy and paralogue placements) and adds calls in segdups. With the CHM13 chain the chromosomal call set grows by 895 sites (1.4%) at an unchanged known fraction; with the self-built CN1 chains it grows by 3,964 sites (6.2%) and the known fraction falls by 3.9 points.
+2. KRT16P6 largely without counterpart) and are absent when the same reads are mapped to GRCh37 or GRCh38. The HLA-DQA1 discrepancy with Lindo 2016 is resolved on CHM13-native coordinates.
 
 ## 5. Null and negative results, stated plainly
 
 * CHM13-first + lift does not raise the known-site fraction on chromosomes; the apparent gain over all contigs is the disappearance of decoy-contig calls.
 * CN1-first + lift (self-built chains) lowers the known-site fraction and adds mostly novel segdup calls.
 * The damage-type (C>T/G>A) fraction of high-tier calls is not changed by lifting.
-* ClinVar panel coverage and carriers are not improved by any T2T arm.
-* T2T-first mapping does not remove a paralogue artefact at any of the followed P/LP sites in these libraries; it creates two (CFH on CHM13-native, KRT14 on CHM13-native and CHM13-lifted).
-* PRSS1/ABCD1: nothing to test in these libraries.
-* BCS1L p.Arg119Ter remains unconfirmed in every arm.
 
 ## 6. Caveats
 
@@ -178,5 +151,3 @@ GRCh38 arms give the same picture (identical counts to the corresponding hs37d5 
 * The GRCh38 known rate uses the 2019 GRCh38 recall; it is lower than the GRCh37 rate for that reason and the two must not be compared.
 * The CN1 chains are self-built (minimap2 asm5 + netting); the CN1-lifted excess may reflect the chain rather than the reference.
 * Exome captures at a median calling depth of about 4× per library at covered sites; the high tier requires two libraries, so rare alleles are in the unconfirmed tier by construction.
-* Annotation sets and ClinVar releases differ between CHM13 (2022-03-13 lift, CAT/Liftoff) and hs37d5 (2026-11-29, GENCODE v35lift37).
-* Health-relevant findings (CPT1A in particular) are population-level observations covered by the agreement with the Metlakatla and Lax Kw'alaams First Nations and should be discussed with the communities before dissemination.

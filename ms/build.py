@@ -1,6 +1,13 @@
 import json, re, sys, os, html
 N = json.load(open('numbers/N_all.json')); META = json.load(open('numbers/crossref_meta.json'))
 FILL = json.load(open('ms/fill.json')) if os.path.exists('ms/fill.json') else {}
+# Supplementary Table index and count from the workbook index written by derive/ (kept in step with the sheets)
+if os.path.exists('wb/_index.tsv'):
+    import csv
+    _rows = list(csv.DictReader(open('wb/_index.tsv'), delimiter='\t'))
+    FILL['TABLE_INDEX'] = '| Supplementary Table | Sheet | Content |\n|---|---|---|\n' + '\n'.join(
+        f"| {int(r['sheet'][1:3])} | {r['sheet']} | {r['description']} |" for r in _rows)
+    FILL['NTAB'] = str(len(_rows))
 
 def fmt_author(a):
     fam = a.get('family') or a.get('name') or ''

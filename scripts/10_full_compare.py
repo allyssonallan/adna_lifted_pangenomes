@@ -4,7 +4,6 @@
 Full-BAM metrics (samtools, index-based):
   yield.tsv        primary reads / nuclear MAPQ>=Q per arm (4 direct + 4 lifted)
   newseq.tsv       MAPQ>=Q reads in sequence absent from another reference (T2T BAMs; several BED definitions)
-  clinvar.tsv      reads on ClinVar 2-star P/LP sites + sites with >=1 MAPQ>=Q read (GRCh37 arms)
 Per-read metrics on a read-name-hash subsample (samtools --subsample is a hash of QNAME, so the SAME reads are drawn
 from every arm):
   pattern.tsv      4-way confident-placement pattern (which references place the read at MAPQ>=Q)
@@ -79,16 +78,6 @@ for arm, lab, bed in sorted(NEWSEQ):
 pd.DataFrame(nrows).to_csv(f"{OUT}/newseq.tsv", sep="\t", index=False)
 
 crows = []
-for arm in ("hs37d5", "chm13_to_hs37d5", "cn1_to_hs37d5"):
-    bam = ARMS[arm]
-    if not os.path.exists(bam):
-        continue
-    out = run(f"samtools bedcov -Q {Q} -c -j {ROOT}/annot/clinvar_plp2star_sites.b37.bed {bam}")
-    cnt = [int(l.split("\t")[-1]) for l in out.splitlines() if l]
-    crows.append({"sample": S, "arm": arm, "clinvar_sites": len(cnt), "sites_ge1_read": sum(c > 0 for c in cnt),
-                  "sites_ge3_reads": sum(c >= 3 for c in cnt), "sites_ge10_reads": sum(c >= 10 for c in cnt),
-                  "reads_on_sites": sum(cnt)})
-pd.DataFrame(crows).to_csv(f"{OUT}/clinvar.tsv", sep="\t", index=False)
 
 # ---------------- subsample (same QNAMEs in every arm) ----------------
 frac = min(0.999, NSUB / total) if total else 0.999

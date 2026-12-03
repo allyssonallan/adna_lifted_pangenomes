@@ -47,7 +47,7 @@ for s in $(cut -f1 $T/sheet.tsv); do for src in chm13:chm13v2-hs37d5 cn1:cn1-hs3
   echo "$s ${src%%:*} $R/chains_full/${src##*:}"; done; done | xargs -P 3 -L 1 bash -c 'SRC=$1 SEED=32 sim/04b_leviosam2_adna_Slifted.sh $0 '$T'/map/bams/$0/$0.$1.bam $2.clft '$R'/refs/hs37d5/hs37d5.fa hs37d5 $2.commit_source.bed $2.defer_target.bed '$T'/map/bams/$0 25 5 16 || echo SLIFTED_FAILED $0 $1'
 # strata list
 { for f in $P/hs37d5/strata/*.bed; do n=$(basename $f .bed); echo -e "$n\t$f"; done
-  echo -e "cmrg_genes\t$P/hs37d5/cmrg_genes.bed"; echo -e "clinvar_plp2star_sites\t$P/hs37d5/clinvar_plp2star_sites.bed"
+  echo -e "cmrg_genes\t$P/hs37d5/cmrg_genes.bed"
   echo -e "cds_x_cmrg_genes\t$T/cds_x_cmrg.bed"
   for n in liftable_from_chm13 not_liftable_from_chm13 liftable_from_cn1 not_liftable_from_cn1; do echo -e "$n\t$W/s1/strata/$n.bed"; done; } > $T/strata.tsv
 bedtools intersect -a $P/hs37d5/strata/cds.bed -b $P/hs37d5/cmrg_genes.bed | sort -k1,1 -k2,2n | bedtools merge > $T/cds_x_cmrg.bed

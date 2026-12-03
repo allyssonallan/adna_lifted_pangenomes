@@ -8,7 +8,7 @@ arr <- function(x, y, xend, yend, col = "grey35", lt = 1) annotate("segment", x 
 refy <- c(4.15, 3.05, 1.95, 0.85)
 refs <- c("GRCh37 (hs37d5)", "GRCh38", "T2T-CHM13", "T2T-CN1")
 pa <- ggplot() + coord_cartesian(xlim = c(0, 12), ylim = c(0.25, 4.75), expand = FALSE) + theme_void(base_family = fam) +
-  box(1.25, 2.5, 2.4, 4.3, "Ancient Indigenous\nAmerican DNA\n\n23 exome captures\n(USER-treated)\n\n1 shotgun genome\n(untreated)\n\n2.19 B raw reads", fill = "#F2F2F2") +
+  box(1.25, 2.5, 2.4, 4.3, "Ancient Indigenous\nAmerican DNA\n\n23 exome captures\n(USER-treated)\n\n1 shotgun genome\n(untreated)\n\n2.19 B reads", fill = "#F2F2F2") +
   arr(2.5, 2.5, 2.95, 2.5) +
   box(3.95, 2.5, 1.9, 2.2, "Adapter trimming\n\nbwa aln\n(aDNA settings)\n\nMAPQ ≥ 25") +
   lapply(seq_along(refs), function(i) list(arr(4.95, 2.5, 5.45, refy[i], col = ref_cols[refs[i]]),
@@ -16,8 +16,8 @@ pa <- ggplot() + coord_cartesian(xlim = c(0, 12), ylim = c(0.25, 4.75), expand =
   arr(7.55, 1.95, 8.75, 3.55, col = ref_cols["T2T-CHM13"]) + arr(7.55, 0.85, 8.75, 3.35, col = ref_cols["T2T-CN1"]) +
   arr(7.55, 4.15, 8.75, 3.85, col = ref_cols["GRCh37 (hs37d5)"], lt = 2) + arr(7.55, 3.05, 8.75, 3.7, col = ref_cols["GRCh38"], lt = 2) +
   annotate("label", x = 8.0, y = 2.2, label = "levioSAM2\naDNA lift", size = 1.75, family = fam, colour = "grey15", lineheight = 0.9, label.size = 0, fill = "white", label.padding = unit(0.05, "lines")) +
-  box(10.4, 3.7, 2.9, 1.15, "GRC coordinates\nClinVar · gnomAD · AADR", fill = "white") +
-  box(10.4, 1.45, 2.9, 2.1, "Evaluation\nbreadth · depth · divergence\nsimulation (gargammel, GIAB)\nvariants · ClinVar · MHC\npipeline survey", fill = "#FBF3EE", col = "#D55E00") +
+  box(10.4, 3.7, 2.9, 1.15, "GRC coordinates\ngnomAD · AADR · capture panels", fill = "white") +
+  box(10.4, 1.45, 2.9, 2.1, "Evaluation\nbreadth · depth · divergence\nsimulation (gargammel, GIAB)\nvariants · MHC\npipeline survey", fill = "#FBF3EE", col = "#D55E00") +
   labs(title = "Same reads mapped to four references; T2T alignments lifted into GRC coordinates") +
   theme(plot.title = element_text(size = base_pt, family = fam, margin = margin(b = 2)), plot.title.position = "plot", plot.tag = element_text(size = base_pt + 2.5, face = "bold", family = fam), plot.margin = margin(3, 3, 2, 3))
 
@@ -36,14 +36,14 @@ pb <- ggwithinstats(pp, x = ref, y = rel_change_pct, type = "nonparametric", pai
   scale_colour_manual(values = unname(ref_cols[levels(pp$ref)])) + scale_fill_manual(values = unname(ref_cols[levels(pp$ref)])) +
   geom_hline(yintercept = 0, linewidth = 0.25, linetype = 2, colour = "grey40") +
   scale_x_discrete(labels = function(x) sub(" \\(n = 24\\)", "", x)) +
-  labs(x = NULL, y = "Non-damage mismatches\nper read vs GRCh37 (%)", title = "CN1 is the least divergent reference",
+  labs(x = NULL, y = "Non-damage mismatches\nper read vs GRCh37 (%)", title = "CN1 is the least divergent reference (deduplicated reads)",
        subtitle = sprintf("Friedman χ²(2) = %.1f, p = %.1e, Kendall's W = %.2f; n = 24 libraries", fr$statistic, fr$p.value, kw)) +
   theme(plot.subtitle = element_text(size = base_pt - 1.2, family = fam, colour = "grey30"), legend.position = "none")
 
 # ---------------- c: breadth change by stratum (lifted vs direct GRC) ----------------
 cv <- rd("fig_data/cov_lift_strata_breadth.tsv")
 ord <- c("Genome (chr1–22, X, Y)", "CDS", "Not difficult", "Extreme GC", "Tandem repeats/homopolymers", "Segmental duplications", "CDS ∩ segdups",
-         "Low mappability", "CDS ∩ low mappability", "KIR", "MHC", "CMRG genes", "ClinVar P/LP genes", "chrX PAR", "chrY")
+         "Low mappability", "CDS ∩ low mappability", "KIR", "MHC", "CMRG genes", "chrX PAR", "chrY")
 cv <- cv %>% filter(region_label %in% ord) %>% mutate(region_label = factor(region_label, levels = rev(ord)),
         lifted_from = factor(lifted_from, levels = c("T2T-CHM13", "T2T-CN1")), target = factor(target, levels = c("GRCh37", "GRCh38")))
 tr <- function(x) sign(x) * log10(1 + abs(x) / 0.05)
@@ -112,23 +112,25 @@ pf <- ggplot(pv, aes(y = src, x = signed, fill = cls)) +
        title = "GRCh37 variant calls: 97% shared with direct mapping;\nthe lift removes decoy calls, CN1 adds mostly novel ones") +
   theme(legend.position = "bottom", legend.key.size = unit(5, "pt"), legend.margin = margin(t = -2), axis.text.y = element_text(colour = rev(src_cols)))
 
-# ---------------- g: earlier ClinVar findings by arm ----------------
-vf <- rd("fig_data/var_prior_findings.tsv") %>%
-  mutate(arm = factor(recode(arm, hs37d5_direct = "GRCh37 direct", hs37d5_from_chm13 = "CHM13 → GRCh37", hs37d5_from_cn1 = "CN1 → GRCh37", chm13_native = "CHM13 native"),
-                      levels = c("GRCh37 direct", "CHM13 → GRCh37", "CN1 → GRCh37", "CHM13 native")),
-         label = factor(label, levels = rev(c("CPT1A p.Pro479Leu", "IL4R p.Ile75Val", "BCS1L p.Arg119Ter", "CFH p.Ser1191Leu", "CFH p.Val1197Ala", "KRT14 p.Arg388Cys"))),
-         gene = sub(" .*", "", label), prot = sub("^\\S+ ", "", label),
-         ylab = paste0("<i>", gene, "</i> ", prot))
-vf$ylab <- factor(vf$ylab, levels = unique(vf$ylab[order(vf$label)]))
-pg <- ggplot(vf, aes(x = arm, y = ylab)) +
-  geom_tile(aes(fill = pooled_fraction_b), colour = "white", linewidth = 0.6) +
-  geom_text(aes(label = n_QC_passing_carriers_a_to_b, colour = pooled_fraction_b > 0.6), size = 2.1, family = fam) +
-  scale_fill_scico(palette = "lajolla", direction = -1, begin = 0.15, end = 1, limits = c(0, 1), breaks = c(0, 0.5, 1), name = "Pooled variant read fraction") +
-  scale_colour_manual(values = c(`TRUE` = "white", `FALSE` = "grey10"), guide = "none") +
-  scale_x_discrete(position = "top", labels = c("GRCh37 direct" = "GRCh37\ndirect", "CHM13 → GRCh37" = "CHM13 →\nGRCh37", "CN1 → GRCh37" = "CN1 →\nGRCh37", "CHM13 native" = "CHM13\nnative")) +
-  labs(x = NULL, y = NULL, title = "ClinVar findings by route (QC-passing carriers, aggregate):\nCFH and KRT14 calls arise only from CHM13 alignments") +
-  theme(axis.text.y = element_markdown(size = base_pt - 1), axis.text.x.top = element_text(lineheight = 0.85, vjust = 0), axis.line = element_blank(), axis.ticks = element_blank(),
-        legend.position = "bottom", legend.key.width = unit(14, "pt"), legend.key.height = unit(4, "pt"), legend.title = element_text(size = base_pt - 1), legend.title.position = "top")
+# ---------------- i: reads confident only after lifting or only after direct mapping ----------------
+lo <- rd("fig_data/lift_only_reads.tsv") %>% mutate(side = recode(side, "Only after direct mapping" = "Only direct"), side = recode(side, "Only after lifting" = "Only lifted")) %>%
+  mutate(route = factor(recode(lift, chm13_to_hs37d5 = "CHM13 → GRCh37", cn1_to_hs37d5 = "CN1 → GRCh37", chm13_to_grch38 = "CHM13 → GRCh38", cn1_to_grch38 = "CN1 → GRCh38"),
+                        levels = rev(c("CHM13 → GRCh37", "CN1 → GRCh37", "CHM13 → GRCh38", "CN1 → GRCh38"))),
+         side = factor(side, levels = c("Only lifted", "Only direct")),
+         other_refs = factor(other_refs, levels = c("MAPQ ≥ 25 on another reference", "MAPQ < 25 on the three other references")),
+         reads_M = reads / 1e6)
+ln <- rd("fig_data/lift_only_reads_net.tsv") %>%
+  mutate(route = factor(recode(lift, chm13_to_hs37d5 = "CHM13 → GRCh37", cn1_to_hs37d5 = "CN1 → GRCh37", chm13_to_grch38 = "CHM13 → GRCh38", cn1_to_grch38 = "CN1 → GRCh38"), levels = levels(lo$route)),
+         lab = gsub("-", "−", sprintf("%s\nnet %+.2f M → %+.2f M", route, net / 1e6, net_sym / 1e6)))
+lo <- lo %>% left_join(ln %>% select(route, lab), by = "route") %>% mutate(lab = factor(lab, levels = ln$lab[order(ln$route)]))
+pg <- ggplot(lo, aes(x = reads_M, y = lab, fill = other_refs)) +
+  geom_col(width = 0.68, colour = "white", linewidth = 0.15) +
+  facet_wrap(~ side, nrow = 1) +
+  scale_fill_manual(values = c("MAPQ ≥ 25 on another reference" = "grey72", "MAPQ < 25 on the three other references" = "#B2182B"), name = NULL) +
+  scale_x_continuous(limits = c(0, 4.8), breaks = 0:4, expand = expansion(mult = c(0, 0.02))) +
+  labs(x = "Confident reads (millions, 24 libraries pooled)", y = NULL,
+       title = "The CN1-lift read gain is reads that no other\nreference places confidently (net: before → after removal)") +
+  theme(legend.position = "bottom", legend.direction = "vertical", legend.key.size = unit(5, "pt"), legend.margin = margin(t = -2), strip.text = element_text(size = base_pt - 0.5), panel.spacing.x = unit(6, "pt"), axis.text.y = element_text(size = base_pt - 1, lineheight = 0.9))
 
 # ---------------- h: MHC HLA genes ----------------
 mg <- rd("fig_data/mhc_gene_arms.tsv") %>%

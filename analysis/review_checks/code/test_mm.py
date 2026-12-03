@@ -1,4 +1,4 @@
-"""Check that extract.mmcount() equals the per-base count of scripts/10_full_compare.py on 200,000 reads."""
+"""Check that extract.mmcount() equals the per-base count of scripts/10_full_compare.py on up to 200,000 confident reads of one chromosome (chr17 of Lindo125.cn1.bam has 69,259)."""
 import os, sys, pysam, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import extract

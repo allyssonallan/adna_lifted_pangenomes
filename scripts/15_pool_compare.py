@@ -2,7 +2,7 @@
 """Pool per-sample 10_full_compare.py outputs (results/full/<sample>/*.tsv) into cohort tables.
 
 Outputs (results/full/):
-  pooled_<table>.tsv            concatenation of each per-sample table (yield, newseq, clinvar, pattern, concord,
+  pooled_<table>.tsv            concatenation of each per-sample table (yield, newseq, pattern, concord,
                                 cn1_vs_chm13, damage, mismatch, paired), with a 'set' column:
                                 primary_raw (23 Lindo exomes + Enoque65) or export_10pct (Brazil2, Brazil12)
   summary_per_sample.tsv        one row per library: reads, MAPQ>=25 yield per arm, mismatch change vs hs37d5 for
@@ -18,7 +18,7 @@ import pandas as pd
 D = sys.argv[1]
 EXPORT = {"Brazil2", "Brazil12"}
 tabs = {}
-for t in ("yield", "newseq", "clinvar", "pattern", "concord", "cn1_vs_chm13", "damage", "mismatch", "paired"):
+for t in ("yield", "newseq", "pattern", "concord", "cn1_vs_chm13", "damage", "mismatch", "paired"):
     fs = sorted(glob.glob(f"{D}/*/{t}.tsv"))
     if not fs:
         continue

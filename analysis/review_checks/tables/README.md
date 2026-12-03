@@ -8,7 +8,7 @@ Outputs of the review checks (24 primary libraries; see `../RESULTS.md` for the 
 | `review_lift_decomposition_per_library.tsv`, `_pooled.tsv` | lifted-only reads by MAPQ on the other references, strata, defer BED, unique 5′ positions |
 | `review_lift_symmetric_per_library.tsv`, `_pooled.tsv` | net gain before and after the symmetric filter; reads confident in exactly one reference |
 | `review_seed_Enoque65.tsv` | seed 32 vs 1024 on 10,024,021 Enoque65 reads |
-| `review_lindo125_checks.txt` | Lindo125 chr17, *KRT14*, *CFH* and ClinVar read checks |
+| `review_lindo125_checks.txt` | Lindo125 chr17, *KRT14* and *CFH* read checks |
 The extraction pass is I/O-bound (about 30 minutes at 64 processes on the project machine; the page cache grows by
 the volume read). The `.npz` arrays take about 60 GB.
 

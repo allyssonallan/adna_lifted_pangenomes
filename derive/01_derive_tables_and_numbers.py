@@ -44,7 +44,7 @@ print(sv[['pipeline_or_convention','chm13_status','supports_any_fasta','ships_an
 ps = pd.read_csv('tables/cov/cov_paired_stats.tsv', sep='\t')
 print(ps.coordinate_mode.unique(), ps.region_set.unique())
 print(ps[['test_arm','ref_arm']].drop_duplicates().to_string())
-regs = ['genome_chr1_22XY','cds','notdifficult','alldifficult','segdups','lowmappability','tandemrepeats_homopolymers','gc_lt25_or_gt65','cds_x_segdups','cds_x_lowmappability','MHC','KIR','VDJ','chrX_PAR','false_dup_correct_copy','false_dup_incorrect_copy','collapsed_dup_FP','cmrg_gene_spans','clinvar_plp2star_gene_spans']
+regs = ['genome_chr1_22XY','cds','notdifficult','alldifficult','segdups','lowmappability','tandemrepeats_homopolymers','gc_lt25_or_gt65','cds_x_segdups','cds_x_lowmappability','MHC','KIR','VDJ','chrX_PAR','false_dup_correct_copy','false_dup_incorrect_copy','collapsed_dup_FP','cmrg_gene_spans']
 q = ps[(ps.metric=='bp_ge1x')&(ps.library_group=='primary24')&(ps.coordinate_mode=='same_coordinates')]
 print(sorted(q.region.unique())[:80])
 
@@ -53,7 +53,7 @@ os.makedirs('fig_data', exist_ok=True)
 lab = {'primary_chr1-22_X_Y':'Genome (chr1–22, X, Y)','cds':'CDS','notdifficult':'Not difficult','segdups':'Segmental duplications',
        'lowmappability':'Low mappability','cds_x_segdups':'CDS ∩ segdups','cds_x_lowmappability':'CDS ∩ low mappability',
        'tandemrepeats_homopolymers':'Tandem repeats/homopolymers','gc_lt25_or_gt65':'Extreme GC','MHC':'MHC','KIR':'KIR','chrX_PAR':'chrX PAR','chrY':'chrY',
-       'cmrg_gene_spans':'CMRG genes','clinvar_plp2star_gene_spans':'ClinVar P/LP genes','false_dup_correct_copy':'GRCh38 false dup. (correct copy)','collapsed_dup_FP':'GRCh38 collapsed dup.'}
+       'cmrg_gene_spans':'CMRG genes','false_dup_correct_copy':'GRCh38 false dup. (correct copy)','collapsed_dup_FP':'GRCh38 collapsed dup.'}
 armlab = {'chm13_to_hs37d5':'CHM13 → GRCh37','cn1_to_hs37d5':'CN1 → GRCh37','chm13_to_grch38':'CHM13 → GRCh38','cn1_to_grch38':'CN1 → GRCh38'}
 q = ps[(ps.metric=='bp_ge1x')&(ps.library_group=='primary24')&(ps.coordinate_mode=='same_coordinates')&ps.test_arm.isin(armlab)&ps.ref_arm.isin(['hs37d5','grch38'])&ps.region.isin(lab)]
 q = q.assign(region_label=q.region.map(lab), arm_label=q.test_arm.map(armlab), lifted_from=q.test_arm.str.split('_').str[0].map({'chm13':'T2T-CHM13','cn1':'T2T-CN1'}), target=q.ref_arm.map({'hs37d5':'GRCh37','grch38':'GRCh38'}))
@@ -74,7 +74,7 @@ print(k[['stratum','lifted_arm','n_reads','sens_direct_pct','sens_lifted_pct','d
 # %% cell 190: Tabulating simulated accuracy by stratum
 k = sp[(sp.simulator=='gargammel')&(sp.damage_level=='user')&(sp.read_set=='gw')&(sp.coord=='hs37d5')&(sp.mapq_min==25)]
 print(k.length_profile.unique())
-show = ['all','contig_primary_1_22_X','notdifficult','cds','segdups','lowmappability','MHC','KIR','chrX_PAR','cmrg_genes','CMRG_falselyduplicatedgenes','clinvar_plp2star_sites','contig_hs37d5_decoy','tandemrepeats_homopolymers','gc_lt25_or_gt65']
+show = ['all','contig_primary_1_22_X','notdifficult','cds','segdups','lowmappability','MHC','KIR','chrX_PAR','cmrg_genes','CMRG_falselyduplicatedgenes','contig_hs37d5_decoy','tandemrepeats_homopolymers','gc_lt25_or_gt65']
 k2 = k[k.stratum.isin(show)][['stratum','lifted_arm','n_reads','sens_direct_pct','sens_lifted_pct','delta_sensitivity_pp','delta_ci95_lo_pp','delta_ci95_hi_pp','error_rate_direct_pct','error_rate_lifted_pct']]
 print(k2.sort_values(['stratum','lifted_arm']).to_string(index=False))
 
@@ -106,7 +106,12 @@ print(f[(f.callset=='qual30')&(f.arm!='direct_hs37d5')&(f.coord=='hs37d5')].to_s
 # %% cell 202: Writing tidy figure data for remaining panels
 import numpy as np
 # (b) divergence
-pp = pd.read_csv('tables/existing/full__pooled_paired.tsv', sep='\t')
+# Divergence on reads confident (MAPQ>=25) in all four references after 5'-position duplicate removal on hs37d5,
+# all such reads per library; 95% CI from a 1-Mb block bootstrap (analysis/review_checks). Replaces the earlier
+# 300,000-read, non-deduplicated design (tables/existing/full__pooled_paired.tsv).
+rv = pd.read_csv('analysis/review_checks/tables/review_divergence_per_library.tsv', sep='\t')
+pp = rv[rv.set == 'dedup_5p_hs37d5'].rename(columns={'n': 'paired_reads', 'rel': 'rel_change_pct', 'rel_lo_block': 'ci95_low', 'rel_hi_block': 'ci95_high'})
+pp = pp.assign(set='primary_raw')[['sample', 'set', 'reference', 'baseline', 'metric', 'paired_reads', 'rel_change_pct', 'ci95_low', 'ci95_high', 'rel_lo_naive', 'rel_hi_naive']]
 pp.to_csv('fig_data/divergence_paired.tsv', sep='\t', index=False)
 # per-sample set label
 sps = pd.read_csv('tables/existing/full__summary_per_sample.tsv', sep='\t')[['sample','set']]
@@ -194,29 +199,27 @@ mat.to_csv('fig_data/pipeline_matrix.tsv', sep='\t', index=False); print(mat.ilo
 # %% cell 214: Writing Variants summary to file
 
 
-# %% cell 218: Inspecting gene gain/loss table for health genes
+# %% cell 218: Inspecting gene gain/loss table for difficult genes
 gg = pd.read_csv('tables/cov/cov_gene_gain_loss.tsv.gz', sep='\t'); print(gg.shape); print(gg.columns.tolist()); print(gg.comparison.unique() if 'comparison' in gg else gg.iloc[:2].T)
 tg = pd.read_csv('tables/cov/cov_top_gains_losses.tsv', sep='\t'); print(tg.columns.tolist()); print(tg.head(3).T)
 
-# %% cell 220: Building health-relevant gene change table
+# %% cell 220: Building difficult-gene change table (CMRG benchmark and MHC genes)
 cmrg = set(pd.read_csv('regions/pack/hs37d5/cmrg_genes.bed', sep='\t', header=None)[3]) | set(pd.read_csv('regions/pack/grch38/cmrg_genes.bed', sep='\t', header=None)[3])
-clin = set(pd.read_csv('regions/pack/hs37d5/clinvar_plp2star_gene_spans.bed', sep='\t', header=None)[3])
-print(len(cmrg), len(clin), len(cmrg & clin))
+print(len(cmrg))
 same = gg[gg.coordinate_mode=='same_coordinates'].copy()
 same['comparison'] = same.test_arm + ' vs ' + same.ref_arm
-same['CMRG'] = same.gene.isin(cmrg); same['ClinVar_PLP_gene'] = same.gene.isin(clin)
+same['CMRG'] = same.gene.isin(cmrg)
 same['HLA_MHC'] = same.gene.str.startswith(('HLA-','MIC','C4A','C4B','CYP21A','TNX'))
-h = same[(same.CMRG|same.ClinVar_PLP_gene|same.HLA_MHC)]
+h = same[(same.CMRG|same.HLA_MHC)]
 sig = h[(h.pooled24_diff_pct_ge1x.abs()>=1)&((h.n_lib_gain_pct_ge1x>=3)|(h.n_lib_loss_pct_ge1x>=3))]
 print(sig.groupby(['comparison']).apply(lambda d: pd.Series({'gain':(d.pooled24_diff_pct_ge1x>0).sum(),'loss':(d.pooled24_diff_pct_ge1x<0).sum()})))
-keep = ['comparison','gene','CMRG','ClinVar_PLP_gene','HLA_MHC','cds_bp_ref','pooled24_pct_ge1x_ref','pooled24_pct_ge1x_test','pooled24_diff_pct_ge1x','pooled24_mean_depth_x_ref','pooled24_mean_depth_x_test','n_lib_gain_pct_ge1x','n_lib_loss_pct_ge1x','wilcoxon_p_pct_ge1x','bh_q_pct_ge1x']
+keep = ['comparison','gene','CMRG','HLA_MHC','cds_bp_ref','pooled24_pct_ge1x_ref','pooled24_pct_ge1x_test','pooled24_diff_pct_ge1x','pooled24_mean_depth_x_ref','pooled24_mean_depth_x_test','n_lib_gain_pct_ge1x','n_lib_loss_pct_ge1x','wilcoxon_p_pct_ge1x','bh_q_pct_ge1x']
 sig = sig[keep].sort_values(['comparison','pooled24_diff_pct_ge1x'], ascending=[True,False])
-sig.to_csv('tables/health_gene_breadth_changes.tsv', sep='\t', index=False)
+sig.to_csv('tables/difficult_gene_breadth_changes.tsv', sep='\t', index=False)
 print(sig[sig.comparison.str.startswith('chm13_to_hs37d5')|sig.comparison.str.startswith('cn1_to_hs37d5 vs hs37d5')].to_string(index=False, max_colwidth=30))
 
-# %% cell 222: Listing GRCh38 health-gene breadth changes
-print(sig[sig.comparison.isin(['chm13_to_grch38 vs grch38','cn1_to_grch38 vs grch38'])][['comparison','gene','CMRG','ClinVar_PLP_gene','pooled24_pct_ge1x_ref','pooled24_diff_pct_ge1x','n_lib_gain_pct_ge1x','n_lib_loss_pct_ge1x','bh_q_pct_ge1x']].to_string(index=False))
-cl = pd.read_csv('tables/var/var_clinvar_by_arm.tsv', sep='\t'); print(cl.columns.tolist()); print(cl.head(8).to_string())
+# %% cell 222: Listing GRCh38 difficult-gene breadth changes
+print(sig[sig.comparison.isin(['chm13_to_grch38 vs grch38','cn1_to_grch38 vs grch38'])][['comparison','gene','CMRG','pooled24_pct_ge1x_ref','pooled24_diff_pct_ge1x','n_lib_gain_pct_ge1x','n_lib_loss_pct_ge1x','bh_q_pct_ge1x']].to_string(index=False))
 
 # %% cell 224: Auditing headline numbers against source tables
 aud = []
@@ -232,46 +235,28 @@ for _, r in x.iterrows(): A(f'MHC conf dedup reads {r.arm} vs {r.baseline}', f"{
 pd.DataFrame(aud, columns=['claim','recomputed_value','source']).to_csv('tables/audit_headline_numbers.tsv', sep='\t', index=False)
 print(pd.DataFrame(aud).to_string(index=False))
 
-# %% cell 226: Writing health synthesis and result-strength tables
-H = [
-("Paralogue artefacts created by T2T-CHM13","CFH p.Ser1191Leu / p.Val1197Ala (atypical HUS, AMD); KRT14 p.Arg388Cys (epidermolysis bullosa simplex)","CHM13-native calls: CFH 6 and 4 QC-passing carriers, KRT14 6; on direct hs37d5 0/0/0 carriers (0 and 2 variant reads). 99% of the CHM13 variant reads align to CFHR1 / KRT16P6 on hs37d5. The CHM13 lift imports the KRT14 call into GRCh37; the CN1 lift does not.","var_prior_findings.tsv; var_prior_site_read_origin.tsv","Artefact created by the T2T reference (paralogue capture); a T2T-first pipeline needs a paralogue filter before clinical reporting","Main"),
-("Population-specific pathogenic allele, reference-independent","CPT1A p.Pro479Leu (Arctic variant; hypoketotic hypoglycaemia risk, infant mortality)","Identical in all four arms: 6 QC-passing carriers (1 het / 5 hom), pooled 28 ref / 199 variant reads; earlier ANGSD re-genotyping 8 hom / 1 het / 1 hom-ref","var_prior_findings.tsv; angsd_clinvar/clinvar_sites_angsd.tsv","Robust finding; aggregate reporting only, under the Metlakatla / Lax Kw'alaams agreement","Main"),
-("ClinVar 2-star P/LP panel","61,594 GRCh37 positions","Covered >=3 reads in >=1 library: 57,971 (direct) vs 57,978 (CHM13 lift), 57,985 (CN1 lift), 57,976 (CHM13 native, of 61,587). QC-passing carriers: 170 variants on direct hs37d5, 168 single-library heterozygous C>T/G>A (damage-type, unconfirmed); only 2 with >=2 carriers","var_clinvar_by_arm.tsv","No clinical gain from T2T mapping at known P/LP sites; the false-positive load is damage, not reference","Supp"),
-("HLA reference bias","HLA-DQA1 Lindo 2016 Table 4 5'UTR SNPs rs3207966, rs1047985","Pooled derived-read fraction 0.60 / 0.61 on hs37d5 and both standard lifts; 0.99 / 0.98 on native CHM13; 0.89 / 0.87 after a lift without the defer-target BED","mhc_dqa1_table4_by_arm.tsv; mhc_nodefer_dqa1_table4.tsv","Allele-frequency inference in HLA (selection, disease association) depends on the reference haplotype; neither linear reference is unbiased","Main"),
-("MHC read placement","HLA class I/II CDS","Native CHM13 vs GRCh38: +0.83% confident reads (23/24), non-damage mismatch -6.6% (24/24); HLA-DQA1 CDS reads 275 -> 937. Standard lift: no transfer (defer BED covers 91.7% of hs37d5 MHC). No-defer lift: +0.87% reads but gained reads 1.9% mismatch vs 0.21%; 1,040 conflict with a confident direct placement","mhc_paired_stats.tsv; mhc_nodefer_paired_stats.tsv; mhc_nodefer_read_moves.tsv","Gain is haplotype matching, not new sequence; it cannot be carried into GRC coordinates without importing misplacements","Main"),
-("CN1 in the MHC","HLA-A, HLA-DRB1, HLA-DRB5","CN1 vs CHM13: -0.72% MHC reads (0/24 gain), mismatch +15.7% (24/24). CN1 lift loses HLA-A (-2.6 pp breadth, 20/24 libraries), HLA-DRB1 (-8.3 pp, 21/24), HLA-DRB5 (-16.0 pp)","mhc_paired_stats.tsv; health_gene_breadth_changes.tsv","The genome-wide closest reference is not the closest at HLA; HLA analysis should not use CN1","Main"),
-("Pseudogene-rich clinical genes","PMS2 (Lynch syndrome; PMS2CL), CYP21A2/TNXB (congenital adrenal hyperplasia; CYP21A1P/TNXA), NCF1 (chronic granulomatous disease; NCF1B/C), PKD1 (ADPKD; PKD1P1-6), HYDIN, FLG, PRODH","CHM13 lift: PMS2 +3.4 pp CDS breadth (8/24 gain), CYP21A2 +2.6 pp, TNXB +1.3 pp (11/24), NCF1 +1.9 pp (GRCh38, 10/24), PRODH +7.4 pp (GRCh38, 16/24). CN1 lift: PKD1 +1.5 pp (17/24), HYDIN +5.2 pp (19/24), FLG +2.5 pp (20/24), NCF1 +5.6 pp","health_gene_breadth_changes.tsv; cov_gene_gain_loss.tsv.gz","Coverage gain in the gene class where levioSAM2 reported its largest benefit; correct placement is supported only in aggregate by simulation (CMRG genes: +51 correct vs +9 incorrect reads, CHM13 lift)","Main"),
-("Segmental duplications and low mappability","GIAB strata","Real data, CN1 lift: low mappability +10.1% breadth, segdups +2.9% (24/24). Simulation (known origin): CN1 lift in segdups +1,539 correct vs +2,351 incorrect reads; low mappability +3,684 vs +2,483. CHM13 lift: segdups -354 correct / +631 incorrect; low mappability +1,198 / +651. Variant calls added by the CN1 lift are 88.6% segdup and 30.4% known (vs 95.45% for direct)","cov_paired_stats.tsv; sim_mapping_by_stratum.tsv; var_private_sites_by_contig_class.tsv","Breadth gains in duplicated sequence are partly misplacement; for CN1 (self-built chains) most added segdup calls are suspect","Main"),
-("Sex chromosomes","chrX PAR (CSF2RA, SHOX region), chrY","CHM13 -> GRCh38: chrX PAR breadth -35.3% (0/24); CSF2RA CDS -41.1 pp (24/24 loss). CN1 -> GRCh37: chrX PAR -8.6% (0/24). chrY breadth lower in every lifted arm (-1.6% to -5.7%)","cov_paired_stats.tsv; health_gene_breadth_changes.tsv","PAR genes need direct-GRC records or PAR-aware chains; sex determination tools must not use lifted chrY counts","Main"),
-("Sequence absent from GRCh37","254.6 Mb (CHM13), 177.4 Mb (CN1)","0.10-0.34% of confident exome reads and 0.96% (shotgun Enoque65) fall in CHM13 sequence absent from hs37d5; 60% are satellite. 607 CHM13 high-tier sites lie there, none with a ClinVar record; 140 CHM13 / 180 CN1 gene loci gained","newregions/*; var_chm13_vs_hs37d5_classes.tsv","New sequence is real and authentic (same damage as genome-wide) but carries no clinically annotated variant yet","Supp"),
-("Decoy-derived calls","hs37d5 decoy contig","61% (CHM13 lift) and 57% (CN1 lift) of the high-tier sites removed by lifting sit on the hs37d5 decoy; 93.6% of their traced reads lie in T2T sequence absent from GRCh37","var_private_sites_by_contig_class.tsv; var_private_site_read_trace.tsv","T2T-first mapping places decoy reads correctly; on GRC these calls would be off-target noise","Supp"),
-("Damage drives the clinical false-positive load","All ClinVar P/LP carriers","168 of 170 QC-passing P/LP carriers are single-library heterozygous C>T/G>A calls, unchanged by reference; untreated reads gain most from T2T-first mapping in simulation (-1.65% errors vs -0.0 to -0.46% for USER-treated)","var_clinvar_by_arm.tsv; sim_depth_series.tsv","Library treatment and damage-aware genotyping matter more for clinical calls than reference choice","Supp"),
-]
-hs = pd.DataFrame(H, columns=['domain','loci_or_genes','evidence','source_tables','interpretation','placement'])
-hs.to_csv('tables/health_synthesis.tsv', sep='\t', index=False); print(len(hs))
-
 # %% cell 230: Classifying findings into main versus supplementary
 S = [
-("F1","T2T-CN1 is the least divergent linear reference for these ancient Indigenous American genomes","Non-damage mismatches per read vs GRCh37: CN1 -2.87% (24/24 CI<0), CHM13 -1.62% (20/24), GRCh38 -0.32% (22/24); CN1 vs CHM13 -0.98% (19/24)","strong","Main (Fig. 1b)","full__pooled_paired.tsv"),
+("F1","T2T-CN1 is the least divergent linear reference for these ancient Indigenous American genomes","Non-damage mismatches per read vs GRCh37 on deduplicated reads confident in all four references (block-bootstrap CI): CN1 -3.35% (24/24 CI<0), CHM13 -1.78% (23/24), GRCh38 -0.33% (24/24); CN1 vs CHM13 -1.45% (lower 24/24, CI<0 23/24)","strong","Main (Fig. 1b)","review_divergence_per_library.tsv"),
 ("F2","T2T-first mapping with aDNA levioSAM2 lift changes breadth and depth by <0.3% genome-wide","Breadth >=1x vs direct: CN1->GRCh37 +0.276%, CHM13->GRCh37 +0.069%, CN1->GRCh38 +0.225%, CHM13->GRCh38 -0.006% (null)","strong (small effect)","Main (Fig. 1c)","cov_paired_stats.tsv"),
-("F3","Gains concentrate in difficult sequence and are partly misplacement","Real: CN1-lift low mappability +10.1%, segdups +2.9%; simulation: CN1-lift segdups +1,539 correct / +2,351 incorrect reads","strong","Main (Fig. 1c,d)","cov_paired_stats.tsv; sim_mapping_by_stratum.tsv"),
-("F4","Lifting does not lose accuracy on chromosomes and modestly reduces variant errors at low depth","S1 chr1-22,X: +0.073 pp (CHM13), +0.108 pp (CN1) correct; S2 QUAL>=30: -0.46% errors at 10x (CHM13), -1.65% untreated 6.9x; 0.00% at 46.6x","moderate","Main (Fig. 1e)","sim_mapping_paired.tsv; sim_depth_series.tsv"),
-("F5","GRC small-variant calls are 97% shared with 99.9% genotype concordance; CN1 lift adds low-known-rate segdup calls","CHM13-lift: shared 63,840/65,826, known 95.22% vs 95.45% (n.s.); CN1-lift: +4,432 added, known 91.54% (-3.86 pp, 23/24)","strong","Main (Fig. 1f)","var_arm_pairwise.tsv; var_library_paired_stats_primary_chromosomes.tsv"),
-("F6","CFH and KRT14 'pathogenic' calls are CHM13-created paralogue artefacts","0 carriers on direct hs37d5; 99% of CHM13 variant reads align to CFHR1/KRT16P6","strong","Main (Fig. 1f)","var_prior_findings.tsv"),
+("F3","CN1-lift gains in yield and difficult-sequence breadth come from reads only CN1 places confidently, and are partly misplacement","Of reads confident only after the CN1 lift, 63-68% have MAPQ<25 on GRCh37, GRCh38 and CHM13; a symmetric filter leaves +134k of +2.82M (GRCh37) and -163 of +2.51M (GRCh38); simulation: CN1-lift segdups +1,539 correct / +2,351 incorrect","strong","Main (Fig. 1c,d,i)","review_lift_symmetric_per_library.tsv; sim_mapping_paired.tsv"),
+("F4","Lifting does not lose accuracy on chromosomes and modestly reduces variant errors at low depth","S1 chr1-22,X: +0.073 pp (CHM13), +0.108 pp (CN1) correct; S2 QUAL>=30: -0.46% errors at 10x (CHM13), -1.65% untreated 6.9x; 0.00% at 46.6x","moderate","Main (Fig. 1d,e)","sim_mapping_paired.tsv; sim_variant_accuracy.tsv"),
+("F5","GRC small-variant calls are 97% shared with 99.9% genotype concordance; CN1 lift adds low-known-rate segdup calls","CHM13-lift: shared 63,840/65,826, known 95.22% vs 95.45% (n.s.); CN1-lift: +4,432 added, known 91.54% (-3.86 pp, 23/24)","strong","Main (Fig. 1f)","var_arm_pairwise.tsv"),
+("F6","Apparent heterozygous calls at CFH and KRT14 are CHM13-created paralogue artefacts","No filter-passing call on direct GRCh37; 99% of the CHM13 variant reads align to CFHR1 or KRT16P6 on GRCh37","strong","Main (text)","var_chm13_vs_hs37d5_classes.tsv"),
 ("F7","MHC: native CHM13 gains, standard lift does not transfer it, CN1 is worse than CHM13","CHM13 vs GRCh38 +0.83% reads, -6.6% mismatch; lift +0.29%; CN1 vs CHM13 -0.72% reads, +15.7% mismatch","strong","Main (Fig. 1g)","mhc_paired_stats.tsv"),
-("F8","HLA-DQA1 allele-frequency estimates are reference-dependent","rs3207966/rs1047985 derived fraction 0.60/0.61 (GRCh37) vs 0.99/0.98 (CHM13)","strong","Main (Fig. 1h)","mhc_dqa1_table4_by_arm.tsv"),
-("F9","No aDNA pipeline ships and tests CHM13 or has a lift-over stage","0/14 pipelines/conventions; eager 3.0dev CHM13 iGenomes key = unmasked chrY PAR, non-rCRS chrM","strong (documentation-based)","Main (Fig. 1i)","pipe_survey.tsv"),
+("F8","HLA-DQA1 allele read fractions are reference-dependent","rs3207966/rs1047985 derived fraction 0.60/0.61 (GRCh37) vs 0.99/0.98 (CHM13)","strong","Main (Fig. 1h)","mhc_dqa1_table4_by_arm.tsv"),
+("F9","No aDNA pipeline ships and tests CHM13 or has a lift-over stage","0/14 pipelines/conventions; eager 3.0dev CHM13 iGenomes key = unmasked chrY PAR, non-rCRS chrM","strong (documentation-based)","Main (Fig. 1j)","pipe_survey.tsv"),
 ("S1","No-defer lift transfers the MHC gain at a mismatch cost","+0.87% reads vs GRCh38; gained reads 1.9% mismatch vs 0.21%; 1,040 conflicting placements","moderate","Supp","mhc_nodefer_*.tsv"),
-("S2","Sex-chromosome losses after lifting","chrX PAR -35.3% (CHM13->GRCh38), -8.6% (CN1->GRCh37); chrY -1.6 to -5.7%; CSF2RA -41 pp","strong (negative)","Supp","cov_paired_stats.tsv"),
-("S3","ClinVar P/LP panel unchanged by reference","Covered positions differ by <=14 of 61,594; carriers 170 vs 171","strong (null)","Supp","var_clinvar_by_arm.tsv"),
+("S2","Sex-chromosome losses after lifting","chrX PAR -35.3% (CHM13->GRCh38), -8.6% (CN1->GRCh37); chrY -1.6 to -5.7%","strong (negative)","Supp","cov_paired_stats.tsv"),
+("S3","Divergence result does not depend on duplicates or read sampling","CN1 vs CHM13 lower in 24/24 libraries without duplicate removal, after 5' or fragment-level removal and in random 300k samples; no block-bootstrap CI above zero","strong","Supp","review_divergence_per_library.tsv"),
 ("S4","Literal project QC depth rule suppresses recall in deep data","recall 0.17 at 46.6x; lifted vs direct +0.02%/-0.04% (null)","strong (methodological negative)","Supp","sim_variant_accuracy.tsv"),
 ("S5","Lifting loses decoy/GL reads by design","S1 all contigs -0.35 pp (CHM13), -0.30 pp (CN1); decoy reads -34.5 pp","strong","Supp","sim_mapping_paired.tsv"),
 ("S6","Cost of the T2T-first route","lift 8-9% of T2T mapping CPU; whole route 2.2-2.3x direct mapping CPU","moderate (simulated reads)","Supp","sim_runtime.tsv"),
-("S7","Seed length l32 vs l1024 equivalence","MAPQ>=25 yield -0.41 to +0.37%, identical across references","strong","Supp","seed_l32_vs_l1024.tsv"),
+("S7","Seed length 32 drops the most damaged reads of untreated data","USER-treated pilot subsets: yield -0.41 to +0.37%; untreated Enoque65: -0.46 to -0.53%, lost reads 6.7x the damage-type mismatches; equal on every reference","strong (negative)","Supp","seed_l32_vs_l1024.tsv; review_seed_Enoque65.tsv"),
 ("S8","Authentication and QC","USER-treated Lindo exomes 0.4-5.4% 5' C>T; Enoque65 27%; duplication 33-98%; contamination mostly 0-3%","strong","Supp","adna_qc_summary.tsv"),
-("S9","Literature validation; HLA-DQA1 fixation not reproduced on GRCh37","sex 11/13, mt haplogroups 16/16 consistent, depth rho 0.95; Table 4 UTR5 SNPs not fixed","strong","Supp","lit_validation/*"),
+("S9","Literature validation; HLA-DQA1 fixation not reproduced on GRCh37","sex 11/13, mt haplogroups 16/16 consistent, depth rho 0.95; read length not correlated; Table 4 UTR5 SNPs not fixed","strong","Supp","lit_validation/*"),
 ("S10","Brazil export sensitivity arm","GRCh37-ordered exports; provisional; +1.1% breadth Brazil12 in all arms","weak (provisional input)","Supp","cov_paired_stats.tsv"),
-("S11","Sequence absent from GRCh37 is mostly satellite and carries no ClinVar variant","60% satellite; 607 CHM13 high-tier sites, 0 ClinVar","strong","Supp","newregions; var_chm13_vs_hs37d5_classes.tsv"),
+("S11","Sequence absent from GRCh37 is mostly satellite","60% satellite; 607 CHM13 high-tier sites","strong","Supp","newregions; var_chm13_vs_hs37d5_classes.tsv"),
 ]
 st = pd.DataFrame(S, columns=['id','finding','key_numbers','strength','placement','source_tables']); st.to_csv('tables/findings_by_strength.tsv', sep='\t', index=False); print(st[['id','strength','placement']].to_string(index=False))
 
@@ -285,12 +270,12 @@ def add(name, df, desc, src):
     df.to_csv(f'wb/{name}.tsv', sep='\t', index=False); sheets.append((name, desc, src, df.shape[0], df.shape[1]))
 add('T01_libraries_QC', rd(E+'adna_qc__adna_qc_summary.tsv'), 'Per-library authentication and QC (CN1 BAMs): damage, fragment length, mapDamage, duplication, sex, chrX and mtDNA contamination, flags. Technical metrics only.', 'results/adna_qc/adna_qc_summary.tsv')
 add('T02_yield_by_arm', rd(E+'full__pooled_yield.tsv'), 'MAPQ>=25 nuclear read yield per library and arm (4 direct + 4 lifted).', 'results/full/pooled_yield.tsv')
-add('T03_divergence_paired', rd(E+'full__pooled_paired.tsv'), 'Per-library paired non-damage mismatch and indel rate per read on reads confidently placed by all four references (300k reads/library), relative to baseline, with 95% CI.', 'results/full/pooled_paired.tsv')
-add('T04_cohort_summary', rd(E+'full__summary_cohort.tsv'), 'Cohort medians of yield, divergence and new-sequence fractions (24 primary libraries).', 'results/full/summary_cohort.tsv')
+add('T03_divergence_paired', rd('analysis/review_checks/tables/review_divergence_per_library.tsv'), 'Per-library non-damage mismatch and indel rate per read on reads confidently placed by all four references, relative to a baseline reference: all shared reads, after duplicate removal (5-prime position on hs37d5, CN1 or CHM13; fragment level) and in random 300,000-read samples; normal-approximation and 1-Mb block-bootstrap 95% CIs. The manuscript uses read set dedup_5p_hs37d5 with the block-bootstrap CI.', 'analysis/review_checks/code/join_div.py')
+add('T04_cohort_summary', (lambda d: d[~d.metric.str.match(r'(othermm|indels)_')])(rd(E+'full__summary_cohort.tsv')), 'Cohort medians of yield and new-sequence fractions (24 primary libraries); divergence is in Supplementary Table 3.', 'results/full/summary_cohort.tsv')
 cg = rd('tables/cov/cov_genome.tsv'); add('T05_cov_genome', cg, 'Breadth (bp >=1/3/10x) and depth per library x arm x genome scope; MAPQ>=25, primary, duplicates removed (samtools markdup -r).', 'cov_genome.tsv')
 cps = rd('tables/cov/cov_paired_stats.tsv'); cps5 = cps[(cps.library_group.isin(['primary24','exome23','shotgun_Enoque65']))&(cps.metric.isin(['bp_ge1x','bp_ge3x','bp_ge10x','aligned_bases_bp','mean_depth_x','reads']))&(cps.region_set!='gene_matched_cds')]
-add('T06_cov_paired_strata', cps5, 'Paired comparisons of breadth/depth per region (genome, CDS, GIAB v3.6 strata, CDS x strata, CMRG, ClinVar genes): median relative difference, bootstrap 95% CI, Wilcoxon p, BH q, libraries with gain/loss.', 'cov_paired_stats.tsv (subset)')
-add('T07_cov_health_genes', rd('tables/health_gene_breadth_changes.tsv'), 'CMRG, ClinVar P/LP and MHC genes whose pooled-24 CDS breadth >=1x changes by >=1 percentage point with >=3 libraries changing in the same direction.', 'cov_gene_gain_loss.tsv.gz (filtered)')
+add('T06_cov_paired_strata', cps5, 'Paired comparisons of breadth/depth per region (genome, CDS, GIAB v3.6 strata, CDS x strata, CMRG benchmark genes): median relative difference, bootstrap 95% CI, Wilcoxon p, BH q, libraries with gain/loss.', 'cov_paired_stats.tsv (subset)')
+add('T07_cov_difficult_genes', rd('tables/difficult_gene_breadth_changes.tsv'), 'CMRG benchmark genes and MHC genes whose pooled-24 CDS breadth >=1x changes by >=1 percentage point with >=3 libraries changing in the same direction.', 'cov_gene_gain_loss.tsv.gz')
 add('T08_cov_top_gains_losses', rd('tables/cov/cov_top_gains_losses.tsv'), 'Top-20 gene, CMRG gene and stratum gains and losses per comparison family.', 'cov_top_gains_losses.tsv')
 sp = rd('tables/sim/sim_mapping_paired.tsv'); add('T09_sim_mapping_paired', sp[sp.simulator=='gargammel'], 'Simulation S1 (gargammel): lifted vs direct mapping on the same reads; delta sensitivity with 95% CI, McNemar p, error rates, by damage level, read set, build, stratum and MAPQ threshold.', 'sim_mapping_paired.tsv (gargammel rows)')
 add('T10_sim_strata_correct', rd('fig_data/sim_stratum_correct_incorrect.tsv'), 'Simulation S1: correct and incorrect MAPQ>=25 placements per stratum for direct and lifted arms, and their differences.', 'derived from sim_mapping_by_stratum.tsv')
@@ -301,10 +286,7 @@ add('T14_var_arm_summary', rd('tables/var/var_arm_site_summary_by_contig_scope.t
 add('T15_var_arm_pairwise', rd('tables/var/var_arm_pairwise.tsv'), 'Site sharing and genotype concordance between direct, CHM13-lifted and CN1-lifted call sets.', 'var_arm_pairwise.tsv')
 add('T16_var_lift_paired', rd('tables/var/var_library_paired_stats_primary_chromosomes.tsv'), 'Per-library paired lifted-minus-direct statistics on chr1-22,X,Y (Hodges-Lehmann 95% CI, Wilcoxon p).', 'var_library_paired_stats_primary_chromosomes.tsv')
 add('T17_var_private_sites', rd('tables/var/var_private_sites_by_contig_class.tsv'), 'Sites removed or added by lifting, by contig class, with quality proxies.', 'var_private_sites_by_contig_class.tsv')
-add('T18_chm13_vs_hs37d5', rd('tables/var/var_chm13_vs_hs37d5_classes.tsv'), 'CHM13-native vs hs37d5-direct high-tier sites by cause (reference-allele flip, paralogue/segdup, sequence absent, not liftable) with consequence and ClinVar status.', 'var_chm13_vs_hs37d5_classes.tsv')
-add('T19_clinvar_by_arm', rd('tables/var/var_clinvar_by_arm.tsv'), 'ClinVar 2-star P/LP panel per arm: coverage and QC-passing carrier counts (aggregate).', 'var_clinvar_by_arm.tsv')
-pf = rd('tables/var/var_prior_findings.tsv'); print('prior cols:', pf.columns.tolist()[:20])
-add('T20_prior_findings', pf, 'Earlier project findings (CPT1A, CFH, KRT14, IL4R, BCS1L, PRSS1, ABCD1, HLA-DQA1) per arm: coverage, pooled reads, carrier counts (aggregate).', 'var_prior_findings.tsv')
+add('T18_chm13_vs_hs37d5', rd('tables/var/var_chm13_vs_hs37d5_classes.tsv'), 'CHM13-native vs hs37d5-direct high-tier sites by cause (reference-allele flip, paralogue/segdup, sequence absent, not liftable) with consequence.', 'var_chm13_vs_hs37d5_classes.tsv')
 mp = rd('tables/mhc/mhc_paired_stats.tsv'); add('T21_mhc_paired', mp[(mp.unit_type if 'unit_type' in mp else mp.unit).notna() & (~mp.requested_gene | mp.requested_gene)].query("library_set=='primary24'"), 'MHC: paired comparisons per region and requested gene (reads, breadth, depth, non-damage mismatch rate), 24 primary libraries.', 'mhc_paired_stats.tsv (primary24)')
 add('T22_mhc_gene_arms', rd('fig_data/mhc_gene_arms.tsv'), 'Pooled (24 libraries) confident deduplicated CDS reads and non-damage mismatches per HLA gene for direct GRCh38, standard CHM13 lift, no-defer lift, native CHM13 and native CN1.', 'mhc_nodefer_region_gene.tsv; mhc_gene_by_arm.tsv')
 add('T23_mhc_nodefer_paired', rd('tables/mhc/mhc_nodefer_paired_stats.tsv'), 'MHC follow-up: lift without the defer-target BED (hdist 5 and 15) vs direct and standard lift.', 'mhc_nodefer_paired_stats.tsv')
@@ -316,7 +298,6 @@ add('T27_cn1_specific_loci', rd(E+'newregions__cn1_specific_loci.tsv'), 'CN1 seq
 add('T28_gained_gene_loci', pd.concat([rd(E+'newregions__chm13_gained_gene_loci.tsv').assign(reference='CHM13'), rd(E+'newregions__cn1_gained_gene_loci.tsv').assign(reference='CN1')]), 'Gene loci genuinely gained by T2T mapping (>=20 reads in >=3 libraries).', 'results/newregions/*_gained_gene_loci.tsv')
 add('T29_pipeline_survey', rd('tables/pipe/pipe_survey.tsv'), 'aDNA pipelines and conventions: references shipped/documented, CHM13 status, lift-over and graph options, CHM13 breakpoints, sources (checked 2026-12-01).', 'pipe_survey.tsv')
 add('T30_t2t_adna_literature', rd('tables/pipe/pipe_t2t_adna_literature.tsv'), 'Publications using T2T or pangenome references with ancient or archaic DNA.', 'pipe_t2t_adna_literature.tsv')
-add('T31_health_synthesis', rd('tables/health_synthesis.tsv'), 'Synthesis: what difficult regions imply for health-relevant inference, with evidence and source tables.', 'this study')
 add('T32_findings_by_strength', rd('tables/findings_by_strength.tsv'), 'All findings classified by strength and placement (main figure vs supplement).', 'this study')
 add('T33_lit_validation', rd(E+'lit_validation__lindo2016_per_library_comparison.tsv'), 'Validation of hs37d5 results against Lindo 2016 Supplementary Tables 1-3 (technical metrics).', 'results/lit_validation/')
 add('T34_seed_validation', rd(E+'seed_validation__seed_l32_vs_l1024.tsv'), 'bwa aln seed length -l 32 vs -l 1024: MAPQ>=25 yield per reference.', 'results/seed_validation/')
@@ -329,17 +310,11 @@ t = rd('wb/T33_lit_validation.tsv'); print(t.columns.tolist())
 t = t.drop(columns=[c for c in t.columns if c in ('paper_mt','our_mt','mt_quality')])
 t.to_csv('wb/T33_lit_validation.tsv', sep='\t', index=False); print(t.columns.tolist())
 
-# %% cell 248: Preparing variant and ClinVar figure data
+# %% cell 248: Preparing variant figure data
 pv = rd('tables/var/var_private_sites_by_contig_class.tsv'); print(pv.to_string())
-pf = rd('tables/var/var_prior_findings.tsv')
-print(pf.label.unique(), pf.arm.unique(), pf.library_set.unique())
 
-# %% cell 250: Writing variant and prior-finding figure data
+# %% cell 250: Writing variant figure data
 pv.to_csv('fig_data/var_private_sites.tsv', sep='\t', index=False)
-labs = ['CPT1A p.Pro479Leu','IL4R p.Ile75Val','BCS1L p.Arg119Ter','CFH p.Ser1191Leu','CFH p.Val1197Ala','KRT14 p.Arg388Cys']
-x = pf[pf.label.isin(labs)&(pf.library_set=='primary24')&pf.arm.isin(['hs37d5_direct','hs37d5_from_chm13','hs37d5_from_cn1','chm13_native'])]
-x = x[['label','arm','pooled_reads_a','pooled_reads_b','pooled_fraction_b','n_QC_passing_carriers_a_to_b','n_QC_passing_het']]
-print(x.to_string(index=False)); x.to_csv('fig_data/var_prior_findings.tsv', sep='\t', index=False)
 # known-rate per library paired (for strip)
 lm = rd('tables/var/var_library_arm_metrics.tsv'); print(lm.columns.tolist()[:30]); print(lm.arm.unique())
 
@@ -409,7 +384,7 @@ N['n_lowcomplex']=int((prim.dedup_mapq25_reads<1e6).sum())
 sc = rd('tables/existing/full__summary_cohort.tsv').set_index('metric')
 sps = rd('tables/existing/full__summary_per_sample.tsv'); N['reads_total_B']=f"{sps[sps.set=='primary_raw'].reads.sum()/1e9:.2f}"
 for a in ['hs37d5','grch38','chm13','cn1','chm13_to_hs37d5','cn1_to_hs37d5','chm13_to_grch38','cn1_to_grch38']: N[f'yield_{a}']=f"{sc.loc['pct_mapq25_'+a,'median']:.2f}"
-pp = rd('tables/existing/full__pooled_paired.tsv'); p = pp[pp.set=='primary_raw']
+pp = rd('fig_data/divergence_paired.tsv'); p = pp[pp.set=='primary_raw']
 for (ref,base,met), g in p.groupby(['reference','baseline','metric']):
     k=f"div_{met}_{ref}_vs_{base}"; N[k]=pct(g.rel_change_pct.median()); N[k+'_n']=int((g.ci95_high<0).sum()); N[k+'_min']=pct(g.rel_change_pct.min()); N[k+'_max']=pct(g.rel_change_pct.max())
 w = p[(p.metric=='other_mm')&(p.baseline=='hs37d5')].pivot(index='sample', columns='reference', values='rel_change_pct')
@@ -511,22 +486,11 @@ for _, r in pv.iterrows():
     arm = ('chm13' if 'chm13' in r.comparison else 'cn1'); dr = 'rem' if r.site_set.startswith('removed') else 'add'; cl_ = {'hs37d5_decoy_contig':'decoy','primary_chromosome':'chr','unplaced_or_unlocalized_contig':'unpl'}[r.contig_class]
     k=f"varpriv_{r.build}_{arm}_{dr}_{cl_}"; N[k+'_n']=f"{int(r.n_sites):,}"; N[k+'_pct']=f"{r.pct_of_site_set:.0f}"; N[k+'_known']=f"{r.pct_known_1kg:.1f}"; N[k+'_segdup']=f"{r.pct_in_segdups:.1f}"
 cl = rd('tables/var/var_chm13_vs_hs37d5_classes.tsv'); c2 = cl[(cl.library_set=='primary24')&(cl.subclass=='ALL')]
-for _, r in c2[c2.metric.isin(['n_sites','pct_known_1kg','n_clinvar_P_LP'])].iterrows():
+for _, r in c2[c2.metric.isin(['n_sites','pct_known_1kg'])].iterrows():
     dr = 'chm13' if r.direction.startswith('CHM13') else ('hs37d5' if r.direction.startswith('hs37d5') else 'lift'); k=f"cls_{dr}_{r['class']}_{r.metric}"
     N[k]= f"{r.value:.1f}" if 'pct' in r.metric else f"{int(r.value):,}"
-cv = rd('tables/var/var_clinvar_by_arm.tsv'); print(cv.metric.unique()); print(cv.arm.unique(), cv.library_set.unique())
-pf = rd('tables/var/var_prior_findings.tsv'); print(pf.columns.tolist())
 
 # %% cell 315: Computing manuscript numbers, part 5
-c1 = cv[cv.library_set=='primary24']
-for _, r in c1[c1.metric.isin(['n_panel_positions_with_coordinates','n_panel_positions_covered_dp3_in_ge1_library','n_variants_with_QC_passing_carrier','n_QC_passing_carrier_genotypes','n_variants_high_tier_ge2_carriers','pct_damage_type_of_variants_with_QC_passing_carrier','n_variants_with_nonref_genotype_preQC','median_panel_positions_dp3_per_library'])].iterrows():
-    N[f'clin_{r.arm}_{r.metric}'] = f"{r.value:.1f}" if r.metric.startswith('pct') else f"{r.value:,.0f}"
-p1 = pf[pf.library_set=='primary24']
-for _, r in p1[p1.category!=p1.category.iloc[-1]].iterrows():
-    lab = r.label.split(' ')[0] + '_' + r.label.split(' ')[1].replace('.','').replace('(','')
-    k=f"pf_{lab}_{r.arm}"; N[k+'_car']=int(r.n_QC_passing_carriers_a_to_b); N[k+'_het']=int(r.n_QC_passing_het); N[k+'_hom']=int(r.n_QC_passing_hom); N[k+'_ra']=int(r.pooled_reads_a); N[k+'_rb']=int(r.pooled_reads_b)
-print(p1.category.unique(), [k for k in N if k.startswith('pf_')][:12])
-ro = rd('tables/var/var_prior_site_read_origin.tsv'); print(ro.to_string(max_colwidth=40))
 # --- MHC
 ms = rd('tables/mhc/mhc_paired_stats.tsv'); m = ms[(ms.library_set=='primary24')&(ms.unit=='MHC')]
 def mh(arm, base, metric, d=2):
@@ -692,3 +656,80 @@ for arm, k in (('chm13_to_hs37d5', 'c13_37'), ('cn1_to_hs37d5', 'cn1_37'), ('chm
 fx = rd('tables/cov/cov_par_fix_test_summary.tsv'); q = fx[(fx.library_group == 'primary24') & (fx.test_arm == 'chm13_to_grch38') & (fx.region == 'chrX_PAR') & (fx.metric == 'aligned_bases_bp') & (fx.read_set == 'fix2_PAR_patched_chain')].iloc[0]
 N['fix2_c13_38_par_depth'] = sgn(q.median_rel_diff_pct, 2)
 json.dump(N, open('numbers/N_all.json', 'w'), ensure_ascii=False, indent=0); print('numbers:', len(N))
+
+# %% follow-up, part 3: checks prompted by an external review (analysis/review_checks), sheet renumbering
+import json, os, pandas as pd
+N = json.load(open('numbers/N_all.json')); rd = lambda f: pd.read_csv(f, sep='\t')
+R = 'analysis/review_checks/tables/'
+mn = lambda s: s.replace('-', '−')
+dv = rd(R + 'review_divergence_per_library.tsv'); dv = dv[dv.metric == 'other_mm']
+cc = dv[(dv.reference == 'cn1') & (dv.baseline == 'chm13')]
+N['div_sets_n'] = int(dv.set.nunique())
+N['div_cn1_chm13_lower_min'] = int(cc.groupby('set').rel.apply(lambda g: (g < 0).sum()).min())
+N['div_any_ci_above0'] = int((dv.rel_lo_block > 0).sum())
+N['div_dedup_reads_med'] = f"{dv[dv.set == 'dedup_5p_hs37d5'].groupby('sample').n.first().median() / 1e6:.2f}"
+N['div_all_reads_med'] = f"{dv[dv.set == 'all_reads_no_dedup'].groupby('sample').n.first().median() / 1e6:.1f}"
+e = cc[(cc['sample'] == 'Enoque65') & (cc.set == 'dedup_5p_hs37d5')].iloc[0]
+N['div_enq_cn1_chm13'] = mn(f"{e.rel:+.2f}"); N['div_enq_cn1_chm13_ci'] = mn(f"{e.rel_lo_block:+.2f} to {e.rel_hi_block:+.2f}")
+nd = cc[cc.set == 'all_reads_no_dedup']; N['div_nodedup_cn1_chm13'] = mn(f"{nd.rel.median():+.2f}"); N['div_nodedup_cn1_chm13_ci_n'] = int((nd.rel_hi_block < 0).sum())
+ls = rd(R + 'review_lift_symmetric_per_library.tsv')
+lp = ls.groupby('lift')[['only_lifted', 'only_lifted_amb_others', 'only_direct', 'only_direct_amb_others', 'net', 'net_sym']].sum()
+for lift, k in (('cn1_to_hs37d5', 'cn1_37'), ('cn1_to_grch38', 'cn1_38'), ('chm13_to_hs37d5', 'c13_37'), ('chm13_to_grch38', 'c13_38')):
+    r = lp.loc[lift]
+    N[f'lift_{k}_net_M'] = mn(f"{r.net / 1e6:+.2f}"); N[f'lift_{k}_netsym'] = mn(f"{int(r.net_sym):+,}")
+    N[f'lift_{k}_amb_pct'] = f"{100 * r.only_lifted_amb_others / r.only_lifted:.0f}"
+    N[f'lift_{k}_netsym_pct'] = f"{100 * r.net_sym / r.net:.1f}"
+    N[f'lift_{k}_libs_net_gt0'] = int((ls[ls.lift == lift].net > 0).sum()); N[f'lift_{k}_libs_netsym_gt0'] = int((ls[ls.lift == lift].net_sym > 0).sum())
+ld = rd(R + 'review_lift_decomposition_per_library.tsv'); lq = ld.groupby('lift')[['only_lifted', 'only_lifted_segdup_or_lowmap']].sum()
+for lift, k in (('cn1_to_hs37d5', 'cn1_37'), ('cn1_to_grch38', 'cn1_38')):
+    N[f'lift_{k}_seg_pct'] = f"{100 * lq.loc[lift, 'only_lifted_segdup_or_lowmap'] / lq.loc[lift, 'only_lifted']:.0f}"
+u = ls.drop_duplicates('sample')
+for r_ in ('hs37d5', 'grch38', 'chm13', 'cn1'): N[f'uniq_conf_{r_}_M'] = f"{u[f'unique_conf_{r_}'].sum() / 1e6:.2f}"
+N['uniq_cn1_gt_chm13_n'] = int((u.unique_conf_cn1 > u.unique_conf_chm13).sum())
+rows = []
+for lift, r in lp.iterrows():
+    rows += [dict(lift=lift, side='Only after lifting', other_refs='MAPQ < 25 on the three other references', reads=r.only_lifted_amb_others),
+             dict(lift=lift, side='Only after lifting', other_refs='MAPQ ≥ 25 on another reference', reads=r.only_lifted - r.only_lifted_amb_others),
+             dict(lift=lift, side='Only after direct mapping', other_refs='MAPQ < 25 on the three other references', reads=r.only_direct_amb_others),
+             dict(lift=lift, side='Only after direct mapping', other_refs='MAPQ ≥ 25 on another reference', reads=r.only_direct - r.only_direct_amb_others)]
+pd.DataFrame(rows).to_csv('fig_data/lift_only_reads.tsv', sep='\t', index=False)
+lp.reset_index().to_csv('fig_data/lift_only_reads_net.tsv', sep='\t', index=False)
+sd = rd(R + 'review_seed_Enoque65.tsv')
+N['seed_enq_reads'] = '10,024,021'  # analysis/review_checks/README.md (seqtk sample -s11, fraction 0.0308)
+N['seed_enq_loss_min'] = f"{-sd['pct_change'].max():.2f}"; N['seed_enq_loss_max'] = f"{-sd['pct_change'].min():.2f}"  # % of MAPQ>=25 reads lost with -l 32
+N['seed_lost_deam'] = f"{sd.lost_deam_per_read.median():.2f}"; N['seed_ret_deam'] = f"{sd.shared_deam_per_read.median():.2f}"
+N['seed_lost_other'] = f"{sd.lost_other_per_read.median():.2f}"; N['seed_ret_other'] = f"{sd.shared_other_per_read.median():.2f}"
+N['seed_deam_ratio'] = f"{sd.lost_deam_per_read.median() / sd.shared_deam_per_read.median():.1f}"
+pc = rd('tables/var/var_paralogue_artefact_calls.tsv'); po = rd('tables/var/var_paralogue_artefact_read_origin.tsv')
+for s_, k in (('CFH GRCh37 1:196716319', 'cfh1'), ('CFH GRCh37 1:196716337', 'cfh2'), ('KRT14 GRCh37 17:39739599', 'krt14')):
+    q = pc[(pc.site == s_) & (pc.library_set == 'primary24')].set_index('arm')
+    for arm in ('hs37d5_direct', 'hs37d5_from_chm13', 'hs37d5_from_cn1', 'chm13_native'): N[f'para_{k}_{arm}'] = int(q.loc[arm, 'n_libraries_filter_passing_call'])
+    o = po[(po.site == s_) & (po.allele_on_chm13 == 'alt')]; par = o[o.hs37d5_locus != s_.split()[0]]
+    N[f'para_{k}_paralogue_pct'] = f"{100 * par.n_reads.sum() / o.n_reads.sum():.0f}"; N[f'para_{k}_paralogue_conf_reads'] = int(par[par.hs37d5_mapq == 'mapq_ge25'].n_reads.sum())
+    N[f'para_{k}_paralogue'] = par.hs37d5_locus.iloc[0]
+pa = pd.concat([pc.assign(part='calls'), po.assign(part='read_origin')])
+idx = rd('wb/_index.tsv')
+new = [('T90_lift_decomposition', ls, 'Reads confident (MAPQ>=25) only after lifting and only after direct mapping to the same build, per library and lift route, split by whether the three other references place them with MAPQ>=25; net gain before and after this symmetric filter; reads confident in exactly one of the four direct references.', 'analysis/review_checks/code/join_lift_sym.py'),
+       ('T92_paralogue_artefacts', pa, 'Paralogue artefacts at CFH and KRT14: libraries with a filter-passing call by route, pooled reads and, for reads carrying the CHM13 variant allele, the locus and mapping quality of the same reads on direct GRCh37 mapping. Technical evidence only; no clinical annotation.', 'analysis/variants/code (read tracing)'),
+       ('T91_seed_untreated', sd, 'bwa aln seed length 32 vs 1024 on 10,024,021 untreated Enoque65 reads, four references: MAPQ>=25 yield, reads lost and gained, damage-type and other mismatches of lost versus retained reads.', 'analysis/review_checks/code/seed_compare.py')]
+for sh, d, de, so in new:
+    d.to_csv(f'wb/{sh}.tsv', sep='\t', index=False); idx.loc[len(idx)] = [sh, de, so, len(d), d.shape[1]]
+idx = idx.reset_index(drop=True)
+ren = {s: f"T{i + 1:02d}_" + s.split('_', 1)[1] for i, s in enumerate(idx.sheet)}
+for s, n in ren.items():
+    N['tab_' + s.split('_', 1)[1]] = int(n[1:3])
+    if s != n: os.replace(f'wb/{s}.tsv', f'wb/{n}.tsv.tmp')
+for s, n in ren.items():
+    if os.path.exists(f'wb/{n}.tsv.tmp'): os.replace(f'wb/{n}.tsv.tmp', f'wb/{n}.tsv')
+idx['sheet'] = idx.sheet.map(ren); idx.to_csv('wb/_index.tsv', sep='\t', index=False)
+keep = set(idx.sheet) | {'_index'}
+for f in os.listdir('wb'):
+    if f.endswith('.tsv') and f[:-4] not in keep: os.remove(f'wb/{f}')
+N['NTAB'] = len(idx)
+json.dump(N, open('numbers/N_all.json', 'w'), ensure_ascii=False, indent=0); print('numbers:', len(N), 'sheets:', len(idx))
+gl = rd('tables/existing/newregions__gained_loci_by_cohort.tsv')
+for b in ('chm13', 'cn1'):
+    for coh, k in (('all_26_matching_paper', '26'), ('primary_raw_24', '24')):
+        q = gl[(gl.reference == b) & (gl.cohort == coh)].set_index('status').loci_meeting_criteria_in_cohort
+        N[f'gained_{b}_{k}'] = int(q['ALL_GAINED_GENES']); N[f'gained_{b}_both_{k}'] = int(q['gained_both'])
+json.dump(N, open('numbers/N_all.json', 'w'), ensure_ascii=False, indent=0)

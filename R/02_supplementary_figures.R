@@ -5,7 +5,7 @@ srcof <- function(a) ifelse(grepl("^chm13", a), "T2T-CHM13", "T2T-CN1")
 lt_cols <- c("USER-treated exome" = "#1B7837", "Untreated shotgun" = "#762A83", "GRCh37-ordered export (sensitivity)" = "#B0B0B0")
 
 # ===== Supplementary Fig. 1: authentication and QC =====
-qc <- rd("wb/T01_libraries_QC.tsv") %>% mutate(type = case_when(grepl("^Brazil", sample) ~ "GRCh37-ordered export (sensitivity)", sample == "Enoque65" ~ "Untreated shotgun", TRUE ~ "USER-treated exome"),
+qc <- rd(wbs("libraries_QC")) %>% mutate(type = case_when(grepl("^Brazil", sample) ~ "GRCh37-ordered export (sensitivity)", sample == "Enoque65" ~ "Untreated shotgun", TRUE ~ "USER-treated exome"),
         sample = fct_reorder(sample, CtoT_5p_pos1))
 s1a <- qc %>% select(sample, type, `5′ C→T` = CtoT_5p_pos1, `3′ G→A` = GtoA_3p_pos1) %>% pivot_longer(3:4) %>%
   ggplot(aes(100 * value, sample, colour = type, shape = name)) + geom_point(size = 1.2) + scale_shape_manual(values = c(16, 1), name = NULL) + scale_colour_manual(values = lt_cols, name = NULL) +
@@ -18,7 +18,7 @@ s1 <- (s1a | s1b | s1c | s1d) + plot_layout(guides = "collect", widths = c(1.3, 
 save_fig(s1, "fig/SuppFig1_QC", 183, 95)
 
 # ===== Supplementary Fig. 2: yield, indels, seed validation =====
-yl <- rd("wb/T02_yield_by_arm.tsv") %>% filter(set == "primary_raw")
+yl <- rd(wbs("yield_by_arm")) %>% filter(set == "primary_raw")
 base <- yl %>% filter(arm == "hs37d5") %>% select(sample, b = pct_mapq25)
 y2 <- yl %>% filter(arm != "hs37d5") %>% left_join(base, by = "sample") %>% mutate(d = pct_mapq25 - b,
         arm = factor(recode(arm, grch38 = "GRCh38", chm13 = "CHM13", cn1 = "CN1", chm13_to_hs37d5 = "CHM13 → GRCh37", cn1_to_hs37d5 = "CN1 → GRCh37", chm13_to_grch38 = "CHM13 → GRCh38", cn1_to_grch38 = "CN1 → GRCh38"),
@@ -31,9 +31,11 @@ pp <- rd("fig_data/divergence_paired.tsv") %>% filter(set == "primary_raw", metr
 s2b <- ggplot(pp, aes(ref, rel_change_pct, colour = ref)) + geom_hline(yintercept = 0, linewidth = 0.25, colour = "grey40") + geom_quasirandom(size = 0.7, width = 0.2) +
   stat_summary(fun = median, geom = "crossbar", width = 0.5, linewidth = 0.25, colour = "black") + scale_colour_manual(values = ref_cols, guide = "none") +
   labs(x = NULL, y = "Indels per read vs GRCh37 (%)", title = "Indel rate follows the same order")
-sd <- rd("wb/T34_seed_validation.tsv")
+sd <- bind_rows(rd(wbs("seed_validation")) %>% mutate(sample = paste(sample, "(pilot)")),
+                rd(wbs("seed_untreated")) %>% transmute(sample = "Enoque65 (untreated)", ref = reference, pct_change))
+sd <- sd %>% filter(ref %in% c("hs37d5", "chm13", "cn1"))
 s2c <- ggplot(sd, aes(ref, pct_change, colour = sample)) + geom_hline(yintercept = 0, linewidth = 0.25, colour = "grey40") + geom_point(size = 1.3, position = position_dodge(width = 0.4)) +
-  scale_colour_met_d("Egypt") + labs(colour = NULL, x = NULL, y = "MAPQ ≥ 25 reads, −l 32 vs −l 1024 (%)", title = "Seeding changes yield equally\nfor every reference") + theme(legend.position = "bottom")
+  scale_colour_met_d("Egypt") + labs(colour = NULL, x = NULL, y = "MAPQ ≥ 25 reads, −l 32 vs −l 1024 (%)", title = "Seeding changes yield equally for every\nreference; untreated reads lose 0.5%") + theme(legend.position = "bottom") + guides(colour = guide_legend(nrow = 2))
 s2 <- (s2a | s2b | s2c) + plot_layout(widths = c(1.6, 1, 1)) + plot_annotation(tag_levels = "a")
 save_fig(s2, "fig/SuppFig2_yield_indels_seed", 183, 75)
 
@@ -126,15 +128,15 @@ m7 <- mm %>% filter(readset == shared, arm %in% c("chm13", "cn1", "chm13_to_grch
         arm = factor(recode(arm, chm13 = "CHM13 native", cn1 = "CN1 native", chm13_to_grch38 = "CHM13 → GRCh38", cn1_to_grch38 = "CN1 → GRCh38"), levels = c("CHM13 native", "CN1 native", "CHM13 → GRCh38", "CN1 → GRCh38")), src = ifelse(grepl("CHM13", arm), "T2T-CHM13", "T2T-CN1"))
 s7b <- ggplot(m7, aes(arm, d, colour = src)) + geom_hline(yintercept = 0, linewidth = 0.25, colour = "grey40") + geom_quasirandom(size = 0.7, width = 0.2) + stat_summary(fun = median, geom = "crossbar", width = 0.5, linewidth = 0.25, colour = "black") +
   scale_colour_manual(values = src_cols, guide = "none") + labs(x = NULL, y = "Non-damage mismatch rate vs direct GRCh38 (%)\n(reads confident in all arms)", title = "In the MHC, CHM13 fits better and CN1 worse than GRCh38") + theme(axis.text.x = element_text(angle = 30, hjust = 1))
-nd <- rd("wb/T23_mhc_nodefer_paired.tsv")
+nd <- rd(wbs("mhc_nodefer_paired"))
 s7 <- (s7a | s7b) + plot_annotation(tag_levels = "a")
 save_fig(s7, "fig/SuppFig7_MHC", 150, 80)
 
 # ===== Supplementary Fig. 8: sequence absent from GRCh37 =====
-ns <- rd("wb/T25_newseq_per_library.tsv") %>% filter(set == "primary_raw", grepl("chain gaps", region_set)) %>% mutate(ref = ref_short[reference], region_set = str_replace(region_set, " \\(chain gaps >=5kb\\)", "") %>% str_replace("absent_", "absent from "))
+ns <- rd(wbs("newseq_per_library")) %>% filter(set == "primary_raw", grepl("chain gaps", region_set)) %>% mutate(ref = ref_short[reference], region_set = str_replace(region_set, " \\(chain gaps >=5kb\\)", "") %>% str_replace("absent_", "absent from "))
 s8a <- ggplot(ns, aes(region_set, pct_of_confident, colour = ref)) + geom_quasirandom(size = 0.7, width = 0.2) + scale_y_log10() + scale_colour_manual(values = ref_cols, name = "Mapped to") + facet_wrap(~ref, scales = "free_x") +
   labs(x = NULL, y = "Confident reads in the sequence (%)", title = "0.1–1% of confident CHM13 reads fall in sequence absent from GRCh37 (n = 24)") + theme(axis.text.x = element_text(angle = 30, hjust = 1), legend.position = "none")
-nc <- rd("wb/T26_newseq_classes.tsv") %>% filter(reference == "CHM13") %>% mutate(grp = case_when(grepl("^censat", seq_class) ~ "Satellite / centromeric", seq_class == "CDS" ~ "CDS", seq_class == "gene (non-CDS)" ~ "Gene (non-CDS)", seq_class == "segdup" ~ "Segmental dup.", TRUE ~ "Other"),
+nc <- rd(wbs("newseq_classes")) %>% filter(reference == "CHM13") %>% mutate(grp = case_when(grepl("^censat", seq_class) ~ "Satellite / centromeric", seq_class == "CDS" ~ "CDS", seq_class == "gene (non-CDS)" ~ "Gene (non-CDS)", seq_class == "segdup" ~ "Segmental dup.", TRUE ~ "Other"),
         status = recode(status, gained_both = "Unplaceable in GRCh37 and GRCh38", gained_grch38_only = "Unplaceable in GRCh38 only", gained_hs37d5_only = "Unplaceable in GRCh37 only", placed_in_GRC_chromosome = "Placed on a GRC chromosome", placed_in_GRC_decoy = "Placed on the hs37d5 decoy")) %>%
   group_by(grp, status) %>% summarise(reads = sum(dedup_reads), .groups = "drop")
 s8b <- ggplot(nc, aes(reads / 1e3, fct_reorder(grp, reads, sum), fill = status)) + geom_col(width = 0.7) + scale_fill_met_d("Hokusai3") +

@@ -74,8 +74,6 @@ cn1	strata	absent_from_grch38	cn1/strata/absent_from_grch38.bed	2350	106530172	c
 cn1	strata	absent_from_chm13	cn1/strata/absent_from_chm13.bed	2048	41956737	chains/cn1-chm13.selfbuilt.commit_source.bed
 chm13	strata	absent_from_cn1	chm13/strata/absent_from_cn1.bed	2641	121539042	chains/chm13-cn1.targetgaps.bed
 cn1	strata	MHC	cn1/strata/MHC.bed	1	4986309	CHM13 GIAB MHC interval projected through CN1->CHM13 minimap2 asm5 primary alignments (8 blocks; boundaries interpolated, approximate)
-hs37d5	.	clinvar_plp2star_sites	hs37d5/clinvar_plp2star_sites.bed	61594	61594	annot/clinvar_plp2star_sites.b37.bed (project ClinVar 2-star P/LP panel, GRCh37)
-hs37d5	.	clinvar_plp2star_gene_spans	hs37d5/clinvar_plp2star_gene_spans.bed	3116	121673135	annot/clinvar_plp2star_gene_spans.b37.bed (project ClinVar 2-star P/LP panel, GRCh37)
 hs37d5	strata_cds	cds_x_CMRG_KMT2C_duplication	hs37d5/strata_cds/cds_x_CMRG_KMT2C_duplication.bed	0	0	cds ∩ CMRG_KMT2C_duplication
 hs37d5	strata_cds	cds_x_CMRG_falselyduplicatedgenes	hs37d5/strata_cds/cds_x_CMRG_falselyduplicatedgenes.bed	30	4368	cds ∩ CMRG_falselyduplicatedgenes
 hs37d5	strata_cds	cds_x_CMRG_smallvar_benchmark_regions	hs37d5/strata_cds/cds_x_CMRG_smallvar_benchmark_regions.bed	3683	646043	cds ∩ CMRG_smallvar_benchmark_regions

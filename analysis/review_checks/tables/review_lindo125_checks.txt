@@ -8,6 +8,3 @@ by Mb (lifted pos): [(4, 9), (15, 3), (18, 112), (20, 127), (21, 8), (34, 1), (4
 KRT14 conf reads: direct 23 chm13_lift 52 cn1_lift 23 | chm13_lift-only: 29 their hs37d5 direct placement: [(('17', 16.7, 'MAPQ>=25'), 25), (('17', 16.7, 'MAPQ1-24'), 4)]
 CFH_exon22-23 conf reads: direct 2 chm13_lift 7 cn1_lift 2 | chm13_lift-only: 5 their hs37d5 direct placement: [(('1', 196.7, 'MAPQ0'), 5)]
 CFH_gene conf reads: direct 47 chm13_lift 52 cn1_lift 47 | chm13_lift-only: 5 their hs37d5 direct placement: [(('1', 196.7, 'MAPQ0'), 5)]
-ClinVar hs37d5 site-reads 87032 unique reads 41925 ratio 2.076 unique 5p positions (molecules) 19842 site-reads per molecule 4.39
-ClinVar chm13_to_hs37d5-final site-reads 87112 unique reads 41977 ratio 2.075 unique 5p positions (molecules) 19861 site-reads per molecule 4.39
-ClinVar cn1_to_hs37d5-final site-reads 87063 unique reads 41956 ratio 2.075 unique 5p positions (molecules) 19853 site-reads per molecule 4.39

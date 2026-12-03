@@ -155,14 +155,6 @@ gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_gen
 gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	10	36024	32146	7	41	3830	63	59	53	0	4	0	0	3	89.2544	89.3488	0.0943815	0.056699	0.132064	6.24041e-07	0.195555	0.182968
 gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	25	36024	30840	4	74	5106	3	9	3	0	2	0	0	2	85.6207	85.815	0.194315	0.146305	0.242325	9.96311e-18	0.00972542	0.0291046
 gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	30	36024	30654	27	87	5256	2	6	2	0	2	23	0	2	85.1682	85.3348	0.166556	0.108489	0.224622	1.52617e-08	0.00651827	0.0195141
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	3295	3253	0	0	42	34	33	33	0	0	0	0	0	98.7253	98.7253	0	0	0		1.03438	1.00426
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	3295	3229	0	1	65	0	0	0	0	0	0	0	0	97.997	98.0273	0.030349	-0.029126	0.0898241	1	0	0
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	3295	3185	0	2	108	0	0	0	0	0	0	0	0	96.6616	96.7223	0.060698	-0.0233996	0.144796	0.5	0	0
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	3295	3170	0	3	122	0	0	0	0	0	0	0	0	96.2064	96.2974	0.091047	-0.0119355	0.19403	0.25	0	0
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	46776	46118	3	7	648	549	545	545	0	3	0	0	0	98.5997	98.6083	0.00855139	-0.0046989	0.0218017	0.34375	1.17634	1.16777
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	46776	45772	2	9	993	18	18	18	0	2	0	0	0	97.8579	97.8728	0.0149649	0.00106834	0.0288615	0.0654297	0.0393082	0.0393022
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	46776	45042	1	19	1714	1	1	1	0	1	0	0	0	96.2951	96.3336	0.0384813	0.0197454	0.0572171	4.00543e-05	0.00222005	0.00221916
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	46776	44867	9	30	1870	0	0	0	0	1	8	0	0	95.9381	95.983	0.0448948	0.0187303	0.0710593	0.00106502	0	0
 gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1727	1619	1	1	106	105	103	103	0	1	0	0	0	93.8043	93.8043	0	-0.160501	0.160501	1	6.08696	5.97795
 gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1727	1548	0	1	178	3	2	2	0	0	0	0	0	89.6352	89.6931	0.0579039	-0.0555549	0.171363	1	0.193424	0.128949
 gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1727	1483	0	2	242	0	0	0	0	0	0	0	0	85.8715	85.9873	0.115808	-0.0446006	0.276216	0.5	0	0
@@ -415,14 +407,6 @@ gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes
 gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	10	36024	32152	1	45	3826	63	58	53	0	0	0	1	0	89.2544	89.3765	0.122141	0.0852609	0.159021	1.33582e-12	0.195555	0.179817
 gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	25	36024	30843	1	74	5106	3	8	3	0	0	0	1	0	85.6207	85.8233	0.202643	0.15557	0.249715	4.02341e-21	0.00972542	0.025869
 gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	30	36024	30668	13	89	5254	2	6	2	0	0	12	1	0	85.1682	85.3792	0.21097	0.156064	0.265877	4.30165e-15	0.00651827	0.0195039
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	3295	3253	0	0	42	34	33	33	0	0	0	0	0	98.7253	98.7253	0	0	0		1.03438	1.00426
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	3295	3229	0	0	66	0	0	0	0	0	0	0	0	97.997	97.997	0	0	0		0	0
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	3295	3185	0	0	110	0	0	0	0	0	0	0	0	96.6616	96.6616	0	0	0		0	0
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	3295	3170	0	1	124	0	0	0	0	0	0	0	0	96.2064	96.2367	0.030349	-0.029126	0.0898241	1	0	0
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	46776	46115	6	5	650	549	545	545	0	6	0	0	0	98.5997	98.5976	-0.00213785	-0.0160351	0.0117594	1	1.17634	1.1679
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	46776	45771	3	6	996	18	18	18	0	3	0	0	0	97.8579	97.8643	0.00641355	-0.00615687	0.018984	0.507812	0.0393082	0.0393056
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	46776	45042	1	17	1716	1	1	1	0	1	0	0	0	96.2951	96.3293	0.0342056	0.0164308	0.0519803	0.000144958	0.00222005	0.00221926
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	46776	44865	11	26	1874	0	0	0	0	1	10	0	0	95.9381	95.9702	0.0320677	0.0065815	0.057554	0.0200739	0	0
 gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1727	1620	0	1	106	105	104	104	0	0	0	0	0	93.8043	93.8622	0.0579039	-0.0555549	0.171363	1	6.08696	6.02899
 gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1727	1548	0	1	178	3	2	2	0	0	0	0	0	89.6352	89.6931	0.0579039	-0.0555549	0.171363	1	0.193424	0.128949
 gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1727	1483	0	1	243	0	0	0	0	0	0	0	0	85.8715	85.9294	0.0579039	-0.0555549	0.171363	1	0	0
@@ -675,14 +659,6 @@ gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	
 gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	36024	32146	7	41	3830	63	59	53	0	4	0	0	3	89.2544	89.3488	0.0943815	0.056699	0.132064	6.24041e-07	0.195555	0.182968
 gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	36024	30840	4	74	5106	3	9	3	0	2	0	0	2	85.6207	85.815	0.194315	0.146305	0.242325	9.96311e-18	0.00972542	0.0291046
 gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	36024	30654	27	87	5256	2	6	2	0	2	23	0	2	85.1682	85.3348	0.166556	0.108489	0.224622	1.52617e-08	0.00651827	0.0195141
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	3295	3253	0	0	42	34	33	33	0	0	0	0	0	98.7253	98.7253	0	0	0		1.03438	1.00426
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	3295	3229	0	1	65	0	0	0	0	0	0	0	0	97.997	98.0273	0.030349	-0.029126	0.0898241	1	0	0
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	3295	3185	0	2	108	0	0	0	0	0	0	0	0	96.6616	96.7223	0.060698	-0.0233996	0.144796	0.5	0	0
-gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	3295	3170	0	3	122	0	0	0	0	0	0	0	0	96.2064	96.2974	0.091047	-0.0119355	0.19403	0.25	0	0
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	46776	46118	3	7	648	549	545	545	0	3	0	0	0	98.5997	98.6083	0.00855139	-0.0046989	0.0218017	0.34375	1.17634	1.16777
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	46776	45772	2	9	993	18	18	18	0	2	0	0	0	97.8579	97.8728	0.0149649	0.00106834	0.0288615	0.0654297	0.0393082	0.0393022
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	46776	45042	1	19	1714	1	1	1	0	1	0	0	0	96.2951	96.3336	0.0384813	0.0197454	0.0572171	4.00543e-05	0.00222005	0.00221916
-gargammel	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	46776	44867	9	30	1870	0	0	0	0	1	8	0	0	95.9381	95.983	0.0448948	0.0187303	0.0710593	0.00106502	0	0
 gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1727	1619	1	1	106	105	103	103	0	1	0	0	0	93.8043	93.8043	0	-0.160501	0.160501	1	6.08696	5.97795
 gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1727	1548	0	1	178	3	2	2	0	0	0	0	0	89.6352	89.6931	0.0579039	-0.0555549	0.171363	1	0.193424	0.128949
 gargammel	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1727	1483	0	2	242	0	0	0	0	0	0	0	0	85.8715	85.9873	0.115808	-0.0446006	0.276216	0.5	0	0
@@ -935,14 +911,6 @@ gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cm
 gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	36024	32152	1	45	3826	63	58	53	0	0	0	1	0	89.2544	89.3765	0.122141	0.0852609	0.159021	1.33582e-12	0.195555	0.179817
 gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	36024	30843	1	74	5106	3	8	3	0	0	0	1	0	85.6207	85.8233	0.202643	0.15557	0.249715	4.02341e-21	0.00972542	0.025869
 gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	36024	30668	13	89	5254	2	6	2	0	0	12	1	0	85.1682	85.3792	0.21097	0.156064	0.265877	4.30165e-15	0.00651827	0.0195039
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	3295	3253	0	0	42	34	33	33	0	0	0	0	0	98.7253	98.7253	0	0	0		1.03438	1.00426
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	3295	3229	0	0	66	0	0	0	0	0	0	0	0	97.997	97.997	0	0	0		0	0
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	3295	3185	0	0	110	0	0	0	0	0	0	0	0	96.6616	96.6616	0	0	0		0	0
-gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	3295	3170	0	1	124	0	0	0	0	0	0	0	0	96.2064	96.2367	0.030349	-0.029126	0.0898241	1	0	0
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	46776	46115	6	5	650	549	545	545	0	6	0	0	0	98.5997	98.5976	-0.00213785	-0.0160351	0.0117594	1	1.17634	1.1679
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	46776	45771	3	6	996	18	18	18	0	3	0	0	0	97.8579	97.8643	0.00641355	-0.00615687	0.018984	0.507812	0.0393082	0.0393056
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	46776	45042	1	17	1716	1	1	1	0	1	0	0	0	96.2951	96.3293	0.0342056	0.0164308	0.0519803	0.000144958	0.00222005	0.00221926
-gargammel	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	46776	44865	11	26	1874	0	0	0	0	1	10	0	0	95.9381	95.9702	0.0320677	0.0065815	0.057554	0.0200739	0	0
 gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1727	1620	0	1	106	105	104	104	0	0	0	0	0	93.8043	93.8622	0.0579039	-0.0555549	0.171363	1	6.08696	6.02899
 gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1727	1548	0	1	178	3	2	2	0	0	0	0	0	89.6352	89.6931	0.0579039	-0.0555549	0.171363	1	0.193424	0.128949
 gargammel	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1727	1483	0	1	243	0	0	0	0	0	0	0	0	85.8715	85.9294	0.0579039	-0.0555549	0.171363	1	0	0
@@ -1195,14 +1163,6 @@ gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_gen
 gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	10	35927	32041	5	20	3861	63	67	63	0	2	0	0	3	89.1975	89.2393	0.0417513	0.0144772	0.0690254	0.00407732	0.196207	0.208541
 gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	25	35927	30760	2	50	5115	6	10	6	0	0	0	0	2	85.6236	85.7572	0.133604	0.0942883	0.17292	6.12399e-13	0.0195008	0.0324465
 gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	30	35927	30578	22	62	5265	5	7	5	0	0	20	0	2	85.1727	85.284	0.111337	0.0613496	0.161324	1.4656e-05	0.0163372	0.0228407
-gargammel	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	3288	3249	0	0	39	31	30	30	0	0	0	0	0	98.8139	98.8139	0	0	0		0.945122	0.914913
-gargammel	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	3288	3219	0	1	68	0	0	0	0	0	0	0	0	97.9015	97.9319	0.0304136	-0.029188	0.0900153	1	0	0
-gargammel	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	3288	3174	0	2	112	0	0	0	0	0	0	0	0	96.5328	96.5937	0.0608273	-0.0234494	0.145104	0.5	0	0
-gargammel	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	3288	3159	0	2	127	0	0	0	0	0	0	0	0	96.0766	96.1375	0.0608273	-0.0234494	0.145104	0.5	0	0
-gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	46730	46026	8	8	688	590	587	587	0	8	0	0	0	98.5106	98.5106	0	-0.0167772	0.0167772	1	1.26544	1.25909
-gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	46730	45658	7	8	1057	19	19	19	0	7	0	0	0	97.721	97.7231	0.00213995	-0.0141045	0.0183844	1	0.0415901	0.0415891
-gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	46730	44923	7	18	1782	1	1	1	0	7	0	0	0	96.1481	96.1716	0.0235395	0.00256903	0.0445099	0.0432853	0.00222563	0.00222509
-gargammel	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	46730	44747	16	30	1937	0	0	0	0	7	9	0	0	95.7907	95.8207	0.0299593	0.00151346	0.0584052	0.054076	0	0
 gargammel	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1722	1612	1	0	109	107	106	106	0	1	0	0	0	93.6702	93.6121	-0.058072	-0.17186	0.0557161	1	6.22093	6.16997
 gargammel	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1722	1549	0	0	173	4	4	4	0	0	0	0	0	89.9535	89.9535	0	0	0		0.257566	0.257566
 gargammel	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1722	1484	0	1	237	1	1	1	0	0	0	0	0	86.1789	86.2369	0.058072	-0.0557161	0.17186	1	0.0673401	0.0672948
@@ -1447,14 +1407,6 @@ gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes
 gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	10	35927	32045	1	23	3858	63	68	63	0	0	0	1	0	89.1975	89.2588	0.0612353	0.0345164	0.0879542	2.98023e-06	0.196207	0.211601
 gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	25	35927	30761	1	52	5113	6	11	6	0	0	0	1	0	85.6236	85.7656	0.141955	0.102265	0.181644	1.19904e-14	0.0195008	0.0356865
 gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	30	35927	30588	12	66	5261	5	9	5	0	0	11	1	0	85.1727	85.323	0.150305	0.102148	0.198461	3.48585e-10	0.0163372	0.0293513
-gargammel	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	3288	3249	0	0	39	31	31	31	0	0	0	0	0	98.8139	98.8139	0	0	0		0.945122	0.945122
-gargammel	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	3288	3219	0	0	69	0	0	0	0	0	0	0	0	97.9015	97.9015	0	0	0		0	0
-gargammel	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	3288	3174	0	0	114	0	0	0	0	0	0	0	0	96.5328	96.5328	0	0	0		0	0
-gargammel	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	3288	3159	0	0	129	0	0	0	0	0	0	0	0	96.0766	96.0766	0	0	0		0	0
-gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	46730	46030	4	5	691	590	586	586	0	4	0	0	0	98.5106	98.5127	0.00213995	-0.010443	0.0147229	1	1.26544	1.25694
-gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	46730	45662	3	5	1060	19	19	19	0	3	0	0	0	97.721	97.7252	0.00427991	-0.00758332	0.0161431	0.726562	0.0415901	0.0415882
-gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	46730	44929	1	17	1783	1	2	1	0	1	0	0	0	96.1481	96.1823	0.0342392	0.016447	0.0520315	0.000144958	0.00222563	0.00444959
-gargammel	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	46730	44752	11	28	1939	0	1	0	0	1	10	0	0	95.7907	95.8271	0.0363792	0.0101878	0.0625706	0.0094753	0	0.00223309
 gargammel	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1722	1613	0	0	109	107	107	107	0	0	0	0	0	93.6702	93.6702	0	0	0		6.22093	6.22093
 gargammel	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1722	1549	0	0	173	4	4	4	0	0	0	0	0	89.9535	89.9535	0	0	0		0.257566	0.257566
 gargammel	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1722	1484	0	0	238	1	1	1	0	0	0	0	0	86.1789	86.1789	0	0	0		0.0673401	0.0673401
@@ -1699,14 +1651,6 @@ gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	0	
 gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	10	36346	33478	4	35	2829	39	31	26	0	4	0	0	0	92.1202	92.2055	0.0852914	0.0516259	0.118957	3.35316e-07	0.116345	0.0924159
 gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	25	36346	32310	3	54	3979	4	7	2	0	3	0	0	0	88.9039	89.0442	0.140318	0.0996303	0.181006	4.29018e-13	0.0123774	0.0216243
 gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	30	36346	32308	3	54	3981	3	5	1	0	3	0	0	0	88.8984	89.0387	0.140318	0.0996303	0.181006	4.29018e-13	0.0092839	0.0154478
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	5090	5061	0	0	29	28	28	28	0	0	0	0	0	99.4303	99.4303	0	0	0		0.550206	0.550206
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	5090	5041	0	0	49	1	1	1	0	0	0	0	0	99.0373	99.0373	0	0	0		0.0198334	0.0198334
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	5090	5022	0	0	68	0	0	0	0	0	0	0	0	98.664	98.664	0	0	0		0	0
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	5090	5022	0	0	68	0	0	0	0	0	0	0	0	98.664	98.664	0	0	0		0	0
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	78199	77724	1	6	468	435	428	428	0	1	0	0	0	99.3939	99.4002	0.00639394	-0.000237285	0.0130252	0.125	0.556551	0.547609
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	78199	77400	0	8	791	12	12	12	0	0	0	0	0	98.9782	98.9885	0.0102303	0.00314143	0.0173192	0.0078125	0.0155015	0.0154999
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	78199	76775	0	18	1406	3	3	3	0	0	0	0	0	98.179	98.202	0.0230182	0.0123856	0.0336508	7.62939e-06	0.00390737	0.00390645
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	78199	76772	1	18	1408	3	3	3	0	0	1	0	0	98.1764	98.1982	0.0217394	0.0108152	0.0326636	7.62939e-05	0.00390747	0.00390661
 gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1988	1891	1	1	95	96	94	94	0	1	0	0	0	95.171	95.171	0	-0.13943	0.13943	1	4.82897	4.73313
 gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1988	1825	0	1	162	3	2	2	0	0	0	0	0	91.8008	91.8511	0.0503018	-0.0482649	0.148869	1	0.164114	0.109409
 gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1988	1766	0	2	220	1	0	0	0	0	0	0	0	88.833	88.9336	0.100604	-0.0387557	0.239963	0.5	0.0565931	0
@@ -1951,14 +1895,6 @@ gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	0	36
 gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	10	36346	33477	5	40	2824	39	37	25	0	1	0	3	1	92.1202	92.2165	0.0962967	0.0601355	0.132458	7.87838e-08	0.116345	0.11027
 gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	25	36346	32310	3	68	3965	4	14	2	0	0	0	2	1	88.9039	89.0827	0.178837	0.133435	0.224239	5.0578e-17	0.0123774	0.0432205
 gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	30	36346	32307	4	68	3967	3	11	1	0	0	1	2	1	88.8984	89.0745	0.176085	0.130363	0.221807	4.62081e-16	0.0092839	0.0339653
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	5090	5061	0	0	29	28	28	28	0	0	0	0	0	99.4303	99.4303	0	0	0		0.550206	0.550206
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	5090	5041	0	0	49	1	1	1	0	0	0	0	0	99.0373	99.0373	0	0	0		0.0198334	0.0198334
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	5090	5022	0	1	67	0	0	0	0	0	0	0	0	98.664	98.6837	0.0196464	-0.0188567	0.0581495	1	0	0
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	5090	5022	0	1	67	0	0	0	0	0	0	0	0	98.664	98.6837	0.0196464	-0.0188567	0.0581495	1	0	0
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	78199	77723	2	7	467	435	429	429	0	2	0	0	0	99.3939	99.4002	0.00639394	-0.0011252	0.0139131	0.179688	0.556551	0.548881
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	78199	77400	0	10	789	12	12	12	0	0	0	0	0	98.9782	98.991	0.0127879	0.00486238	0.0207134	0.00195312	0.0155015	0.0154995
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	78199	76775	0	18	1406	3	3	3	0	0	0	0	0	98.179	98.202	0.0230182	0.0123856	0.0336508	7.62939e-06	0.00390737	0.00390645
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	78199	76773	0	18	1408	3	3	3	0	0	0	0	0	98.1764	98.1995	0.0230182	0.0123856	0.0336508	7.62939e-06	0.00390747	0.00390656
 gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1988	1891	1	1	95	96	96	95	0	0	0	1	0	95.171	95.171	0	-0.13943	0.13943	1	4.82897	4.82897
 gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1988	1825	0	1	162	3	3	2	0	0	0	0	0	91.8008	91.8511	0.0503018	-0.0482649	0.148869	1	0.164114	0.164024
 gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1988	1766	0	4	218	1	1	0	0	0	0	0	0	88.833	89.0342	0.201207	0.00422262	0.398192	0.125	0.0565931	0.0564653
@@ -2203,14 +2139,6 @@ gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_
 gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	36346	33478	4	35	2829	39	31	26	0	4	0	0	0	92.1202	92.2055	0.0852914	0.0516259	0.118957	3.35316e-07	0.116345	0.0924159
 gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	36346	32310	3	54	3979	4	7	2	0	3	0	0	0	88.9039	89.0442	0.140318	0.0996303	0.181006	4.29018e-13	0.0123774	0.0216243
 gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	36346	32308	3	54	3981	3	5	1	0	3	0	0	0	88.8984	89.0387	0.140318	0.0996303	0.181006	4.29018e-13	0.0092839	0.0154478
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	5090	5061	0	0	29	28	28	28	0	0	0	0	0	99.4303	99.4303	0	0	0		0.550206	0.550206
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	5090	5041	0	0	49	1	1	1	0	0	0	0	0	99.0373	99.0373	0	0	0		0.0198334	0.0198334
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	5090	5022	0	0	68	0	0	0	0	0	0	0	0	98.664	98.664	0	0	0		0	0
-gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	5090	5022	0	0	68	0	0	0	0	0	0	0	0	98.664	98.664	0	0	0		0	0
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	78199	77724	1	6	468	435	428	428	0	1	0	0	0	99.3939	99.4002	0.00639394	-0.000237285	0.0130252	0.125	0.556551	0.547609
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	78199	77400	0	8	791	12	12	12	0	0	0	0	0	98.9782	98.9885	0.0102303	0.00314143	0.0173192	0.0078125	0.0155015	0.0154999
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	78199	76775	0	18	1406	3	3	3	0	0	0	0	0	98.179	98.202	0.0230182	0.0123856	0.0336508	7.62939e-06	0.00390737	0.00390645
-gargammel	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	78199	76772	1	18	1408	3	3	3	0	0	1	0	0	98.1764	98.1982	0.0217394	0.0108152	0.0326636	7.62939e-05	0.00390747	0.00390661
 gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1988	1891	1	1	95	96	94	94	0	1	0	0	0	95.171	95.171	0	-0.13943	0.13943	1	4.82897	4.73313
 gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1988	1825	0	1	162	3	2	2	0	0	0	0	0	91.8008	91.8511	0.0503018	-0.0482649	0.148869	1	0.164114	0.109409
 gargammel	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1988	1766	0	2	220	1	0	0	0	0	0	0	0	88.833	88.9336	0.100604	-0.0387557	0.239963	0.5	0.0565931	0
@@ -2455,14 +2383,6 @@ gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_ge
 gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	36346	33477	5	40	2824	39	37	25	0	1	0	3	1	92.1202	92.2165	0.0962967	0.0601355	0.132458	7.87838e-08	0.116345	0.11027
 gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	36346	32310	3	68	3965	4	14	2	0	0	0	2	1	88.9039	89.0827	0.178837	0.133435	0.224239	5.0578e-17	0.0123774	0.0432205
 gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	36346	32307	4	68	3967	3	11	1	0	0	1	2	1	88.8984	89.0745	0.176085	0.130363	0.221807	4.62081e-16	0.0092839	0.0339653
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	5090	5061	0	0	29	28	28	28	0	0	0	0	0	99.4303	99.4303	0	0	0		0.550206	0.550206
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	5090	5041	0	0	49	1	1	1	0	0	0	0	0	99.0373	99.0373	0	0	0		0.0198334	0.0198334
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	5090	5022	0	1	67	0	0	0	0	0	0	0	0	98.664	98.6837	0.0196464	-0.0188567	0.0581495	1	0	0
-gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	5090	5022	0	1	67	0	0	0	0	0	0	0	0	98.664	98.6837	0.0196464	-0.0188567	0.0581495	1	0	0
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	78199	77723	2	7	467	435	429	429	0	2	0	0	0	99.3939	99.4002	0.00639394	-0.0011252	0.0139131	0.179688	0.556551	0.548881
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	78199	77400	0	10	789	12	12	12	0	0	0	0	0	98.9782	98.991	0.0127879	0.00486238	0.0207134	0.00195312	0.0155015	0.0154995
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	78199	76775	0	18	1406	3	3	3	0	0	0	0	0	98.179	98.202	0.0230182	0.0123856	0.0336508	7.62939e-06	0.00390737	0.00390645
-gargammel	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	78199	76773	0	18	1408	3	3	3	0	0	0	0	0	98.1764	98.1995	0.0230182	0.0123856	0.0336508	7.62939e-06	0.00390747	0.00390656
 gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1988	1891	1	1	95	96	96	95	0	0	0	1	0	95.171	95.171	0	-0.13943	0.13943	1	4.82897	4.82897
 gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1988	1825	0	1	162	3	3	2	0	0	0	0	0	91.8008	91.8511	0.0503018	-0.0482649	0.148869	1	0.164114	0.164024
 gargammel	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1988	1766	0	4	218	1	1	0	0	0	0	0	0	88.833	89.0342	0.201207	0.00422262	0.398192	0.125	0.0565931	0.0564653
@@ -2707,14 +2627,6 @@ gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	0	
 gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	10	36243	33386	0	10	2847	38	40	38	0	0	0	0	0	92.1171	92.1447	0.0275915	0.0104925	0.0446906	0.00195312	0.113691	0.119632
 gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	25	36243	32235	0	29	3979	7	9	7	0	0	0	0	0	88.9413	89.0213	0.0800155	0.0509045	0.109126	3.72529e-09	0.0217108	0.0278871
 gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	30	36243	32233	0	29	3981	6	7	6	0	0	0	0	0	88.9358	89.0158	0.0800155	0.0509045	0.109126	3.72529e-09	0.018611	0.0216926
-gargammel	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	5080	5047	0	0	33	32	32	32	0	0	0	0	0	99.3504	99.3504	0	0	0		0.630045	0.630045
-gargammel	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	5080	5026	0	0	54	1	1	1	0	0	0	0	0	98.937	98.937	0	0	0		0.0198926	0.0198926
-gargammel	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	5080	5008	0	0	72	0	0	0	0	0	0	0	0	98.5827	98.5827	0	0	0		0	0
-gargammel	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	5080	5008	0	0	72	0	0	0	0	0	0	0	0	98.5827	98.5827	0	0	0		0	0
-gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	78115	77567	7	6	535	504	500	500	0	7	0	0	0	99.3074	99.3062	-0.00128016	-0.0103269	0.0077666	1	0.645508	0.640426
-gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	78115	77222	7	7	879	16	16	16	0	7	0	0	0	98.8658	98.8658	0	-0.00938827	0.00938827	1	0.0207133	0.0207133
-gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	78115	76591	7	17	1500	3	3	3	0	7	0	0	0	98.058	98.0708	0.0128016	0.000509833	0.0250934	0.0639147	0.0039164	0.00391589
-gargammel	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	78115	76588	8	17	1502	3	3	3	0	7	1	0	0	98.0554	98.067	0.0115215	-0.00102387	0.0240668	0.107752	0.0039165	0.00391604
 gargammel	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1982	1890	0	0	92	92	90	90	0	0	0	0	0	95.3582	95.3582	0	0	0		4.64178	4.54545
 gargammel	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1982	1830	0	0	152	5	5	5	0	0	0	0	0	92.331	92.331	0	0	0		0.27248	0.27248
 gargammel	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1982	1775	0	1	206	2	2	2	0	0	0	0	0	89.556	89.6065	0.0504541	-0.048411	0.149319	1	0.112549	0.112486
@@ -2951,14 +2863,6 @@ gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	0	36
 gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	10	36243	33381	5	14	2843	38	50	38	0	1	0	3	1	92.1171	92.1419	0.0248324	0.0012611	0.0484037	0.0635681	0.113691	0.149499
 gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	25	36243	32232	3	43	3965	7	19	7	0	0	0	2	1	88.9413	89.0517	0.110366	0.0737053	0.147027	4.62194e-10	0.0217108	0.0588345
 gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	30	36243	32229	4	43	3967	6	16	6	0	0	1	2	1	88.9358	89.0434	0.107607	0.0705486	0.144665	2.78119e-09	0.018611	0.049554
-gargammel	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	5080	5047	0	0	33	32	32	32	0	0	0	0	0	99.3504	99.3504	0	0	0		0.630045	0.630045
-gargammel	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	5080	5026	0	0	54	1	1	1	0	0	0	0	0	98.937	98.937	0	0	0		0.0198926	0.0198926
-gargammel	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	5080	5008	0	1	71	0	0	0	0	0	0	0	0	98.5827	98.6024	0.019685	-0.0188938	0.0582639	1	0	0
-gargammel	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	5080	5008	0	1	71	0	0	0	0	0	0	0	0	98.5827	98.6024	0.019685	-0.0188938	0.0582639	1	0	0
-gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	78115	77574	0	7	534	504	498	498	0	0	0	0	0	99.3074	99.3164	0.00896115	0.00232293	0.0155994	0.015625	0.645508	0.637816
-gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	78115	77229	0	9	877	16	16	16	0	0	0	0	0	98.8658	98.8773	0.0115215	0.00399454	0.0190484	0.00390625	0.0207133	0.0207109
-gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	78115	76598	0	18	1499	3	3	3	0	0	0	0	0	98.058	98.081	0.0230429	0.0123989	0.033687	7.62939e-06	0.0039164	0.00391548
-gargammel	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	78115	76596	0	18	1501	3	3	3	0	0	0	0	0	98.0554	98.0785	0.0230429	0.0123989	0.033687	7.62939e-06	0.0039165	0.00391558
 gargammel	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1982	1890	0	0	92	92	92	92	0	0	0	0	0	95.3582	95.3582	0	0	0		4.64178	4.64178
 gargammel	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1982	1830	0	0	152	5	6	5	0	0	0	0	0	92.331	92.331	0	0	0		0.27248	0.326797
 gargammel	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1982	1775	0	3	204	2	3	2	0	0	0	0	0	89.556	89.7074	0.151362	-0.0197906	0.322515	0.25	0.112549	0.168445
@@ -3195,14 +3099,6 @@ gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	0	
 gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	10	36345	33455	10	37	2843	39	31	26	0	9	0	1	0	92.0759	92.1502	0.0742881	0.037325	0.111251	9.84888e-05	0.116404	0.0924738
 gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	25	36345	32292	3	57	3993	4	8	2	0	3	0	0	0	88.8568	89.0054	0.148576	0.106832	0.19032	6.25385e-14	0.0123843	0.0247242
 gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	30	36345	32279	5	57	4004	3	7	1	0	3	2	0	0	88.8265	88.9696	0.143073	0.100636	0.185511	3.06553e-12	0.00929167	0.021643
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	5089	5055	0	0	34	33	33	33	0	0	0	0	0	99.3319	99.3319	0	0	0		0.648585	0.648585
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	5089	5039	0	0	50	1	1	1	0	0	0	0	0	99.0175	99.0175	0	0	0		0.0198413	0.0198413
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	78203	77700	1	9	493	454	449	449	0	1	0	0	0	99.3581	99.3683	0.0102298	0.0023045	0.0181551	0.0214844	0.580897	0.574477
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	78203	77384	0	10	809	14	14	14	0	0	0	0	0	98.9527	98.9655	0.0127872	0.00486213	0.0207123	0.00195312	0.0180883	0.018086
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	78203	76755	0	20	1428	3	3	3	0	0	0	0	0	98.1484	98.174	0.0255745	0.0143674	0.0367815	1.90735e-06	0.00390839	0.00390737
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	78203	76736	2	21	1444	3	3	3	0	0	2	0	0	98.1267	98.151	0.0242957	0.0122772	0.0363143	6.60419e-05	0.00390925	0.00390829
 gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1989	1886	3	1	99	100	98	98	0	3	0	0	0	94.9723	94.8718	-0.100553	-0.297587	0.0964814	0.625	5.02765	4.93703
 gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1989	1825	1	1	162	3	2	2	0	1	0	0	0	91.8049	91.8049	0	-0.139359	0.139359	1	0.164024	0.109409
 gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1989	1766	0	2	221	1	0	0	0	0	0	0	0	88.7883	88.8889	0.100553	-0.0387363	0.239842	0.5	0.0565931	0
@@ -3455,14 +3351,6 @@ gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	0	36
 gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	10	36345	33460	5	40	2840	39	38	26	0	0	0	4	1	92.0759	92.1722	0.0962994	0.0601371	0.132462	7.87838e-08	0.116404	0.113304
 gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	25	36345	32292	3	71	3979	4	14	2	0	0	0	2	1	88.8568	89.0439	0.187096	0.140745	0.233446	7.15743e-18	0.0123843	0.0432406
 gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	30	36345	32279	5	72	3989	3	12	1	0	0	2	2	1	88.8265	89.0109	0.184344	0.137061	0.231628	2.80411e-16	0.00929167	0.0370794
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	5089	5055	0	0	34	33	33	33	0	0	0	0	0	99.3319	99.3319	0	0	0		0.648585	0.648585
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	5089	5039	0	0	50	1	1	1	0	0	0	0	0	99.0175	99.0175	0	0	0		0.0198413	0.0198413
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	78203	77698	3	8	494	454	448	448	0	3	0	0	0	99.3581	99.3645	0.00639362	-0.00191871	0.0147059	0.226562	0.580897	0.573227
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	78203	77384	0	12	807	14	14	14	0	0	0	0	0	98.9527	98.9681	0.0153447	0.00666328	0.0240261	0.000488281	0.0180883	0.0180855
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	78203	76755	0	21	1427	3	3	3	0	0	0	0	0	98.1484	98.1753	0.0268532	0.0153694	0.0383369	9.53674e-07	0.00390839	0.00390732
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	78203	76736	2	21	1444	3	3	3	0	0	2	0	0	98.1267	98.151	0.0242957	0.0122772	0.0363143	6.60419e-05	0.00390925	0.00390829
 gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1989	1888	1	1	99	100	98	98	0	1	0	0	0	94.9723	94.9723	0	-0.139359	0.139359	1	5.02765	4.93206
 gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1989	1826	0	1	162	3	3	2	0	0	0	0	0	91.8049	91.8552	0.0502765	-0.0482407	0.148794	1	0.164024	0.163934
 gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1989	1766	0	4	219	1	1	0	0	0	0	0	0	88.7883	88.9894	0.201106	0.0042204	0.397992	0.125	0.0565931	0.0564653
@@ -3715,14 +3603,6 @@ gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_
 gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	36345	33455	10	37	2843	39	31	26	0	9	0	1	0	92.0759	92.1502	0.0742881	0.037325	0.111251	9.84888e-05	0.116404	0.0924738
 gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	36345	32292	3	57	3993	4	8	2	0	3	0	0	0	88.8568	89.0054	0.148576	0.106832	0.19032	6.25385e-14	0.0123843	0.0247242
 gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	36345	32279	5	57	4004	3	7	1	0	3	2	0	0	88.8265	88.9696	0.143073	0.100636	0.185511	3.06553e-12	0.00929167	0.021643
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	5089	5055	0	0	34	33	33	33	0	0	0	0	0	99.3319	99.3319	0	0	0		0.648585	0.648585
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	5089	5039	0	0	50	1	1	1	0	0	0	0	0	99.0175	99.0175	0	0	0		0.0198413	0.0198413
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	78203	77700	1	9	493	454	449	449	0	1	0	0	0	99.3581	99.3683	0.0102298	0.0023045	0.0181551	0.0214844	0.580897	0.574477
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	78203	77384	0	10	809	14	14	14	0	0	0	0	0	98.9527	98.9655	0.0127872	0.00486213	0.0207123	0.00195312	0.0180883	0.018086
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	78203	76755	0	20	1428	3	3	3	0	0	0	0	0	98.1484	98.174	0.0255745	0.0143674	0.0367815	1.90735e-06	0.00390839	0.00390737
-gargammel	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	78203	76736	2	21	1444	3	3	3	0	0	2	0	0	98.1267	98.151	0.0242957	0.0122772	0.0363143	6.60419e-05	0.00390925	0.00390829
 gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1989	1886	3	1	99	100	98	98	0	3	0	0	0	94.9723	94.8718	-0.100553	-0.297587	0.0964814	0.625	5.02765	4.93703
 gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1989	1825	1	1	162	3	2	2	0	1	0	0	0	91.8049	91.8049	0	-0.139359	0.139359	1	0.164024	0.109409
 gargammel	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1989	1766	0	2	221	1	0	0	0	0	0	0	0	88.7883	88.8889	0.100553	-0.0387363	0.239842	0.5	0.0565931	0
@@ -3975,14 +3855,6 @@ gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_ge
 gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	36345	33460	5	40	2840	39	38	26	0	0	0	4	1	92.0759	92.1722	0.0962994	0.0601371	0.132462	7.87838e-08	0.116404	0.113304
 gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	36345	32292	3	71	3979	4	14	2	0	0	0	2	1	88.8568	89.0439	0.187096	0.140745	0.233446	7.15743e-18	0.0123843	0.0432406
 gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	36345	32279	5	72	3989	3	12	1	0	0	2	2	1	88.8265	89.0109	0.184344	0.137061	0.231628	2.80411e-16	0.00929167	0.0370794
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	5089	5055	0	0	34	33	33	33	0	0	0	0	0	99.3319	99.3319	0	0	0		0.648585	0.648585
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	5089	5039	0	0	50	1	1	1	0	0	0	0	0	99.0175	99.0175	0	0	0		0.0198413	0.0198413
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	5089	5020	0	0	69	0	0	0	0	0	0	0	0	98.6441	98.6441	0	0	0		0	0
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	78203	77698	3	8	494	454	448	448	0	3	0	0	0	99.3581	99.3645	0.00639362	-0.00191871	0.0147059	0.226562	0.580897	0.573227
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	78203	77384	0	12	807	14	14	14	0	0	0	0	0	98.9527	98.9681	0.0153447	0.00666328	0.0240261	0.000488281	0.0180883	0.0180855
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	78203	76755	0	21	1427	3	3	3	0	0	0	0	0	98.1484	98.1753	0.0268532	0.0153694	0.0383369	9.53674e-07	0.00390839	0.00390732
-gargammel	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	78203	76736	2	21	1444	3	3	3	0	0	2	0	0	98.1267	98.151	0.0242957	0.0122772	0.0363143	6.60419e-05	0.00390925	0.00390829
 gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1989	1888	1	1	99	100	98	98	0	1	0	0	0	94.9723	94.9723	0	-0.139359	0.139359	1	5.02765	4.93206
 gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1989	1826	0	1	162	3	3	2	0	0	0	0	0	91.8049	91.8552	0.0502765	-0.0482407	0.148794	1	0.164024	0.163934
 gargammel	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1989	1766	0	4	219	1	1	0	0	0	0	0	0	88.7883	88.9894	0.201106	0.0042204	0.397992	0.125	0.0565931	0.0564653
@@ -4235,14 +4107,6 @@ gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	0	
 gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	10	36242	33363	7	13	2859	39	41	39	0	6	0	1	0	92.0755	92.092	0.0165554	-0.00762974	0.0407405	0.263176	0.116735	0.122692
 gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	25	36242	32215	0	34	3993	7	10	7	0	0	0	0	0	88.8886	88.9824	0.0938138	0.0622943	0.125333	1.16415e-10	0.0217243	0.0309991
 gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	30	36242	32201	2	34	4005	6	9	6	0	0	2	0	0	88.8555	88.9438	0.0882953	0.0558595	0.120731	1.94123e-08	0.0186283	0.0279122
-gargammel	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	5079	5046	0	0	33	32	32	32	0	0	0	0	0	99.3503	99.3503	0	0	0		0.630169	0.630169
-gargammel	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	5079	5025	0	0	54	1	1	1	0	0	0	0	0	98.9368	98.9368	0	0	0		0.0198965	0.0198965
-gargammel	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	5079	5006	0	0	73	0	0	0	0	0	0	0	0	98.5627	98.5627	0	0	0		0	0
-gargammel	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	5079	5006	0	0	73	0	0	0	0	0	0	0	0	98.5627	98.5627	0	0	0		0	0
-gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	78119	77565	7	6	541	501	500	500	0	7	0	0	0	99.2998	99.2985	-0.0012801	-0.0103264	0.0077662	1	0.641707	0.640443
-gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	78119	77206	7	9	897	18	18	18	0	7	0	0	0	98.8402	98.8428	0.0025602	-0.00747576	0.0125962	0.803619	0.0233067	0.0233061
-gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	78119	76571	7	20	1521	3	3	3	0	7	0	0	0	98.0274	98.044	0.0166413	0.00360469	0.0296779	0.0191573	0.00391742	0.00391676
-gargammel	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	78119	76553	9	21	1536	3	3	3	0	7	2	0	0	98.0069	98.0222	0.0153612	0.00161928	0.0291031	0.0427739	0.00391824	0.00391763
 gargammel	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1983	1885	2	0	96	96	96	96	0	2	0	0	0	95.1589	95.058	-0.100857	-0.240568	0.0388533	0.5	4.84115	4.84604
 gargammel	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1983	1830	0	0	153	5	5	5	0	0	0	0	0	92.2844	92.2844	0	0	0		0.27248	0.27248
 gargammel	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1983	1774	0	1	208	2	2	2	0	0	0	0	0	89.4604	89.5108	0.0504286	-0.0483866	0.149244	1	0.112613	0.112549
@@ -4487,14 +4351,6 @@ gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	0	36
 gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	10	36242	33365	5	15	2857	39	51	39	0	0	0	4	1	92.0755	92.1031	0.0275923	0.00340825	0.0517763	0.0413895	0.116735	0.152553
 gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	25	36242	32212	3	47	3980	7	19	7	0	0	0	2	1	88.8886	89.01	0.121406	0.0831856	0.159627	3.70832e-11	0.0217243	0.0588636
 gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	30	36242	32198	5	48	3991	6	17	6	0	0	2	2	1	88.8555	88.9741	0.118647	0.0792943	0.157999	7.07738e-10	0.0186283	0.0526919
-gargammel	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	5079	5046	0	0	33	32	32	32	0	0	0	0	0	99.3503	99.3503	0	0	0		0.630169	0.630169
-gargammel	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	5079	5025	0	0	54	1	1	1	0	0	0	0	0	98.9368	98.9368	0	0	0		0.0198965	0.0198965
-gargammel	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	5079	5006	0	0	73	0	0	0	0	0	0	0	0	98.5627	98.5627	0	0	0		0	0
-gargammel	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	5079	5006	0	0	73	0	0	0	0	0	0	0	0	98.5627	98.5627	0	0	0		0	0
-gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	78119	77570	2	9	538	501	495	495	0	2	0	0	0	99.2998	99.3087	0.00896069	0.000639538	0.0172818	0.0654297	0.641707	0.634014
-gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	78119	77213	0	11	895	18	18	18	0	0	0	0	0	98.8402	98.8543	0.0140811	0.00576028	0.0224019	0.000976562	0.0233067	0.0233034
-gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	78119	76578	0	21	1520	3	3	3	0	0	0	0	0	98.0274	98.0543	0.0268821	0.015386	0.0383782	9.53674e-07	0.00391742	0.00391635
-gargammel	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	78119	76560	2	22	1535	3	3	3	0	0	2	0	0	98.0069	98.0325	0.025602	0.0133118	0.0378922	3.5882e-05	0.00391824	0.00391722
 gargammel	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1983	1887	0	0	96	96	94	94	0	0	0	0	0	95.1589	95.1589	0	0	0		4.84115	4.74508
 gargammel	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1983	1830	0	0	153	5	6	5	0	0	0	0	0	92.2844	92.2844	0	0	0		0.27248	0.326797
 gargammel	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1983	1774	0	3	206	2	3	2	0	0	0	0	0	89.4604	89.6117	0.151286	-0.0197807	0.322353	0.25	0.112613	0.168539
@@ -4739,14 +4595,6 @@ project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_
 project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	10	56640	50389	16	28	6207	63	75	59	0	6	0	10	0	88.9919	89.0131	0.0211864	-0.00176694	0.0441398	0.0961418	0.124832	0.148538
 project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	25	56640	47921	6	82	8631	0	16	0	0	1	0	5	0	84.6169	84.7511	0.134181	0.101738	0.166624	3.77112e-18	0	0.0333201
 project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	30	56640	47918	6	82	8634	0	16	0	0	1	0	5	0	84.6116	84.7458	0.134181	0.101738	0.166624	3.77112e-18	0	0.0333222
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	3364	3316	0	0	48	47	46	46	0	0	0	0	0	98.5731	98.5731	0	0	0		1.39756	1.36823
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	3364	3276	0	0	88	0	0	0	0	0	0	0	0	97.3841	97.3841	0	0	0		0	0
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	105882	104566	7	8	1301	1290	1263	1263	0	7	0	0	0	98.7637	98.7647	0.000944448	-0.0062249	0.00811379	1	1.21856	1.19334
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	105882	103683	1	13	2185	9	9	9	0	1	0	0	0	97.9241	97.9354	0.0113334	0.00440746	0.0182593	0.00183105	0.00867947	0.00867846
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	105882	101924	0	44	3914	0	0	0	0	0	0	0	0	96.2619	96.3034	0.0415557	0.0292793	0.0538321	1.13687e-13	0	0
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	105882	101922	0	44	3916	0	0	0	0	0	0	0	0	96.26	96.3015	0.0415557	0.0292793	0.0538321	1.13687e-13	0	0
 project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1672	1564	2	1	105	104	101	101	0	2	0	0	0	93.6603	93.6005	-0.0598086	-0.262828	0.143211	1	6.22754	6.06242
 project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1672	1492	0	3	177	5	4	4	0	0	0	0	0	89.2344	89.4139	0.179426	-0.0234314	0.382283	0.25	0.334001	0.266845
 project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1672	1426	0	3	243	0	0	0	0	0	0	0	0	85.2871	85.4665	0.179426	-0.0234314	0.382283	0.25	0	0
@@ -4983,14 +4831,6 @@ project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_ge
 project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	10	56640	50402	3	39	6196	63	63	55	0	1	0	2	0	88.9919	89.0554	0.0635593	0.0411391	0.0859795	5.63159e-09	0.124832	0.124743
 project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	25	56640	47926	1	106	8607	0	8	0	0	1	0	0	0	84.6169	84.8023	0.185381	0.149619	0.221144	1.3312e-30	0	0.0166528
 project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	30	56640	47920	4	107	8609	0	8	0	0	1	3	0	0	84.6116	84.7934	0.18185	0.145423	0.218278	4.78943e-27	0	0.0166545
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	3364	3316	0	0	48	47	44	44	0	0	0	0	0	98.5731	98.5731	0	0	0		1.39756	1.30952
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	3364	3276	0	0	88	0	0	0	0	0	0	0	0	97.3841	97.3841	0	0	0		0	0
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	105882	104563	10	2	1307	1290	1266	1265	0	9	0	1	0	98.7637	98.7562	-0.00755558	-0.0139679	-0.00114328	0.0385742	1.21856	1.19625
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	105882	103682	2	5	2193	9	10	9	0	1	0	1	0	97.9241	97.9269	0.00283334	-0.00206422	0.00773091	0.453125	0.00867947	0.00964348
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	105882	101923	1	30	3928	0	1	0	0	0	0	1	0	96.2619	96.2893	0.027389	0.0170837	0.0376942	2.98023e-08	0	0.000980834
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	105882	101921	1	30	3930	0	0	0	0	0	0	1	0	96.26	96.2874	0.027389	0.0170837	0.0376942	2.98023e-08	0	0
 project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1672	1565	1	1	105	104	101	101	0	1	0	0	0	93.6603	93.6603	0	-0.165781	0.165781	1	6.22754	6.05879
 project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1672	1491	1	3	177	5	4	4	0	1	0	0	0	89.2344	89.3541	0.119617	-0.114762	0.353997	0.625	0.334001	0.267023
 project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1672	1426	0	4	242	0	0	0	0	0	0	0	0	85.2871	85.5263	0.239234	0.0050653	0.473404	0.125	0	0
@@ -5227,14 +5067,6 @@ project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37
 project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56640	50389	16	28	6207	63	75	59	0	6	0	10	0	88.9919	89.0131	0.0211864	-0.00176694	0.0441398	0.0961418	0.124832	0.148538
 project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56640	47921	6	82	8631	0	16	0	0	1	0	5	0	84.6169	84.7511	0.134181	0.101738	0.166624	3.77112e-18	0	0.0333201
 project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56640	47918	6	82	8634	0	16	0	0	1	0	5	0	84.6116	84.7458	0.134181	0.101738	0.166624	3.77112e-18	0	0.0333222
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	3364	3316	0	0	48	47	46	46	0	0	0	0	0	98.5731	98.5731	0	0	0		1.39756	1.36823
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	3364	3276	0	0	88	0	0	0	0	0	0	0	0	97.3841	97.3841	0	0	0		0	0
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	105882	104566	7	8	1301	1290	1263	1263	0	7	0	0	0	98.7637	98.7647	0.000944448	-0.0062249	0.00811379	1	1.21856	1.19334
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	105882	103683	1	13	2185	9	9	9	0	1	0	0	0	97.9241	97.9354	0.0113334	0.00440746	0.0182593	0.00183105	0.00867947	0.00867846
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	105882	101924	0	44	3914	0	0	0	0	0	0	0	0	96.2619	96.3034	0.0415557	0.0292793	0.0538321	1.13687e-13	0	0
-project_simulator	Enoque65	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	105882	101922	0	44	3916	0	0	0	0	0	0	0	0	96.26	96.3015	0.0415557	0.0292793	0.0538321	1.13687e-13	0	0
 project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1672	1564	2	1	105	104	101	101	0	2	0	0	0	93.6603	93.6005	-0.0598086	-0.262828	0.143211	1	6.22754	6.06242
 project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1672	1492	0	3	177	5	4	4	0	0	0	0	0	89.2344	89.4139	0.179426	-0.0234314	0.382283	0.25	0.334001	0.266845
 project_simulator	Enoque65	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1672	1426	0	3	243	0	0	0	0	0	0	0	0	85.2871	85.4665	0.179426	-0.0234314	0.382283	0.25	0	0
@@ -5471,14 +5303,6 @@ project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5
 project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56640	50402	3	39	6196	63	63	55	0	1	0	2	0	88.9919	89.0554	0.0635593	0.0411391	0.0859795	5.63159e-09	0.124832	0.124743
 project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56640	47926	1	106	8607	0	8	0	0	1	0	0	0	84.6169	84.8023	0.185381	0.149619	0.221144	1.3312e-30	0	0.0166528
 project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56640	47920	4	107	8609	0	8	0	0	1	3	0	0	84.6116	84.7934	0.18185	0.145423	0.218278	4.78943e-27	0	0.0166545
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	3364	3316	0	0	48	47	44	44	0	0	0	0	0	98.5731	98.5731	0	0	0		1.39756	1.30952
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	3364	3276	0	0	88	0	0	0	0	0	0	0	0	97.3841	97.3841	0	0	0		0	0
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	3364	3224	0	1	139	0	0	0	0	0	0	0	0	95.8383	95.868	0.0297265	-0.0285288	0.0879818	1	0	0
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	105882	104563	10	2	1307	1290	1266	1265	0	9	0	1	0	98.7637	98.7562	-0.00755558	-0.0139679	-0.00114328	0.0385742	1.21856	1.19625
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	105882	103682	2	5	2193	9	10	9	0	1	0	1	0	97.9241	97.9269	0.00283334	-0.00206422	0.00773091	0.453125	0.00867947	0.00964348
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	105882	101923	1	30	3928	0	1	0	0	0	0	1	0	96.2619	96.2893	0.027389	0.0170837	0.0376942	2.98023e-08	0	0.000980834
-project_simulator	Enoque65	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	105882	101921	1	30	3930	0	0	0	0	0	0	1	0	96.26	96.2874	0.027389	0.0170837	0.0376942	2.98023e-08	0	0
 project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1672	1565	1	1	105	104	101	101	0	1	0	0	0	93.6603	93.6603	0	-0.165781	0.165781	1	6.22754	6.05879
 project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1672	1491	1	3	177	5	4	4	0	1	0	0	0	89.2344	89.3541	0.119617	-0.114762	0.353997	0.625	0.334001	0.267023
 project_simulator	Enoque65	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1672	1426	0	4	242	0	0	0	0	0	0	0	0	85.2871	85.5263	0.239234	0.0050653	0.473404	0.125	0	0
@@ -5715,14 +5539,6 @@ project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_
 project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	10	56524	50230	4	10	6280	73	76	73	0	4	0	0	0	88.872	88.8826	0.010615	-0.00235914	0.0235891	0.179565	0.145109	0.151045
 project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	25	56524	47797	0	61	8666	8	11	8	0	0	0	0	0	84.5605	84.6685	0.107919	0.0808509	0.134987	8.67362e-19	0.0167347	0.0229794
 project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	30	56524	47794	0	61	8669	8	11	8	0	0	0	0	0	84.5552	84.6632	0.107919	0.0808509	0.134987	8.67362e-19	0.0167357	0.0229808
-project_simulator	Enoque65	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	3358	3307	0	0	51	50	49	49	0	0	0	0	0	98.4812	98.4812	0	0	0		1.48943	1.46007
-project_simulator	Enoque65	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	3358	3269	0	0	89	0	0	0	0	0	0	0	0	97.3496	97.3496	0	0	0		0	0
-project_simulator	Enoque65	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	3358	3215	0	1	142	0	0	0	0	0	0	0	0	95.7415	95.7713	0.0297796	-0.0285798	0.088139	1	0	0
-project_simulator	Enoque65	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	3358	3215	0	1	142	0	0	0	0	0	0	0	0	95.7415	95.7713	0.0297796	-0.0285798	0.088139	1	0	0
-project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	105756	104351	11	7	1387	1377	1359	1359	0	11	0	0	0	98.6819	98.6781	-0.00378229	-0.0116452	0.00408066	0.480682	1.30226	1.28551
-project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	105756	103412	10	13	2321	10	10	10	0	10	0	0	0	97.793	97.7959	0.00283672	-0.00605149	0.0117249	0.677639	0.00966819	0.00966791
-project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	105756	101651	10	41	4054	0	0	0	0	10	0	0	0	96.1279	96.1572	0.0293128	0.0160786	0.042547	1.47377e-05	0	0
-project_simulator	Enoque65	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	105756	101649	10	41	4056	0	0	0	0	10	0	0	0	96.126	96.1553	0.0293128	0.0160786	0.042547	1.47377e-05	0	0
 project_simulator	Enoque65	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1666	1563	0	0	103	101	98	98	0	0	0	0	0	93.8175	93.8175	0	0	0		6.06971	5.90006
 project_simulator	Enoque65	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1666	1495	0	0	171	4	4	4	0	0	0	0	0	89.7359	89.7359	0	0	0		0.266845	0.266845
 project_simulator	Enoque65	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1666	1429	0	0	237	0	0	0	0	0	0	0	0	85.7743	85.7743	0	0	0		0	0
@@ -5951,14 +5767,6 @@ project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_ge
 project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	10	56524	50231	3	14	6276	73	81	73	0	1	0	2	0	88.872	88.8914	0.0194608	0.00516457	0.0337569	0.0127258	0.145109	0.160951
 project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	25	56524	47796	1	71	8656	8	16	8	0	1	0	0	0	84.5605	84.6844	0.123841	0.0944358	0.153247	3.09167e-20	0.0167347	0.0334148
 project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	30	56524	47790	4	72	8658	8	16	8	0	1	3	0	0	84.5552	84.6755	0.120303	0.0900897	0.150516	3.58984e-17	0.0167357	0.0334183
-project_simulator	Enoque65	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	3358	3307	0	0	51	50	47	47	0	0	0	0	0	98.4812	98.4812	0	0	0		1.48943	1.40131
-project_simulator	Enoque65	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	3358	3269	0	0	89	0	0	0	0	0	0	0	0	97.3496	97.3496	0	0	0		0	0
-project_simulator	Enoque65	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	3358	3215	0	1	142	0	0	0	0	0	0	0	0	95.7415	95.7713	0.0297796	-0.0285798	0.088139	1	0	0
-project_simulator	Enoque65	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	3358	3215	0	1	142	0	0	0	0	0	0	0	0	95.7415	95.7713	0.0297796	-0.0285798	0.088139	1	0	0
-project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	105756	104355	7	4	1390	1377	1354	1353	0	6	0	1	0	98.6819	98.679	-0.00283672	-0.00898347	0.00331003	0.548828	1.30226	1.28083
-project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	105756	103420	2	5	2329	10	11	10	0	1	0	1	0	97.793	97.7959	0.00283672	-0.00206668	0.00774012	0.453125	0.00966819	0.0106346
-project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	105756	101660	1	28	4067	0	1	0	0	0	0	1	0	96.1279	96.1534	0.0255305	0.0155512	0.0355097	1.11759e-07	0	0.000983391
-project_simulator	Enoque65	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	105756	101658	1	28	4069	0	0	0	0	0	0	1	0	96.126	96.1515	0.0255305	0.0155512	0.0355097	1.11759e-07	0	0
 project_simulator	Enoque65	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1666	1562	1	0	103	101	99	99	0	1	0	0	0	93.8175	93.7575	-0.060024	-0.177636	0.0575877	1	6.06971	5.96026
 project_simulator	Enoque65	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1666	1494	1	0	171	4	4	4	0	1	0	0	0	89.7359	89.6759	-0.060024	-0.177636	0.0575877	1	0.266845	0.267023
 project_simulator	Enoque65	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1666	1429	0	1	236	0	0	0	0	0	0	0	0	85.7743	85.8343	0.060024	-0.0575877	0.177636	1	0	0
@@ -6187,14 +5995,6 @@ project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	
 project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	10	56640	50138	19	53	6430	97	110	91	0	8	0	11	0	88.554	88.6141	0.0600282	0.0306695	0.089387	7.55581e-05	0.193019	0.218684
 project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	25	56640	47734	7	103	8796	4	23	4	0	1	0	6	0	84.2885	84.458	0.169492	0.133225	0.205758	5.25271e-23	0.00837784	0.0480568
 project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	30	56640	47458	22	121	9039	3	21	3	0	1	15	6	0	83.8277	84.0025	0.174788	0.133432	0.216144	9.24751e-18	0.00631805	0.0441176
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	3364	3305	1	0	58	52	52	52	0	1	0	0	0	98.2759	98.2461	-0.0297265	-0.0879818	0.0285288	1	1.54854	1.549
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	3364	3271	0	0	93	1	1	1	0	0	0	0	0	97.2354	97.2354	0	0	0		0.0305623	0.0305623
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	3364	3219	0	1	144	1	1	1	0	0	0	0	0	95.6897	95.7194	0.0297265	-0.0285288	0.0879818	1	0.0310559	0.0310463
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	3364	3204	0	1	159	1	1	1	0	0	0	0	0	95.2438	95.2735	0.0297265	-0.0285288	0.0879818	1	0.0312012	0.0311915
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	105882	104258	8	23	1593	1347	1330	1330	0	8	0	0	0	98.4738	98.4879	0.0141667	0.00386048	0.0244729	0.0106738	1.27541	1.25934
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	105882	103352	2	33	2495	35	35	35	0	2	0	0	0	97.6124	97.6417	0.0292779	0.0183279	0.0402278	3.6729e-08	0.0338527	0.0338426
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	105882	101621	0	64	4197	1	1	1	0	0	0	0	0	95.9757	96.0362	0.0604446	0.0456402	0.0752491	1.0842e-19	0.000984039	0.00098342
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	105882	101234	15	88	4545	0	0	0	0	0	15	0	0	95.6244	95.6933	0.0689447	0.0501625	0.0877269	9.65471e-14	0	0
 project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1672	1555	3	2	112	109	105	105	0	3	0	0	0	93.1818	93.122	-0.0598086	-0.321916	0.202299	1	6.53869	6.31769
 project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1672	1487	0	4	181	6	5	5	0	0	0	0	0	88.9354	89.1746	0.239234	0.0050653	0.473404	0.125	0.401875	0.334225
 project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1672	1423	0	6	243	0	0	0	0	0	0	0	0	85.1077	85.4665	0.358852	0.0722262	0.645477	0.03125	0	0
@@ -6431,14 +6231,6 @@ project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cm
 project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	10	56640	50153	4	67	6416	97	98	89	0	1	0	3	0	88.554	88.6653	0.111229	0.0820849	0.140373	8.73585e-16	0.193019	0.194761
 project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	25	56640	47739	2	131	8768	4	13	4	0	1	0	1	0	84.2885	84.5162	0.227754	0.18789	0.267618	1.63688e-36	0.00837784	0.0271495
 project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	30	56640	47463	17	148	9012	3	12	3	0	1	15	1	0	83.8277	84.059	0.231285	0.186876	0.275695	2.87648e-27	0.00631805	0.0251979
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	3364	3306	0	0	58	52	50	50	0	0	0	0	0	98.2759	98.2759	0	0	0		1.54854	1.48987
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	3364	3271	0	0	93	1	1	1	0	0	0	0	0	97.2354	97.2354	0	0	0		0.0305623	0.0305623
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	3364	3219	0	1	144	1	1	1	0	0	0	0	0	95.6897	95.7194	0.0297265	-0.0285288	0.0879818	1	0.0310559	0.0310463
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	3364	3202	2	1	159	1	1	1	0	0	2	0	0	95.2438	95.214	-0.0297265	-0.130638	0.0711846	1	0.0312012	0.031211
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	105882	104255	11	27	1589	1347	1332	1332	0	11	0	0	0	98.4738	98.4889	0.0151112	0.00370047	0.0265219	0.013853	1.27541	1.2612
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	105882	103353	1	32	2496	35	35	35	0	1	0	0	0	97.6124	97.6417	0.0292779	0.0186455	0.0399103	7.91624e-09	0.0338527	0.0338426
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	105882	101621	0	57	4204	1	1	1	0	0	0	0	0	95.9757	96.0295	0.0538335	0.0398616	0.0678054	1.38778e-17	0.000984039	0.000983487
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	105882	101235	14	78	4555	0	0	0	0	0	14	0	0	95.6244	95.6848	0.0604446	0.0426931	0.0781962	6.16219e-12	0	0
 project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1672	1557	1	2	112	109	105	105	0	1	0	0	0	93.1818	93.2416	0.0598086	-0.143211	0.262828	1	6.53869	6.3101
 project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1672	1487	0	4	181	6	5	5	0	0	0	0	0	88.9354	89.1746	0.239234	0.0050653	0.473404	0.125	0.401875	0.334225
 project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1672	1423	0	5	244	0	0	0	0	0	0	0	0	85.1077	85.4067	0.299043	0.0373125	0.560774	0.0625	0	0
@@ -6675,14 +6467,6 @@ project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct
 project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56640	50138	19	53	6430	97	110	91	0	8	0	11	0	88.554	88.6141	0.0600282	0.0306695	0.089387	7.55581e-05	0.193019	0.218684
 project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56640	47734	7	103	8796	4	23	4	0	1	0	6	0	84.2885	84.458	0.169492	0.133225	0.205758	5.25271e-23	0.00837784	0.0480568
 project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56640	47458	22	121	9039	3	21	3	0	1	15	6	0	83.8277	84.0025	0.174788	0.133432	0.216144	9.24751e-18	0.00631805	0.0441176
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	3364	3305	1	0	58	52	52	52	0	1	0	0	0	98.2759	98.2461	-0.0297265	-0.0879818	0.0285288	1	1.54854	1.549
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	3364	3271	0	0	93	1	1	1	0	0	0	0	0	97.2354	97.2354	0	0	0		0.0305623	0.0305623
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	3364	3219	0	1	144	1	1	1	0	0	0	0	0	95.6897	95.7194	0.0297265	-0.0285288	0.0879818	1	0.0310559	0.0310463
-project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	3364	3204	0	1	159	1	1	1	0	0	0	0	0	95.2438	95.2735	0.0297265	-0.0285288	0.0879818	1	0.0312012	0.0311915
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	105882	104258	8	23	1593	1347	1330	1330	0	8	0	0	0	98.4738	98.4879	0.0141667	0.00386048	0.0244729	0.0106738	1.27541	1.25934
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	105882	103352	2	33	2495	35	35	35	0	2	0	0	0	97.6124	97.6417	0.0292779	0.0183279	0.0402278	3.6729e-08	0.0338527	0.0338426
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	105882	101621	0	64	4197	1	1	1	0	0	0	0	0	95.9757	96.0362	0.0604446	0.0456402	0.0752491	1.0842e-19	0.000984039	0.00098342
-project_simulator	Enoque65	untreated	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	105882	101234	15	88	4545	0	0	0	0	0	15	0	0	95.6244	95.6933	0.0689447	0.0501625	0.0877269	9.65471e-14	0	0
 project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1672	1555	3	2	112	109	105	105	0	3	0	0	0	93.1818	93.122	-0.0598086	-0.321916	0.202299	1	6.53869	6.31769
 project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1672	1487	0	4	181	6	5	5	0	0	0	0	0	88.9354	89.1746	0.239234	0.0050653	0.473404	0.125	0.401875	0.334225
 project_simulator	Enoque65	untreated	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1672	1423	0	6	243	0	0	0	0	0	0	0	0	85.1077	85.4665	0.358852	0.0722262	0.645477	0.03125	0	0
@@ -6919,14 +6703,6 @@ project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_h
 project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56640	50153	4	67	6416	97	98	89	0	1	0	3	0	88.554	88.6653	0.111229	0.0820849	0.140373	8.73585e-16	0.193019	0.194761
 project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56640	47739	2	131	8768	4	13	4	0	1	0	1	0	84.2885	84.5162	0.227754	0.18789	0.267618	1.63688e-36	0.00837784	0.0271495
 project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56640	47463	17	148	9012	3	12	3	0	1	15	1	0	83.8277	84.059	0.231285	0.186876	0.275695	2.87648e-27	0.00631805	0.0251979
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	3364	3306	0	0	58	52	50	50	0	0	0	0	0	98.2759	98.2759	0	0	0		1.54854	1.48987
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	3364	3271	0	0	93	1	1	1	0	0	0	0	0	97.2354	97.2354	0	0	0		0.0305623	0.0305623
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	3364	3219	0	1	144	1	1	1	0	0	0	0	0	95.6897	95.7194	0.0297265	-0.0285288	0.0879818	1	0.0310559	0.0310463
-project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	3364	3202	2	1	159	1	1	1	0	0	2	0	0	95.2438	95.214	-0.0297265	-0.130638	0.0711846	1	0.0312012	0.031211
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	105882	104255	11	27	1589	1347	1332	1332	0	11	0	0	0	98.4738	98.4889	0.0151112	0.00370047	0.0265219	0.013853	1.27541	1.2612
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	105882	103353	1	32	2496	35	35	35	0	1	0	0	0	97.6124	97.6417	0.0292779	0.0186455	0.0399103	7.91624e-09	0.0338527	0.0338426
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	105882	101621	0	57	4204	1	1	1	0	0	0	0	0	95.9757	96.0295	0.0538335	0.0398616	0.0678054	1.38778e-17	0.000984039	0.000983487
-project_simulator	Enoque65	untreated	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	105882	101235	14	78	4555	0	0	0	0	0	14	0	0	95.6244	95.6848	0.0604446	0.0426931	0.0781962	6.16219e-12	0	0
 project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1672	1557	1	2	112	109	105	105	0	1	0	0	0	93.1818	93.2416	0.0598086	-0.143211	0.262828	1	6.53869	6.3101
 project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1672	1487	0	4	181	6	5	5	0	0	0	0	0	88.9354	89.1746	0.239234	0.0050653	0.473404	0.125	0.401875	0.334225
 project_simulator	Enoque65	untreated	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1672	1423	0	5	244	0	0	0	0	0	0	0	0	85.1077	85.4067	0.299043	0.0373125	0.560774	0.0625	0	0
@@ -7163,14 +6939,6 @@ project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	
 project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	10	56524	49986	7	31	6500	107	113	107	0	6	0	1	0	88.4456	88.4881	0.0424598	0.0210873	0.0638324	0.000116167	0.213573	0.225414
 project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	25	56524	47615	1	78	8830	13	19	13	0	0	0	1	0	84.2403	84.3765	0.136225	0.105425	0.167025	2.64698e-22	0.0272943	0.0398223
 project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	30	56524	47344	15	95	9070	12	17	12	0	0	14	1	0	83.7856	83.9272	0.141533	0.105184	0.177882	2.14161e-15	0.025332	0.0358227
-project_simulator	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	3358	3309	0	0	49	43	43	43	0	0	0	0	0	98.5408	98.5408	0	0	0		1.28282	1.28282
-project_simulator	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	3358	3264	0	0	94	1	1	1	0	0	0	0	0	97.2007	97.2007	0	0	0		0.0306279	0.0306279
-project_simulator	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	3358	3210	0	1	147	1	1	1	0	0	0	0	0	95.5926	95.6224	0.0297796	-0.0285798	0.088139	1	0.0311429	0.0311333
-project_simulator	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	3358	3196	0	1	161	1	1	1	0	0	0	0	0	95.1757	95.2055	0.0297796	-0.0285798	0.088139	1	0.0312793	0.0312695
-project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	105756	104058	13	25	1660	1421	1406	1406	0	13	0	0	0	98.4067	98.4181	0.0113469	-7.757e-05	0.0227713	0.0729514	1.34702	1.33284
-project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	105756	103084	11	32	2629	36	36	36	0	11	0	0	0	97.4838	97.5037	0.019857	0.00770457	0.0320095	0.00191396	0.0349071	0.0349
-project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	105756	101351	10	59	4336	1	1	1	0	10	0	0	0	95.8442	95.8905	0.0463331	0.0309407	0.0617254	1.37652e-09	0.000986563	0.000986086
-project_simulator	Enoque65	untreated	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	105756	100965	25	83	4683	0	0	0	0	10	15	0	0	95.4934	95.5482	0.0548432	0.0355858	0.0741007	1.88293e-08	0	0
 project_simulator	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1666	1554	2	1	109	105	102	102	0	2	0	0	0	93.3974	93.3373	-0.060024	-0.263774	0.143726	1	6.32149	6.1557
 project_simulator	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1666	1490	0	1	175	5	5	5	0	0	0	0	0	89.4358	89.4958	0.060024	-0.0575877	0.177636	1	0.334448	0.334225
 project_simulator	Enoque65	untreated	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1666	1426	0	3	237	0	0	0	0	0	0	0	0	85.5942	85.7743	0.180072	-0.0235151	0.383659	0.25	0	0
@@ -7399,14 +7167,6 @@ project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cm
 project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	10	56524	49989	4	37	6494	107	116	107	0	1	0	3	0	88.4456	88.504	0.0583823	0.0361843	0.0805802	1.02584e-07	0.213573	0.231343
 project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	25	56524	47614	2	91	8817	13	22	13	0	1	0	1	0	84.2403	84.3978	0.157455	0.124041	0.19087	8.82918e-25	0.0272943	0.0460955
 project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	30	56524	47343	16	109	9056	12	21	12	0	1	14	1	0	83.7856	83.9502	0.164532	0.125787	0.203277	3.42225e-18	0.025332	0.0442357
-project_simulator	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	3358	3308	1	0	49	43	42	42	0	1	0	0	0	98.5408	98.511	-0.0297796	-0.088139	0.0285798	1	1.28282	1.25373
-project_simulator	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	3358	3263	1	0	94	1	1	1	0	1	0	0	0	97.2007	97.1709	-0.0297796	-0.088139	0.0285798	1	0.0306279	0.0306373
-project_simulator	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	3358	3210	0	1	147	1	1	1	0	0	0	0	0	95.5926	95.6224	0.0297796	-0.0285798	0.088139	1	0.0311429	0.0311333
-project_simulator	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	3358	3194	2	1	161	1	1	1	0	0	2	0	0	95.1757	95.1459	-0.0297796	-0.130871	0.0713118	1	0.0312793	0.0312891
-project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	105756	104065	6	27	1658	1421	1404	1404	0	6	0	0	0	98.4067	98.4266	0.019857	0.00921117	0.0305029	0.000324063	1.34702	1.33086
-project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	105756	103094	1	30	2631	36	36	36	0	1	0	0	0	97.4838	97.5113	0.0274216	0.0171041	0.0377392	2.98023e-08	0.0349071	0.0348972
-project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	105756	101361	0	52	4343	1	1	1	0	0	0	0	0	95.8442	95.8934	0.0491698	0.0358086	0.062531	4.44089e-16	0.000986563	0.000986057
-project_simulator	Enoque65	untreated	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	105756	100976	14	73	4693	0	0	0	0	0	14	0	0	95.4934	95.5492	0.0557888	0.0385054	0.0730722	8.58449e-11	0	0
 project_simulator	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1666	1556	0	1	109	105	101	101	0	0	0	0	0	93.3974	93.4574	0.060024	-0.0575877	0.177636	1	6.32149	6.09168
 project_simulator	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1666	1490	0	1	175	5	5	5	0	0	0	0	0	89.4358	89.4958	0.060024	-0.0575877	0.177636	1	0.334448	0.334225
 project_simulator	Enoque65	untreated	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1666	1426	0	3	237	0	0	0	0	0	0	0	0	85.5942	85.7743	0.180072	-0.0235151	0.383659	0.25	0	0
@@ -7635,14 +7395,6 @@ project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_
 project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	10	56360	51790	20	34	4516	61	55	49	0	16	0	4	0	91.9269	91.9517	0.0248403	-0.000714223	0.0503948	0.0759047	0.117599	0.106016
 project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	25	56360	49787	5	76	6492	2	7	1	0	2	0	3	0	88.3463	88.4723	0.125976	0.0946944	0.157257	2.26432e-17	0.00401655	0.0140365
 project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	30	56360	49780	6	80	6494	1	6	0	0	2	1	3	0	88.3357	88.467	0.131299	0.0990667	0.163531	1.31111e-17	0.00200856	0.0120322
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	4973	4947	0	0	26	23	23	23	0	0	0	0	0	99.4772	99.4772	0	0	0		0.462777	0.462777
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	4973	4932	0	0	41	0	0	0	0	0	0	0	0	99.1755	99.1755	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	145555	144635	3	4	913	885	873	873	0	3	0	0	0	99.37	99.3707	0.000687026	-0.00287566	0.00424971	1	0.608151	0.599951
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	145555	143969	0	7	1579	31	30	30	0	0	0	0	0	98.9104	98.9152	0.00480918	0.00124657	0.00837178	0.015625	0.0215278	0.0208325
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	145555	142585	0	21	2949	3	3	3	0	0	0	0	0	97.9595	97.974	0.0144275	0.00825722	0.0205978	9.53674e-07	0.00210396	0.00210365
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	145555	142576	0	23	2956	3	3	3	0	0	0	0	0	97.9534	97.9692	0.0158016	0.00934417	0.022259	2.38419e-07	0.0021041	0.00210376
 project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1958	1869	1	2	86	87	87	86	0	0	0	1	0	95.5056	95.5567	0.0510725	-0.122295	0.22444	1	4.44558	4.44331
 project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1958	1797	1	2	158	2	2	1	0	0	0	1	0	91.8284	91.8795	0.0510725	-0.122295	0.22444	1	0.111111	0.111049
 project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	2	215	0	1	0	0	0	0	0	0	88.9173	89.0194	0.102145	-0.0393484	0.243639	0.5	0	0.0573394
@@ -7879,14 +7631,6 @@ project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_ge
 project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	10	56360	51798	12	47	4503	61	63	48	0	2	0	10	0	91.9269	91.989	0.0621008	0.0353934	0.0888081	5.12563e-06	0.117599	0.121369
 project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	25	56360	49785	7	108	6460	2	16	1	0	1	0	6	0	88.3463	88.5256	0.179205	0.141941	0.216469	2.25277e-24	0.00401655	0.0320583
 project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	30	56360	49779	7	112	6462	1	15	0	0	1	0	6	0	88.3357	88.522	0.186302	0.148397	0.224208	1.79588e-25	0.00200856	0.0300565
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	4973	4946	1	0	26	23	23	23	0	1	0	0	0	99.4772	99.4571	-0.0201086	-0.0595175	0.0193003	1	0.462777	0.46287
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	4973	4932	0	0	41	0	0	0	0	0	0	0	0	99.1755	99.1755	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	145555	144631	7	3	914	885	881	880	0	6	0	1	0	99.37	99.3672	-0.0027481	-0.00700631	0.0015101	0.34375	0.608151	0.605436
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	145555	143969	0	10	1576	31	32	31	0	0	0	0	0	98.9104	98.9172	0.00687026	0.00261217	0.0111283	0.00195312	0.0215278	0.0222205
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	145555	142585	0	38	2932	3	4	3	0	0	0	0	0	97.9595	97.9856	0.026107	0.0178072	0.0344067	7.27596e-12	0.00210396	0.00280452
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	145555	142576	0	39	2940	3	4	3	0	0	0	0	0	97.9534	97.9801	0.026794	0.0183858	0.0352022	3.63798e-12	0.0021041	0.00280468
 project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1958	1869	1	2	86	87	86	86	0	1	0	0	0	95.5056	95.5567	0.0510725	-0.122295	0.22444	1	4.44558	4.39448
 project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1958	1798	0	2	158	2	1	1	0	0	0	0	0	91.8284	91.9305	0.102145	-0.0393484	0.243639	0.5	0.111111	0.0555247
 project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	3	214	0	0	0	0	0	0	0	0	88.9173	89.0705	0.153218	-0.0200316	0.326467	0.25	0	0
@@ -8123,14 +7867,6 @@ project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37
 project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56360	51790	20	34	4516	61	55	49	0	16	0	4	0	91.9269	91.9517	0.0248403	-0.000714223	0.0503948	0.0759047	0.117599	0.106016
 project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56360	49787	5	76	6492	2	7	1	0	2	0	3	0	88.3463	88.4723	0.125976	0.0946944	0.157257	2.26432e-17	0.00401655	0.0140365
 project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56360	49780	6	80	6494	1	6	0	0	2	1	3	0	88.3357	88.467	0.131299	0.0990667	0.163531	1.31111e-17	0.00200856	0.0120322
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	4973	4947	0	0	26	23	23	23	0	0	0	0	0	99.4772	99.4772	0	0	0		0.462777	0.462777
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	4973	4932	0	0	41	0	0	0	0	0	0	0	0	99.1755	99.1755	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	145555	144635	3	4	913	885	873	873	0	3	0	0	0	99.37	99.3707	0.000687026	-0.00287566	0.00424971	1	0.608151	0.599951
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	145555	143969	0	7	1579	31	30	30	0	0	0	0	0	98.9104	98.9152	0.00480918	0.00124657	0.00837178	0.015625	0.0215278	0.0208325
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	145555	142585	0	21	2949	3	3	3	0	0	0	0	0	97.9595	97.974	0.0144275	0.00825722	0.0205978	9.53674e-07	0.00210396	0.00210365
-project_simulator	Lindo300	none	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	145555	142576	0	23	2956	3	3	3	0	0	0	0	0	97.9534	97.9692	0.0158016	0.00934417	0.022259	2.38419e-07	0.0021041	0.00210376
 project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1958	1869	1	2	86	87	87	86	0	0	0	1	0	95.5056	95.5567	0.0510725	-0.122295	0.22444	1	4.44558	4.44331
 project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1958	1797	1	2	158	2	2	1	0	0	0	1	0	91.8284	91.8795	0.0510725	-0.122295	0.22444	1	0.111111	0.111049
 project_simulator	Lindo300	none	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	2	215	0	1	0	0	0	0	0	0	88.9173	89.0194	0.102145	-0.0393484	0.243639	0.5	0	0.0573394
@@ -8367,14 +8103,6 @@ project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5
 project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56360	51798	12	47	4503	61	63	48	0	2	0	10	0	91.9269	91.989	0.0621008	0.0353934	0.0888081	5.12563e-06	0.117599	0.121369
 project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56360	49785	7	108	6460	2	16	1	0	1	0	6	0	88.3463	88.5256	0.179205	0.141941	0.216469	2.25277e-24	0.00401655	0.0320583
 project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56360	49779	7	112	6462	1	15	0	0	1	0	6	0	88.3357	88.522	0.186302	0.148397	0.224208	1.79588e-25	0.00200856	0.0300565
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	4973	4946	1	0	26	23	23	23	0	1	0	0	0	99.4772	99.4571	-0.0201086	-0.0595175	0.0193003	1	0.462777	0.46287
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	4973	4932	0	0	41	0	0	0	0	0	0	0	0	99.1755	99.1755	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	4973	4891	0	0	82	0	0	0	0	0	0	0	0	98.3511	98.3511	0	0	0		0	0
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	145555	144631	7	3	914	885	881	880	0	6	0	1	0	99.37	99.3672	-0.0027481	-0.00700631	0.0015101	0.34375	0.608151	0.605436
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	145555	143969	0	10	1576	31	32	31	0	0	0	0	0	98.9104	98.9172	0.00687026	0.00261217	0.0111283	0.00195312	0.0215278	0.0222205
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	145555	142585	0	38	2932	3	4	3	0	0	0	0	0	97.9595	97.9856	0.026107	0.0178072	0.0344067	7.27596e-12	0.00210396	0.00280452
-project_simulator	Lindo300	none	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	145555	142576	0	39	2940	3	4	3	0	0	0	0	0	97.9534	97.9801	0.026794	0.0183858	0.0352022	3.63798e-12	0.0021041	0.00280468
 project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1958	1869	1	2	86	87	86	86	0	1	0	0	0	95.5056	95.5567	0.0510725	-0.122295	0.22444	1	4.44558	4.39448
 project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1958	1798	0	2	158	2	1	1	0	0	0	0	0	91.8284	91.9305	0.102145	-0.0393484	0.243639	0.5	0.111111	0.0555247
 project_simulator	Lindo300	none	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	3	214	0	0	0	0	0	0	0	0	88.9173	89.0705	0.153218	-0.0200316	0.326467	0.25	0	0
@@ -8611,14 +8339,6 @@ project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_
 project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	10	56204	51615	9	4	4576	73	73	73	0	9	0	0	0	91.8511	91.8422	-0.00889616	-0.0214696	0.00367725	0.266846	0.141207	0.141221
 project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	25	56204	49641	0	42	6521	9	9	9	0	0	0	0	0	88.3229	88.3976	0.0747278	0.052136	0.0973196	4.54747e-13	0.0181269	0.0181116
 project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	30	56204	49635	1	45	6523	8	8	8	0	0	1	0	0	88.314	88.3923	0.0782862	0.0546431	0.101929	1.33582e-12	0.0161147	0.0161005
-project_simulator	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	4963	4928	0	1	34	32	31	31	0	0	0	0	0	99.2948	99.3149	0.0201491	-0.0193392	0.0596374	1	0.645161	0.625
-project_simulator	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	4963	4912	0	1	50	2	2	2	0	0	0	0	0	98.9724	98.9925	0.0201491	-0.0193392	0.0596374	1	0.0407	0.0406918
-project_simulator	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	4963	4871	0	1	91	0	0	0	0	0	0	0	0	98.1463	98.1664	0.0201491	-0.0193392	0.0596374	1	0	0
-project_simulator	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	4963	4871	0	1	91	0	0	0	0	0	0	0	0	98.1463	98.1664	0.0201491	-0.0193392	0.0596374	1	0	0
-project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	145347	144327	19	1	1000	972	966	966	0	19	0	0	0	99.3113	99.2989	-0.0123842	-0.0184145	-0.00635383	4.00543e-05	0.668878	0.664859
-project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	145347	143582	17	8	1740	38	37	37	0	17	0	0	0	98.7974	98.7912	-0.00619208	-0.0129345	0.000550332	0.107752	0.0264556	0.0257612
-project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	145347	142184	17	21	3125	3	3	3	0	17	0	0	0	97.8355	97.8383	0.00275203	-0.00556065	0.0110647	0.627103	0.00210965	0.00210959
-project_simulator	Lindo300	none	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	145347	142175	17	23	3132	3	3	3	0	17	0	0	0	97.8293	97.8335	0.00412805	-0.00440057	0.0126567	0.429591	0.00210978	0.00210969
 project_simulator	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1951	1853	0	1	97	97	97	97	0	0	0	0	0	94.9769	95.0282	0.0512558	-0.0491798	0.151691	1	4.97436	4.97181
 project_simulator	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1951	1788	0	1	162	3	3	3	0	0	0	0	0	91.6453	91.6966	0.0512558	-0.0491798	0.151691	1	0.167504	0.167411
 project_simulator	Lindo300	none	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1951	1731	0	1	219	0	0	0	0	0	0	0	0	88.7237	88.775	0.0512558	-0.0491798	0.151691	1	0	0
@@ -8847,14 +8567,6 @@ project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_ge
 project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	10	56204	51613	11	15	4565	73	87	73	0	2	0	9	0	91.8511	91.8582	0.00711693	-0.0106648	0.0248986	0.557197	0.141207	0.16823
 project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	25	56204	49635	6	75	6488	9	23	9	0	1	0	5	0	88.3229	88.4457	0.122767	0.0913978	0.154136	2.91097e-16	0.0181269	0.046247
 project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	30	56204	49630	6	78	6490	8	22	8	0	1	0	5	0	88.314	88.4421	0.128105	0.0961607	0.160049	4.5431e-17	0.0161147	0.0442389
-project_simulator	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	4963	4928	0	1	34	32	31	31	0	0	0	0	0	99.2948	99.3149	0.0201491	-0.0193392	0.0596374	1	0.645161	0.625
-project_simulator	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	4963	4912	0	1	50	2	2	2	0	0	0	0	0	98.9724	98.9925	0.0201491	-0.0193392	0.0596374	1	0.0407	0.0406918
-project_simulator	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	4963	4871	0	2	90	0	0	0	0	0	0	0	0	98.1463	98.1866	0.0402982	-0.015541	0.0961374	0.5	0	0
-project_simulator	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	4963	4871	0	2	90	0	0	0	0	0	0	0	0	98.1463	98.1866	0.0402982	-0.015541	0.0961374	0.5	0	0
-project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	145347	144340	6	5	996	972	965	964	0	5	0	1	0	99.3113	99.3106	-0.000688009	-0.00516047	0.00378445	1	0.668878	0.664097
-project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	145347	143599	0	11	1737	38	39	38	0	0	0	0	0	98.7974	98.8049	0.0075681	0.00309581	0.0120404	0.000976562	0.0264556	0.0271495
-project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	145347	142201	0	37	3109	3	4	3	0	0	0	0	0	97.8355	97.861	0.0254563	0.0172548	0.0336579	1.45519e-11	0.00210965	0.00281211
-project_simulator	Lindo300	none	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	145347	142192	0	38	3117	3	4	3	0	0	0	0	0	97.8293	97.8555	0.0261443	0.0178327	0.0344559	7.27596e-12	0.00210978	0.00281227
 project_simulator	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1951	1853	0	1	97	97	96	96	0	0	0	0	0	94.9769	95.0282	0.0512558	-0.0491798	0.151691	1	4.97436	4.92308
 project_simulator	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1951	1788	0	1	162	3	3	3	0	0	0	0	0	91.6453	91.6966	0.0512558	-0.0491798	0.151691	1	0.167504	0.167411
 project_simulator	Lindo300	none	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1951	1731	0	2	218	0	0	0	0	0	0	0	0	88.7237	88.8262	0.102512	-0.0394894	0.244512	0.5	0	0
@@ -9083,14 +8795,6 @@ project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_
 project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	10	56360	51743	20	43	4554	71	64	58	0	16	0	4	0	91.8435	91.8843	0.0408091	0.0132082	0.06841	0.0051524	0.136976	0.123433
 project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	25	56360	49742	5	84	6529	2	7	1	0	2	0	3	0	88.2665	88.4067	0.14017	0.107383	0.172958	1.42388e-19	0.00402018	0.0140469
 project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	cmrg_genes	30	56360	49708	10	90	6552	1	6	0	0	2	5	3	0	88.215	88.357	0.141945	0.107188	0.176701	3.06329e-17	0.0020113	0.0120472
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	4973	4939	0	0	34	25	24	24	0	0	0	0	0	99.3163	99.3163	0	0	0		0.503626	0.483578
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	4973	4926	0	0	47	0	0	0	0	0	0	0	0	99.0549	99.0549	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	4973	4885	0	0	88	0	0	0	0	0	0	0	0	98.2304	98.2304	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	4973	4881	1	0	91	0	0	0	0	0	1	0	0	98.1701	98.15	-0.0201086	-0.0595175	0.0193003	1	0	0
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	145555	144536	7	13	999	920	908	908	0	7	0	0	0	99.3047	99.3089	0.00412215	-0.00189985	0.0101442	0.263176	0.632463	0.624239
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	145555	143895	0	17	1643	37	36	36	0	0	0	0	0	98.8595	98.8712	0.0116794	0.00612771	0.0172312	1.52588e-05	0.0257066	0.025009
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	145555	142507	0	32	3016	3	3	3	0	0	0	0	0	97.9059	97.9279	0.0219848	0.0143683	0.0296013	4.65661e-10	0.00210512	0.00210464
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	145555	142464	5	34	3052	3	3	3	0	0	5	0	0	97.8798	97.8998	0.0199237	0.011515	0.0283324	2.42991e-06	0.00210568	0.00210525
 project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1958	1866	3	2	87	88	88	87	0	2	0	1	0	95.4545	95.4035	-0.0510725	-0.274896	0.172751	1	4.49668	4.49898
 project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1958	1797	1	2	158	2	2	1	0	0	0	1	0	91.8284	91.8795	0.0510725	-0.122295	0.22444	1	0.111111	0.111049
 project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	2	215	0	1	0	0	0	0	0	0	88.9173	89.0194	0.102145	-0.0393484	0.243639	0.5	0	0.0573394
@@ -9327,14 +9031,6 @@ project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_ge
 project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	10	56360	51753	10	55	4542	71	72	58	0	1	0	9	0	91.8435	91.9233	0.0798439	0.051814	0.107874	1.17536e-08	0.136976	0.138782
 project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	25	56360	49742	5	115	6498	2	15	1	0	0	0	5	0	88.2665	88.4617	0.195174	0.157112	0.233235	2.99543e-28	0.00402018	0.030077
 project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	cmrg_genes	30	56360	49709	9	122	6520	1	14	0	0	0	4	5	0	88.215	88.4155	0.200497	0.160728	0.240266	1.87262e-26	0.0020113	0.0280871
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	4973	4939	0	0	34	25	24	24	0	0	0	0	0	99.3163	99.3163	0	0	0		0.503626	0.483578
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	4973	4926	0	0	47	0	0	0	0	0	0	0	0	99.0549	99.0549	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	4973	4885	0	0	88	0	0	0	0	0	0	0	0	98.2304	98.2304	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	4973	4882	0	0	91	0	0	0	0	0	0	0	0	98.1701	98.1701	0	0	0		0	0
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	0	145555	144534	9	17	995	920	910	909	0	8	0	1	0	99.3047	99.3102	0.0054962	-0.00136992	0.0123623	0.168638	0.632463	0.625597
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	10	145555	143894	1	21	1639	37	38	37	0	1	0	0	0	98.8595	98.8733	0.0137405	0.00742493	0.0200561	1.09673e-05	0.0257066	0.0263975
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	25	145555	142507	0	49	2999	3	4	3	0	0	0	0	0	97.9059	97.9396	0.0336643	0.0242398	0.0430887	3.55271e-15	0.00210512	0.00280584
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5	direct_hs37d5	clinvar_plp2star_sites	30	145555	142468	1	52	3034	3	4	3	0	0	1	0	0	97.8798	97.9149	0.0350383	0.0252368	0.0448398	1.19904e-14	0.00210568	0.00280654
 project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	0	1958	1869	0	2	87	88	87	87	0	0	0	0	0	95.4545	95.5567	0.102145	-0.0393484	0.243639	0.5	4.49668	4.44331
 project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	10	1958	1798	0	2	158	2	1	1	0	0	0	0	0	91.8284	91.9305	0.102145	-0.0393484	0.243639	0.5	0.111111	0.0555247
 project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	3	214	0	0	0	0	0	0	0	0	88.9173	89.0705	0.153218	-0.0200316	0.326467	0.25	0	0
@@ -9571,14 +9267,6 @@ project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37
 project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56360	51743	20	43	4554	71	64	58	0	16	0	4	0	91.8435	91.8843	0.0408091	0.0132082	0.06841	0.0051524	0.136976	0.123433
 project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56360	49742	5	84	6529	2	7	1	0	2	0	3	0	88.2665	88.4067	0.14017	0.107383	0.172958	1.42388e-19	0.00402018	0.0140469
 project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56360	49708	10	90	6552	1	6	0	0	2	5	3	0	88.215	88.357	0.141945	0.107188	0.176701	3.06329e-17	0.0020113	0.0120472
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	4973	4939	0	0	34	25	24	24	0	0	0	0	0	99.3163	99.3163	0	0	0		0.503626	0.483578
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	4973	4926	0	0	47	0	0	0	0	0	0	0	0	99.0549	99.0549	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	4973	4885	0	0	88	0	0	0	0	0	0	0	0	98.2304	98.2304	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	4973	4881	1	0	91	0	0	0	0	0	1	0	0	98.1701	98.15	-0.0201086	-0.0595175	0.0193003	1	0	0
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	145555	144536	7	13	999	920	908	908	0	7	0	0	0	99.3047	99.3089	0.00412215	-0.00189985	0.0101442	0.263176	0.632463	0.624239
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	145555	143895	0	17	1643	37	36	36	0	0	0	0	0	98.8595	98.8712	0.0116794	0.00612771	0.0172312	1.52588e-05	0.0257066	0.025009
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	145555	142507	0	32	3016	3	3	3	0	0	0	0	0	97.9059	97.9279	0.0219848	0.0143683	0.0296013	4.65661e-10	0.00210512	0.00210464
-project_simulator	Lindo300	user	exome	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	145555	142464	5	34	3052	3	3	3	0	0	5	0	0	97.8798	97.8998	0.0199237	0.011515	0.0283324	2.42991e-06	0.00210568	0.00210525
 project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1958	1866	3	2	87	88	88	87	0	2	0	1	0	95.4545	95.4035	-0.0510725	-0.274896	0.172751	1	4.49668	4.49898
 project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1958	1797	1	2	158	2	2	1	0	0	0	1	0	91.8284	91.8795	0.0510725	-0.122295	0.22444	1	0.111111	0.111049
 project_simulator	Lindo300	user	gw	hs37d5	chm13_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	2	215	0	1	0	0	0	0	0	0	88.9173	89.0194	0.102145	-0.0393484	0.243639	0.5	0	0.0573394
@@ -9815,14 +9503,6 @@ project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5
 project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	10	56360	51753	10	55	4542	71	72	58	0	1	0	9	0	91.8435	91.9233	0.0798439	0.051814	0.107874	1.17536e-08	0.136976	0.138782
 project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	25	56360	49742	5	115	6498	2	15	1	0	0	0	5	0	88.2665	88.4617	0.195174	0.157112	0.233235	2.99543e-28	0.00402018	0.030077
 project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cmrg_genes	30	56360	49709	9	122	6520	1	14	0	0	0	4	5	0	88.215	88.4155	0.200497	0.160728	0.240266	1.87262e-26	0.0020113	0.0280871
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	4973	4939	0	0	34	25	24	24	0	0	0	0	0	99.3163	99.3163	0	0	0		0.503626	0.483578
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	4973	4926	0	0	47	0	0	0	0	0	0	0	0	99.0549	99.0549	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	4973	4885	0	0	88	0	0	0	0	0	0	0	0	98.2304	98.2304	0	0	0		0	0
-project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	4973	4882	0	0	91	0	0	0	0	0	0	0	0	98.1701	98.1701	0	0	0		0	0
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	0	145555	144534	9	17	995	920	910	909	0	8	0	1	0	99.3047	99.3102	0.0054962	-0.00136992	0.0123623	0.168638	0.632463	0.625597
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	10	145555	143894	1	21	1639	37	38	37	0	1	0	0	0	98.8595	98.8733	0.0137405	0.00742493	0.0200561	1.09673e-05	0.0257066	0.0263975
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	25	145555	142507	0	49	2999	3	4	3	0	0	0	0	0	97.9059	97.9396	0.0336643	0.0242398	0.0430887	3.55271e-15	0.00210512	0.00280584
-project_simulator	Lindo300	user	exome	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	clinvar_plp2star_sites	30	145555	142468	1	52	3034	3	4	3	0	0	1	0	0	97.8798	97.9149	0.0350383	0.0252368	0.0448398	1.19904e-14	0.00210568	0.00280654
 project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	0	1958	1869	0	2	87	88	87	87	0	0	0	0	0	95.4545	95.5567	0.102145	-0.0393484	0.243639	0.5	4.49668	4.44331
 project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	10	1958	1798	0	2	158	2	1	1	0	0	0	0	0	91.8284	91.9305	0.102145	-0.0393484	0.243639	0.5	0.111111	0.0555247
 project_simulator	Lindo300	user	gw	hs37d5	cn1_to_hs37d5_Slifted	direct_hs37d5	cds_x_cmrg_genes	25	1958	1741	0	3	214	0	0	0	0	0	0	0	0	88.9173	89.0705	0.153218	-0.0200316	0.326467	0.25	0	0
@@ -10059,14 +9739,6 @@ project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_
 project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	10	56204	51570	9	12	4613	82	82	82	0	9	0	0	0	91.771	91.7764	0.0053377	-0.010643	0.0213184	0.663624	0.158727	0.158718
 project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	25	56204	49595	0	48	6561	9	9	9	0	0	0	0	0	88.2411	88.3265	0.0854032	0.0612528	0.109554	7.10543e-15	0.0181437	0.0181262
 project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	cmrg_genes	30	56204	49559	6	56	6583	8	8	8	0	0	6	0	0	88.1877	88.2766	0.0889616	0.0615125	0.116411	2.97258e-11	0.0161378	0.0161216
-project_simulator	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	4963	4925	0	0	38	29	29	29	0	0	0	0	0	99.2343	99.2343	0	0	0		0.585386	0.585386
-project_simulator	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	4963	4906	0	1	56	2	2	2	0	0	0	0	0	98.8515	98.8717	0.0201491	-0.0193392	0.0596374	1	0.0407498	0.0407415
-project_simulator	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	4963	4865	0	1	97	0	0	0	0	0	0	0	0	98.0254	98.0455	0.0201491	-0.0193392	0.0596374	1	0	0
-project_simulator	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	4963	4861	1	1	100	0	0	0	0	0	1	0	0	97.9649	97.9649	0	-0.0558505	0.0558505	1	0	0
-project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	0	145347	144276	18	17	1036	965	949	949	0	18	0	0	0	99.2755	99.2748	-0.000688009	-0.00866582	0.00728981	1	0.664331	0.653392
-project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	10	145347	143510	17	18	1802	44	43	43	0	17	0	0	0	98.7478	98.7485	0.000688009	-0.00728981	0.00866582	1	0.0306469	0.0299503
-project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	25	145347	142107	17	32	3191	3	3	3	0	17	0	0	0	97.7825	97.7929	0.0103201	0.0008808	0.0197595	0.0443842	0.00211079	0.00211057
-project_simulator	Lindo300	user	exome	grch38	chm13_to_grch38	direct_grch38	clinvar_plp2star_sites	30	145347	142064	22	34	3227	3	3	3	0	17	5	0	0	97.7564	97.7647	0.0082561	-0.00183503	0.0183472	0.140895	0.00211135	0.00211117
 project_simulator	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1951	1852	0	1	98	98	98	98	0	0	0	0	0	94.9257	94.9769	0.0512558	-0.0491798	0.151691	1	5.02564	5.02307
 project_simulator	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1951	1788	0	1	162	3	3	3	0	0	0	0	0	91.6453	91.6966	0.0512558	-0.0491798	0.151691	1	0.167504	0.167411
 project_simulator	Lindo300	user	gw	grch38	chm13_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1951	1731	0	1	219	0	0	0	0	0	0	0	0	88.7237	88.775	0.0512558	-0.0491798	0.151691	1	0	0
@@ -10295,14 +9967,6 @@ project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_ge
 project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	10	56204	51570	9	22	4603	82	95	82	0	1	0	8	0	91.771	91.7942	0.02313	0.00371452	0.0425455	0.0294494	0.158727	0.183799
 project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	25	56204	49591	4	81	6528	9	22	9	0	0	0	4	0	88.2411	88.3781	0.137001	0.10487	0.169132	1.09974e-19	0.0181437	0.0442709
 project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	cmrg_genes	30	56204	49556	9	90	6549	8	21	8	0	0	5	4	0	88.1877	88.3318	0.144118	0.10944	0.178796	6.05313e-18	0.0161378	0.0422816
-project_simulator	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	4963	4925	0	0	38	29	28	28	0	0	0	0	0	99.2343	99.2343	0	0	0		0.585386	0.565314
-project_simulator	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	4963	4906	0	1	56	2	2	2	0	0	0	0	0	98.8515	98.8717	0.0201491	-0.0193392	0.0596374	1	0.0407498	0.0407415
-project_simulator	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	4963	4865	0	2	96	0	0	0	0	0	0	0	0	98.0254	98.0657	0.0402982	-0.015541	0.0961374	0.5	0	0
-project_simulator	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	4963	4862	0	2	99	0	0	0	0	0	0	0	0	97.9649	98.0052	0.0402982	-0.015541	0.0961374	0.5	0	0
-project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	0	145347	144285	9	19	1034	965	954	953	0	8	0	1	0	99.2755	99.2824	0.00688009	-0.000255401	0.0140156	0.0871586	0.664331	0.656762
-project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	10	145347	143525	2	23	1797	44	45	44	0	2	0	0	0	98.7478	98.7623	0.0144482	0.00770611	0.0211903	1.94311e-05	0.0306469	0.0313386
-project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	25	145347	142124	0	50	3173	3	4	3	0	0	0	0	0	97.7825	97.8169	0.0344004	0.0248668	0.0439341	1.77636e-15	0.00211079	0.00281337
-project_simulator	Lindo300	user	exome	grch38	cn1_to_grch38	direct_grch38	clinvar_plp2star_sites	30	145347	142085	1	53	3208	3	4	3	0	0	1	0	0	97.7564	97.7922	0.0357765	0.0258688	0.0456841	6.10623e-15	0.00211135	0.00281409
 project_simulator	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	0	1951	1852	0	1	98	98	98	98	0	0	0	0	0	94.9257	94.9769	0.0512558	-0.0491798	0.151691	1	5.02564	5.02307
 project_simulator	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	10	1951	1788	0	1	162	3	3	3	0	0	0	0	0	91.6453	91.6966	0.0512558	-0.0491798	0.151691	1	0.167504	0.167411
 project_simulator	Lindo300	user	gw	grch38	cn1_to_grch38	direct_grch38	cds_x_cmrg_genes	25	1951	1731	0	2	218	0	0	0	0	0	0	0	0	88.7237	88.8262	0.102512	-0.0394894	0.244512	0.5	0	0
