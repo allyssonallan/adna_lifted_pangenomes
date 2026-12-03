@@ -290,7 +290,7 @@ add('T18_chm13_vs_hs37d5', rd('tables/var/var_chm13_vs_hs37d5_classes.tsv'), 'CH
 mp = rd('tables/mhc/mhc_paired_stats.tsv'); add('T21_mhc_paired', mp[(mp.unit_type if 'unit_type' in mp else mp.unit).notna() & (~mp.requested_gene | mp.requested_gene)].query("library_set=='primary24'"), 'MHC: paired comparisons per region and requested gene (reads, breadth, depth, non-damage mismatch rate), 24 primary libraries.', 'mhc_paired_stats.tsv (primary24)')
 add('T22_mhc_gene_arms', rd('fig_data/mhc_gene_arms.tsv'), 'Pooled (24 libraries) confident deduplicated CDS reads and non-damage mismatches per HLA gene for direct GRCh38, standard CHM13 lift, no-defer lift, native CHM13 and native CN1.', 'mhc_nodefer_region_gene.tsv; mhc_gene_by_arm.tsv')
 add('T23_mhc_nodefer_paired', rd('tables/mhc/mhc_nodefer_paired_stats.tsv'), 'MHC follow-up: lift without the defer-target BED (hdist 5 and 15) vs direct and standard lift.', 'mhc_nodefer_paired_stats.tsv')
-add('T24_hla_dqa1_table4', pd.concat([rd('tables/mhc/mhc_dqa1_table4_by_arm.tsv'), rd('tables/mhc/mhc_nodefer_dqa1_table4.tsv')]), 'Lindo 2016 Table 4 HLA-DQA1 SNPs: pooled ancestral/derived read counts by arm (23 Lindo libraries, aggregate).', 'mhc_dqa1_table4_by_arm.tsv; mhc_nodefer_dqa1_table4.tsv')
+add('T24_hla_dqa1_table4', pd.concat([rd('tables/mhc/mhc_dqa1_table4_by_arm.tsv'), rd('tables/mhc/mhc_nodefer_dqa1_table4.tsv')]).drop_duplicates(['arm', 'rsid', 'filter']), 'Lindo 2016 Table 4 HLA-DQA1 SNPs: pooled ancestral/derived read counts by arm (23 Lindo libraries, aggregate).', 'mhc_dqa1_table4_by_arm.tsv; mhc_nodefer_dqa1_table4.tsv')
 add('T25_newseq_per_library', rd(E+'full__pooled_newseq.tsv'), 'Confident reads in sequence absent from GRCh37/GRCh38/the other T2T assembly, per library.', 'results/full/pooled_newseq.tsv')
 nc = pd.concat([rd(E+'newregions__chm13_class_summary.tsv').assign(reference='CHM13'), rd(E+'newregions__cn1_class_summary.tsv').assign(reference='CN1')])
 add('T26_newseq_classes', nc, 'Loci in T2T-only sequence by sequence class and GRC fate, with damage and length (authenticity).', 'results/newregions/*_class_summary.tsv')
@@ -666,6 +666,7 @@ dv = rd(R + 'review_divergence_per_library.tsv'); dv = dv[dv.metric == 'other_mm
 cc = dv[(dv.reference == 'cn1') & (dv.baseline == 'chm13')]
 N['div_sets_n'] = int(dv.set.nunique())
 N['div_cn1_chm13_lower_min'] = int(cc.groupby('set').rel.apply(lambda g: (g < 0).sum()).min())
+N['div_cn1_chm13_lower_phrase'] = 'all 24' if N['div_cn1_chm13_lower_min'] == 24 else f"at least {N['div_cn1_chm13_lower_min']} of 24"
 N['div_any_ci_above0'] = int((dv.rel_lo_block > 0).sum())
 N['div_dedup_reads_med'] = f"{dv[dv.set == 'dedup_5p_hs37d5'].groupby('sample').n.first().median() / 1e6:.2f}"
 N['div_all_reads_med'] = f"{dv[dv.set == 'all_reads_no_dedup'].groupby('sample').n.first().median() / 1e6:.1f}"
@@ -732,4 +733,32 @@ for b in ('chm13', 'cn1'):
     for coh, k in (('all_26_matching_paper', '26'), ('primary_raw_24', '24')):
         q = gl[(gl.reference == b) & (gl.cohort == coh)].set_index('status').loci_meeting_criteria_in_cohort
         N[f'gained_{b}_{k}'] = int(q['ALL_GAINED_GENES']); N[f'gained_{b}_both_{k}'] = int(q['gained_both'])
+json.dump(N, open('numbers/N_all.json', 'w'), ensure_ascii=False, indent=0)
+
+# %% follow-up, part 4: numbers added after an internal editorial review (December 2026)
+N = json.load(open('numbers/N_all.json')); rd = lambda f: pd.read_csv(f, sep='\t')
+# CMRG genes with a pooled CDS breadth gain of at least 1 point after lifting (both targets)
+dg = rd('tables/difficult_gene_breadth_changes.tsv')
+for src, k in (('chm13', 'chm13'), ('cn1', 'cn1')):
+    x = dg[dg.comparison.isin([f'{src}_to_hs37d5 vs hs37d5', f'{src}_to_grch38 vs grch38']) & dg.CMRG & (dg.pooled24_diff_pct_ge1x >= 1)]
+    N[f'cmrg_{k}_ngenes'] = int(x.gene.nunique()); N[f'cmrg_{k}_min'] = f"{x.pooled24_diff_pct_ge1x.min():.0f}"; N[f'cmrg_{k}_max'] = f"{x.pooled24_diff_pct_ge1x.max():.0f}"
+    assert not (dg[dg.comparison.isin([f'{src}_to_hs37d5 vs hs37d5', f'{src}_to_grch38 vs grch38']) & dg.CMRG].pooled24_diff_pct_ge1x <= -1).any()
+# false positives and false negatives behind the change in variant errors (QUAL >= 30, allele level, GRCh37)
+ds = rd('tables/sim/sim_depth_series.tsv'); b = ds[(ds.stratum == 'all') & (ds.truthset == 'v4.2.1_x_cds50') & (ds.vtype == 'SNV+INDEL') & (ds.coord == 'hs37d5') & (ds.callset == 'qual30') & (ds.match_level == 'allele') & (ds.ancientiser == 'gargammel') & (ds.damage_level == 'user')]
+for dep in ('full', '10x'):
+    for arm, k in (('direct_hs37d5', 'direct'), ('chm13_to_hs37d5', 'chm13'), ('cn1_to_hs37d5', 'cn1')):
+        r = b[(b.arm == arm) & (b.depth_label == dep)].iloc[0]
+        N[f's2_fp_{dep}_{k}'] = f"{int(r.fp):,}"; N[f's2_fn_{dep}_{k}'] = f"{int(r.fn):,}"; N[f's2_prec_{dep}_{k}'] = f"{r.precision:.4f}"
+# indels, CN1 versus CHM13 (main read set)
+iv = rd('analysis/review_checks/tables/review_divergence_per_library.tsv'); iv = iv[(iv['set'] == 'dedup_5p_hs37d5') & (iv.metric == 'indels') & (iv.reference == 'cn1') & (iv.baseline == 'chm13')]
+N['div_indels_cn1_vs_chm13_nlower'] = int((iv.rel < 0).sum()); N['div_indels_cn1_vs_chm13_nabove'] = int((iv.rel_lo_block > 0).sum())
+# paralogue artefacts: share of variant-allele reads placed with mapping quality >= 25 at the paralogue
+po = rd('tables/var/var_paralogue_artefact_read_origin.tsv')
+for s_, k in (('CFH GRCh37 1:196716319', 'cfh1'), ('CFH GRCh37 1:196716337', 'cfh2'), ('KRT14 GRCh37 17:39739599', 'krt14')):
+    o_ = po[(po.site == s_) & (po.allele_on_chm13 == 'alt')]; par = o_[(o_.hs37d5_locus != s_.split()[0]) & (o_.hs37d5_mapq == 'mapq_ge25')]
+    N[f'para_{k}_paralogue_conf_pct'] = f"{100 * par.n_reads.sum() / o_.n_reads.sum():.0f}"
+# misplacement in simulation: fold change of the error rate among aligned reads, chromosomes 1-22 and X
+sp = rd('tables/sim/sim_mapping_paired.tsv'); s = sp[(sp.simulator == 'gargammel') & (sp.read_set == 'gw') & (sp.mapq_min == 25) & (~sp.lifted_arm.str.contains('Slifted')) & (sp.damage_level == 'user') & (sp.coord == 'hs37d5') & (sp.stratum == 'contig_primary_1_22_X')]
+for arm, k in (('chm13_to_hs37d5', 'chm13'), ('cn1_to_hs37d5', 'cn1')):
+    r = s[s.lifted_arm == arm].iloc[0]; N[f's1_err_fold_{k}'] = f"{r.error_rate_lifted_pct / r.error_rate_direct_pct:.1f}"
 json.dump(N, open('numbers/N_all.json', 'w'), ensure_ascii=False, indent=0)

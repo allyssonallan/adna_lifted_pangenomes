@@ -16,8 +16,8 @@ pa <- ggplot() + coord_cartesian(xlim = c(0, 12), ylim = c(0.25, 4.75), expand =
   arr(7.55, 1.95, 8.75, 3.55, col = ref_cols["T2T-CHM13"]) + arr(7.55, 0.85, 8.75, 3.35, col = ref_cols["T2T-CN1"]) +
   arr(7.55, 4.15, 8.75, 3.85, col = ref_cols["GRCh37 (hs37d5)"], lt = 2) + arr(7.55, 3.05, 8.75, 3.7, col = ref_cols["GRCh38"], lt = 2) +
   annotate("label", x = 8.0, y = 2.2, label = "levioSAM2\naDNA lift", size = 1.75, family = fam, colour = "grey15", lineheight = 0.9, label.size = 0, fill = "white", label.padding = unit(0.05, "lines")) +
-  box(10.4, 3.7, 2.9, 1.15, "GRC coordinates\ngnomAD · AADR · capture panels", fill = "white") +
-  box(10.4, 1.45, 2.9, 2.1, "Evaluation\nbreadth · depth · divergence\nsimulation (gargammel, GIAB)\nvariants · MHC\npipeline survey", fill = "#FBF3EE", col = "#D55E00") +
+  box(10.4, 3.7, 2.9, 1.15, "GRC coordinates\ngnomAD · AADR\ncapture panels", fill = "white") +
+  box(10.4, 1.45, 2.9, 2.1, "Evaluation\nbreadth · depth\ndivergence · simulation\nvariants · MHC\npipeline survey", fill = "#FBF3EE", col = "#D55E00") +
   labs(title = "Same reads mapped to four references; T2T alignments lifted into GRC coordinates") +
   theme(plot.title = element_text(size = base_pt, family = fam, margin = margin(b = 2)), plot.title.position = "plot", plot.tag = element_text(size = base_pt + 2.5, face = "bold", family = fam), plot.margin = margin(3, 3, 2, 3))
 
@@ -89,7 +89,7 @@ pe <- ggplot(ds, aes(x = mean_target_depth_x, y = rel_change_errors_vs_direct_pc
   geom_line(linewidth = 0.4) + geom_point(size = 0.9) +
   facet_wrap(~damage, nrow = 1) +
   scale_x_log10(breaks = c(2, 5, 10, 20, 47)) + scale_colour_manual(values = src_cols, name = NULL) + scale_fill_manual(values = src_cols, guide = "none") +
-  labs(x = "Mean CDS depth (×)", y = "Change in variant errors\n(FP + FN) vs direct (%)", title = "GIAB HG002 exome reads given aDNA damage: lifting lowers variant errors at low depth") +
+  labs(x = "Mean CDS depth (×)", y = "Change in variant errors\n(FP + FN) vs direct (%)", title = "GIAB HG002 exome reads given aDNA damage: total variant errors fall at low depth") +
   theme(legend.position = "inside", legend.position.inside = c(0.98, 0.98), legend.justification = c(1, 1), panel.spacing = unit(3, "pt"))
 
 # ---------------- f: variant sites removed / added by lifting (GRCh37) ----------------
@@ -170,7 +170,7 @@ pm <- rd("fig_data/pipeline_matrix.tsv") %>% select(-category) %>% pivot_longer(
   mutate(pipeline = factor(pipeline, levels = rev(unique(pipeline))), feature = factor(feature, levels = c("Accepts custom FASTA", "Offers CHM13 (key/profile)", "Ships and tests CHM13", "Lift-over stage", "Pangenome graph")),
          status = factor(status, levels = c("yes", "partial", "no", "not documented", "n/a")))
 pj <- ggplot(pm, aes(x = feature, y = pipeline, fill = status)) + geom_tile(colour = "white", linewidth = 0.5) +
-  scale_fill_manual(values = c(yes = "#009E73", partial = "#F0E442", no = "#B2182B", `not documented` = "#D9D9D9", `n/a` = "white"), name = NULL, drop = FALSE) +
+  scale_fill_manual(values = c(yes = "#0072B2", partial = "#56B4E9", no = "#D55E00", `not documented` = "#D9D9D9", `n/a` = "white"), name = NULL, drop = FALSE) +
   scale_x_discrete(position = "top", labels = c("Accepts custom FASTA" = "Custom\nFASTA", "Offers CHM13 (key/profile)" = "CHM13\noffered", "Ships and tests CHM13" = "CHM13\ntested", "Lift-over stage" = "Lift-\nover", "Pangenome graph" = "Graph\nreference")) +
   labs(x = NULL, y = NULL, title = "No aDNA pipeline tests CHM13 or has a lift-over stage") +
   theme(axis.line = element_blank(), axis.ticks = element_blank(), axis.text.x.top = element_text(size = base_pt - 1, vjust = 0, lineheight = 0.85),
