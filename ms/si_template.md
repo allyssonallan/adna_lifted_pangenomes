@@ -93,7 +93,7 @@ Against the source publications, sequence-based sex agreed for 11 of 13 librarie
 
 **Supplementary Fig. 1 | Authentication and library quality.** **a**, Terminal 5′ C→T and 3′ G→A substitution per library; the two exports of the sensitivity arm are shown in grey. **b**, Median fragment length. **c**, Duplicate rate. **d**, Deduplicated reads with mapping quality ≥ 25; dashed line, 1 million. CN1 alignments.
 
-**Supplementary Fig. 2 | Yield, indels and seed length.** **a**, Yield of reads with mapping quality ≥ 25 relative to direct GRCh37 mapping, per library (n = 24); bars, medians. **b**, Indels per read relative to GRCh37. **c**, Effect of seed length 32 versus disabled seeding in three pilot subsets and in «seed_enq_reads» reads of the untreated library Enoque65; the subset labelled Lindo302WG is a GRCh37-sorted export.
+**Supplementary Fig. 2 | Yield, indels and seed length.** **a**, Yield of reads with mapping quality ≥ 25 relative to direct GRCh37 mapping, per library (n = 24); bars, medians. **b**, Indels per read relative to GRCh37. **c**, Effect of seed length 32 versus disabled seeding in three pilot subsets and in «seed_enq_reads» reads of the untreated library Enoque65; the subset labelled Lindo302WG is a GRCh37-sorted export. The pilot subsets were not mapped to GRCh38.
 
 **Supplementary Fig. 3 | Coverage details.** **a**, Change in CDS bases covered at three depth thresholds, lifted versus direct. **b**, Chromosome X, its pseudo-autosomal region and chromosome Y. **c**, GRCh38 false and collapsed duplications. **d**, Direct mappings compared in absolute bases covered. Median and bootstrap 95% CI over 24 libraries.
 

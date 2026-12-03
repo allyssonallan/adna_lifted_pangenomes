@@ -33,9 +33,9 @@ s2b <- ggplot(pp, aes(ref, rel_change_pct, colour = ref)) + geom_hline(yintercep
   labs(x = NULL, y = "Indels per read vs GRCh37 (%)", title = "Indel rate follows the same order")
 sd <- bind_rows(rd(wbs("seed_validation")) %>% mutate(sample = paste(sample, "(pilot)")),
                 rd(wbs("seed_untreated")) %>% transmute(sample = "Enoque65 (untreated)", ref = reference, pct_change))
-sd <- sd %>% filter(ref %in% c("hs37d5", "chm13", "cn1"))
+sd <- sd %>% mutate(ref = factor(c(hs37d5 = "GRCh37", grch38 = "GRCh38", chm13 = "CHM13", cn1 = "CN1")[ref], levels = c("GRCh37", "GRCh38", "CHM13", "CN1")))  # pilot libraries were not run on GRCh38
 s2c <- ggplot(sd, aes(ref, pct_change, colour = sample)) + geom_hline(yintercept = 0, linewidth = 0.25, colour = "grey40") + geom_point(size = 1.3, position = position_dodge(width = 0.4)) +
-  scale_colour_met_d("Egypt") + labs(colour = NULL, x = NULL, y = "MAPQ ≥ 25 reads, −l 32 vs −l 1024 (%)", title = "Seeding changes yield equally for every\nreference; untreated reads lose 0.5%") + theme(legend.position = "bottom") + guides(colour = guide_legend(nrow = 2))
+  scale_colour_met_d("Egypt") + labs(colour = NULL, x = NULL, y = "MAPQ ≥ 25 reads, −l 32 vs −l 1024 (%)", title = "Same seeding effect on each reference\ntested; untreated reads lose 0.5%") + theme(legend.position = "bottom") + guides(colour = guide_legend(nrow = 2))
 s2 <- (s2a | s2b | s2c) + plot_layout(widths = c(1.6, 1, 1)) + plot_annotation(tag_levels = "a")
 save_fig(s2, "fig/SuppFig2_yield_indels_seed", 183, 75)
 
