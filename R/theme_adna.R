@@ -26,3 +26,6 @@ save_fig <- function(p, stem, w_mm, h_mm) {
   ggsave(paste0(stem, ".png"), p, width = w_mm, height = h_mm, units = "mm", dpi = 300, device = ragg::agg_png)
 }
 rd <- function(f) readr::read_tsv(f, show_col_types = FALSE, na = c("", "NA", "nan"))
+
+# Workbook sheet TSV by name, independent of its number (sheets are renumbered by derive/)
+wbs <- function(name) { f <- Sys.glob(sprintf("wb/T??_%s.tsv", name)); stopifnot(length(f) == 1); f }

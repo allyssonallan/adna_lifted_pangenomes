@@ -2,7 +2,7 @@
 """Where do the reads behind arm-private high-tier sites sit in the other arm?  (remove / add / move)
 
 For every high-tier site (24 primary libraries) present in the direct arm but not in a lifted arm ("removed by
-T2T-first mapping") or the reverse ("added"), the reads covering the site in the carrier libraries are taken from
+T2T-first mapping") or the reverse ("added"), the reads covering the site in the libraries with the call are taken from
 the calling BAM of the arm that has the site and looked up BY NAME in the full, unfiltered BAM of the other arm
 (R/full/bams/<LIB>/<LIB>.<arm>.bam; all reads, no MAPQ filter, no duplicate removal).
 Fate of a read in the other arm:
@@ -44,7 +44,7 @@ if len(sys.argv) > 5 and sys.argv[5] == 'reuse' and os.path.exists(reuse):   # s
     M['supports'] = M.supports.fillna('NA')
     scans = {k: 1 for k in M.groupby(['other_arm', 'library']).groups}
 else:
-    # ---- A. reads covering each private site in the carrier libraries (calling BAM of the arm that has the site)
+    # ---- A. reads covering each private site in the libraries with the call (calling BAM of the arm that has the site)
     todo = collections.defaultdict(list)                       # (arm, lib) -> [(key, chrom, pos, ref, alt, other_arm, comparison, site_set)]
     for r in F.itertuples():
         for lib in car[r.arm].get(r.key, []):

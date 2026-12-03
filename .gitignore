@@ -8,8 +8,7 @@
 /ms/Supplementary_Information.*
 /ms/*.weasy.log
 /leviosam2_aDNA_results_workbook.xlsx
-/tables/health_synthesis.tsv
-/tables/health_gene_breadth_changes.tsv
+/tables/difficult_gene_breadth_changes.tsv
 /tables/findings_by_strength.tsv
 /tables/audit_headline_numbers.tsv
 /Rplots.pdf

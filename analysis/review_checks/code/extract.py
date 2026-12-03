@@ -55,7 +55,10 @@ def main(S, arm, g, out):
                 H.append(int.from_bytes(b2(qn.encode(), digest_size=8).digest(), "little"))
                 MQ.append(mq); CH.append(ci)
                 rev = 1 if fl & 16 else 0
-                P5.append(r.reference_end if rev else r.reference_start); ST.append(rev)
+                # 5' end: last aligned base for reverse reads (0-based). The run of 2 Dec 2026 stored reference_end
+                # (one past it); that offsets every reverse read by the same 1 bp, so duplicate sets were unchanged and
+                # point-in-BED tests were off by 1 bp for reverse reads.
+                P5.append(r.reference_end - 1 if rev else r.reference_start); ST.append(rev)
                 if direct:
                     QL.append(r.query_length)
                     COL.append(1 if qn.startswith("M_") else 0)

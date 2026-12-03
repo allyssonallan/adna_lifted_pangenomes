@@ -2,7 +2,7 @@
 """Per-build resources for the coverage track (run once per build).
   * per-base 'combo' id arrays: every base gets the id of its combination of region memberships
     (bit 0 = non-N reference base; one bit per BED in pack/<build>/strata/; extra bits: union of CMRG gene spans,
-     and on hs37d5 the ClinVar 2-star P/LP gene spans and sites)
+     )
   * per-gene merged CDS intervals (pack cds_named.bed; for CN1 the gene symbol is re-read from the CN1 GFF `gene=`
     attribute because 86,672 of 196,139 CN1 rows in the pack carry the mRNA id instead of the gene symbol)
   * CMRG gene spans
@@ -22,9 +22,6 @@ def rbed(p, names=False):
 strata = sorted(os.path.basename(p)[:-4] for p in glob.glob(f'{PACK}/{b}/strata/*.bed'))
 beds = {s: f'{PACK}/{b}/strata/{s}.bed' for s in strata}
 extra = {'cmrg_gene_spans': f'{PACK}/{b}/cmrg_genes.bed'}
-if b == 'hs37d5':
-    extra['clinvar_plp2star_gene_spans'] = f'{PACK}/{b}/clinvar_plp2star_gene_spans.bed'
-    extra['clinvar_plp2star_sites'] = f'{PACK}/{b}/clinvar_plp2star_sites.bed'
 bits = ['nonN'] + strata + list(extra)
 assert len(bits) <= 32
 beds.update(extra)

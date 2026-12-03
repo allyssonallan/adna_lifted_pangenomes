@@ -26,52 +26,30 @@ mv['site_set'] = mv.site_set.map({'private_a': 'removed_by_lift (direct only)', 
 mv.to_csv(f'{out}/var_moved_read_locations.tsv', sep='\t', index=False)
 for f in ('var_chm13_vs_hs37d5_classes.tsv', 'var_chm13_vs_hs37d5_sites.tsv.gz'):
     shutil.copy(f'{WS}/C/{f}', f'{out}/{f}')
-for f in ('var_clinvar_by_arm.tsv', 'var_clinvar_carrier_sites_by_arm.tsv', 'var_clinvar_panel_coverage_by_library.tsv',
-          'var_clinvar_panel_coverage_paired_stats.tsv', 'var_prior_site_read_origin.tsv'):
-    shutil.copy(f'{WS}/D/{f}', f'{out}/{f}')
-shutil.copy(f'{WS}/panel/prior_sites_in_defer_target.tsv', f'{out}/var_prior_sites_in_defer_target.tsv')
+shutil.copy(f'{WS}/D/var_paralogue_site_read_origin.tsv', f'{out}/var_paralogue_artefact_read_origin.tsv')
 for b in ('hs37d5', 'grch38'):
     for a in V.ARMS[b]:
         for e in ('', '.tbi'):
             shutil.copy(f'{WS}/B/sites_{a}.vcf.gz{e}', f'{out}/var_sites_{a}.vcf.gz{e}')
 
-# ------------------------------------------------------------------ prior findings with rule-based verdicts
-pf = pd.read_csv(f'{WS}/D/var_prior_findings.tsv', sep='\t')
-def verdict(g):
-    """g: rows of one site x library set. Returns {arm: verdict} comparing each arm with direct mapping to the same
-    coordinate system (CHM13-native is compared with direct hs37d5)."""
-    r = g.set_index('arm'); v = {}
-    def cmp(test, ref):
-        t, d = r.loc[test], r.loc[ref]
-        same_reads = (t.pooled_reads_a == d.pooled_reads_a) and (t.pooled_reads_b == d.pooled_reads_b)
-        if same_reads and t.n_QC_passing_carriers_a_to_b == d.n_QC_passing_carriers_a_to_b:
-            return 'unchanged (identical read counts and QC-passing carriers)'
-        if d.n_QC_passing_carriers_a_to_b == 0 and t.n_QC_passing_carriers_a_to_b > 0:
-            return f'call appears ({int(t.n_QC_passing_carriers_a_to_b)} QC-passing carriers, {int(t.n_QC_passing_het)} het; pooled allele-b fraction {d.pooled_fraction_b:.3f} -> {t.pooled_fraction_b:.3f})'
-        if d.n_QC_passing_carriers_a_to_b > 0 and t.n_QC_passing_carriers_a_to_b == 0:
-            return 'call disappears'
-        return (f'evidence changes, carriers {int(d.n_QC_passing_carriers_a_to_b)} -> {int(t.n_QC_passing_carriers_a_to_b)}; '
-                f'pooled reads a/b {int(d.pooled_reads_a)}/{int(d.pooled_reads_b)} -> {int(t.pooled_reads_a)}/{int(t.pooled_reads_b)}; '
-                f'libraries with depth>=3: {int(d.n_libraries_dp3)} -> {int(t.n_libraries_dp3)}')
-    for s in ('hs37d5', 'grch38'):
-        v[f'{s}_direct'] = 'reference arm'
-        for l in ('from_chm13', 'from_cn1'):
-            v[f'{s}_{l}'] = cmp(f'{s}_{l}', f'{s}_direct')
-    v['chm13_native'] = cmp('chm13_native', 'hs37d5_direct')
-    return v
-vs = []
-for (sid, ls), g in pf.groupby(['site_id', 'library_set'], sort=False):
-    v = verdict(g)
-    for a in g.arm:
-        vs.append((sid, ls, a, v[a]))
-pf = pf.merge(pd.DataFrame(vs, columns=['site_id', 'library_set', 'arm', 'change_vs_direct_mapping']), on=['site_id', 'library_set', 'arm'])
-pf['compared_with'] = np.where(pf.arm.str.endswith('_direct'), '', np.where(pf.arm == 'chm13_native', 'hs37d5_direct', pf.coordinate_system + '_direct'))
-pf.to_csv(f'{out}/var_prior_findings.tsv', sep='\t', index=False)
+# ------------------------------------------------------------------ paralogue-artefact sites (CFH, KRT14) with rule-based verdicts
+# Only the two loci used as examples of reference-created paralogue artefacts are kept (no clinical annotation).
+pf = pd.read_csv(f'{WS}/D/var_prior_findings.tsv', sep='\t')   # per-site pileup summary written by var_25
+pf = pf[pf.site_id.str.match(r'(CFH|KRT14)_')].copy()
+# label each site by gene and GRCh37 position; n_libraries_filter_passing_call = libraries whose genotype call passes
+# the project QC filters
+pos = pf[pf.arm == 'hs37d5_direct'].groupby('site_id').position_on_arm.first()
+pf.insert(0, 'site', [f"{s.split('_')[0]} GRCh37 {pos[s]}" for s in pf.site_id])
+pf = pf.rename(columns={'n_QC_passing_carriers_a_to_b': 'n_libraries_filter_passing_call'})
+pf = pf[['site', 'arm', 'coordinate_system', 'library_set', 'position_on_arm', 'allele_a', 'allele_b', 'n_libraries_dp3',
+         'pooled_reads_a', 'pooled_reads_b', 'pooled_fraction_b', 'n_libraries_filter_passing_call', 'n_QC_passing_het',
+         'n_QC_passing_hom', 'all_het_signature']]
+pf.to_csv(f'{out}/var_paralogue_artefact_calls.tsv', sep='\t', index=False)
 
 
 # ------------------------------------------------------------------ one summary table per question (long format)
 Q1 = 'Does aligning to T2T and lifting to GRC change small-variant calls on the GRC reference compared with direct GRC mapping?'
-Q2 = 'What do the CHM13 variant calls and annotations tell us against what was found before, and what about ClinVar?'
+Q2 = 'What do the CHM13 variant calls and annotations tell us against what was found before?'
 rows = []
 def add(q, system, contrast, metric, value, lo=np.nan, hi=np.nan, p=np.nan, n=np.nan, unit='sites', src=''):
     rows.append({'question': q, 'coordinate_system': system, 'contrast_or_arm': contrast, 'metric': metric, 'value': value,
@@ -119,24 +97,12 @@ c1 = cl[(cl.library_set == 'primary24') & (cl.subclass == 'ALL') & (cl.direction
 for (dr, k), z in c1.groupby(['direction', 'class'], sort=False):
     z = z.set_index('metric').value
     for m in ('n_sites', 'pct_of_direction_total', 'pct_known_1kg', 'ts_tv_ratio', 'pct_excess_het_of_sites_ge5_libraries', 'pct_in_segdups_own_assembly',
-              'pct_in_cds_own_assembly', 'n_impact_HIGH', 'n_impact_MODERATE', 'n_impact_LOW', 'n_impact_MODIFIER', 'n_clinvar_P_LP', 'n_clinvar_conflicting',
-              'n_clinvar_VUS', 'n_clinvar_B_LB'):
+              'pct_in_cds_own_assembly', 'n_impact_HIGH', 'n_impact_MODERATE', 'n_impact_LOW', 'n_impact_MODIFIER'):
         add(Q2, 'CHM13 vs hs37d5', dr, f'{m} [class {k}]', z[m], n=z['n_sites'], src='var_chm13_vs_hs37d5_classes.tsv')
-cv = pd.read_csv(f'{out}/var_clinvar_by_arm.tsv', sep='\t')
-for a, z in cv[cv.library_set == 'primary24'].groupby('arm', sort=False):
-    z = z.set_index('metric').value
-    for m in ('n_panel_positions_with_coordinates', 'n_panel_positions_covered_dp3_in_ge1_library', 'pct_panel_positions_covered_dp3_in_ge1_library',
-              'median_panel_positions_dp3_per_library', 'n_variants_with_nonref_genotype_preQC', 'n_variants_with_QC_passing_carrier',
-              'n_QC_passing_carrier_genotypes', 'n_variants_high_tier_ge2_carriers', 'pct_damage_type_of_variants_with_QC_passing_carrier'):
-        add(Q2, 'ClinVar 2-star P/LP panel', a, m, z[m], src='var_clinvar_by_arm.tsv')
-cps = pd.read_csv(f'{out}/var_clinvar_panel_coverage_paired_stats.tsv', sep='\t')
-for _, q in cps.iterrows():
-    add(Q2, 'ClinVar 2-star P/LP panel', f'{q.arm_test} vs {q.arm_reference}', f'paired_median_difference [{q.metric}]', q.median_paired_difference_test_minus_reference,
-        q.ci95_low, q.ci95_high, q.wilcoxon_signed_rank_p, q.n_libraries, 'libraries (paired)', 'var_clinvar_panel_coverage_paired_stats.tsv')
 for _, q in pf[(pf.library_set == 'primary24')].iterrows():
-    add(Q2, 'earlier findings', q.arm, f'{q.site_id}: QC-passing carriers (het/hom); pooled reads a/b; libraries depth>=3; change vs direct',
-        f'{int(q.n_QC_passing_carriers_a_to_b)} ({int(q.n_QC_passing_het)}/{int(q.n_QC_passing_hom)}); {int(q.pooled_reads_a)}/{int(q.pooled_reads_b)}; {int(q.n_libraries_dp3)}; {q.change_vs_direct_mapping}',
-        unit='aggregate over 24 primary libraries', src='var_prior_findings.tsv')
-pd.DataFrame(rows).to_csv(f'{out}/var_summary_Q_chm13_vs_before_and_clinvar.tsv', sep='\t', index=False)
+    add(Q2, 'paralogue-artefact loci', q.arm, f'{q.site}: libraries with a filter-passing call (het/hom); pooled reads a/b; libraries depth>=3',
+        f'{int(q.n_libraries_filter_passing_call)} ({int(q.n_QC_passing_het)}/{int(q.n_QC_passing_hom)}); {int(q.pooled_reads_a)}/{int(q.pooled_reads_b)}; {int(q.n_libraries_dp3)}',
+        unit='aggregate over 24 primary libraries', src='var_paralogue_artefact_calls.tsv')
+pd.DataFrame(rows).to_csv(f'{out}/var_summary_Q_chm13_vs_before.tsv', sep='\t', index=False)
 print('summaries written')
 print('assembled', sorted(os.listdir(out)))

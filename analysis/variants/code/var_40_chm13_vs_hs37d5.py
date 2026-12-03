@@ -4,7 +4,7 @@
 Usage: var_40_chm13_vs_hs37d5.py <outdir> [threads]
 Inputs: R/full/vc/chm13/chm13.genotypes.filtered.tsv.gz (existing CHM13 call set, 12_call_variants.py),
         vc/hs37d5_direct/hs37d5_direct.genotypes.filtered.tsv.gz (this track), chain chm13v2-hs37d5,
-        R/results/variants/annotated_sites.tsv.gz (VEP + ClinVar 2022 + 1000G-T2T on CHM13),
+        R/results/variants/annotated_sites.tsv.gz (VEP + 1000G-T2T on CHM13),
         <B dir>/hs37d5.sites_annotated.tsv.gz (1000G phase 3 + GIAB strata on hs37d5).
 Lift: CrossMap vcf (the documented tool; its REF==ALT and Unmap counts are logged) plus a chain-block lift
 (var_chainlift) that keeps what CrossMap drops, so every site gets a cause.
@@ -43,7 +43,7 @@ ann13 = ann13[ann13.caller == 'chm13'].assign(key=lambda d: d.chrom + ':' + d.po
 a37 = pd.read_csv(f'{WS}/B/hs37d5.sites_annotated.tsv.gz', sep='\t', dtype={'chrom': str}, low_memory=False)
 a37 = a37[a37.arm == 'hs37d5_direct'].set_index('key')
 
-# ---- VEP on the hs37d5 direct sites (same options as 13_annotate_variants.py, GRCh37 GFF + current ClinVar)
+# ---- VEP on the hs37d5 direct sites (same options as 13_annotate_variants.py, GRCh37 GFF)
 vv = f'{out}/hs37d5_direct.sites.forvep.vcf'
 order = {l.split()[0]: i for i, l in enumerate(open(V.FA['hs37d5'] + '.fai'))}
 with open(vv, 'w') as f:
@@ -53,8 +53,7 @@ with open(vv, 'w') as f:
 vo = f'{out}/hs37d5_direct.sites.vep.tsv'
 V.sh(f"vep -i {vv} -o {vo} --tab --force_overwrite --fork {T} --gff {WS}/res/gencode.v35lift37.b37.vep.gff3.gz "
      f"--fasta {V.FA['hs37d5']} --symbol --biotype --canonical --hgvs --pick --no_stats "
-     f"--custom {WS}/res/clinvar_GRCh37.vcf.gz,ClinVar,vcf,exact,0,CLNSIG,CLNREVSTAT,CLNDN "
-     f"--fields Uploaded_variation,Location,Allele,SYMBOL,BIOTYPE,Consequence,IMPACT,HGVSc,HGVSp,ClinVar_CLNSIG,ClinVar_CLNREVSTAT,ClinVar_CLNDN 2> {out}/vep_hs37d5.log")
+     f"--fields Uploaded_variation,Location,Allele,SYMBOL,BIOTYPE,Consequence,IMPACT,HGVSc,HGVSp 2> {out}/vep_hs37d5.log")
 hdr, recs = None, []
 for l in open(vo):
     if l.startswith('##'):
@@ -65,16 +64,6 @@ for l in open(vo):
     else:
         recs.append(p)
 vep37 = pd.DataFrame(recs, columns=hdr).replace('-', np.nan).drop_duplicates('Uploaded_variation').set_index('Uploaded_variation')
-
-def clin_class(x):
-    if not isinstance(x, str) or x in ('', '-'):
-        return 'not_in_clinvar'
-    lo = x.lower()
-    if 'conflicting' in lo: return 'conflicting'
-    if 'athogenic' in x: return 'P_LP'
-    if 'uncertain' in lo: return 'VUS'
-    if 'benign' in lo: return 'B_LB'
-    return 'other_clinvar'
 
 def strata_flags(df, build, names):
     beds = {n: f'{V.PACK}/{build}/strata/{n}.bed' for n in names}
@@ -140,9 +129,8 @@ for ls, libs in (('primary24', V.PRIMARY), ('all26', V.LIBS)):
             cls.append('other')
         sub.append(what if r.state in ('same_ref', 'other_has_alt', 'not_liftable', 'multiple_images') else f'{what};{r.state}')
     X['class'] = cls; X['subclass'] = sub
-    X = X.join(ann13[['SYMBOL', 'Consequence', 'IMPACT', 'ClinVar_CLNSIG', 'ClinVar_CLNREVSTAT', 'novel_vs_1KG']], on='key')
+    X = X.join(ann13[['SYMBOL', 'Consequence', 'IMPACT', 'novel_vs_1KG']], on='key')
     X['known_1kg'] = 1 - X.novel_vs_1KG.fillna(1).astype(int)
-    X['clin'] = X.ClinVar_CLNSIG.map(clin_class)
     X['direction'] = 'CHM13_high_tier_sites'
     # ------------------------------------------------------------ hs37d5 -> CHM13
     Hh = h[h.tier == 'high'].reset_index(drop=True)
@@ -187,15 +175,14 @@ for ls, libs in (('primary24', V.PRIMARY), ('all26', V.LIBS)):
             cls.append('other')
         sub.append(what if r.state in ('same_ref', 'other_has_alt', 'not_liftable', 'multiple_images') else f'{what};{r.state}')
     Y['class'] = cls; Y['subclass'] = sub
-    Y = Y.join(vep37[['SYMBOL', 'Consequence', 'IMPACT', 'ClinVar_CLNSIG', 'ClinVar_CLNREVSTAT']], on='key')
-    Y['clin'] = Y.ClinVar_CLNSIG.map(clin_class)
+    Y = Y.join(vep37[['SYMBOL', 'Consequence', 'IMPACT']], on='key')
     Y['direction'] = 'hs37d5_direct_high_tier_sites'
     Y['segdups'] = Y.stratum_segdups; Y['cds'] = Y.stratum_cds
     # ------------------------------------------------------------ summaries (long)
     def summarise(D, direction):
         for (cl, sb), g in list(D.groupby(['class', 'subclass'])) + [((cl, 'ALL'), g) for cl, g in D.groupby('class')] + [(('ALL', 'ALL'), D)]:
             snv_ = g[g.snv == 1]; tv = int((snv_.ts == 0).sum()); ge5 = g[g.npass >= 5]
-            imp = g.IMPACT.fillna('none').value_counts(); cc = g.clin.value_counts()
+            imp = g.IMPACT.fillna('none').value_counts()
             cons = g.Consequence.fillna('none').str.split(',').str[0].value_counts()
             d = {'n_sites': len(g), 'pct_of_direction_total': round(100 * len(g) / len(D), 3), 'n_snv': len(snv_), 'n_indel': len(g) - len(snv_),
                  'pct_known_1kg': round(100 * g.known_1kg.mean(), 2) if len(g) else np.nan,
@@ -206,7 +193,6 @@ for ls, libs in (('primary24', V.PRIMARY), ('all26', V.LIBS)):
                  'pct_in_segdups_own_assembly': round(100 * g.segdups.mean(), 2) if len(g) else np.nan,
                  'pct_in_cds_own_assembly': round(100 * g.cds.mean(), 2) if len(g) else np.nan,
                  **{f'n_impact_{k}': int(imp.get(k, 0)) for k in ('HIGH', 'MODERATE', 'LOW', 'MODIFIER', 'none')},
-                 **{f'n_clinvar_{k}': int(cc.get(k, 0)) for k in ('P_LP', 'conflicting', 'VUS', 'B_LB', 'other_clinvar', 'not_in_clinvar')},
                  **{f'n_consequence_{k}': int(v) for k, v in cons.head(8).items()}}
             for m, v in d.items():
                 rows.append({'direction': direction, 'library_set': ls, 'class': cl, 'subclass': sb, 'metric': m, 'value': v})
@@ -214,7 +200,7 @@ for ls, libs in (('primary24', V.PRIMARY), ('all26', V.LIBS)):
     rows.append({'direction': 'lift', 'library_set': ls, 'class': 'ALL', 'subclass': 'ALL', 'metric': 'n_chm13_high_tier_sites', 'value': len(X)})
     rows.append({'direction': 'lift', 'library_set': ls, 'class': 'ALL', 'subclass': 'ALL', 'metric': 'n_hs37d5_direct_high_tier_sites', 'value': len(Y)})
     keep = ['direction', 'key', 'chrom', 'pos', 'ref', 'alt', 'npass', 'nhet', 'exhet', 'snv', 'damage', 'known_1kg', 'n_hits', 'o_chrom', 'o_pos',
-            'sign', 'state', 'class', 'subclass', 'SYMBOL', 'Consequence', 'IMPACT', 'ClinVar_CLNSIG', 'ClinVar_CLNREVSTAT', 'segdups', 'cds']
+            'sign', 'state', 'class', 'subclass', 'SYMBOL', 'Consequence', 'IMPACT', 'segdups', 'cds']
     site_rows.append(pd.concat([X[keep], Y[keep]]).assign(library_set=ls))
 for k, v in [('crossmap_sites_lifted_all26_pass_sites', cm_n)] + [(f'crossmap_{a}', b) for a, b in cm_fail.items()]:
     rows.append({'direction': 'lift', 'library_set': 'all26', 'class': 'ALL', 'subclass': 'ALL', 'metric': k, 'value': v})

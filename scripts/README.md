@@ -1,10 +1,9 @@
 # scripts/ — core pipeline (mapping, lift-over, QC, comparison, variant calling)
 
-These are the scripts as they were run, with one change: absolute paths of the original machine were replaced by
-the environment variables `LEVIOSAM2_ADNA_ROOT` and `CONDA_ENVS_DIR` (`config/config.env`).
-Every script changes to the directory above `scripts/` and reads and writes `refs/`, `chains/`, `chains_full/`,
-`annot/`, `full/` and `results/` there. Conda environment: `leviosam` (mapping, lift, calling) and `adnaqc`
-(DamageProfiler, mapDamage, ANGSD); see `envs/`.
+
+> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
+
+These are the scripts as they were run, with one change: absolute paths of the original machine were replaced by the environment variables `LEVIOSAM2_ADNA_ROOT` and `CONDA_ENVS_DIR` (`config/config.env`). Every script changes to the directory above `scripts/` and reads and writes `refs/`, `chains/`, `chains_full/`, `annot/`, `full/` and `results/` there. Conda environment: `leviosam` (mapping, lift, calling) and `adnaqc` (DamageProfiler, mapDamage, ANGSD); see `envs/`.
 
 ## Order of use
 
@@ -16,8 +15,7 @@ Every script changes to the directory above `scripts/` and reads and writes `ref
 6. Variant calling on T2T coordinates: `12_call_variants.py prep|call|filter`, `13_annotate_variants.py`.
 7. Input audit: `audit_raw_fastqs.py`, `fastq_duplicates.py`.
 
-`workflow/full_pipeline.sh` calls these stages in order. `03_map_bwa_aln.sh`, `05_compare.py`, `07_run_cn1_arm.sh`,
-`08_reference_panel.py` and `run_pilot.sh` belong to the pilot on read subsets (`docs/PILOT_README.md`).
+`workflow/full_pipeline.sh` calls these stages in order. `03_map_bwa_aln.sh`, `05_compare.py`, `07_run_cn1_arm.sh`, `08_reference_panel.py` and `run_pilot.sh` belong to the pilot on read subsets (`docs/PILOT_README.md`).
 
 ## Files
 
@@ -55,19 +53,15 @@ Every script changes to the directory above `scripts/` and reads and writes `ref
 
 ## The ancient-DNA lift-over (`04_leviosam2_adna.sh`)
 
-levioSAM2 v0.5.0 is used with commit rules `mapq:25` and `hdist:5`, because `bwa aln` writes no alignment score and
-the published score threshold would defer every 30-60 bp read. A read in source sequence with no counterpart in the
-target (chain gaps of 5 kb or more) is committed unlifted and never forced onto a paralogue. A deferred read takes its
-record from the direct alignment of the same read to the target. Notes from the pilot:
+levioSAM2 v0.5.0 is used with commit rules `mapq:25` and `hdist:5`, because `bwa aln` writes no alignment score and the published score threshold would defer every 30-60 bp read. A read in source sequence with no counterpart in the target (chain gaps of 5 kb or more) is committed unlifted and never forced onto a paralogue. A deferred read takes its record from the direct alignment of the same read to the target. Notes from the pilot:
 
 1. `01_prepare_refs.sh`: integrity checks (NCBI md5, S3 ETag/README md5, gzip CRC), faidx, BWA indexes.
 2. `02_prepare_chains.sh` + `rename_hg19_to_b37.py`: CHM13v2 -> hg19 chain renamed to hs37d5 names (chrM chains dropped: hg19 chrM is not rCRS); `.clft` rebuilt against our `.fai`.
 3. `03_map_bwa_aln.sh`: `bwa aln -l 1024 -n 0.01 -o 2` + samse (nf-core/eager-style aDNA settings).
 4. `04_leviosam2_adna.sh`: levioSAM2 lift adapted to aDNA: commit rules `mapq:25` + `hdist:5` (bwa aln writes no AS:i, and the paper's AS >= 100 preset would defer every 30-60 bp read); deferred reads re-aligned with **bwa aln** (the upstream workflow only supports bwa mem / bowtie2 / minimap2); source-unliftable BED always committed, low-mappability target BED always deferred.
-5. `05_compare.py`: per arm yield, per-read concordance direct vs lifted, reads in source-only loci, ClinVar panel coverage.
+5. `05_compare.py`: per arm yield, per-read concordance direct vs lifted, reads in source-only loci.
 6. `06_prepare_cn1.sh` + `cn1_chain_tools.py`: CN1 chains (see below).
 7. `07_run_cn1_arm.sh`: CN1 mapping + lift to hs37d5 / GRCh38.
-8. `08_reference_panel.py`: same reads, four references: yield and non-deamination mismatches / indels per read, paired vs hs37d5 with 95% CI.
-`run_pilot.sh` runs steps 3-4 for one sample. `compare_chains.py` cross-checks two chains.
+8. `08_reference_panel.py`: same reads, four references: yield and non-deamination mismatches / indels per read, paired vs hs37d5 with 95% CI. `run_pilot.sh` runs steps 3-4 for one sample. `compare_chains.py` cross-checks two chains.
 
 The full report of the 26-library run is `docs/FULL_RUN.md`.

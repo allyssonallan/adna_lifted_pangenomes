@@ -13,7 +13,6 @@ Outputs (results/):
   read_concordance.tsv       per-read fate direct vs lifted (same locus / moved / gained / lost / both unplaced)
   source_only_loci.tsv        MAPQ>=Q CHM13 reads inside CHM13 regions that have no counterpart in hg19 / GRCh38
   source_only_top_regions.tsv the unliftable CHM13 regions receiving the most reads
-  clinvar_panel.tsv          MAPQ>=Q reads overlapping ClinVar 2-star P/LP sites and gene spans (GRCh37 arms)
 """
 import argparse
 import collections
@@ -141,12 +140,6 @@ def main():
             t = top_regions(chm, unl["hg19/GRCh37"], q)
             t.insert(0, "sample", s)
             tops.append(t)
-        for arm in ("direct_hs37d5", "lift_hs37d5"):
-            bam = f"{R}/{a.bams}/{s}/{arms[arm].format(s=s)}"
-            if os.path.exists(bam):
-                clin.append({"sample": s, "arm": arm,
-                             "reads_on_clinvar_sites": count_in_bed(bam, f"{R}/annot/clinvar_plp2star_sites.b37.bed", q),
-                             "reads_in_clinvar_gene_spans": count_in_bed(bam, f"{R}/annot/clinvar_plp2star_gene_spans.b37.bed", q)})
     OUT = f"{R}/results/{a.out or a.bams}"
     os.makedirs(OUT, exist_ok=True)
     pd.DataFrame(summ).to_csv(f"{OUT}/arm_summary.tsv", sep="\t", index=False)
@@ -154,7 +147,6 @@ def main():
     pd.DataFrame(only).to_csv(f"{OUT}/source_only_loci.tsv", sep="\t", index=False)
     if tops:
         pd.concat(tops).to_csv(f"{OUT}/source_only_top_regions.tsv", sep="\t", index=False)
-    pd.DataFrame(clin).to_csv(f"{OUT}/clinvar_panel.tsv", sep="\t", index=False)
 
 
 if __name__ == "__main__":

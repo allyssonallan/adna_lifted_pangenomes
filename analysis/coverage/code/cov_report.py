@@ -150,7 +150,7 @@ def gtab(t, r, n=10, cmrg=False, col='pooled24_diff_bp_ge1x'):
                         ff(q.pooled24_mean_depth_x_test, 1), f'{int(q.n_lib_gain_pct_ge1x)} / {int(q.n_lib_loss_pct_ge1x)}', fp(q.bh_q_pct_ge1x)])
     return md(out, ['direction', 'gene', 'CDS bp', 'pooled-24 bp ≥1× (reference arm)', 'pooled-24 bp ≥1× (test arm)', 'Δ bp ≥1×', 'pooled mean depth, reference (×)',
                     'pooled mean depth, test (×)', 'libraries gain / loss', 'BH q'])
-A('### CMRG genes (GIAB challenging medically relevant genes), CDS, lifted vs direct\n')
+A('### CMRG genes (GIAB challenging-gene benchmark), CDS, lifted vs direct\n')
 for t, r in ORDER[:4]:
     A(f'**{LAB[t]} vs {LAB[r]} — CMRG genes with the largest pooled-24 change in CDS bp ≥1×**\n'); A(gtab(t, r, 8, cmrg=True)); A('')
 # ---------------------------------------------------------------- E. ranked
@@ -274,15 +274,13 @@ B_(f'* No lifted arm changes breadth or depth by as much as 1% over chr1–22, X
    f'(bp ≥10×: {rel("chm13_to_grch38", "grch38", PC, "bp_ge10x")}).\n'
    f'* Not-difficult sequence (about 2.31 Gb in each GRC build) gains at most {rel("cn1_to_hs37d5", "hs37d5", "notdifficult")}; CDS in not-difficult sequence: {rel("cn1_to_hs37d5", "hs37d5", "cds_x_notdifficult")} (CN1→hs37d5), '
    f'{rel("chm13_to_grch38", "grch38", "cds_x_notdifficult")} (CHM13→GRCh38, a small loss).\n'
-   f'* ClinVar 2-star P/LP sites on hs37d5 ({fi(s[(s.region == "clinvar_plp2star_sites")].bed_bp.iloc[0])} positions; counts of covered positions only, no genotypes): median covered {fi(stat("cn1_to_hs37d5", "hs37d5", "clinvar_plp2star_sites", "bp_ge1x").median_ref)} in direct hs37d5; '
-   f'CN1→hs37d5 {absd("cn1_to_hs37d5", "hs37d5", "clinvar_plp2star_sites")}, CHM13→hs37d5 {absd("chm13_to_hs37d5", "hs37d5", "clinvar_plp2star_sites")} — a gain of about ten positions per library.\n'
    f'* Depth evenness (CV, Gini, E) is unchanged in practical terms.\n'
    f'* Lift-over is not loss-free: it removes coverage from chrX PAR (pair-specific), the MHC (CN1), and from a few genes entirely (section C/E lists).')
 B_('')
 B_('## Reading the tables\n')
 B_('* `cov_genome.tsv` — library × arm × scope (all contigs; chr1–22,X,Y; autosomes; chrX; chrY; chrM; other contigs): reads before/after dedup, aligned bases, bp and % of non-N reference at ≥1/3/10×, mean depth, CV, Gini, evenness E, max depth. Includes `POOLED_primary24` and `POOLED_exome23` (per-base sum of library depths).\n'
    '* `cov_contigs.tsv` — the same counts per contig.\n'
-   '* `cov_strata.tsv` — library × arm × region for every BED in `strata/` and `strata_cds/` of the arm\'s coordinate build (plus the union of CMRG gene spans and, on hs37d5, the ClinVar P/LP panel).\n'
+   '* `cov_strata.tsv` — library × arm × region for every BED in `strata/` and `strata_cds/` of the arm\'s coordinate build (plus the union of CMRG gene spans).\n'
    '* `cov_cmrg_genes.tsv` — library × arm × CMRG gene × {gene span, CDS}.\n'
    '* `cov_genes_by_build.tsv.gz` — library × arm × gene (CDS merged per gene name) for all 8 arms.\n'
    '* `cov_paired_stats.tsv` — paired statistics (median, bootstrap 95% CI, Wilcoxon p, BH, gain/loss counts) for every comparison × region × metric × library group.\n'

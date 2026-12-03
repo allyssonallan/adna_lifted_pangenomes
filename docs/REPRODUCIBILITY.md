@@ -1,5 +1,8 @@
 # Reproducibility: what is deterministic, what is seeded, what is deposited
 
+
+> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
+
 Two levels are provided (see the top-level `README.md`).
 
 | Level | Command | Input | Status |
@@ -30,15 +33,13 @@ Every script in this repository was searched for random number use, sub-sampling
 
 ## Files that depend on tool versions or on third-party resources
 
-These are deterministic for fixed inputs and versions, but are deposited because a rebuild with other versions, or
-after an upstream release, need not give the same bytes.
+These are deterministic for fixed inputs and versions, but are deposited because a rebuild with other versions, or after an upstream release, need not give the same bytes.
 
 | File(s) | Why it can change | Where |
 |---|---|---|
 | Self-built T2T-CN1 chains (to hs37d5, GRCh38, CHM13), commit-source and defer-target BEDs | minimap2, transanno and UCSC chain tools versions; no official CN1 v1.0.1 chain exists | Dryad `chains/` |
 | CHM13 chains adapted to hs37d5 names (chrM removed) | derived from the levioSAM2-experiments resources | Dryad `chains/` |
 | T2T-CN1 v1.0.1 reference with masked chrY PARs and rCRS | built by hand from the published assembly; PAR1 boundary set manually | PAR BED in Dryad `references/`; the FASTA itself only if the CN1 licence allows |
-| Region resource pack (GIAB v3.6 strata, CMRG, GENCODE v35 CDS, ClinVar 2-star panel, per build) | upstream releases; ClinVar changes weekly | Dryad `regions/` |
 | PAR-patched chains of the chrX PAR test | minimap2 version; built interactively (`analysis/coverage/code/par_fix_prepare.sh`, `par_fix_chain.py`) | Dryad `chains/` if released; summaries in `tables/cov/cov_par_fix_*` |
 | CrossRef records of the cited references | records are edited by publishers | `numbers/crossref_meta.json` |
 | Pipeline survey | repositories change; read on 1-2 December 2026 | `analysis/pipeline_survey/` |

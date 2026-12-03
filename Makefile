@@ -38,8 +38,8 @@ check:
 	$(RUN) python tests/check_reproduction.py
 
 envs-full:
-	for e in leviosam adnaqc gargammel simbench mhc-liftoff mhc-py; do \
-	  $(CONDA) env list | grep -q " $$e " || $(CONDA) env create -y -n $$e -f envs/$$e.yml; done
+	for e in leviosam adnaqc gargammel simbench mhc-liftoff mhc-py adna-fetch; do \
+	  $(CONDA) env list | awk '{print $$1}' | grep -qx "$$e" || $(CONDA) env create -y -n $$e -f envs/$$e.yml; done
 
 full:
 	bash workflow/full_pipeline.sh all

@@ -19,4 +19,5 @@ data deposit (`docs/DRYAD.md`). Per-library rows hold technical metrics only (`d
 | `newregions__cn1_class_summary.tsv` |  | seq_class, status, loci, dedup_reads, Mb, mean_samples, c5_CtoT, g3_GtoA, … (9 columns) |
 | `newregions__cn1_gained_gene_loci.tsv` |  | chrom, start, end, length_bp, genes, seq_class, status, dedup_reads, … (15 columns) |
 | `newregions__cn1_specific_loci.tsv` | CN1 sequence absent from CHM13 with read support (332 loci). | chrom, start, end, length_bp, genes, seq_class, status, dedup_reads, … (13 columns) |
+| `newregions__gained_loci_by_cohort.tsv` | Gained gene loci counted for the 24-library analysis cohort and for all 26 libraries (CHM13 and CN1; loci gained on both GRC builds). | reference, cohort, status, loci_26_libraries, loci_meeting_criteria_in_cohort |
 | `seed_validation__seed_l32_vs_l1024.tsv` |  | sample, ref, reads, q25_l1024, q25_l32, pct_change, lost, gained, … (9 columns) |

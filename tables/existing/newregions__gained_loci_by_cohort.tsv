@@ -1,0 +1,17 @@
+reference	cohort	status	loci_26_libraries	loci_meeting_criteria_in_cohort
+chm13	all_26_matching_paper	ALL_GAINED_GENES	140	140
+chm13	all_26_matching_paper	gained_both	70	70
+chm13	all_26_matching_paper	gained_hs37d5_only	27	27
+chm13	all_26_matching_paper	gained_grch38_only	43	43
+chm13	primary_raw_24	ALL_GAINED_GENES	140	136
+chm13	primary_raw_24	gained_both	70	70
+chm13	primary_raw_24	gained_hs37d5_only	27	25
+chm13	primary_raw_24	gained_grch38_only	43	41
+cn1	all_26_matching_paper	ALL_GAINED_GENES	180	180
+cn1	all_26_matching_paper	gained_both	79	79
+cn1	all_26_matching_paper	gained_hs37d5_only	31	31
+cn1	all_26_matching_paper	gained_grch38_only	70	70
+cn1	primary_raw_24	ALL_GAINED_GENES	180	173
+cn1	primary_raw_24	gained_both	79	75
+cn1	primary_raw_24	gained_hs37d5_only	31	30
+cn1	primary_raw_24	gained_grch38_only	70	68

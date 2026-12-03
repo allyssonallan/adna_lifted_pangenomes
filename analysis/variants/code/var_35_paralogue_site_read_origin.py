@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Where do the reads behind the CHM13-native paralogue-signature calls at CFH p.Ser1191Leu / p.Val1197Ala (every
-QC-passing carrier heterozygous) and KRT14 p.Arg388Cys (4 heterozygous / 2 homozygous QC-passing carriers) align when the
-same libraries are mapped directly to hs37d5?  Aggregate output only (reads per locus).
+"""Where do the reads behind the CHM13-native paralogue-artefact calls at CFH (GRCh37 1:196716319 and 1:196716337;
+every filter-passing call heterozygous) and KRT14 (GRCh37 17:39739599) align when the same libraries are mapped directly
+to hs37d5?  Aggregate output only (reads per locus); no per-individual genotype and no clinical annotation.
 Reads covering each site are taken from the existing CHM13 calling BAMs (24 primary libraries), split by the allele
 they carry, and looked up by name in the full hs37d5 direct BAMs.
-Usage: var_35_prior_site_read_origin.py <out.tsv> <concurrent scans>
+Usage: var_35_paralogue_site_read_origin.py <out.tsv> <concurrent scans>
 """
 import sys, os, subprocess, re, collections
 import pandas as pd, pysam
@@ -12,8 +12,9 @@ from concurrent.futures import ThreadPoolExecutor
 R = __import__("os").environ.get("LEVIOSAM2_ADNA_ROOT", ".")
 WS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 out, J = sys.argv[1], int(sys.argv[2])
-SITES = [('CFH_p.Ser1191Leu', 'chr1', 196093610, 'C', 'T'), ('CFH_p.Val1197Ala', 'chr1', 196093628, 'T', 'C'),
-         ('KRT14_p.Arg388Cys', 'chr17', 42438937, 'G', 'A')]
+# CHM13v2.0 coordinates of the three sites; labels give gene and GRCh37 position
+SITES = [('CFH GRCh37 1:196716319', 'chr1', 196093610, 'C', 'T'), ('CFH GRCh37 1:196716337', 'chr1', 196093628, 'T', 'C'),
+         ('KRT14 GRCh37 17:39739599', 'chr17', 42438937, 'G', 'A')]
 LIBS = [l for l in sorted(os.listdir(f'{R}/full/bams')) if not l.startswith('Brazil')]
 def one(lib):
     bam = pysam.AlignmentFile(f'{R}/full/vc/chm13/bams/{lib}.bam'); rows = []
@@ -52,5 +53,6 @@ for i in m.index:
 d['hs37d5_mapq'] = d.mapq.map(lambda q: 'mapq_ge25' if q >= 25 else 'mapq_lt25')
 a = d.groupby(['site_id', 'allele_on_chm13', 'hs37d5_locus', 'hs37d5_mapq']).agg(n_reads=('read', 'size'), n_libraries=('library', 'nunique')).reset_index()
 a['pct_of_allele_reads'] = (100 * a.n_reads / a.groupby(['site_id', 'allele_on_chm13']).n_reads.transform('sum')).round(1)
-a.sort_values(['site_id', 'allele_on_chm13', 'n_reads'], ascending=[True, True, False]).to_csv(out, sep='\t', index=False)
-print(a.sort_values(['site_id', 'allele_on_chm13', 'n_reads'], ascending=[True, True, False]).to_string(index=False))
+a = a.rename(columns={'site_id': 'site'})
+a.sort_values(['site', 'allele_on_chm13', 'n_reads'], ascending=[True, True, False]).to_csv(out, sep='\t', index=False)
+print(a.sort_values(['site', 'allele_on_chm13', 'n_reads'], ascending=[True, True, False]).to_string(index=False))

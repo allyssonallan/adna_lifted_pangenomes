@@ -111,8 +111,6 @@ for l in open(f'{A}/refs/cn1/selfchain_CN1v1.0.1_to_chm13.asm5.paf'):
     lo.append(f(ms)); hi.append(f(me))
 t=f'{OUT}/cn1/tmp.bed'; open(t,'w').write(f"chr6\t{min(lo)}\t{max(hi)}\n")
 finish('cn1','MHC',t,f'CHM13 GIAB MHC interval projected through CN1->CHM13 minimap2 asm5 primary alignments ({len(lo)} blocks; boundaries interpolated, approximate)')
-for n in('clinvar_plp2star_sites.b37','clinvar_plp2star_gene_spans.b37'):
-    t=f'{OUT}/hs37d5/tmp.bed'; sh(f"cp {A}/annot/{n}.bed {t}"); finish('hs37d5',n.replace('.b37',''),t,f'annot/{n}.bed (project ClinVar 2-star P/LP panel, GRCh37)',merge=False,sub='')
 for b in('hs37d5','grch38','chm13','cn1'):
     for s in sorted(os.listdir(f'{OUT}/{b}/strata')):
         nm=s[:-4]

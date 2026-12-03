@@ -1,5 +1,8 @@
 # analysis/variants/code/ — code of the variants analysis
 
+
+> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
+
 Run order, arguments and versions are in `../README.md`.
 
 | File | Purpose |
@@ -10,8 +13,7 @@ Run order, arguments and versions are in `../README.md`.
 | `var_22_contig_scope.py` | Contig-scope sensitivity for Part B: the direct arms call variants on the hs37d5 decoy / unplaced contigs, where no 1000 Genomes site can exist; the lifted arms carry few reads there. |
 | `var_25_site_pileup.py` | All-allele read counts at a fixed list of positions, on the calling BAMs of one arm, with the SAME read filters as the caller (bcftools mpileup -q 25 -Q 30 --max-depth 2000, BAQ on, deduplicated + 3 bp end-clipped reads). |
 | `var_27_read_trace.py` | Where do the reads behind arm-private high-tier sites sit in the other arm? (remove / add / move) |
-| `var_30_clinvar_by_arm.py` | Part D: |
-| `var_35_prior_site_read_origin.py` | Where do the reads behind the CHM13-native paralogue-signature calls at CFH p.Ser1191Leu / p.Val1197Ala (every QC-passing carrier heterozygous) and KRT14 p.Arg388Cys (4 heterozygous / 2 homozygous QC-passing carriers) align when t |
+| `var_35_paralogue_site_read_origin.py` | Where the reads behind the CHM13-native paralogue-artefact calls at *CFH* and *KRT14* align on direct hs37d5 mapping (aggregate read counts). |
 | `var_40_chm13_vs_hs37d5.py` | Part C: bring the existing CHM13-native calls into GRCh37 coordinates and compare them with the direct hs37d5 calls. |
 | `var_90_assemble.py` | Assemble the deliverable tables of the Variants track from the per-step outputs (B/, C/, D/, trace/). |
 | `var_chainlift.py` | Chain-block liftover helper (position level, both directions, with multiplicity), used to explain CrossMap results. |
