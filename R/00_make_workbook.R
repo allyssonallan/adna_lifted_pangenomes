@@ -6,7 +6,7 @@ hs <- createStyle(textDecoration = "bold", fgFill = "#0072B2", fontColour = "whi
 ts <- createStyle(textDecoration = "bold", fontSize = 13)
 addWorksheet(wb, "README")
 readme <- c(
- "T2T-first mapping and damage-aware levioSAM2 lift-over for ancient DNA: results workbook",
+ "Reference choice and levioSAM2 lift-over for ancient DNA: results workbook",
  "",
  "Cohort: 24 primary libraries (23 Lindo et al. 2016 Prince Rupert Harbour exome captures, PRJNA288803; Enoque65 shotgun, PRJEB9733) + 2 sensitivity libraries (Brazil2, Brazil12; 10% subsample of GRCh37-ordered exports, provisional, excluded from headline statistics).",
  "Arms: direct mapping to hs37d5 (GRCh37), GRCh38 no-alt, T2T-CHM13v2.0 (chrY PAR masked, rCRS) and T2T-CN1 v1.0.1 (chrY PAR masked, rCRS); levioSAM2 lift CHM13->GRCh37, CHM13->GRCh38, CN1->GRCh37, CN1->GRCh38 (aDNA wrapper: commit rules MAPQ>=25 and edit distance <=5).",

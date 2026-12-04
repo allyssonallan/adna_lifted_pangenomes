@@ -7,7 +7,7 @@ Two levels are provided (see the top-level `README.md`).
 
 | Level | Command | Input | Status |
 |---|---|---|---|
-| Paper | `./run_all.sh` or `make paper` | `tables/` in this repository | Tested: a clean run reproduces `fig_data/` (27 files), `wb/` (41 files) and all 1,537 manuscript numbers byte for byte (`tests/expected_checksums.tsv`); figures, workbook and manuscript are rebuilt from them. |
+| Paper | `./run_all.sh` or `make paper` | `tables/` in this repository | Tested: a clean run reproduces `fig_data/` (29 files), `wb/` (41 files), the synthesis tables and `numbers/N_all.json` (1,370 numbers) byte for byte (`tests/expected_checksums.tsv`); figures, workbook and manuscript are rebuilt from them. The checksums were regenerated in the referee-revision commit of December 2026 (QC flag wording in T01, terminal-damage rows removed from T04, nf-core/eager counted once, false-positive/false-negative columns in the depth series, nine-site *HLA-DQA1* figure data, revised findings table); before that commit they matched commit 2220436. |
 | Full | `./run_all.sh full` | raw reads (accessions in `config/raw_reads_manifest.tsv`) | Stages were run one by one during the project; the single driver `workflow/full_pipeline.sh` is syntax-checked only. |
 
 ## Audit of random steps
