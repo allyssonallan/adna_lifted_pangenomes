@@ -24,7 +24,7 @@ git clone https://github.com/allyssonallan/adna_lifted_pangenomes && cd adna_lif
 
 | Level | Command | What it does | Time |
 |---|---|---|---|
-| Paper | `./run_all.sh` (or `make paper`) | creates the conda environment `l2a-paper` (`envs/paper.yml`), derives figure data, workbook sheets and manuscript numbers from `tables/`, draws Figure 1 and the Supplementary Figures in R, writes the Excel workbook, builds the manuscript and Supplementary Information (Markdown, DOCX, PDF), and checks the outputs against the checksums of the submitted versions | minutes |
+| Paper | `./run_all.sh` (or `make paper`) | creates the conda environment `l2a-paper` (`envs/paper.yml`), derives figure data, workbook sheets and manuscript numbers from `tables/`, draws Figures 1-4 and the Supplementary Figures in R, writes the Excel workbook, builds the manuscript and Supplementary Information (Markdown, DOCX, PDF), and checks the outputs against the checksums of the submitted versions | minutes |
 | Full | `./run_all.sh full` | creates all environments and re-runs the pipeline from raw reads (`workflow/README.md` lists the manual prerequisites) | days of CPU, about 1.3 TB |
 
 Requirements: Linux, and conda, mamba or micromamba. What is deterministic, what is seeded and what had to be deposited is listed in `docs/REPRODUCIBILITY.md`.

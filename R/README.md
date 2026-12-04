@@ -3,7 +3,7 @@
 | File | Purpose |
 |---|---|
 | `00_make_workbook.R` | Build the results workbook from the tidy sheet TSVs in wb/ (index: wb/_index.tsv) |
-| `01_figure1.R` | ---------------- a: study design schematic ---------------- |
+| `01_figure1.R` | Main Figures 1-4 and Supplementary Figs 11-12 |
 | `02_supplementary_figures.R` | ===== Supplementary Fig. 1: authentication and QC ===== |
 | `03_supplementary_figure10.R` | ---- a: duplicate-rule sensitivity (all primary-library comparisons) |
 | `theme_adna.R` | One colour per reference, reused in every panel (Okabe-Ito based, colour-vision-deficiency safe). CN1 is the focal series. |
