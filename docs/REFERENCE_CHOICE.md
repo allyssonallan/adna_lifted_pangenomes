@@ -1,5 +1,3 @@
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 > Note (2 December 2026): the nf-core/eager 2.x `bwa aln` defaults quoted in this note are out of date; the current values are in `analysis/pipeline_survey/README.md`.
 
 # Which reference for ancient DNA, and where levioSAM2 fits

@@ -1,8 +1,5 @@
 # Validation of the hs37d5 results against the source publications
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Sources (copies in `docs/`): Lindo et al. 2016 *Nat Commun* 7:13175 (main text + Supplementary Information, MOESM669 = Europe PMC s1) and Raghavan et al. 2015 *Science* 349:aab3884 Supplementary Materials (`raghavan-sm.pdf`). All our values come from the hs37d5 BAMs of this run (`full/bams/<S>/<S>.hs37d5.bam`). Lindo 516 and 939 are not in our run (SRA uploads are GRCh37-sorted exports, not raw reads), so 23 of the 25 PRH Ancients are compared.
 
 ## 1. Lindo et al. 2016 — sample identity and data quality (Supplementary Tables 1–3)

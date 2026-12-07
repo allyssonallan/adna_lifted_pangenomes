@@ -1,8 +1,5 @@
 # Coverage track — results: breadth and depth of coverage across reference builds
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Question: *What is the performance of a new reference in horizontal coverage (breadth) and depth between the builds?*
 
 All 26 libraries × 8 BAMs (4 direct + 4 levioSAM2-lifted) were processed at full depth with one filter: mapped primary alignments, MAPQ ≥ 25, duplicates removed (`samtools markdup -r`; single-end rule: same 5′ unclipped coordinate and strand). Headline statistics use the 24 primary libraries (23 Lindo exome captures + shotgun Enoque65); Brazil2 and Brazil12 (10% subsample of GRCh37-ordered exports made upstream of this track) are a sensitivity arm and are reported separately. Methods, commands and deviations: `cov_METHODS.md`.

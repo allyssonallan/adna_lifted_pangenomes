@@ -1,8 +1,5 @@
 # Reproducibility: what is deterministic, what is seeded, what is deposited
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Two levels are provided (see the top-level `README.md`).
 
 | Level | Command | Input | Status |

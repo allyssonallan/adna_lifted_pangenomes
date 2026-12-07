@@ -1,8 +1,5 @@
 # Data governance
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 The 23 exome libraries (PRJNA288803) come from ancestors of the Metlakatla and Lax Kw'alaams First Nations and were generated under a research partnership described by Lindo et al. (2016, 2017). This repository and the data deposit follow these rules:
 
 * No health-related analysis is performed: no clinical annotation, no carrier counts, no per-individual genotypes.

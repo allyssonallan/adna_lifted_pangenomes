@@ -1,8 +1,5 @@
 # analysis/simulation/ — Mapping and variant accuracy against known truth; cost
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 **Question.** Does lifting lose mapping accuracy on simulated ancient reads of known origin (S1)? Does it change variant errors on real benchmark reads given ancient fragment lengths and damage (S2)? What does it cost (S3)?
 
 **Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `sim_*.tsv` (8 of them are in `tables/sim/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/DRYAD.md`), and `RESULTS.md` in this directory. **Environments.** `gargammel`, `leviosam`, `simbench` (rtg-tools), `adnaqc` (`envs/`). **Code.** `sim/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.

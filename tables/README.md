@@ -1,8 +1,5 @@
 # tables/ — result tables (inputs of the paper level)
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 | Directory | Produced by |
 |---|---|
 | `existing/` | `scripts/` (full run, QC, comparison, new sequence, literature validation) |

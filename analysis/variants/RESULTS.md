@@ -1,8 +1,5 @@
 # Variants track — results (`var_RESULTS.md`)
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 All numbers are read from the tables named in brackets. Unless stated otherwise: 24 primary libraries, high tier (site passes the per-genotype QC in ≥ 2 libraries). Brazil2/Brazil12 are a sensitivity arm and are not in any headline number. There is no truth set: "known" = allele present in the 1000 Genomes site list for that build, "novel" = absent; nothing is called true or error.
 
 ## 0. What was run
@@ -102,7 +99,7 @@ CHM13 high tier: 61,309 sites (FULL_RUN.md reported 61,360 with the 26-library t
 
 ## 3. Paralogue-artefact loci and HLA-DQA1 (Part D, reduced)
 
-The ClinVar panel and the other earlier health-related findings were removed from the study (December 2026). Two loci are kept as examples of reference-created paralogue artefacts, and the HLA-DQA1 SNPs as a reference-bias example.
+Two loci serve as examples of reference-created paralogue artefacts, and the HLA-DQA1 SNPs as a reference-bias example.
 
 ### 3.1 Paralogue-artefact loci by arm
 

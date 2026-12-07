@@ -1,8 +1,5 @@
 # tables/cov/ — result tables of the coverage
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Methods and column dictionaries: `analysis/coverage/README.md`. All files are tab-separated; one observation per row. Only the tables read by `derive/01_derive_tables_and_numbers.py` are kept in the repository; the complete set is in the data deposit (`docs/DRYAD.md`). Per-library rows hold technical metrics only (`docs/DATA_GOVERNANCE.md`).
 
 | File | Content | Columns |

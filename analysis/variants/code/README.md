@@ -1,8 +1,5 @@
 # analysis/variants/code/ — code of the variants analysis
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Run order, arguments and versions are in `../README.md`.
 
 | File | Purpose |

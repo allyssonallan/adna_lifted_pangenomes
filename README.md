@@ -1,8 +1,5 @@
 # adna_lifted_pangenomes
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Code for **"An East Asian telomere-to-telomere reference genome and damage-aware lift-over for ancient Indigenous American DNA"**: the levioSAM2 experiments (Chen et al. 2024, *Nat. Methods* 21, 41-49) repeated under ancient-DNA conditions. The same reads of 24 ancient Indigenous American libraries are mapped to GRCh37 (hs37d5), GRCh38, T2T-CHM13v2.0 and T2T-CN1 v1.0.1; the T2T alignments are lifted into GRC coordinates with levioSAM2 rules adapted to short, deaminated reads; and the routes are compared for divergence, breadth and depth, accuracy on simulated and benchmark data, variant calls, the MHC, and support in current ancient-DNA pipelines.
 
 ## Main results

@@ -1,8 +1,5 @@
 # analysis/ — the five analysis tracks
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 | Directory | Question | Main outputs |
 |---|---|---|
 | `coverage/` | breadth and depth by reference and lift route; duplicate-rule sensitivity; chrX PAR and chrY losses | `tables/cov/` |
