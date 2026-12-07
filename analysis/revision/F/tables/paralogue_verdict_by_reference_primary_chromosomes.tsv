@@ -1,0 +1,5 @@
+calling_reference	absent_sequence_artefact	moved_no_paralogue_detected	not_paralogue	paralogue_artefact	paralogue_reads_not_moved	reference_allele_difference	unresolved	total_private
+T2T-CHM13	56	125	118	427	299	9072	0	10097
+T2T-CN1	64	102	87	551	341	7720	0	8865
+GRCh37	2	14	9	104	124	994	0	1247
+GRCh38	5	79	61	371	384	558	4	1462

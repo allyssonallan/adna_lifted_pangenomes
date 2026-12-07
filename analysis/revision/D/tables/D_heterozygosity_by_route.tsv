@@ -1,0 +1,757 @@
+library	library_group	route	min_depth_all_routes	n_sites	two_read_mismatch_rate	tr_ci_lo	tr_ci_hi	het_call_fraction	hc_ci_lo	hc_ci_hi
+Brazil12	sensitivity_Brazil	hs37d5_direct	10	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	10	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	10	0						
+Brazil12	sensitivity_Brazil	grch38_direct	10	0						
+Brazil12	sensitivity_Brazil	grch38_from_chm13	10	0						
+Brazil12	sensitivity_Brazil	grch38_from_cn1	10	0						
+Brazil12	sensitivity_Brazil	chm13_direct	10	0						
+Brazil12	sensitivity_Brazil	cn1_direct	10	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Brazil12	sensitivity_Brazil	grch38_from_chm13_minus_grch38_direct	10	0						
+Brazil12	sensitivity_Brazil	grch38_from_cn1_minus_grch38_direct	10	0						
+Brazil12	sensitivity_Brazil	chm13_direct_minus_hs37d5_direct	10	0						
+Brazil12	sensitivity_Brazil	cn1_direct_minus_hs37d5_direct	10	0						
+Brazil12	sensitivity_Brazil	hs37d5_direct	20	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	20	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	20	0						
+Brazil12	sensitivity_Brazil	grch38_direct	20	0						
+Brazil12	sensitivity_Brazil	grch38_from_chm13	20	0						
+Brazil12	sensitivity_Brazil	grch38_from_cn1	20	0						
+Brazil12	sensitivity_Brazil	chm13_direct	20	0						
+Brazil12	sensitivity_Brazil	cn1_direct	20	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Brazil12	sensitivity_Brazil	grch38_from_chm13_minus_grch38_direct	20	0						
+Brazil12	sensitivity_Brazil	grch38_from_cn1_minus_grch38_direct	20	0						
+Brazil12	sensitivity_Brazil	chm13_direct_minus_hs37d5_direct	20	0						
+Brazil12	sensitivity_Brazil	cn1_direct_minus_hs37d5_direct	20	0						
+Brazil2	sensitivity_Brazil	hs37d5_direct	10	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	10	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	10	0						
+Brazil2	sensitivity_Brazil	grch38_direct	10	0						
+Brazil2	sensitivity_Brazil	grch38_from_chm13	10	0						
+Brazil2	sensitivity_Brazil	grch38_from_cn1	10	0						
+Brazil2	sensitivity_Brazil	chm13_direct	10	0						
+Brazil2	sensitivity_Brazil	cn1_direct	10	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Brazil2	sensitivity_Brazil	grch38_from_chm13_minus_grch38_direct	10	0						
+Brazil2	sensitivity_Brazil	grch38_from_cn1_minus_grch38_direct	10	0						
+Brazil2	sensitivity_Brazil	chm13_direct_minus_hs37d5_direct	10	0						
+Brazil2	sensitivity_Brazil	cn1_direct_minus_hs37d5_direct	10	0						
+Brazil2	sensitivity_Brazil	hs37d5_direct	20	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	20	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	20	0						
+Brazil2	sensitivity_Brazil	grch38_direct	20	0						
+Brazil2	sensitivity_Brazil	grch38_from_chm13	20	0						
+Brazil2	sensitivity_Brazil	grch38_from_cn1	20	0						
+Brazil2	sensitivity_Brazil	chm13_direct	20	0						
+Brazil2	sensitivity_Brazil	cn1_direct	20	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Brazil2	sensitivity_Brazil	grch38_from_chm13_minus_grch38_direct	20	0						
+Brazil2	sensitivity_Brazil	grch38_from_cn1_minus_grch38_direct	20	0						
+Brazil2	sensitivity_Brazil	chm13_direct_minus_hs37d5_direct	20	0						
+Brazil2	sensitivity_Brazil	cn1_direct_minus_hs37d5_direct	20	0						
+Enoque65	primary24	hs37d5_direct	10	0						
+Enoque65	primary24	hs37d5_from_chm13	10	0						
+Enoque65	primary24	hs37d5_from_cn1	10	0						
+Enoque65	primary24	grch38_direct	10	0						
+Enoque65	primary24	grch38_from_chm13	10	0						
+Enoque65	primary24	grch38_from_cn1	10	0						
+Enoque65	primary24	chm13_direct	10	0						
+Enoque65	primary24	cn1_direct	10	0						
+Enoque65	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Enoque65	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Enoque65	primary24	grch38_from_chm13_minus_grch38_direct	10	0						
+Enoque65	primary24	grch38_from_cn1_minus_grch38_direct	10	0						
+Enoque65	primary24	chm13_direct_minus_hs37d5_direct	10	0						
+Enoque65	primary24	cn1_direct_minus_hs37d5_direct	10	0						
+Enoque65	primary24	hs37d5_direct	20	0						
+Enoque65	primary24	hs37d5_from_chm13	20	0						
+Enoque65	primary24	hs37d5_from_cn1	20	0						
+Enoque65	primary24	grch38_direct	20	0						
+Enoque65	primary24	grch38_from_chm13	20	0						
+Enoque65	primary24	grch38_from_cn1	20	0						
+Enoque65	primary24	chm13_direct	20	0						
+Enoque65	primary24	cn1_direct	20	0						
+Enoque65	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Enoque65	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Enoque65	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Enoque65	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Enoque65	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Enoque65	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo125	primary24	hs37d5_direct	10	0						
+Lindo125	primary24	hs37d5_from_chm13	10	0						
+Lindo125	primary24	hs37d5_from_cn1	10	0						
+Lindo125	primary24	grch38_direct	10	0						
+Lindo125	primary24	grch38_from_chm13	10	0						
+Lindo125	primary24	grch38_from_cn1	10	0						
+Lindo125	primary24	chm13_direct	10	0						
+Lindo125	primary24	cn1_direct	10	0						
+Lindo125	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Lindo125	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Lindo125	primary24	grch38_from_chm13_minus_grch38_direct	10	0						
+Lindo125	primary24	grch38_from_cn1_minus_grch38_direct	10	0						
+Lindo125	primary24	chm13_direct_minus_hs37d5_direct	10	0						
+Lindo125	primary24	cn1_direct_minus_hs37d5_direct	10	0						
+Lindo125	primary24	hs37d5_direct	20	0						
+Lindo125	primary24	hs37d5_from_chm13	20	0						
+Lindo125	primary24	hs37d5_from_cn1	20	0						
+Lindo125	primary24	grch38_direct	20	0						
+Lindo125	primary24	grch38_from_chm13	20	0						
+Lindo125	primary24	grch38_from_cn1	20	0						
+Lindo125	primary24	chm13_direct	20	0						
+Lindo125	primary24	cn1_direct	20	0						
+Lindo125	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo125	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo125	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo125	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo125	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo125	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo158	primary24	hs37d5_direct	10	243	0.0685659	0.050285	0.0904231	0.119342	0.0842857	0.164504
+Lindo158	primary24	hs37d5_from_chm13	10	243	0.0685659	0.050285	0.0904231	0.119342	0.0842857	0.164504
+Lindo158	primary24	hs37d5_from_cn1	10	243	0.0685659	0.050285	0.0904231	0.119342	0.0842857	0.164504
+Lindo158	primary24	grch38_direct	10	243	0.0685659	0.050285	0.0904231	0.119342	0.0842857	0.164504
+Lindo158	primary24	grch38_from_chm13	10	243	0.0685659	0.050285	0.0904231	0.119342	0.0842857	0.164504
+Lindo158	primary24	grch38_from_cn1	10	243	0.0685659	0.050285	0.0904231	0.119342	0.0842857	0.164504
+Lindo158	primary24	chm13_direct	10	243	0.0682714	0.0500862	0.0901542	0.119342	0.0842857	0.164504
+Lindo158	primary24	cn1_direct	10	243	0.0685676	0.0503722	0.0905145	0.119342	0.0842857	0.164504
+Lindo158	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	243	0	0	0	0	0	0
+Lindo158	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	243	0	0	0	0	0	0
+Lindo158	primary24	grch38_from_chm13_minus_grch38_direct	10	243	0	0	0	0	0	0
+Lindo158	primary24	grch38_from_cn1_minus_grch38_direct	10	243	0	0	0	0	0	0
+Lindo158	primary24	chm13_direct_minus_hs37d5_direct	10	243	-0.00029445	-0.000954785	0	0	0	0
+Lindo158	primary24	cn1_direct_minus_hs37d5_direct	10	243	1.78148e-06	-0.000281857	0.000292107	0	0	0
+Lindo158	primary24	hs37d5_direct	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	hs37d5_from_chm13	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	hs37d5_from_cn1	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	grch38_direct	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	grch38_from_chm13	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	grch38_from_cn1	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	chm13_direct	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	cn1_direct	20	9	0.124255	0	0.301443	0.222222	0	0.6
+Lindo158	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	9	0	0	0	0	0	0
+Lindo158	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	9	0	0	0	0	0	0
+Lindo158	primary24	grch38_from_chm13_minus_grch38_direct	20	9	0	0	0	0	0	0
+Lindo158	primary24	grch38_from_cn1_minus_grch38_direct	20	9	0	0	0	0	0	0
+Lindo158	primary24	chm13_direct_minus_hs37d5_direct	20	9	0	0	0	0	0	0
+Lindo158	primary24	cn1_direct_minus_hs37d5_direct	20	9	0	0	0	0	0	0
+Lindo163	primary24	hs37d5_direct	10	0						
+Lindo163	primary24	hs37d5_from_chm13	10	0						
+Lindo163	primary24	hs37d5_from_cn1	10	0						
+Lindo163	primary24	grch38_direct	10	0						
+Lindo163	primary24	grch38_from_chm13	10	0						
+Lindo163	primary24	grch38_from_cn1	10	0						
+Lindo163	primary24	chm13_direct	10	0						
+Lindo163	primary24	cn1_direct	10	0						
+Lindo163	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Lindo163	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Lindo163	primary24	grch38_from_chm13_minus_grch38_direct	10	0						
+Lindo163	primary24	grch38_from_cn1_minus_grch38_direct	10	0						
+Lindo163	primary24	chm13_direct_minus_hs37d5_direct	10	0						
+Lindo163	primary24	cn1_direct_minus_hs37d5_direct	10	0						
+Lindo163	primary24	hs37d5_direct	20	0						
+Lindo163	primary24	hs37d5_from_chm13	20	0						
+Lindo163	primary24	hs37d5_from_cn1	20	0						
+Lindo163	primary24	grch38_direct	20	0						
+Lindo163	primary24	grch38_from_chm13	20	0						
+Lindo163	primary24	grch38_from_cn1	20	0						
+Lindo163	primary24	chm13_direct	20	0						
+Lindo163	primary24	cn1_direct	20	0						
+Lindo163	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo163	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo163	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo163	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo163	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo163	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo167	primary24	hs37d5_direct	10	0						
+Lindo167	primary24	hs37d5_from_chm13	10	0						
+Lindo167	primary24	hs37d5_from_cn1	10	0						
+Lindo167	primary24	grch38_direct	10	0						
+Lindo167	primary24	grch38_from_chm13	10	0						
+Lindo167	primary24	grch38_from_cn1	10	0						
+Lindo167	primary24	chm13_direct	10	0						
+Lindo167	primary24	cn1_direct	10	0						
+Lindo167	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Lindo167	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Lindo167	primary24	grch38_from_chm13_minus_grch38_direct	10	0						
+Lindo167	primary24	grch38_from_cn1_minus_grch38_direct	10	0						
+Lindo167	primary24	chm13_direct_minus_hs37d5_direct	10	0						
+Lindo167	primary24	cn1_direct_minus_hs37d5_direct	10	0						
+Lindo167	primary24	hs37d5_direct	20	0						
+Lindo167	primary24	hs37d5_from_chm13	20	0						
+Lindo167	primary24	hs37d5_from_cn1	20	0						
+Lindo167	primary24	grch38_direct	20	0						
+Lindo167	primary24	grch38_from_chm13	20	0						
+Lindo167	primary24	grch38_from_cn1	20	0						
+Lindo167	primary24	chm13_direct	20	0						
+Lindo167	primary24	cn1_direct	20	0						
+Lindo167	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo167	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo167	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo167	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo167	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo167	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo168	primary24	hs37d5_direct	10	2498	0.101257	0.0926173	0.109995	0.186549	0.169524	0.204597
+Lindo168	primary24	hs37d5_from_chm13	10	2498	0.101173	0.0924136	0.109866	0.186549	0.169524	0.204597
+Lindo168	primary24	hs37d5_from_cn1	10	2498	0.101182	0.0924701	0.109907	0.186549	0.169524	0.204597
+Lindo168	primary24	grch38_direct	10	2498	0.101198	0.0924589	0.109902	0.186549	0.169524	0.204597
+Lindo168	primary24	grch38_from_chm13	10	2498	0.101173	0.0924136	0.109866	0.186549	0.169524	0.204597
+Lindo168	primary24	grch38_from_cn1	10	2498	0.101182	0.0924701	0.109907	0.186549	0.169524	0.204597
+Lindo168	primary24	chm13_direct	10	2498	0.101087	0.0924001	0.109852	0.186549	0.169524	0.204597
+Lindo168	primary24	cn1_direct	10	2498	0.101079	0.0923815	0.109776	0.18695	0.169905	0.205196
+Lindo168	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	2498	-8.46441e-05	-0.000273041	6.09338e-05	0	0	0
+Lindo168	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	2498	-7.5519e-05	-0.00022113	1.3343e-05	0	0	0
+Lindo168	primary24	grch38_from_chm13_minus_grch38_direct	10	2498	-2.51093e-05	-0.000149895	7.92925e-05	0	0	0
+Lindo168	primary24	grch38_from_cn1_minus_grch38_direct	10	2498	-1.59842e-05	-6.31509e-05	1.66899e-05	0	0	0
+Lindo168	primary24	chm13_direct_minus_hs37d5_direct	10	2498	-0.000169771	-0.000389949	9.13099e-06	0	0	0
+Lindo168	primary24	cn1_direct_minus_hs37d5_direct	10	2498	-0.000177774	-0.000386605	-6.83136e-06	0.00040032	0	0.00128261
+Lindo168	primary24	hs37d5_direct	20	639	0.0943469	0.0777034	0.109993	0.179969	0.146599	0.21287
+Lindo168	primary24	hs37d5_from_chm13	20	639	0.0943513	0.077712	0.109997	0.179969	0.146599	0.21287
+Lindo168	primary24	hs37d5_from_cn1	20	639	0.0943721	0.0777125	0.109997	0.179969	0.146599	0.21287
+Lindo168	primary24	grch38_direct	20	639	0.0943469	0.0777034	0.109993	0.179969	0.146599	0.21287
+Lindo168	primary24	grch38_from_chm13	20	639	0.0943513	0.077712	0.109997	0.179969	0.146599	0.21287
+Lindo168	primary24	grch38_from_cn1	20	639	0.0943721	0.0777125	0.109997	0.179969	0.146599	0.21287
+Lindo168	primary24	chm13_direct	20	639	0.0942288	0.0776392	0.109906	0.179969	0.146599	0.21287
+Lindo168	primary24	cn1_direct	20	639	0.0942702	0.0776517	0.109904	0.179969	0.146599	0.21287
+Lindo168	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	639	4.31439e-06	0	1.36705e-05	0	0	0
+Lindo168	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	639	2.51803e-05	0	7.50828e-05	0	0	0
+Lindo168	primary24	grch38_from_chm13_minus_grch38_direct	20	639	4.31439e-06	0	1.36705e-05	0	0	0
+Lindo168	primary24	grch38_from_cn1_minus_grch38_direct	20	639	2.51803e-05	0	7.50828e-05	0	0	0
+Lindo168	primary24	chm13_direct_minus_hs37d5_direct	20	639	-0.000118138	-0.000483387	3.62647e-05	0	0	0
+Lindo168	primary24	cn1_direct_minus_hs37d5_direct	20	639	-7.6734e-05	-0.000429419	0.000111094	0	0	0
+Lindo181	primary24	hs37d5_direct	10	2741	0.0925087	0.08518	0.10006	0.175848	0.160796	0.191705
+Lindo181	primary24	hs37d5_from_chm13	10	2741	0.0925088	0.0851799	0.100041	0.175848	0.160796	0.191705
+Lindo181	primary24	hs37d5_from_cn1	10	2741	0.0925094	0.0851719	0.100037	0.175848	0.160796	0.191705
+Lindo181	primary24	grch38_direct	10	2741	0.0925087	0.08518	0.10006	0.175848	0.160796	0.191705
+Lindo181	primary24	grch38_from_chm13	10	2741	0.0925088	0.0851799	0.100041	0.175848	0.160796	0.191705
+Lindo181	primary24	grch38_from_cn1	10	2741	0.0925094	0.0851719	0.100037	0.175848	0.160796	0.191705
+Lindo181	primary24	chm13_direct	10	2741	0.0925548	0.0852565	0.100207	0.176213	0.161178	0.19196
+Lindo181	primary24	cn1_direct	10	2741	0.0924644	0.0851462	0.100006	0.175848	0.160796	0.191705
+Lindo181	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	2741	1.36538e-07	-4.90667e-05	3.93802e-05	0	0	0
+Lindo181	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	2741	7.68278e-07	-4.70815e-05	4.25763e-05	0	0	0
+Lindo181	primary24	grch38_from_chm13_minus_grch38_direct	10	2741	1.36538e-07	-4.90667e-05	3.93802e-05	0	0	0
+Lindo181	primary24	grch38_from_cn1_minus_grch38_direct	10	2741	7.68278e-07	-4.70815e-05	4.25763e-05	0	0	0
+Lindo181	primary24	chm13_direct_minus_hs37d5_direct	10	2741	4.61671e-05	-0.000101848	0.000215687	0.00036483	0	0.00113132
+Lindo181	primary24	cn1_direct_minus_hs37d5_direct	10	2741	-4.42919e-05	-0.000142303	3.64863e-05	0	0	0
+Lindo181	primary24	hs37d5_direct	20	649	0.10125	0.0872868	0.116533	0.204931	0.176002	0.235756
+Lindo181	primary24	hs37d5_from_chm13	20	649	0.101177	0.0872832	0.116422	0.204931	0.176002	0.235756
+Lindo181	primary24	hs37d5_from_cn1	20	649	0.101161	0.0872832	0.116421	0.204931	0.176002	0.235756
+Lindo181	primary24	grch38_direct	20	649	0.10125	0.0872868	0.116533	0.204931	0.176002	0.235756
+Lindo181	primary24	grch38_from_chm13	20	649	0.101177	0.0872832	0.116422	0.204931	0.176002	0.235756
+Lindo181	primary24	grch38_from_cn1	20	649	0.101161	0.0872832	0.116421	0.204931	0.176002	0.235756
+Lindo181	primary24	chm13_direct	20	649	0.10126	0.0873743	0.116524	0.206471	0.177099	0.236811
+Lindo181	primary24	cn1_direct	20	649	0.101161	0.0872832	0.116421	0.204931	0.176002	0.235756
+Lindo181	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	649	-7.30015e-05	-0.00023	0	0	0	0
+Lindo181	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	649	-8.90102e-05	-0.000254562	0	0	0	0
+Lindo181	primary24	grch38_from_chm13_minus_grch38_direct	20	649	-7.30015e-05	-0.00023	0	0	0	0
+Lindo181	primary24	grch38_from_cn1_minus_grch38_direct	20	649	-8.90102e-05	-0.000254562	0	0	0	0
+Lindo181	primary24	chm13_direct_minus_hs37d5_direct	20	649	1.0487e-05	-0.00021175	0.000250692	0.00154083	0	0.00484692
+Lindo181	primary24	cn1_direct_minus_hs37d5_direct	20	649	-8.90102e-05	-0.000254562	0	0	0	0
+Lindo300	primary24	hs37d5_direct	10	19	0.148481	0.0329509	0.254122	0.315789	0.0831731	0.529412
+Lindo300	primary24	hs37d5_from_chm13	10	19	0.147045	0.0329509	0.250921	0.315789	0.0831731	0.529412
+Lindo300	primary24	hs37d5_from_cn1	10	19	0.147045	0.0329509	0.250921	0.315789	0.0831731	0.529412
+Lindo300	primary24	grch38_direct	10	19	0.148481	0.0329509	0.254122	0.315789	0.0831731	0.529412
+Lindo300	primary24	grch38_from_chm13	10	19	0.147045	0.0329509	0.250921	0.315789	0.0831731	0.529412
+Lindo300	primary24	grch38_from_cn1	10	19	0.147045	0.0329509	0.250921	0.315789	0.0831731	0.529412
+Lindo300	primary24	chm13_direct	10	19	0.142739	0.0305135	0.244753	0.263158	0	0.466667
+Lindo300	primary24	cn1_direct	10	19	0.142739	0.0305135	0.244753	0.263158	0	0.466667
+Lindo300	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	19	-0.00143541	-0.00496458	0	0	0	0
+Lindo300	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	19	-0.00143541	-0.00496458	0	0	0	0
+Lindo300	primary24	grch38_from_chm13_minus_grch38_direct	10	19	-0.00143541	-0.00496458	0	0	0	0
+Lindo300	primary24	grch38_from_cn1_minus_grch38_direct	10	19	-0.00143541	-0.00496458	0	0	0	0
+Lindo300	primary24	chm13_direct_minus_hs37d5_direct	10	19	-0.00574163	-0.0198583	0	-0.0526316	-0.182035	0
+Lindo300	primary24	cn1_direct_minus_hs37d5_direct	10	19	-0.00574163	-0.0198583	0	-0.0526316	-0.182035	0
+Lindo300	primary24	hs37d5_direct	20	0						
+Lindo300	primary24	hs37d5_from_chm13	20	0						
+Lindo300	primary24	hs37d5_from_cn1	20	0						
+Lindo300	primary24	grch38_direct	20	0						
+Lindo300	primary24	grch38_from_chm13	20	0						
+Lindo300	primary24	grch38_from_cn1	20	0						
+Lindo300	primary24	chm13_direct	20	0						
+Lindo300	primary24	cn1_direct	20	0						
+Lindo300	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo300	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo300	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo300	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo300	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo300	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo302	primary24	hs37d5_direct	10	1777	0.0904542	0.0812023	0.0996036	0.177265	0.158789	0.195925
+Lindo302	primary24	hs37d5_from_chm13	10	1777	0.0904357	0.081175	0.0995362	0.177265	0.158789	0.195925
+Lindo302	primary24	hs37d5_from_cn1	10	1777	0.0905482	0.0813712	0.0997352	0.177265	0.158789	0.195925
+Lindo302	primary24	grch38_direct	10	1777	0.0904486	0.0811972	0.0996032	0.177265	0.158789	0.195925
+Lindo302	primary24	grch38_from_chm13	10	1777	0.0904339	0.0811732	0.0995361	0.177265	0.158789	0.195925
+Lindo302	primary24	grch38_from_cn1	10	1777	0.0905482	0.0813712	0.0997352	0.177265	0.158789	0.195925
+Lindo302	primary24	chm13_direct	10	1777	0.0903574	0.0810912	0.0994466	0.177265	0.158789	0.195925
+Lindo302	primary24	cn1_direct	10	1777	0.0906275	0.0813568	0.0999425	0.177265	0.158789	0.195925
+Lindo302	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	1777	-1.85658e-05	-6.22782e-05	1.65567e-05	0	0	0
+Lindo302	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	1777	9.3988e-05	-1.19556e-05	0.00030517	0	0	0
+Lindo302	primary24	grch38_from_chm13_minus_grch38_direct	10	1777	-1.46538e-05	-5.69323e-05	1.80142e-05	0	0	0
+Lindo302	primary24	grch38_from_cn1_minus_grch38_direct	10	1777	9.96315e-05	0	0.000311122	0	0	0
+Lindo302	primary24	chm13_direct_minus_hs37d5_direct	10	1777	-9.6881e-05	-0.000255568	4.6085e-05	0	0	0
+Lindo302	primary24	cn1_direct_minus_hs37d5_direct	10	1777	0.000173256	-7.02203e-05	0.000545025	0	0	0
+Lindo302	primary24	hs37d5_direct	20	668	0.0906984	0.0754075	0.106822	0.179641	0.149276	0.212273
+Lindo302	primary24	hs37d5_from_chm13	20	668	0.0907055	0.075356	0.10682	0.179641	0.149276	0.212273
+Lindo302	primary24	hs37d5_from_cn1	20	668	0.0906989	0.0753543	0.106806	0.179641	0.149276	0.212273
+Lindo302	primary24	grch38_direct	20	668	0.0906834	0.0753497	0.106789	0.179641	0.149276	0.212273
+Lindo302	primary24	grch38_from_chm13	20	668	0.0907009	0.0753543	0.10682	0.179641	0.149276	0.212273
+Lindo302	primary24	grch38_from_cn1	20	668	0.0906989	0.0753543	0.106806	0.179641	0.149276	0.212273
+Lindo302	primary24	chm13_direct	20	668	0.0906027	0.075257	0.106639	0.179641	0.149276	0.212273
+Lindo302	primary24	cn1_direct	20	668	0.0907873	0.0754769	0.106987	0.179641	0.149276	0.212273
+Lindo302	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	668	7.14205e-06	-3.56636e-05	5.78128e-05	0	0	0
+Lindo302	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	668	5.23983e-07	-4.29806e-05	4.84977e-05	0	0	0
+Lindo302	primary24	grch38_from_chm13_minus_grch38_direct	20	668	1.75486e-05	-8.57202e-06	6.25659e-05	0	0	0
+Lindo302	primary24	grch38_from_cn1_minus_grch38_direct	20	668	1.55367e-05	0	5.86609e-05	0	0	0
+Lindo302	primary24	chm13_direct_minus_hs37d5_direct	20	668	-9.56832e-05	-0.000410735	0.000138103	0	0	0
+Lindo302	primary24	cn1_direct_minus_hs37d5_direct	20	668	8.88573e-05	-3.73154e-05	0.000256406	0	0	0
+Lindo311	primary24	hs37d5_direct	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	hs37d5_from_chm13	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	hs37d5_from_cn1	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	grch38_direct	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	grch38_from_chm13	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	grch38_from_cn1	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	chm13_direct	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	cn1_direct	10	82	0.0600911	0.0301973	0.0949268	0.109756	0.0487805	0.181818
+Lindo311	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	82	0	0	0	0	0	0
+Lindo311	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	82	0	0	0	0	0	0
+Lindo311	primary24	grch38_from_chm13_minus_grch38_direct	10	82	0	0	0	0	0	0
+Lindo311	primary24	grch38_from_cn1_minus_grch38_direct	10	82	0	0	0	0	0	0
+Lindo311	primary24	chm13_direct_minus_hs37d5_direct	10	82	0	0	0	0	0	0
+Lindo311	primary24	cn1_direct_minus_hs37d5_direct	10	82	0	0	0	0	0	0
+Lindo311	primary24	hs37d5_direct	20	0						
+Lindo311	primary24	hs37d5_from_chm13	20	0						
+Lindo311	primary24	hs37d5_from_cn1	20	0						
+Lindo311	primary24	grch38_direct	20	0						
+Lindo311	primary24	grch38_from_chm13	20	0						
+Lindo311	primary24	grch38_from_cn1	20	0						
+Lindo311	primary24	chm13_direct	20	0						
+Lindo311	primary24	cn1_direct	20	0						
+Lindo311	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo311	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo311	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo311	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo311	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo311	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo318	primary24	hs37d5_direct	10	0						
+Lindo318	primary24	hs37d5_from_chm13	10	0						
+Lindo318	primary24	hs37d5_from_cn1	10	0						
+Lindo318	primary24	grch38_direct	10	0						
+Lindo318	primary24	grch38_from_chm13	10	0						
+Lindo318	primary24	grch38_from_cn1	10	0						
+Lindo318	primary24	chm13_direct	10	0						
+Lindo318	primary24	cn1_direct	10	0						
+Lindo318	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Lindo318	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Lindo318	primary24	grch38_from_chm13_minus_grch38_direct	10	0						
+Lindo318	primary24	grch38_from_cn1_minus_grch38_direct	10	0						
+Lindo318	primary24	chm13_direct_minus_hs37d5_direct	10	0						
+Lindo318	primary24	cn1_direct_minus_hs37d5_direct	10	0						
+Lindo318	primary24	hs37d5_direct	20	0						
+Lindo318	primary24	hs37d5_from_chm13	20	0						
+Lindo318	primary24	hs37d5_from_cn1	20	0						
+Lindo318	primary24	grch38_direct	20	0						
+Lindo318	primary24	grch38_from_chm13	20	0						
+Lindo318	primary24	grch38_from_cn1	20	0						
+Lindo318	primary24	chm13_direct	20	0						
+Lindo318	primary24	cn1_direct	20	0						
+Lindo318	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo318	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo318	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo318	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo318	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo318	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo322	primary24	hs37d5_direct	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	hs37d5_from_chm13	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	hs37d5_from_cn1	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	grch38_direct	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	grch38_from_chm13	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	grch38_from_cn1	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	chm13_direct	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	cn1_direct	10	4	0.183333	0	0.533333	0.25	0	1
+Lindo322	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	4	0	0	0	0	0	0
+Lindo322	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	4	0	0	0	0	0	0
+Lindo322	primary24	grch38_from_chm13_minus_grch38_direct	10	4	0	0	0	0	0	0
+Lindo322	primary24	grch38_from_cn1_minus_grch38_direct	10	4	0	0	0	0	0	0
+Lindo322	primary24	chm13_direct_minus_hs37d5_direct	10	4	0	0	0	0	0	0
+Lindo322	primary24	cn1_direct_minus_hs37d5_direct	10	4	0	0	0	0	0	0
+Lindo322	primary24	hs37d5_direct	20	0						
+Lindo322	primary24	hs37d5_from_chm13	20	0						
+Lindo322	primary24	hs37d5_from_cn1	20	0						
+Lindo322	primary24	grch38_direct	20	0						
+Lindo322	primary24	grch38_from_chm13	20	0						
+Lindo322	primary24	grch38_from_cn1	20	0						
+Lindo322	primary24	chm13_direct	20	0						
+Lindo322	primary24	cn1_direct	20	0						
+Lindo322	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo322	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo322	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo322	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo322	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo322	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo357	primary24	hs37d5_direct	10	1326	0.102045	0.0916616	0.111859	0.186275	0.165	0.206314
+Lindo357	primary24	hs37d5_from_chm13	10	1326	0.102052	0.0917876	0.111892	0.186275	0.165	0.206314
+Lindo357	primary24	hs37d5_from_cn1	10	1326	0.102218	0.0917998	0.112122	0.186275	0.165	0.206314
+Lindo357	primary24	grch38_direct	10	1326	0.102045	0.0916616	0.111859	0.186275	0.165	0.206314
+Lindo357	primary24	grch38_from_chm13	10	1326	0.102052	0.0917876	0.111892	0.186275	0.165	0.206314
+Lindo357	primary24	grch38_from_cn1	10	1326	0.102218	0.0917998	0.112122	0.186275	0.165	0.206314
+Lindo357	primary24	chm13_direct	10	1326	0.101711	0.0912883	0.111495	0.186275	0.165729	0.206314
+Lindo357	primary24	cn1_direct	10	1326	0.102137	0.0914951	0.112043	0.186275	0.165	0.206314
+Lindo357	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	1326	7.6833e-06	-0.000137992	0.000185583	0	0	0
+Lindo357	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	1326	0.000173062	-0.000106791	0.000662219	0	0	0
+Lindo357	primary24	grch38_from_chm13_minus_grch38_direct	10	1326	7.6833e-06	-0.000137992	0.000185583	0	0	0
+Lindo357	primary24	grch38_from_cn1_minus_grch38_direct	10	1326	0.000173062	-0.000106791	0.000662219	0	0	0
+Lindo357	primary24	chm13_direct_minus_hs37d5_direct	10	1326	-0.000333219	-0.00089085	0.000102134	0	-0.00222449	0.0021649
+Lindo357	primary24	cn1_direct_minus_hs37d5_direct	10	1326	9.20744e-05	-0.000391655	0.000681627	0	0	0
+Lindo357	primary24	hs37d5_direct	20	153	0.102382	0.0732812	0.135067	0.189542	0.129624	0.257361
+Lindo357	primary24	hs37d5_from_chm13	20	153	0.102316	0.0732198	0.134992	0.189542	0.129624	0.257361
+Lindo357	primary24	hs37d5_from_cn1	20	153	0.102316	0.0732198	0.134992	0.189542	0.129624	0.257361
+Lindo357	primary24	grch38_direct	20	153	0.102382	0.0732812	0.135067	0.189542	0.129624	0.257361
+Lindo357	primary24	grch38_from_chm13	20	153	0.102316	0.0732198	0.134992	0.189542	0.129624	0.257361
+Lindo357	primary24	grch38_from_cn1	20	153	0.102316	0.0732198	0.134992	0.189542	0.129624	0.257361
+Lindo357	primary24	chm13_direct	20	153	0.102434	0.0732406	0.135212	0.189542	0.129624	0.257361
+Lindo357	primary24	cn1_direct	20	153	0.102434	0.0732406	0.135212	0.189542	0.129624	0.257361
+Lindo357	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	153	-6.55233e-05	-0.000233187	0	0	0	0
+Lindo357	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	153	-6.55233e-05	-0.000233187	0	0	0	0
+Lindo357	primary24	grch38_from_chm13_minus_grch38_direct	20	153	-6.55233e-05	-0.000233187	0	0	0	0
+Lindo357	primary24	grch38_from_cn1_minus_grch38_direct	20	153	-6.55233e-05	-0.000233187	0	0	0	0
+Lindo357	primary24	chm13_direct_minus_hs37d5_direct	20	153	5.22788e-05	-0.00019041	0.000360474	0	0	0
+Lindo357	primary24	cn1_direct_minus_hs37d5_direct	20	153	5.22788e-05	-0.00019041	0.000360474	0	0	0
+Lindo365	primary24	hs37d5_direct	10	2569	0.100649	0.0932468	0.108219	0.19346	0.178631	0.208486
+Lindo365	primary24	hs37d5_from_chm13	10	2569	0.100537	0.0931529	0.108133	0.19346	0.178631	0.208486
+Lindo365	primary24	hs37d5_from_cn1	10	2569	0.100715	0.0933244	0.108281	0.19346	0.178631	0.208486
+Lindo365	primary24	grch38_direct	10	2569	0.100709	0.0933817	0.108272	0.19346	0.178631	0.208486
+Lindo365	primary24	grch38_from_chm13	10	2569	0.100537	0.0931529	0.108133	0.19346	0.178631	0.208486
+Lindo365	primary24	grch38_from_cn1	10	2569	0.100715	0.0933244	0.108281	0.19346	0.178631	0.208486
+Lindo365	primary24	chm13_direct	10	2569	0.10062	0.0931649	0.108377	0.19385	0.179066	0.208862
+Lindo365	primary24	cn1_direct	10	2569	0.100667	0.0933081	0.108244	0.19346	0.178631	0.208486
+Lindo365	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	2569	-0.000112417	-0.000241239	-1.43488e-05	0	0	0
+Lindo365	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	2569	6.64389e-05	-1.51281e-05	0.000222864	0	0	0
+Lindo365	primary24	grch38_from_chm13_minus_grch38_direct	10	2569	-0.000172303	-0.000353692	-2.96737e-05	0	0	0
+Lindo365	primary24	grch38_from_cn1_minus_grch38_direct	10	2569	6.55333e-06	-0.000174204	0.0002065	0	0	0
+Lindo365	primary24	chm13_direct_minus_hs37d5_direct	10	2569	-2.86371e-05	-0.00035924	0.000369956	0.000389257	0	0.00122761
+Lindo365	primary24	cn1_direct_minus_hs37d5_direct	10	2569	1.81002e-05	-0.0001528	0.000217775	0	0	0
+Lindo365	primary24	hs37d5_direct	20	680	0.104314	0.0901831	0.119903	0.201471	0.173496	0.232499
+Lindo365	primary24	hs37d5_from_chm13	20	680	0.104314	0.0901854	0.119907	0.201471	0.173496	0.232499
+Lindo365	primary24	hs37d5_from_cn1	20	680	0.104314	0.0901854	0.119907	0.201471	0.173496	0.232499
+Lindo365	primary24	grch38_direct	20	680	0.104314	0.0901831	0.119903	0.201471	0.173496	0.232499
+Lindo365	primary24	grch38_from_chm13	20	680	0.104314	0.0901854	0.119907	0.201471	0.173496	0.232499
+Lindo365	primary24	grch38_from_cn1	20	680	0.104314	0.0901854	0.119907	0.201471	0.173496	0.232499
+Lindo365	primary24	chm13_direct	20	680	0.104296	0.0901812	0.119875	0.201471	0.173496	0.232499
+Lindo365	primary24	cn1_direct	20	680	0.104124	0.089886	0.119609	0.201471	0.173496	0.232499
+Lindo365	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	680	-5.25999e-07	-1.34457e-05	1.20218e-05	0	0	0
+Lindo365	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	680	-5.25999e-07	-1.34457e-05	1.20218e-05	0	0	0
+Lindo365	primary24	grch38_from_chm13_minus_grch38_direct	20	680	-5.25999e-07	-1.34457e-05	1.20218e-05	0	0	0
+Lindo365	primary24	grch38_from_cn1_minus_grch38_direct	20	680	-5.25999e-07	-1.34457e-05	1.20218e-05	0	0	0
+Lindo365	primary24	chm13_direct_minus_hs37d5_direct	20	680	-1.79836e-05	-6.14523e-05	8.39184e-06	0	0	0
+Lindo365	primary24	cn1_direct_minus_hs37d5_direct	20	680	-0.000190051	-0.000727784	0.000147618	0	0	0
+Lindo386	primary24	hs37d5_direct	10	0						
+Lindo386	primary24	hs37d5_from_chm13	10	0						
+Lindo386	primary24	hs37d5_from_cn1	10	0						
+Lindo386	primary24	grch38_direct	10	0						
+Lindo386	primary24	grch38_from_chm13	10	0						
+Lindo386	primary24	grch38_from_cn1	10	0						
+Lindo386	primary24	chm13_direct	10	0						
+Lindo386	primary24	cn1_direct	10	0						
+Lindo386	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Lindo386	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Lindo386	primary24	grch38_from_chm13_minus_grch38_direct	10	0						
+Lindo386	primary24	grch38_from_cn1_minus_grch38_direct	10	0						
+Lindo386	primary24	chm13_direct_minus_hs37d5_direct	10	0						
+Lindo386	primary24	cn1_direct_minus_hs37d5_direct	10	0						
+Lindo386	primary24	hs37d5_direct	20	0						
+Lindo386	primary24	hs37d5_from_chm13	20	0						
+Lindo386	primary24	hs37d5_from_cn1	20	0						
+Lindo386	primary24	grch38_direct	20	0						
+Lindo386	primary24	grch38_from_chm13	20	0						
+Lindo386	primary24	grch38_from_cn1	20	0						
+Lindo386	primary24	chm13_direct	20	0						
+Lindo386	primary24	cn1_direct	20	0						
+Lindo386	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo386	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo386	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo386	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo386	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo386	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo406	primary24	hs37d5_direct	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	hs37d5_from_chm13	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	hs37d5_from_cn1	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	grch38_direct	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	grch38_from_chm13	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	grch38_from_cn1	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	chm13_direct	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	cn1_direct	10	8	0.108081	0	0.26912	0.25	0	0.6
+Lindo406	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	8	0	0	0	0	0	0
+Lindo406	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	8	0	0	0	0	0	0
+Lindo406	primary24	grch38_from_chm13_minus_grch38_direct	10	8	0	0	0	0	0	0
+Lindo406	primary24	grch38_from_cn1_minus_grch38_direct	10	8	0	0	0	0	0	0
+Lindo406	primary24	chm13_direct_minus_hs37d5_direct	10	8	0	0	0	0	0	0
+Lindo406	primary24	cn1_direct_minus_hs37d5_direct	10	8	0	0	0	0	0	0
+Lindo406	primary24	hs37d5_direct	20	0						
+Lindo406	primary24	hs37d5_from_chm13	20	0						
+Lindo406	primary24	hs37d5_from_cn1	20	0						
+Lindo406	primary24	grch38_direct	20	0						
+Lindo406	primary24	grch38_from_chm13	20	0						
+Lindo406	primary24	grch38_from_cn1	20	0						
+Lindo406	primary24	chm13_direct	20	0						
+Lindo406	primary24	cn1_direct	20	0						
+Lindo406	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo406	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo406	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo406	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo406	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo406	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo412	primary24	hs37d5_direct	10	0						
+Lindo412	primary24	hs37d5_from_chm13	10	0						
+Lindo412	primary24	hs37d5_from_cn1	10	0						
+Lindo412	primary24	grch38_direct	10	0						
+Lindo412	primary24	grch38_from_chm13	10	0						
+Lindo412	primary24	grch38_from_cn1	10	0						
+Lindo412	primary24	chm13_direct	10	0						
+Lindo412	primary24	cn1_direct	10	0						
+Lindo412	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	0						
+Lindo412	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	0						
+Lindo412	primary24	grch38_from_chm13_minus_grch38_direct	10	0						
+Lindo412	primary24	grch38_from_cn1_minus_grch38_direct	10	0						
+Lindo412	primary24	chm13_direct_minus_hs37d5_direct	10	0						
+Lindo412	primary24	cn1_direct_minus_hs37d5_direct	10	0						
+Lindo412	primary24	hs37d5_direct	20	0						
+Lindo412	primary24	hs37d5_from_chm13	20	0						
+Lindo412	primary24	hs37d5_from_cn1	20	0						
+Lindo412	primary24	grch38_direct	20	0						
+Lindo412	primary24	grch38_from_chm13	20	0						
+Lindo412	primary24	grch38_from_cn1	20	0						
+Lindo412	primary24	chm13_direct	20	0						
+Lindo412	primary24	cn1_direct	20	0						
+Lindo412	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo412	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo412	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo412	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo412	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo412	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo413	primary24	hs37d5_direct	10	387	0.127889	0.105995	0.148686	0.222222	0.178388	0.268847
+Lindo413	primary24	hs37d5_from_chm13	10	387	0.127842	0.105916	0.148709	0.222222	0.178388	0.268847
+Lindo413	primary24	hs37d5_from_cn1	10	387	0.127842	0.105916	0.148709	0.222222	0.178388	0.268847
+Lindo413	primary24	grch38_direct	10	387	0.128359	0.106746	0.149112	0.222222	0.178388	0.268847
+Lindo413	primary24	grch38_from_chm13	10	387	0.127956	0.106141	0.148712	0.224806	0.181779	0.271365
+Lindo413	primary24	grch38_from_cn1	10	387	0.127956	0.106141	0.148712	0.224806	0.181779	0.271365
+Lindo413	primary24	chm13_direct	10	387	0.12799	0.106207	0.148835	0.224806	0.181779	0.271365
+Lindo413	primary24	cn1_direct	10	387	0.127995	0.106178	0.148748	0.224806	0.181779	0.271365
+Lindo413	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	387	-4.74977e-05	-0.000187715	3.36951e-05	0	0	0
+Lindo413	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	387	-4.74977e-05	-0.000187715	3.36951e-05	0	0	0
+Lindo413	primary24	grch38_from_chm13_minus_grch38_direct	10	387	-0.000403214	-0.00158898	0.000254101	0.00258398	0	0.00765404
+Lindo413	primary24	grch38_from_cn1_minus_grch38_direct	10	387	-0.000403214	-0.00158898	0.000254101	0.00258398	0	0.00765404
+Lindo413	primary24	chm13_direct_minus_hs37d5_direct	10	387	0.000100675	-0.000125639	0.000366719	0.00258398	0	0.00765404
+Lindo413	primary24	cn1_direct_minus_hs37d5_direct	10	387	0.000105751	-0.000131049	0.000388486	0.00258398	0	0.00765404
+Lindo413	primary24	hs37d5_direct	20	28	0.111373	0.0459705	0.172999	0.178571	0.0526316	0.32
+Lindo413	primary24	hs37d5_from_chm13	20	28	0.111373	0.0459705	0.172999	0.178571	0.0526316	0.32
+Lindo413	primary24	hs37d5_from_cn1	20	28	0.111373	0.0459705	0.172999	0.178571	0.0526316	0.32
+Lindo413	primary24	grch38_direct	20	28	0.111373	0.0459705	0.172999	0.178571	0.0526316	0.32
+Lindo413	primary24	grch38_from_chm13	20	28	0.11295	0.0466005	0.175321	0.214286	0.0587418	0.37037
+Lindo413	primary24	grch38_from_cn1	20	28	0.11295	0.0466005	0.175321	0.214286	0.0587418	0.37037
+Lindo413	primary24	chm13_direct	20	28	0.11295	0.0466005	0.175321	0.214286	0.0587418	0.37037
+Lindo413	primary24	cn1_direct	20	28	0.11295	0.0466005	0.175321	0.214286	0.0587418	0.37037
+Lindo413	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	28	0	0	0	0	0	0
+Lindo413	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	28	0	0	0	0	0	0
+Lindo413	primary24	grch38_from_chm13_minus_grch38_direct	20	28	0.00157699	0	0.00420701	0.0357143	0	0.0952765
+Lindo413	primary24	grch38_from_cn1_minus_grch38_direct	20	28	0.00157699	0	0.00420701	0.0357143	0	0.0952765
+Lindo413	primary24	chm13_direct_minus_hs37d5_direct	20	28	0.00157699	0	0.00420701	0.0357143	0	0.0952765
+Lindo413	primary24	cn1_direct_minus_hs37d5_direct	20	28	0.00157699	0	0.00420701	0.0357143	0	0.0952765
+Lindo443	primary24	hs37d5_direct	10	3400	0.1108	0.101334	0.119996	0.210294	0.191125	0.229118
+Lindo443	primary24	hs37d5_from_chm13	10	3400	0.11077	0.101345	0.119975	0.210294	0.191125	0.229118
+Lindo443	primary24	hs37d5_from_cn1	10	3400	0.110812	0.101385	0.119981	0.210294	0.191125	0.229118
+Lindo443	primary24	grch38_direct	10	3400	0.110835	0.101353	0.120015	0.210294	0.191125	0.229118
+Lindo443	primary24	grch38_from_chm13	10	3400	0.110788	0.101347	0.119975	0.210294	0.191125	0.229118
+Lindo443	primary24	grch38_from_cn1	10	3400	0.110822	0.1014	0.119981	0.210294	0.191125	0.229118
+Lindo443	primary24	chm13_direct	10	3400	0.110851	0.101398	0.120138	0.210588	0.191228	0.229418
+Lindo443	primary24	cn1_direct	10	3400	0.110887	0.101479	0.120059	0.210588	0.191228	0.229418
+Lindo443	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	3400	-2.99149e-05	-7.17982e-05	8.01432e-06	0	0	0
+Lindo443	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	3400	1.23496e-05	-3.34199e-05	8.31586e-05	0	0	0
+Lindo443	primary24	grch38_from_chm13_minus_grch38_direct	10	3400	-4.72159e-05	-0.000102442	1.86569e-06	0	0	0
+Lindo443	primary24	grch38_from_cn1_minus_grch38_direct	10	3400	-1.35516e-05	-7.97539e-05	6.63414e-05	0	0	0
+Lindo443	primary24	chm13_direct_minus_hs37d5_direct	10	3400	5.09715e-05	-0.000106717	0.000278102	0.000294118	0	0.000964995
+Lindo443	primary24	cn1_direct_minus_hs37d5_direct	10	3400	8.76257e-05	-4.43344e-05	0.000234941	0.000294118	0	0.000964995
+Lindo443	primary24	hs37d5_direct	20	1991	0.106322	0.0948719	0.117939	0.20442	0.180566	0.228005
+Lindo443	primary24	hs37d5_from_chm13	20	1991	0.106324	0.0948224	0.11794	0.20442	0.180566	0.228005
+Lindo443	primary24	hs37d5_from_cn1	20	1991	0.106373	0.0948696	0.11793	0.20442	0.180566	0.228005
+Lindo443	primary24	grch38_direct	20	1991	0.106351	0.0949343	0.117969	0.20442	0.180566	0.228005
+Lindo443	primary24	grch38_from_chm13	20	1991	0.106324	0.0948224	0.11794	0.20442	0.180566	0.228005
+Lindo443	primary24	grch38_from_cn1	20	1991	0.106372	0.0948686	0.117929	0.20442	0.180566	0.228005
+Lindo443	primary24	chm13_direct	20	1991	0.106284	0.094822	0.117834	0.20442	0.180566	0.228005
+Lindo443	primary24	cn1_direct	20	1991	0.106392	0.0949644	0.118054	0.20442	0.180566	0.228005
+Lindo443	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	1991	2.51293e-06	-5.26506e-05	5.6519e-05	0	0	0
+Lindo443	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	1991	5.08036e-05	-1.30023e-05	0.000163291	0	0	0
+Lindo443	primary24	grch38_from_chm13_minus_grch38_direct	20	1991	-2.70318e-05	-0.000116943	4.67823e-05	0	0	0
+Lindo443	primary24	grch38_from_cn1_minus_grch38_direct	20	1991	2.0371e-05	-7.81011e-05	0.00014911	0	0	0
+Lindo443	primary24	chm13_direct_minus_hs37d5_direct	20	1991	-3.74146e-05	-0.00014834	6.10887e-05	0	0	0
+Lindo443	primary24	cn1_direct_minus_hs37d5_direct	20	1991	7.04889e-05	-9.96065e-05	0.000245968	0	0	0
+Lindo468	primary24	hs37d5_direct	10	3850	0.104886	0.0984668	0.11148	0.204935	0.191654	0.217769
+Lindo468	primary24	hs37d5_from_chm13	10	3850	0.104858	0.0984667	0.111474	0.204935	0.191654	0.217769
+Lindo468	primary24	hs37d5_from_cn1	10	3850	0.104878	0.0984773	0.111488	0.204935	0.191654	0.217769
+Lindo468	primary24	grch38_direct	10	3850	0.104892	0.0985387	0.111509	0.204935	0.191654	0.217769
+Lindo468	primary24	grch38_from_chm13	10	3850	0.104858	0.0984667	0.111474	0.204935	0.191654	0.217769
+Lindo468	primary24	grch38_from_cn1	10	3850	0.104876	0.0984772	0.111483	0.204935	0.191654	0.217769
+Lindo468	primary24	chm13_direct	10	3850	0.104862	0.0983772	0.111476	0.204675	0.191305	0.217765
+Lindo468	primary24	cn1_direct	10	3850	0.104906	0.098479	0.111532	0.204675	0.191305	0.217765
+Lindo468	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	3850	-2.8107e-05	-7.93103e-05	2.33953e-06	0	0	0
+Lindo468	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	3850	-8.15403e-06	-6.95956e-05	4.20707e-05	0	0	0
+Lindo468	primary24	grch38_from_chm13_minus_grch38_direct	10	3850	-3.37982e-05	-0.000112036	2.91441e-06	0	0	0
+Lindo468	primary24	grch38_from_cn1_minus_grch38_direct	10	3850	-1.53331e-05	-0.000102711	4.5189e-05	0	0	0
+Lindo468	primary24	chm13_direct_minus_hs37d5_direct	10	3850	-2.37893e-05	-0.000169192	0.000120754	-0.00025974	-0.000765135	0
+Lindo468	primary24	cn1_direct_minus_hs37d5_direct	10	3850	2.029e-05	-9.61096e-05	0.000143154	-0.00025974	-0.000765135	0
+Lindo468	primary24	hs37d5_direct	20	1570	0.106236	0.0955092	0.11693	0.214013	0.192068	0.235408
+Lindo468	primary24	hs37d5_from_chm13	20	1570	0.10618	0.0954613	0.116772	0.214013	0.192068	0.235408
+Lindo468	primary24	hs37d5_from_cn1	20	1570	0.106216	0.0955274	0.116805	0.214013	0.192068	0.235408
+Lindo468	primary24	grch38_direct	20	1570	0.106178	0.0954579	0.116767	0.214013	0.192068	0.235408
+Lindo468	primary24	grch38_from_chm13	20	1570	0.10618	0.0954613	0.116772	0.214013	0.192068	0.235408
+Lindo468	primary24	grch38_from_cn1	20	1570	0.106226	0.0955558	0.116815	0.214013	0.192068	0.235408
+Lindo468	primary24	chm13_direct	20	1570	0.106113	0.0953856	0.116703	0.213376	0.191917	0.234623
+Lindo468	primary24	cn1_direct	20	1570	0.106119	0.0953479	0.116657	0.213376	0.191917	0.234623
+Lindo468	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	1570	-5.58592e-05	-0.000177925	7.23574e-06	0	0	0
+Lindo468	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	1570	-1.99955e-05	-0.000171635	0.000102952	0	0	0
+Lindo468	primary24	grch38_from_chm13_minus_grch38_direct	20	1570	2.04467e-06	-3.61759e-06	9.87122e-06	0	0	0
+Lindo468	primary24	grch38_from_cn1_minus_grch38_direct	20	1570	4.73255e-05	-9.69915e-06	0.000140356	0	0	0
+Lindo468	primary24	chm13_direct_minus_hs37d5_direct	20	1570	-0.000123402	-0.000349636	3.27189e-05	-0.000636943	-0.00190861	0
+Lindo468	primary24	cn1_direct_minus_hs37d5_direct	20	1570	-0.000116828	-0.000339082	5.35822e-05	-0.000636943	-0.00190861	0
+Lindo470	primary24	hs37d5_direct	10	3626	0.100467	0.0938518	0.10697	0.198014	0.184941	0.210831
+Lindo470	primary24	hs37d5_from_chm13	10	3626	0.100471	0.0938784	0.106987	0.198014	0.184941	0.210831
+Lindo470	primary24	hs37d5_from_cn1	10	3626	0.10049	0.0939812	0.106965	0.198014	0.184941	0.210831
+Lindo470	primary24	grch38_direct	10	3626	0.100546	0.0938635	0.107091	0.198014	0.184941	0.210831
+Lindo470	primary24	grch38_from_chm13	10	3626	0.100479	0.0938931	0.106988	0.198014	0.184941	0.210831
+Lindo470	primary24	grch38_from_cn1	10	3626	0.10049	0.0939812	0.106965	0.198014	0.184941	0.210831
+Lindo470	primary24	chm13_direct	10	3626	0.100413	0.0938201	0.106898	0.198014	0.185171	0.210999
+Lindo470	primary24	cn1_direct	10	3626	0.100566	0.0940135	0.107168	0.198014	0.185146	0.210928
+Lindo470	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	3626	4.29275e-06	-3.129e-05	4.4442e-05	0	0	0
+Lindo470	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	3626	2.31425e-05	-6.62056e-05	0.000132279	0	0	0
+Lindo470	primary24	grch38_from_chm13_minus_grch38_direct	10	3626	-6.74428e-05	-0.000238656	3.1347e-05	0	0	0
+Lindo470	primary24	grch38_from_cn1_minus_grch38_direct	10	3626	-5.61144e-05	-0.000248693	0.000100772	0	0	0
+Lindo470	primary24	chm13_direct_minus_hs37d5_direct	10	3626	-5.36352e-05	-0.000178098	4.04069e-05	0	-0.000808505	0.000810899
+Lindo470	primary24	cn1_direct_minus_hs37d5_direct	10	3626	9.92279e-05	-6.12965e-05	0.000291249	0	-0.00083498	0.000805391
+Lindo470	primary24	hs37d5_direct	20	1118	0.0994924	0.0889146	0.110064	0.201252	0.179711	0.222549
+Lindo470	primary24	hs37d5_from_chm13	20	1118	0.0994985	0.0889199	0.110072	0.201252	0.179711	0.222549
+Lindo470	primary24	hs37d5_from_cn1	20	1118	0.0996765	0.0889815	0.110341	0.201252	0.179711	0.222549
+Lindo470	primary24	grch38_direct	20	1118	0.0994892	0.0889116	0.110054	0.201252	0.179711	0.222549
+Lindo470	primary24	grch38_from_chm13	20	1118	0.0994985	0.0889199	0.110072	0.201252	0.179711	0.222549
+Lindo470	primary24	grch38_from_cn1	20	1118	0.0996765	0.0889815	0.110341	0.201252	0.179711	0.222549
+Lindo470	primary24	chm13_direct	20	1118	0.0994934	0.0889221	0.110053	0.201252	0.179711	0.222549
+Lindo470	primary24	cn1_direct	20	1118	0.0996881	0.0889986	0.110358	0.201252	0.179711	0.222549
+Lindo470	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	1118	6.03505e-06	-9.41985e-06	2.79789e-05	0	0	0
+Lindo470	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	1118	0.000184058	-3.14666e-06	0.000499257	0	0	0
+Lindo470	primary24	grch38_from_chm13_minus_grch38_direct	20	1118	9.27582e-06	0	2.86514e-05	0	0	0
+Lindo470	primary24	grch38_from_cn1_minus_grch38_direct	20	1118	0.000187299	0	0.000499664	0	0	0
+Lindo470	primary24	chm13_direct_minus_hs37d5_direct	20	1118	1.02657e-06	-3.66662e-05	3.68985e-05	0	0	0
+Lindo470	primary24	cn1_direct_minus_hs37d5_direct	20	1118	0.000195704	-8.64485e-07	0.000510218	0	0	0
+Lindo507	primary24	hs37d5_direct	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	hs37d5_from_chm13	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	hs37d5_from_cn1	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	grch38_direct	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	grch38_from_chm13	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	grch38_from_cn1	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	chm13_direct	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	cn1_direct	10	5	0.0872727	0	0.290909	0.2	0	0.666667
+Lindo507	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	5	0	0	0	0	0	0
+Lindo507	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	5	0	0	0	0	0	0
+Lindo507	primary24	grch38_from_chm13_minus_grch38_direct	10	5	0	0	0	0	0	0
+Lindo507	primary24	grch38_from_cn1_minus_grch38_direct	10	5	0	0	0	0	0	0
+Lindo507	primary24	chm13_direct_minus_hs37d5_direct	10	5	0	0	0	0	0	0
+Lindo507	primary24	cn1_direct_minus_hs37d5_direct	10	5	0	0	0	0	0	0
+Lindo507	primary24	hs37d5_direct	20	0						
+Lindo507	primary24	hs37d5_from_chm13	20	0						
+Lindo507	primary24	hs37d5_from_cn1	20	0						
+Lindo507	primary24	grch38_direct	20	0						
+Lindo507	primary24	grch38_from_chm13	20	0						
+Lindo507	primary24	grch38_from_cn1	20	0						
+Lindo507	primary24	chm13_direct	20	0						
+Lindo507	primary24	cn1_direct	20	0						
+Lindo507	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo507	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo507	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo507	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo507	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo507	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo525	primary24	hs37d5_direct	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	hs37d5_from_chm13	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	hs37d5_from_cn1	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	grch38_direct	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	grch38_from_chm13	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	grch38_from_cn1	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	chm13_direct	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	cn1_direct	10	25	0.0778182	0.0179389	0.153292	0.16	0.037004	0.312582
+Lindo525	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	25	0	0	0	0	0	0
+Lindo525	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	25	0	0	0	0	0	0
+Lindo525	primary24	grch38_from_chm13_minus_grch38_direct	10	25	0	0	0	0	0	0
+Lindo525	primary24	grch38_from_cn1_minus_grch38_direct	10	25	0	0	0	0	0	0
+Lindo525	primary24	chm13_direct_minus_hs37d5_direct	10	25	0	0	0	0	0	0
+Lindo525	primary24	cn1_direct_minus_hs37d5_direct	10	25	0	0	0	0	0	0
+Lindo525	primary24	hs37d5_direct	20	0						
+Lindo525	primary24	hs37d5_from_chm13	20	0						
+Lindo525	primary24	hs37d5_from_cn1	20	0						
+Lindo525	primary24	grch38_direct	20	0						
+Lindo525	primary24	grch38_from_chm13	20	0						
+Lindo525	primary24	grch38_from_cn1	20	0						
+Lindo525	primary24	chm13_direct	20	0						
+Lindo525	primary24	cn1_direct	20	0						
+Lindo525	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo525	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo525	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo525	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo525	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo525	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+Lindo532	primary24	hs37d5_direct	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	hs37d5_from_chm13	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	hs37d5_from_cn1	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	grch38_direct	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	grch38_from_chm13	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	grch38_from_cn1	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	chm13_direct	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	cn1_direct	10	55	0.0601709	0.0261065	0.0968825	0.0727273	0.0163868	0.142857
+Lindo532	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	55	0	0	0	0	0	0
+Lindo532	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	55	0	0	0	0	0	0
+Lindo532	primary24	grch38_from_chm13_minus_grch38_direct	10	55	0	0	0	0	0	0
+Lindo532	primary24	grch38_from_cn1_minus_grch38_direct	10	55	0	0	0	0	0	0
+Lindo532	primary24	chm13_direct_minus_hs37d5_direct	10	55	0	0	0	0	0	0
+Lindo532	primary24	cn1_direct_minus_hs37d5_direct	10	55	0	0	0	0	0	0
+Lindo532	primary24	hs37d5_direct	20	0						
+Lindo532	primary24	hs37d5_from_chm13	20	0						
+Lindo532	primary24	hs37d5_from_cn1	20	0						
+Lindo532	primary24	grch38_direct	20	0						
+Lindo532	primary24	grch38_from_chm13	20	0						
+Lindo532	primary24	grch38_from_cn1	20	0						
+Lindo532	primary24	chm13_direct	20	0						
+Lindo532	primary24	cn1_direct	20	0						
+Lindo532	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	0						
+Lindo532	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	0						
+Lindo532	primary24	grch38_from_chm13_minus_grch38_direct	20	0						
+Lindo532	primary24	grch38_from_cn1_minus_grch38_direct	20	0						
+Lindo532	primary24	chm13_direct_minus_hs37d5_direct	20	0						
+Lindo532	primary24	cn1_direct_minus_hs37d5_direct	20	0						
+POOLED_primary24	primary24	hs37d5_direct	10	22615	0.101134	0.0965911	0.105468	0.193279	0.184205	0.20187
+POOLED_primary24	primary24	hs37d5_from_chm13	10	22615	0.1011	0.0965326	0.105431	0.193279	0.184205	0.20187
+POOLED_primary24	primary24	hs37d5_from_cn1	10	22615	0.101153	0.096594	0.105472	0.193279	0.184205	0.20187
+POOLED_primary24	primary24	grch38_direct	10	22615	0.101161	0.0965649	0.10548	0.193279	0.184205	0.20187
+POOLED_primary24	primary24	grch38_from_chm13	10	22615	0.101106	0.0965378	0.105448	0.193323	0.184251	0.201871
+POOLED_primary24	primary24	grch38_from_cn1	10	22615	0.101156	0.0966017	0.105475	0.193323	0.184251	0.201871
+POOLED_primary24	primary24	chm13_direct	10	22615	0.101079	0.0964832	0.105436	0.193367	0.184343	0.201915
+POOLED_primary24	primary24	cn1_direct	10	22615	0.101159	0.0965775	0.105505	0.193323	0.18425	0.201913
+POOLED_primary24	primary24	hs37d5_from_chm13_minus_hs37d5_direct	10	22615	-3.37245e-05	-6.85445e-05	-2.54877e-07	0	0	0
+POOLED_primary24	primary24	hs37d5_from_cn1_minus_hs37d5_direct	10	22615	1.89916e-05	-4.38015e-05	0.00011482	0	0	0
+POOLED_primary24	primary24	grch38_from_chm13_minus_grch38_direct	10	22615	-5.48029e-05	-0.000142894	-1.47633e-06	4.42184e-05	0	0.000129663
+POOLED_primary24	primary24	grch38_from_cn1_minus_grch38_direct	10	22615	-4.70293e-06	-0.000105367	0.000109914	4.42184e-05	0	0.000129663
+POOLED_primary24	primary24	chm13_direct_minus_hs37d5_direct	10	22615	-5.48117e-05	-0.000141186	3.85224e-05	8.84369e-05	-0.000137741	0.000329711
+POOLED_primary24	primary24	cn1_direct_minus_hs37d5_direct	10	22615	2.56067e-05	-7.52537e-05	0.000152075	4.42184e-05	-0.000134118	0.000249101
+POOLED_primary24	primary24	hs37d5_direct	20	7505	0.102216	0.0959066	0.108787	0.201066	0.188354	0.21455
+POOLED_primary24	primary24	hs37d5_from_chm13	20	7505	0.102199	0.0959041	0.108791	0.201066	0.188354	0.21455
+POOLED_primary24	primary24	hs37d5_from_cn1	20	7505	0.102246	0.0959515	0.108879	0.201066	0.188354	0.21455
+POOLED_primary24	primary24	grch38_direct	20	7505	0.10221	0.0959053	0.108785	0.201066	0.188354	0.21455
+POOLED_primary24	primary24	grch38_from_chm13	20	7505	0.102205	0.0959096	0.108791	0.201199	0.18862	0.21455
+POOLED_primary24	primary24	grch38_from_cn1	20	7505	0.102253	0.0959593	0.108879	0.201199	0.18862	0.21455
+POOLED_primary24	primary24	chm13_direct	20	7505	0.102168	0.095899	0.108771	0.201199	0.188608	0.214598
+POOLED_primary24	primary24	cn1_direct	20	7505	0.102223	0.0959261	0.108864	0.201066	0.188354	0.21455
+POOLED_primary24	primary24	hs37d5_from_chm13_minus_hs37d5_direct	20	7505	-1.6813e-05	-5.06051e-05	1.10497e-05	0	0	0
+POOLED_primary24	primary24	hs37d5_from_cn1_minus_hs37d5_direct	20	7505	2.98233e-05	-3.85485e-05	0.000130627	0	0	0
+POOLED_primary24	primary24	grch38_from_chm13_minus_grch38_direct	20	7505	-5.24521e-06	-3.55806e-05	2.16587e-05	0.000133245	0	0.000392039
+POOLED_primary24	primary24	grch38_from_cn1_minus_grch38_direct	20	7505	4.35356e-05	-2.19814e-05	0.000142801	0.000133245	0	0.000392039
+POOLED_primary24	primary24	chm13_direct_minus_hs37d5_direct	20	7505	-4.79361e-05	-0.000107769	9.32185e-07	0.000133245	0	0.000414465
+POOLED_primary24	primary24	cn1_direct_minus_hs37d5_direct	20	7505	6.82148e-06	-9.40463e-05	0.000118106	0	0	0

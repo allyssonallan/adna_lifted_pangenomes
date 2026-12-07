@@ -1,0 +1,19 @@
+build	arm	library_set	tier	contig_scope	n_sites	pct_known_1kg	ts_tv_ratio	pct_excess_het_of_sites_ge5_libraries	pct_in_segdups	pct_in_cds
+hs37d5	hs37d5_direct	primary24	high	all_contigs	17817	91.598	0.0	13.868	16.451	26.116
+hs37d5	hs37d5_direct	primary24	high	primary_chromosomes_1-22_X_Y	17186	94.961	0.0	13.074	17.055	27.074
+hs37d5	hs37d5_direct	primary24	high	other_contigs (decoy, unplaced, MT, EBV)	631	0.0	0.0	48.795	0.0	0.0
+hs37d5	hs37d5_from_chm13	primary24	high	all_contigs	17545	94.186	0.0	13.134	17.686	27.022
+hs37d5	hs37d5_from_chm13	primary24	high	primary_chromosomes_1-22_X_Y	17446	94.721	0.0	12.989	17.786	27.175
+hs37d5	hs37d5_from_chm13	primary24	high	other_contigs (decoy, unplaced, MT, EBV)	99	0.0	0.0	46.875	0.0	0.0
+hs37d5	hs37d5_from_cn1	primary24	high	all_contigs	18755	88.718	0.0	13.972	22.367	25.673
+hs37d5	hs37d5_from_cn1	primary24	high	primary_chromosomes_1-22_X_Y	18558	89.659	0.0	13.66	22.605	25.946
+hs37d5	hs37d5_from_cn1	primary24	high	other_contigs (decoy, unplaced, MT, EBV)	197	0.0	0.0	52.308	0.0	0.0
+grch38	grch38_direct	primary24	high	all_contigs	17812	84.898	0.0	14.044	17.612	26.123
+grch38	grch38_direct	primary24	high	primary_chromosomes_1-22_X_Y	17546	86.185	0.0	13.792	17.879	26.519
+grch38	grch38_direct	primary24	high	other_contigs (decoy, unplaced, MT, EBV)	266	0.0	0.0	41.176	0.0	0.0
+grch38	grch38_from_chm13	primary24	high	all_contigs	17487	86.939	0.0	13.204	17.991	26.889
+grch38	grch38_from_chm13	primary24	high	primary_chromosomes_1-22_X_Y	17416	87.293	0.0	13.162	18.064	26.998
+grch38	grch38_from_chm13	primary24	high	other_contigs (decoy, unplaced, MT, EBV)	71	0.0	0.0	35.714	0.0	0.0
+grch38	grch38_from_cn1	primary24	high	all_contigs	18302	83.548	0.0	13.769	21.211	25.981
+grch38	grch38_from_cn1	primary24	high	primary_chromosomes_1-22_X_Y	18235	83.855	0.0	13.64	21.289	26.076
+grch38	grch38_from_cn1	primary24	high	other_contigs (decoy, unplaced, MT, EBV)	67	0.0	0.0	59.091	0.0	0.0

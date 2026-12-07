@@ -1,0 +1,241 @@
+section	library_set	set_description	comparison	metric	statistic	value
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	other_mm	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	other_mm	median_rel_change_pct	-0.325553
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	other_mm	n_rel_lt_0	24
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	other_mm	n_blockCI_below_0	24
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	indels	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	indels	median_rel_change_pct	-2.35003
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	indels	n_rel_lt_0	24
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	indels	n_blockCI_below_0	24
+divergence_T03	all24	all 24 libraries (published)	grch38 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	other_mm	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	other_mm	median_rel_change_pct	-1.77567
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	other_mm	n_rel_lt_0	24
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	other_mm	n_blockCI_below_0	23
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	indels	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	indels	median_rel_change_pct	-7.45439
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	indels	n_rel_lt_0	24
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	indels	n_blockCI_below_0	23
+divergence_T03	all24	all 24 libraries (published)	chm13 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	other_mm	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	other_mm	median_rel_change_pct	-3.35223
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	other_mm	n_rel_lt_0	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	other_mm	n_blockCI_below_0	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	indels	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	indels	median_rel_change_pct	-9.60438
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	indels	n_rel_lt_0	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	indels	n_blockCI_below_0	23
+divergence_T03	all24	all 24 libraries (published)	cn1 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	other_mm	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	other_mm	median_rel_change_pct	-1.45323
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	other_mm	n_rel_lt_0	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	other_mm	n_blockCI_below_0	23
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	other_mm	n_blockCI_above_0	0
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	indels	n_libraries	24
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	indels	median_rel_change_pct	-1.58278
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	indels	n_rel_lt_0	20
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	indels	n_blockCI_below_0	9
+divergence_T03	all24	all 24 libraries (published)	cn1 vs chm13	indels	n_blockCI_above_0	1
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	other_mm	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	other_mm	median_rel_change_pct	-0.33461
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	other_mm	n_rel_lt_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	other_mm	n_blockCI_below_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	indels	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	indels	median_rel_change_pct	-2.31465
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	indels	n_rel_lt_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	indels	n_blockCI_below_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	grch38 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	other_mm	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	other_mm	median_rel_change_pct	-1.84568
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	other_mm	n_rel_lt_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	other_mm	n_blockCI_below_0	20
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	indels	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	indels	median_rel_change_pct	-7.87418
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	indels	n_rel_lt_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	indels	n_blockCI_below_0	20
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	chm13 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	other_mm	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	other_mm	median_rel_change_pct	-3.53212
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	other_mm	n_rel_lt_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	other_mm	n_blockCI_below_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	indels	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	indels	median_rel_change_pct	-9.70395
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	indels	n_rel_lt_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	indels	n_blockCI_below_0	20
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	other_mm	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	other_mm	median_rel_change_pct	-1.45481
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	other_mm	n_rel_lt_0	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	other_mm	n_blockCI_below_0	20
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	other_mm	n_blockCI_above_0	0
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	indels	n_libraries	21
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	indels	median_rel_change_pct	-1.57463
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	indels	n_rel_lt_0	17
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	indels	n_blockCI_below_0	8
+divergence_T03	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	cn1 vs chm13	indels	n_blockCI_above_0	1
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	other_mm	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	other_mm	median_rel_change_pct	-0.296744
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	other_mm	n_rel_lt_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	other_mm	n_blockCI_below_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	indels	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	indels	median_rel_change_pct	-2.2005
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	indels	n_rel_lt_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	indels	n_blockCI_below_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	grch38 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	other_mm	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	other_mm	median_rel_change_pct	-1.96117
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	other_mm	n_rel_lt_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	other_mm	n_blockCI_below_0	17
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	indels	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	indels	median_rel_change_pct	-8.20544
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	indels	n_rel_lt_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	indels	n_blockCI_below_0	17
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	chm13 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	other_mm	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	other_mm	median_rel_change_pct	-3.55129
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	other_mm	n_rel_lt_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	other_mm	n_blockCI_below_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	other_mm	n_blockCI_above_0	0
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	indels	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	indels	median_rel_change_pct	-10.0695
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	indels	n_rel_lt_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	indels	n_blockCI_below_0	17
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs hs37d5	indels	n_blockCI_above_0	0
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	other_mm	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	other_mm	median_rel_change_pct	-1.49813
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	other_mm	n_rel_lt_0	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	other_mm	n_blockCI_below_0	17
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	other_mm	n_blockCI_above_0	0
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	indels	n_libraries	18
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	indels	median_rel_change_pct	-1.68463
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	indels	n_rel_lt_0	15
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	indels	n_blockCI_below_0	8
+divergence_T03	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	cn1 vs chm13	indels	n_blockCI_above_0	0
+variant_tier	all24	all 24 libraries (published)	direct	high_tier_sites_chr1-22XY	n_sites	64165
+variant_tier	all24	all 24 libraries (published)	direct	high_tier_sites_chr1-22XY	pct_known_1kg	95.4555
+variant_tier	all24	all 24 libraries (published)	from_chm13	high_tier_sites_chr1-22XY	n_sites	65060
+variant_tier	all24	all 24 libraries (published)	from_chm13	high_tier_sites_chr1-22XY	pct_known_1kg	95.2244
+variant_tier	all24	all 24 libraries (published)	from_cn1	high_tier_sites_chr1-22XY	n_sites	68129
+variant_tier	all24	all 24 libraries (published)	from_cn1	high_tier_sites_chr1-22XY	pct_known_1kg	91.5396
+variant_tier	all24	all 24 libraries (published)	added_by_from_chm13_lift	lifted_only_high_tier_sites_chr1-22XY	n_sites	1453
+variant_tier	all24	all 24 libraries (published)	added_by_from_chm13_lift	lifted_only_high_tier_sites_chr1-22XY	pct_known_1kg	60.6332
+variant_tier	all24	all 24 libraries (published)	removed_by_from_chm13_lift	direct_only_high_tier_sites_chr1-22XY	n_sites	558
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries	24
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference	220
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	hodges_lehmann	249
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	132.5
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	333.5
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	22
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	2
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries	24
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference	-0.114669
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	hodges_lehmann	-0.0454111
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-0.192055
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	0.169031
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	10
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	14
+variant_tier	all24	all 24 libraries (published)	added_by_from_cn1_lift	lifted_only_high_tier_sites_chr1-22XY	n_sites	4432
+variant_tier	all24	all 24 libraries (published)	added_by_from_cn1_lift	lifted_only_high_tier_sites_chr1-22XY	pct_known_1kg	30.4377
+variant_tier	all24	all 24 libraries (published)	removed_by_from_cn1_lift	direct_only_high_tier_sites_chr1-22XY	n_sites	468
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries	24
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference	579
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	hodges_lehmann	813.25
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	363.5
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	1226.5
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	23
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	1
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries	24
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference	-3.86364
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	hodges_lehmann	-3.73879
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-4.15162
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	-3.29102
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	1
+variant_per_library_paired	all24	all 24 libraries (published)	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	23
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	direct	high_tier_sites_chr1-22XY	n_sites	64124
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	direct	high_tier_sites_chr1-22XY	pct_known_1kg	95.465
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	from_chm13	high_tier_sites_chr1-22XY	n_sites	65019
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	from_chm13	high_tier_sites_chr1-22XY	pct_known_1kg	95.2322
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	from_cn1	high_tier_sites_chr1-22XY	n_sites	68087
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	from_cn1	high_tier_sites_chr1-22XY	pct_known_1kg	91.5476
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	added_by_from_chm13_lift	lifted_only_high_tier_sites_chr1-22XY	n_sites	1453
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	added_by_from_chm13_lift	lifted_only_high_tier_sites_chr1-22XY	pct_known_1kg	60.6332
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	removed_by_from_chm13_lift	direct_only_high_tier_sites_chr1-22XY	n_sites	558
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries	21
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference	233
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	hodges_lehmann	275.5
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	170.5
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	370.5
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	19
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	2
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries	21
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference	-0.142351
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	hodges_lehmann	-0.121092
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-0.217353
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	0.0310864
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	7
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	14
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	added_by_from_cn1_lift	lifted_only_high_tier_sites_chr1-22XY	n_sites	4431
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	added_by_from_cn1_lift	lifted_only_high_tier_sites_chr1-22XY	pct_known_1kg	30.4446
+variant_tier	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	removed_by_from_cn1_lift	direct_only_high_tier_sites_chr1-22XY	n_sites	468
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries	21
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference	669
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	hodges_lehmann	1006
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	504
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	1338
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	20
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	1
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries	21
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference	-3.81941
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	hodges_lehmann	-3.68832
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-4.01058
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	-3.26755
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	1
+variant_per_library_paired	distinct21	21: one library of each genetically identical pair dropped; pairs collapsed in the variant tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	20
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	direct	high_tier_sites_chr1-22XY	n_sites	63768
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	direct	high_tier_sites_chr1-22XY	pct_known_1kg	95.5009
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	from_chm13	high_tier_sites_chr1-22XY	n_sites	64660
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	from_chm13	high_tier_sites_chr1-22XY	pct_known_1kg	95.2768
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	from_cn1	high_tier_sites_chr1-22XY	n_sites	67716
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	from_cn1	high_tier_sites_chr1-22XY	pct_known_1kg	91.5751
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	added_by_from_chm13_lift	lifted_only_high_tier_sites_chr1-22XY	n_sites	1443
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	added_by_from_chm13_lift	lifted_only_high_tier_sites_chr1-22XY	pct_known_1kg	61.0534
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	removed_by_from_chm13_lift	direct_only_high_tier_sites_chr1-22XY	n_sites	551
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries	18
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference	241.5
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	hodges_lehmann	295
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	192.5
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	390
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	16
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	2
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries	18
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference	-0.145795
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	hodges_lehmann	-0.133858
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-0.21669
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	-0.0431867
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	5
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_chm13 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	13
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	added_by_from_cn1_lift	lifted_only_high_tier_sites_chr1-22XY	n_sites	4410
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	added_by_from_cn1_lift	lifted_only_high_tier_sites_chr1-22XY	pct_known_1kg	30.4082
+variant_tier	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	removed_by_from_cn1_lift	direct_only_high_tier_sites_chr1-22XY	n_sites	462
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries	18
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference	812.5
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	hodges_lehmann	1078
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	538
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	1477
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	17
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	1
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries	18
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference	-3.86364
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	hodges_lehmann	-3.68017
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-4.08997
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	-3.07097
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	1
+variant_per_library_paired	independent18	18: also one library of each pair sharing identical molecules dropped; collapsed in the tier	hs37d5_from_cn1 - hs37d5_direct	pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	17

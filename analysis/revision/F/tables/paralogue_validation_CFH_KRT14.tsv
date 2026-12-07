@@ -1,0 +1,4 @@
+gene	grch37_position	calling_reference	n_libraries_called	copies_grch37	copies_grch38	copies_chm13	copies_cn1	paralogue_class	read_trace	screen_verdict	lift_chm13_to_grch37	lift_chm13_to_grch38	lift_cn1_to_grch37	lift_cn1_to_grch38
+CFH	1:196716319	T2T-CHM13	6	2	2	1	2	copy_missing_in_calling_ref	moves_to_second_copy	paralogue_artefact	lost	lost	lost	lost
+CFH	1:196716337	T2T-CHM13	4	2	2	1	2	copy_missing_in_calling_ref	moves_to_second_copy	paralogue_artefact	lost	lost	lost	lost
+KRT14	17:39739599	T2T-CHM13	6	2	2	1	3	copy_missing_in_calling_ref	moves_to_second_copy	paralogue_artefact	survives	survives	lost	lost

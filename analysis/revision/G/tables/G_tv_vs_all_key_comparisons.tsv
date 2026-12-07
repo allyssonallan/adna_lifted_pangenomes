@@ -1,0 +1,163 @@
+build	comparison	scope	metric	all_variants	transversion_SNVs
+grch38	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	n_sites	1400.0	434.0
+grch38	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	22.08	24.58
+grch38	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	75.07	75.58
+grch38	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	43.64	44.93
+grch38	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	n_sites	1301.0	564.0
+grch38	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	55.59	54.2
+grch38	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	58.34	56.56
+grch38	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	23.21	20.21
+grch38	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	n_sites	3368.0	1115.0
+grch38	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	22.62	21.95
+grch38	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	87.74	87.8
+grch38	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	23.57	21.79
+grch38	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	n_sites	1023.0	426.0
+grch38	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	55.45	58.82
+grch38	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	58.16	54.93
+grch38	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	21.31	17.37
+grch38	grch38_direct	high tier, primary24, chr1-22,X,Y	n_sites	64673.0	17546.0
+grch38	grch38_direct	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	13.335	13.792
+grch38	grch38_direct	high tier, primary24, chr1-22,X,Y	pct_in_cds	31.18	26.519
+grch38	grch38_direct	high tier, primary24, chr1-22,X,Y	pct_in_segdups	15.574	17.879
+grch38	grch38_direct	high tier, primary24, chr1-22,X,Y	pct_known_1kg	88.515	86.185
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	jaccard	0.95095	0.9325
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	n_discordant_het_in_a_hom_in_b	265.0	64.0
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	n_discordant_hom_in_a_het_in_b	44.0	16.0
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	n_private_a	1838.0	779.0
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	n_private_b	1439.0	454.0
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	n_shared	63531.0	17033.0
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	n_sites_a	65369.0	17812.0
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	n_sites_b	64970.0	17487.0
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	pct_genotype_concordance	99.8952	99.8976
+grch38	grch38_direct vs grch38_from_chm13	high tier, primary24, all contigs	pct_of_a_shared	97.188	95.627
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	jaccard	0.92848	0.90736
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	n_discordant_het_in_a_hom_in_b	281.0	79.0
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	n_discordant_hom_in_a_het_in_b	71.0	33.0
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	n_private_a	1538.0	632.0
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	n_private_b	3379.0	1122.0
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	n_shared	63831.0	17180.0
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	n_sites_a	65369.0	17812.0
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	n_sites_b	67210.0	18302.0
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	pct_genotype_concordance	99.881	99.8576
+grch38	grch38_direct vs grch38_from_cn1	high tier, primary24, all contigs	pct_of_a_shared	97.647	96.452
+grch38	grch38_from_chm13	high tier, primary24, chr1-22,X,Y	n_sites	64772.0	17416.0
+grch38	grch38_from_chm13	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	13.052	13.162
+grch38	grch38_from_chm13	high tier, primary24, chr1-22,X,Y	pct_in_cds	31.406	26.998
+grch38	grch38_from_chm13	high tier, primary24, chr1-22,X,Y	pct_in_segdups	16.001	18.064
+grch38	grch38_from_chm13	high tier, primary24, chr1-22,X,Y	pct_known_1kg	88.856	87.293
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	186.0	30.0
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	71.0	-1.0
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference_test_minus_reference	122.5	8.0
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	21.0	15.0
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	3.0	9.0
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	0.5269232930738923	1.189176443623133
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-0.0895233218031208	0.1206222799961764
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference_test_minus_reference	0.0248251598148456	0.3289182254702609
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	14.0	18.0
+grch38	grch38_from_chm13 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	10.0	6.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	jaccard	0.93415	0.916
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	n_discordant_het_in_a_hom_in_b	167.0	53.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	n_discordant_hom_in_a_het_in_b	174.0	50.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	n_private_a	1130.0	377.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	n_private_b	3370.0	1192.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	n_shared	63840.0	17110.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	n_sites_a	64970.0	17487.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	n_sites_b	67210.0	18302.0
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	pct_genotype_concordance	99.8855	99.8696
+grch38	grch38_from_chm13 vs grch38_from_cn1	high tier, primary24, all contigs	pct_of_a_shared	98.261	97.844
+grch38	grch38_from_cn1	high tier, primary24, chr1-22,X,Y	n_sites	67018.0	18235.0
+grch38	grch38_from_cn1	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	13.31	13.64
+grch38	grch38_from_cn1	high tier, primary24, chr1-22,X,Y	pct_in_cds	30.659	26.076
+grch38	grch38_from_cn1	high tier, primary24, chr1-22,X,Y	pct_in_segdups	18.55	21.289
+grch38	grch38_from_cn1	high tier, primary24, chr1-22,X,Y	pct_known_1kg	86.277	83.855
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	757.5	233.0
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	258.5	81.5
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference_test_minus_reference	408.0	130.0
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	22.0	21.0
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	2.0	2.0
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	-2.256060153570424	-1.974792450161047
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-3.047925028974745	-3.6424258542708823
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference_test_minus_reference	-2.7991241581353847	-3.065585135970231
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	2.0	2.0
+grch38	grch38_from_cn1 - grch38_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	22.0	21.0
+hs37d5	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	n_sites	1453.0	439.0
+hs37d5	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	24.81	27.59
+hs37d5	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	71.99	72.67
+hs37d5	direct_vs_from_chm13: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	60.63	57.63
+hs37d5	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	n_sites	558.0	179.0
+hs37d5	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	68.38	64.1
+hs37d5	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	76.88	82.12
+hs37d5	direct_vs_from_chm13: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	31.72	26.82
+hs37d5	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	n_sites	4432.0	1531.0
+hs37d5	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	26.31	24.16
+hs37d5	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	88.63	90.53
+hs37d5	direct_vs_from_cn1: added_by_lift (lifted only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	30.44	25.93
+hs37d5	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	n_sites	468.0	159.0
+hs37d5	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	44.12	57.89
+hs37d5	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_in_segdups	72.86	76.73
+hs37d5	direct_vs_from_cn1: removed_by_lift (direct only)	high tier, primary24, chr1-22,X,Y	pct_known_1kg	49.79	49.06
+hs37d5	hs37d5_direct	high tier, primary24, chr1-22,X,Y	n_sites	64165.0	17186.0
+hs37d5	hs37d5_direct	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	12.875	13.074
+hs37d5	hs37d5_direct	high tier, primary24, chr1-22,X,Y	pct_in_cds	31.626	27.074
+hs37d5	hs37d5_direct	high tier, primary24, chr1-22,X,Y	pct_in_segdups	15.192	17.055
+hs37d5	hs37d5_direct	high tier, primary24, chr1-22,X,Y	pct_known_1kg	95.455	94.961
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	jaccard	0.94818	0.93457
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	n_discordant_het_in_a_hom_in_b	234.0	74.0
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	n_discordant_hom_in_a_het_in_b	51.0	24.0
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	n_private_a	1986.0	734.0
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	n_private_b	1503.0	462.0
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	n_shared	63840.0	17083.0
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	n_sites_a	65826.0	17817.0
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	n_sites_b	65343.0	17545.0
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	pct_genotype_concordance	99.9044	99.8757
+hs37d5	hs37d5_direct vs hs37d5_from_chm13	high tier, primary24, all contigs	pct_of_a_shared	96.983	95.88
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	jaccard	0.91355	0.88973
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	n_discordant_het_in_a_hom_in_b	257.0	64.0
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	n_discordant_hom_in_a_het_in_b	71.0	29.0
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	n_private_a	1629.0	598.0
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	n_private_b	4446.0	1536.0
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	n_shared	64197.0	17219.0
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	n_sites_a	65826.0	17817.0
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	n_sites_b	68643.0	18755.0
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	pct_genotype_concordance	99.8903	99.8826
+hs37d5	hs37d5_direct vs hs37d5_from_cn1	high tier, primary24, all contigs	pct_of_a_shared	97.525	96.644
+hs37d5	hs37d5_from_chm13	high tier, primary24, chr1-22,X,Y	n_sites	65060.0	17446.0
+hs37d5	hs37d5_from_chm13	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	12.855	12.989
+hs37d5	hs37d5_from_chm13	high tier, primary24, chr1-22,X,Y	pct_in_cds	31.582	27.175
+hs37d5	hs37d5_from_chm13	high tier, primary24, chr1-22,X,Y	pct_in_segdups	15.931	17.786
+hs37d5	hs37d5_from_chm13	high tier, primary24, chr1-22,X,Y	pct_known_1kg	95.224	94.721
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	333.5	99.0
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	132.5	32.0
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference_test_minus_reference	220.0	54.0
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	22.0	21.0
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	2.0	2.0
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	0.1690307111376157	0.2658972057301412
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-0.1920553424100148	-0.2394735583380267
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference_test_minus_reference	-0.1146690506409129	-0.0861833680563464
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	10.0	10.0
+hs37d5	hs37d5_from_chm13 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	14.0	13.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	jaccard	0.91883	0.89556
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	n_discordant_het_in_a_hom_in_b	158.0	40.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	n_discordant_hom_in_a_het_in_b	187.0	54.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	n_private_a	1184.0	395.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	n_private_b	4484.0	1605.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	n_shared	64159.0	17150.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	n_sites_a	65343.0	17545.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	n_sites_b	68643.0	18755.0
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	pct_genotype_concordance	99.8854	99.8818
+hs37d5	hs37d5_from_chm13 vs hs37d5_from_cn1	high tier, primary24, all contigs	pct_of_a_shared	98.188	97.749
+hs37d5	hs37d5_from_cn1	high tier, primary24, chr1-22,X,Y	n_sites	68129.0	18558.0
+hs37d5	hs37d5_from_cn1	high tier, primary24, chr1-22,X,Y	pct_excess_het_of_sites_ge5_libraries	13.51	13.66
+hs37d5	hs37d5_from_cn1	high tier, primary24, chr1-22,X,Y	pct_in_cds	30.529	25.946
+hs37d5	hs37d5_from_cn1	high tier, primary24, chr1-22,X,Y	pct_in_segdups	19.573	22.605
+hs37d5	hs37d5_from_cn1	high tier, primary24, chr1-22,X,Y	pct_known_1kg	91.54	89.659
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_high	1226.5	426.5
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	ci95_low	363.5	128.0
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	median_paired_difference_test_minus_reference	579.0	190.5
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_gt_reference	23.0	22.0
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): n_passing_at_high_tier_sites_primary_chromosomes	n_libraries_test_lt_reference	1.0	0.0
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_high	-3.291020622472516	-4.506023476388009
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	ci95_low	-4.151622683851258	-5.656627436873066
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	median_paired_difference_test_minus_reference	-3.863638946214017	-5.166214136844808
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_gt_reference	1.0	0.0
+hs37d5	hs37d5_from_cn1 - hs37d5_direct	per library (n=24): pct_passing_known_1kg_high_tier_primary_chromosomes	n_libraries_test_lt_reference	23.0	22.0

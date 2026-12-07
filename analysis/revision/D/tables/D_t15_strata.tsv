@@ -1,0 +1,9 @@
+pair	class	n_genotypes	pct_segdup	pct_lowmap	pct_segdup_or_lowmap
+hs37d5_direct__vs__hs37d5_from_chm13	conc_het	121982	14.55	3.54	15.16
+hs37d5_direct__vs__hs37d5_from_chm13	conc_hom	175846	13.24	2.36	13.66
+hs37d5_direct__vs__hs37d5_from_chm13	het_to_hom	234	52.14	16.67	52.56
+hs37d5_direct__vs__hs37d5_from_chm13	hom_to_het	51	60.78	17.65	60.78
+hs37d5_direct__vs__hs37d5_from_cn1	conc_het	122951	14.64	3.68	15.24
+hs37d5_direct__vs__hs37d5_from_cn1	conc_hom	175848	13.15	2.36	13.58
+hs37d5_direct__vs__hs37d5_from_cn1	het_to_hom	257	54.09	15.95	55.64
+hs37d5_direct__vs__hs37d5_from_cn1	hom_to_het	71	73.24	40.85	74.65

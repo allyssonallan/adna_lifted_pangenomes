@@ -82,7 +82,7 @@ pd_ <- ggplot(sg, aes(x = per10k, y = stratum, fill = src, alpha = kind)) +
 # ---------------- e: false positives and false negatives vs depth (GIAB HG002 ancientised) ----------------
 ds <- rd("fig_data/sim_s2_depth_series.tsv") %>% filter(callset == "qual30", coord == "hs37d5", arm != "direct_hs37d5") %>%
   mutate(src = ifelse(grepl("^chm13", arm), "T2T-CHM13", "T2T-CN1"),
-         damage = factor(recode(damage_level, user = "USER-like damage", untreated = "Untreated damage", none = "No damage"), levels = c("No damage", "USER-like damage", "Untreated damage"))) %>%
+         damage = factor(recode(damage_level, user = "Exome-like damage", untreated = "Untreated damage", none = "No damage"), levels = c("No damage", "Exome-like damage", "Untreated damage"))) %>%
   pivot_longer(c(d_fp_vs_direct, d_fn_vs_direct), names_to = "kind", values_to = "delta") %>%
   mutate(kind = factor(recode(kind, d_fp_vs_direct = "False positives", d_fn_vs_direct = "False negatives"), levels = c("False positives", "False negatives")))
 pe <- ggplot(ds, aes(x = mean_target_depth_x, y = delta, colour = src)) +

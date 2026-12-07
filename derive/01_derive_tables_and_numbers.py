@@ -256,8 +256,8 @@ S = [
 ("S4","Literal project QC depth rule suppresses recall in deep data","recall 0.17 at 46.6x; lifted vs direct +0.02%/-0.04% (null)","strong (methodological negative)","Supp","sim_variant_accuracy.tsv"),
 ("S5","Lifting loses decoy/GL reads by design","S1 all contigs -0.35 pp (CHM13), -0.30 pp (CN1); decoy reads -34.5 pp","strong","Supp","sim_mapping_paired.tsv"),
 ("S6","Cost of the T2T-first route","lift 8-9% of T2T mapping CPU; whole route 2.2-2.3x direct mapping CPU","moderate (simulated reads)","Supp","sim_runtime.tsv"),
-("S7","Seed length 32 drops the most damaged reads of untreated data","USER-treated pilot subsets: yield -0.41 to +0.37%; untreated Enoque65: -0.46 to -0.53%, lost reads 6.7x the damage-type mismatches; equal on every reference","strong (negative)","Supp","seed_l32_vs_l1024.tsv; review_seed_Enoque65.tsv"),
-("S8","Authentication and QC","USER-treated Lindo exomes 0.4-5.4% 5' C>T; Enoque65 27%; duplication 33-98%; contamination mostly 0-3%","strong","Supp","adna_qc_summary.tsv"),
+("S7","Seed length 32 drops the most damaged reads of untreated data","exome or exported pilot subsets: yield -0.41 to +0.37%; untreated Enoque65: -0.46 to -0.53%, lost reads 6.7x the damage-type mismatches; equal on every reference","strong (negative)","Supp","seed_l32_vs_l1024.tsv; review_seed_Enoque65.tsv"),
+("S8","Authentication and QC","Lindo exomes (no uracil removal described) 0.4-5.4% 5' C>T; Enoque65 27%; duplication 33-98%; contamination mostly 0-3%","strong","Supp","adna_qc_summary.tsv"),
 ("S9","Literature validation; HLA-DQA1 fixation not reproduced on GRCh37","sex 11/13, mt haplogroups 16/16 consistent, depth rho 0.95; read length not correlated; Table 4 UTR5 SNPs not fixed","strong","Supp","lit_validation/*"),
 ("S10","Brazil export sensitivity arm","GRCh37-ordered exports; provisional; +1.1% breadth Brazil12 in all arms","weak (provisional input)","Supp","cov_paired_stats.tsv"),
 ("S11","Sequence absent from GRCh37 is mostly satellite","60% satellite; 607 CHM13 high-tier sites","strong","Supp","newregions; var_chm13_vs_hs37d5_classes.tsv"),
@@ -523,7 +523,7 @@ for a in ['chm13_absent_hs37d5','cn1_absent_hs37d5','chm13_absent_CN1','cn1_abse
     N[f'newseq_{a}_med']=f"{sc.loc['pct_reads_'+a,'median']:.2f}"; N[f'newseq_{a}_min']=f"{sc.loc['pct_reads_'+a,'min']:.2f}"; N[f'newseq_{a}_max']=f"{sc.loc['pct_reads_'+a,'max']:.2f}"
 sv = rd('tables/pipe/pipe_survey.tsv'); _p = sv[~sv.category.isin(['reference source','lift-over tool'])]
 N['pipe_n'] = _p.pipeline_or_convention.str.replace(r' [23]\.x .*$', '', regex=True).nunique()  # nf-core/eager 2.x and 3.x counted once
-# Referee revision (Dec 2026): precision of reads gained by lifting (simulation S1, gargammel, USER-like damage, Lindo300
+# Referee revision (Dec 2026): precision of reads gained by lifting (simulation S1, gargammel, exome-like damage, Lindo300
 # lengths, genome-wide reads, GRCh37, MAPQ>=25) and separate false-positive / false-negative changes (S2, QUAL>=30, allele level).
 _sb = rd('tables/sim/sim_mapping_by_stratum.tsv')
 _sb = _sb[(_sb.simulator=='gargammel')&(_sb.damage_level=='user')&(_sb.read_set=='gw')&(_sb.coord=='hs37d5')&(_sb.mapq_min==25)&(_sb.length_profile=='Lindo300')&(_sb.read_length_bin_bp=='all')]

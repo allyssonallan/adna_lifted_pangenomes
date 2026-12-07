@@ -2,14 +2,14 @@ source("R/theme_adna.R")
 set.seed(20261202)
 arm_lab <- c(chm13_to_hs37d5 = "CHM13 → GRCh37", cn1_to_hs37d5 = "CN1 → GRCh37", chm13_to_grch38 = "CHM13 → GRCh38", cn1_to_grch38 = "CN1 → GRCh38")
 srcof <- function(a) ifelse(grepl("^chm13", a), "T2T-CHM13", "T2T-CN1")
-lt_cols <- c("USER-treated exome" = "#1B7837", "Untreated shotgun" = "#762A83", "GRCh37-ordered export (sensitivity)" = "#B0B0B0")
+lt_cols <- c("Exome capture" = "#1B7837", "Untreated shotgun" = "#762A83", "GRCh37-ordered export (sensitivity)" = "#B0B0B0")
 
 # ===== Supplementary Fig. 1: authentication and QC =====
-qc <- rd(wbs("libraries_QC")) %>% mutate(type = case_when(grepl("^Brazil", sample) ~ "GRCh37-ordered export (sensitivity)", sample == "Enoque65" ~ "Untreated shotgun", TRUE ~ "USER-treated exome"),
+qc <- rd(wbs("libraries_QC")) %>% mutate(type = case_when(grepl("^Brazil", sample) ~ "GRCh37-ordered export (sensitivity)", sample == "Enoque65" ~ "Untreated shotgun", TRUE ~ "Exome capture"),
         sample = fct_reorder(sample, CtoT_5p_pos1))
 s1a <- qc %>% select(sample, type, `5′ C→T` = CtoT_5p_pos1, `3′ G→A` = GtoA_3p_pos1) %>% pivot_longer(3:4) %>%
   ggplot(aes(100 * value, sample, colour = type, shape = name)) + geom_point(size = 1.2) + scale_shape_manual(values = c(16, 1), name = NULL) + scale_colour_manual(values = lt_cols, name = NULL) +
-  labs(x = "Terminal misincorporation (%)", y = NULL, title = "5′ C→T: low in USER-treated exomes,\nhigh in the untreated shotgun library")
+  labs(x = "Terminal misincorporation (%)", y = NULL, title = "5′ C→T: low in the exomes,\nhigh in the untreated shotgun library")
 s1b <- ggplot(qc, aes(median_fragment_len, sample, colour = type)) + geom_point(size = 1.2) + scale_colour_manual(values = lt_cols, guide = "none") + labs(x = "Median fragment length (bp)", y = NULL, title = "Fragment length") + theme(axis.text.y = element_blank())
 s1c <- ggplot(qc, aes(100 * dup_rate, sample, colour = type)) + geom_point(size = 1.2) + scale_colour_manual(values = lt_cols, guide = "none") + labs(x = "Duplicate rate (%)", y = NULL, title = "Duplicate rate") + theme(axis.text.y = element_blank())
 s1d <- ggplot(qc, aes(dedup_mapq25_reads, sample, colour = type)) + geom_vline(xintercept = 1e6, linetype = 2, linewidth = 0.25, colour = "grey50") + geom_point(size = 1.2) + scale_x_log10(labels = label_number(scale_cut = cut_short_scale())) +
@@ -64,7 +64,7 @@ save_fig(s3, "fig/SuppFig3_coverage", 183, 150)
 
 # ===== Supplementary Fig. 4: simulation S1 (mapping accuracy) =====
 m <- rd("fig_data/sim_s1_accuracy.tsv") %>% mutate(arm2 = factor(recode(arm, direct_hs37d5 = "Direct GRCh37", chm13_to_hs37d5 = "CHM13 → GRCh37", cn1_to_hs37d5 = "CN1 → GRCh37"), levels = c("Direct GRCh37", "CHM13 → GRCh37", "CN1 → GRCh37")),
-       damage = factor(recode(damage_level, none = "No damage", user = "USER-treated profile", untreated = "Untreated profile"), levels = c("No damage", "USER-treated profile", "Untreated profile")))
+       damage = factor(recode(damage_level, none = "No damage", user = "Exome-like profile", untreated = "Untreated profile"), levels = c("No damage", "Exome-like profile", "Untreated profile")))
 ac <- c("Direct GRCh37" = "#8A8F98", "CHM13 → GRCh37" = "#0072B2", "CN1 → GRCh37" = "#D55E00")
 s4a <- m %>% filter(read_length_bin_bp == "all", stratum == "all") %>% ggplot(aes(error_rate_pct, sensitivity_pct, colour = arm2)) + geom_path(linewidth = 0.3) + geom_point(aes(shape = factor(mapq_min)), size = 1.1) +
   facet_wrap(~damage, nrow = 1) + scale_x_log10() + scale_colour_manual(values = ac, name = NULL) + scale_shape_manual(values = c(1, 2, 16, 17), name = "MAPQ ≥") +
@@ -85,7 +85,7 @@ v <- rd("fig_data/sim_s2_accuracy.tsv") %>% filter(ancientiser == "gargammel", d
 s5a <- ggplot(v, aes(arm, rel_change_errors_vs_direct_pct, colour = src, shape = match_level)) + geom_hline(yintercept = 0, linewidth = 0.25, colour = "grey40") +
   geom_pointrange(aes(ymin = rel_change_ci95_lo_pct, ymax = rel_change_ci95_hi_pct), size = 0.15, linewidth = 0.3, position = position_dodge(width = 0.5)) + facet_wrap(~callset, nrow = 1) +
   scale_colour_manual(values = src_cols, guide = "none") + scale_shape_manual(values = c(allele = 16, genotype = 1), name = "Match") +
-  labs(x = NULL, y = "Variant errors vs direct (%)", title = "46.6× USER-like HG002 exome: the result depends on the call set (literal depth rule: null on GRCh37, threshold artefact on GRCh38)") + theme(axis.text.x = element_text(angle = 35, hjust = 1))
+  labs(x = NULL, y = "Variant errors vs direct (%)", title = "46.6× exome-like HG002 exome: the result depends on the call set (literal depth rule: null on GRCh37, threshold artefact on GRCh38)") + theme(axis.text.x = element_text(angle = 35, hjust = 1))
 st <- rd("fig_data/sim_s2_strata.tsv") %>% filter(!is.na(rel_change_ci95_lo_pct), n_truth >= 500) %>% mutate(stratum = str_replace(stratum, "cds_x_", ""), arm = factor(arm_lab[arm], levels = arm_lab), src = srcof(names(arm_lab)[match(arm, arm_lab)]),
         stratum = recode(stratum, notdifficult = "Not difficult", alldifficult = "All difficult", gc_lt25_or_gt65 = "Extreme GC", tandemrepeats_homopolymers = "Tandem repeats", lowmappability = "Low mappability", segdups = "Segmental dup.", lowmap_or_segdup = "Low map. or segdup", CMRG_smallvar_benchmark_regions = "CMRG benchmark"))
 s5b <- ggplot(st, aes(rel_change_errors_vs_direct_pct, stratum, colour = src)) + geom_vline(xintercept = 0, linewidth = 0.25, colour = "grey40") +

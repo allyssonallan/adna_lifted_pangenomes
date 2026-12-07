@@ -1,0 +1,5 @@
+calling_reference	lift	n_artefacts	n_lost	n_survives	n_no_image	n_single_library	n_imaged	pct_survives_of_imaged
+T2T-CHM13	chm13_to_grch37	427	157	132	116	22	311	42.4
+T2T-CHM13	chm13_to_grch38	427	176	128	100	23	327	39.1
+T2T-CN1	cn1_to_grch37	551	145	124	267	15	284	43.7
+T2T-CN1	cn1_to_grch38	551	135	130	257	29	294	44.2
