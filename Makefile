@@ -20,12 +20,14 @@ envs-paper:
 derive:
 	mkdir -p logs fig_data wb numbers
 	$(RUN) python derive/01_derive_tables_and_numbers.py > logs/derive.log
+	$(RUN) python derive/03_revision_tracks.py > logs/derive_revision.log
 
 figures: derive
 	mkdir -p fig
 	$(RUN) Rscript R/01_figure1.R > logs/figure1.log 2>&1
 	$(RUN) Rscript R/02_supplementary_figures.R > logs/supplementary_figures.log 2>&1
 	$(RUN) Rscript R/03_supplementary_figure10.R > logs/supplementary_figure10.log 2>&1
+	$(RUN) Rscript R/04_revision_figures.R > logs/revision_figures.log 2>&1
 
 workbook: derive
 	$(RUN) Rscript R/00_make_workbook.R > logs/workbook.log 2>&1

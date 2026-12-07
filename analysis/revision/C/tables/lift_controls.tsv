@@ -1,0 +1,1105 @@
+length_profile	damage_level	coord	kind	arm	source	stratum	n_reads	n_correct	n_incorrect	n_correct_direct	n_incorrect_direct	gained_correct_net	gained_incorrect_net	pct_gained_incorrect_net	new_conf_correct	new_conf_incorrect	lost_conf_correct	lost_conf_incorrect	both_conf_now_correct_was_incorrect	both_conf_now_incorrect_was_correct	precision_new_conf	err_rate_pct	err_rate_direct_pct	n_commit_changed_vs_NM
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	all	5988595	4901565	1260	4901565	1260	0	0		0	0	0	0	0	0		0.0256995	0.0256995	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	MHC	10071	7759	14	7759	14	0	0		0	0	0	0	0	0		0.180111	0.180111	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	alldifficult	1537851	988933	881	988933	881	0	0		0	0	0	0	0	0		0.0890066	0.0890066	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	cds	92104	85116	6	85116	6	0	0		0	0	0	0	0	0		0.00704871	0.00704871	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	chrX_PAR	5636	3638	9	3638	9	0	0		0	0	0	0	0	0		0.246778	0.246778	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	gc_lt25_or_gt65	446142	393069	151	393069	151	0	0		0	0	0	0	0	0		0.0384009	0.0384009	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	lowmap_or_segdup	536143	101002	311	101002	311	0	0		0	0	0	0	0	0		0.306969	0.306969	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	lowmappability	432052	40486	200	40486	200	0	0		0	0	0	0	0	0		0.49157	0.49157	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	notdifficult	5038578	4452089	772	4452089	772	0	0		0	0	0	0	0	0		0.0173372	0.0173372	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	segdups	328022	76951	206	76951	206	0	0		0	0	0	0	0	0		0.266988	0.266988	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	tandemrepeats_homopolymers	775165	607123	660	607123	660	0	0		0	0	0	0	0	0		0.108591	0.108591	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	cmrg_genes	25428	18863	8	18863	8	0	0		0	0	0	0	0	0		0.0423931	0.0423931	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	contig_primary_1_22_X	5856415	4861956	1248	4861956	1248	0	0		0	0	0	0	0	0		0.0256621	0.0256621	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	contig_GL_unplaced	12690	1736	2	1736	2	0	0		0	0	0	0	0	0		0.115075	0.115075	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	contig_hs37d5_decoy	72169	18523	7	18523	7	0	0		0	0	0	0	0	0		0.0377766	0.0377766	
+Enoque65	untreated	hs37d5	direct	direct_hs37d5	-	read_has_deamination	1645714	1295257	636	1295257	636	0	0		0	0	0	0	0	0		0.0490781	0.0490781	
+Enoque65	untreated	grch38	direct	direct_grch38	-	all	5868360	4874444	1493	4874444	1493	0	0		0	0	0	0	0	0		0.0306198	0.0306198	
+Enoque65	untreated	grch38	direct	direct_grch38	-	MHC	10071	7761	14	7761	14	0	0		0	0	0	0	0	0		0.180064	0.180064	
+Enoque65	untreated	grch38	direct	direct_grch38	-	alldifficult	1507764	988442	1075	988442	1075	0	0		0	0	0	0	0	0		0.108639	0.108639	
+Enoque65	untreated	grch38	direct	direct_grch38	-	cds	91458	84926	9	84926	9	0	0		0	0	0	0	0	0		0.0105963	0.0105963	
+Enoque65	untreated	grch38	direct	direct_grch38	-	chrX_PAR	5544	3693	9	3693	9	0	0		0	0	0	0	0	0		0.243112	0.243112	
+Enoque65	untreated	grch38	direct	direct_grch38	-	gc_lt25_or_gt65	443437	392526	178	392526	178	0	0		0	0	0	0	0	0		0.0453268	0.0453268	
+Enoque65	untreated	grch38	direct	direct_grch38	-	lowmap_or_segdup	507881	102820	451	102820	451	0	0		0	0	0	0	0	0		0.436715	0.436715	
+Enoque65	untreated	grch38	direct	direct_grch38	-	lowmappability	405137	43582	332	43582	332	0	0		0	0	0	0	0	0		0.756023	0.756023	
+Enoque65	untreated	grch38	direct	direct_grch38	-	notdifficult	5032409	4444712	856	4444712	856	0	0		0	0	0	0	0	0		0.0192551	0.0192551	
+Enoque65	untreated	grch38	direct	direct_grch38	-	segdups	300796	78606	302	78606	302	0	0		0	0	0	0	0	0		0.382724	0.382724	
+Enoque65	untreated	grch38	direct	direct_grch38	-	tandemrepeats_homopolymers	768443	605708	763	605708	763	0	0		0	0	0	0	0	0		0.12581	0.12581	
+Enoque65	untreated	grch38	direct	direct_grch38	-	cmrg_genes	25302	18867	11	18867	11	0	0		0	0	0	0	0	0		0.0582689	0.0582689	
+Enoque65	untreated	grch38	direct	direct_grch38	-	contig_primary_1_22_X	5821041	4855073	1490	4855073	1490	0	0		0	0	0	0	0	0		0.0306801	0.0306801	
+Enoque65	untreated	grch38	direct	direct_grch38	-	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	direct	direct_grch38	-	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	direct	direct_grch38	-	read_has_deamination	1612071	1287833	683	1287833	683	0	0		0	0	0	0	0	0		0.0530067	0.0530067	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	all	5988595	4894800	3375	4901565	1260	-6765	2115		10205	1334	16171	18	28	827	0.884392	0.0689032	0.0256995	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	MHC	10071	7748	20	7759	14	-11	6		3	3	9	2	0	5	0.5	0.257467	0.180111	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	alldifficult	1537851	991250	1988	988933	881	2317	1107	32.3306	4059	626	1248	13	17	511	0.866382	0.200153	0.0890066	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	cds	92104	85165	15	85116	6	49	9	15.5172	76	6	24	0	0	3	0.926829	0.0176098	0.00704871	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	chrX_PAR	5636	3714	75	3638	9	76	66	46.4789	88	58	4	0	0	8	0.60274	1.97941	0.246778	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	gc_lt25_or_gt65	446142	393546	349	393069	151	477	198	29.3333	696	111	130	2	5	94	0.862454	0.0886023	0.0384009	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	lowmap_or_segdup	536143	101904	982	101002	311	902	671	42.6573	1963	478	856	12	6	211	0.804179	0.954454	0.306969	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	lowmappability	432052	41192	645	40486	200	706	445	38.662	1185	367	393	8	4	90	0.763531	1.5417	0.49157	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	notdifficult	5038578	4458767	1207	4452089	772	6678	435	6.11556	7516	125	525	3	18	331	0.983641	0.0270629	0.0173372	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	segdups	328022	77308	747	76951	206	357	541	60.245	1326	370	787	11	3	185	0.78184	0.957017	0.266988	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	tandemrepeats_homopolymers	775165	608522	1368	607123	660	1399	708	33.6023	2369	360	617	5	12	365	0.868084	0.224303	0.108591	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	cmrg_genes	25428	18935	21	18863	8	72	13	15.2941	75	11	1	0	0	2	0.872093	0.110783	0.0423931	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_primary_1_22_X	5856415	4869854	2529	4861956	1248	7898	1281	13.9558	10130	681	1616	16	28	644	0.937009	0.0519048	0.0256621	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_GL_unplaced	12690	1522	119	1736	2	-214	117		35	108	240	0	0	9	0.244755	7.25168	0.115075	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_hs37d5_decoy	72169	4136	714	18523	7	-14387	707		0	539	14217	2	0	170	0	14.7216	0.0377766	
+Enoque65	untreated	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	read_has_deamination	1645714	1294453	1283	1295257	636	-804	647		3604	458	4209	10	16	215	0.887248	0.0990171	0.0490781	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	all	5988595	4895583	5430	4901565	1260	-5982	4170		11660	2858	16321	9	38	1359	0.803141	0.110793	0.0256995	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	MHC	10071	7702	33	7759	14	-57	19		14	17	68	1	0	3	0.451613	0.426632	0.180111	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	alldifficult	1537851	992521	3268	988933	881	3588	2387	39.9498	5426	1901	1345	7	28	521	0.740549	0.328182	0.0890066	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	cds	92104	85177	34	85116	6	61	28	31.4607	102	24	37	0	1	5	0.809524	0.039901	0.00704871	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	chrX_PAR	5636	3364	74	3638	9	-274	65		95	60	363	1	0	6	0.612903	2.15241	0.246778	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	gc_lt25_or_gt65	446142	393640	501	393069	151	571	350	38.0022	841	256	174	2	6	102	0.766636	0.127112	0.0384009	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	lowmap_or_segdup	536143	103099	2259	101002	311	2097	1948	48.1582	3266	1733	951	3	12	230	0.653331	2.14412	0.306969	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	lowmappability	432052	42646	1980	40486	200	2160	1780	45.1777	2525	1643	228	0	9	146	0.605806	4.43688	0.49157	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	notdifficult	5038578	4458702	1212	4452089	772	6613	440	6.23848	7698	147	789	3	21	317	0.981262	0.0271754	0.0173372	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	segdups	328022	78408	1963	76951	206	1457	1757	54.6671	2548	1566	897	3	5	199	0.619349	2.44242	0.266988	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	tandemrepeats_homopolymers	775165	608810	1546	607123	660	1687	886	34.4345	2597	547	565	6	19	364	0.826018	0.253295	0.108591	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	cmrg_genes	25428	18938	26	18863	8	75	18	19.3548	76	17	0	0	2	3	0.817204	0.137102	0.0423931	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_primary_1_22_X	5856415	4871093	3800	4861956	1248	9137	2552	21.8325	11575	1960	1838	8	38	638	0.85519	0.0779504	0.0256621	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_GL_unplaced	12690	492	199	1736	2	-1244	197		0	150	1197	0	0	47	0	28.7988	0.115075	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_hs37d5_decoy	72169	4736	1414	18523	7	-13787	1407		0	737	13116	1	0	671	0	22.9919	0.0377766	
+Enoque65	untreated	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	read_has_deamination	1645714	1294644	1796	1295257	636	-613	1160		4015	850	4314	4	24	338	0.825283	0.138533	0.0490781	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	all	5988595	4898829	2801	4901565	1260	-2736	1541		881	778	2851	3	4	770	0.531043	0.0571443	0.0256995	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	alldifficult	1537851	989491	1061	988933	881	558	180	24.3902	604	140	4	2	4	46	0.811828	0.107112	0.0890066	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	cds	92104	85130	8	85116	6	14	2	12.5	15	1	0	0	0	1	0.9375	0.00939651	0.00704871	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	chrX_PAR	5636	3650	14	3638	9	12	5	29.4118	12	5	0	0	0	0	0.705882	0.382096	0.246778	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	gc_lt25_or_gt65	446142	393159	171	393069	151	90	20	18.1818	96	15	0	1	1	7	0.864865	0.0434749	0.0384009	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	lowmap_or_segdup	536143	101374	476	101002	311	372	165	30.7263	412	129	3	1	2	39	0.761553	0.467354	0.306969	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	lowmappability	432052	40729	338	40486	200	243	138	36.2205	268	114	0	1	1	26	0.701571	0.823045	0.49157	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	notdifficult	5038578	4452357	799	4452089	772	268	27	9.15254	300	9	14	0	1	19	0.970874	0.0179423	0.0173372	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	segdups	328022	77229	344	76951	206	278	138	33.1731	318	101	3	0	1	38	0.75895	0.443453	0.266988	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	tandemrepeats_homopolymers	775165	607443	737	607123	660	320	77	19.3955	341	60	2	2	4	23	0.850374	0.121181	0.108591	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	cmrg_genes	25428	18882	9	18863	8	19	1	5	19	1	0	0	1	1	0.95	0.0476417	0.0423931	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_primary_1_22_X	5856415	4862703	1446	4861956	1248	747	198	20.9524	819	145	17	2	4	59	0.849585	0.0297277	0.0256621	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_GL_unplaced	12690	1769	65	1736	2	33	63	65.625	43	54	1	0	0	9	0.443299	3.54417	0.115075	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_hs37d5_decoy	72169	14989	1286	18523	7	-3534	1279		0	579	2833	1	0	701	0	7.90169	0.0377766	
+Enoque65	untreated	hs37d5	negative_control	grch38_to_hs37d5	grch38	read_has_deamination	1645714	1294614	1099	1295257	636	-643	463		256	264	697	3	0	202	0.492308	0.0848182	0.0490781	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	all	5868360	4881583	2642	4874444	1493	7139	1149	13.8634	9640	565	1899	18	33	635	0.944635	0.0540925	0.0306198	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	MHC	10071	7789	24	7761	14	28	10	26.3158	57	6	23	2	1	7	0.904762	0.30718	0.180064	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	alldifficult	1507764	989767	2042	988442	1075	1325	967	42.1902	3537	499	1728	16	19	503	0.876363	0.205886	0.108639	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	cds	91458	84956	17	84926	9	30	8	21.0526	70	6	38	0	1	3	0.921053	0.0200064	0.0105963	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	chrX_PAR	5544	2620	26	3693	9	-1073	17		31	13	1097	3	0	7	0.704545	0.982615	0.243112	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	gc_lt25_or_gt65	443437	392888	375	392526	178	362	197	35.2415	619	108	167	1	6	96	0.851444	0.095356	0.0453268	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	lowmap_or_segdup	507881	102512	984	102820	451	-308	533		1474	348	1584	13	6	204	0.809001	0.950761	0.436715	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	lowmappability	405137	43903	634	43582	332	321	302	48.4751	729	233	331	8	5	82	0.757796	1.42354	0.756023	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	notdifficult	5032409	4451729	1284	4444712	856	7017	428	5.74882	7512	131	196	2	22	321	0.98286	0.0288344	0.0192551	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	segdups	300796	77986	735	78606	302	-620	433		1077	265	1518	11	3	182	0.802534	0.933677	0.382724	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	tandemrepeats_homopolymers	768443	606788	1402	605708	763	1080	639	37.1728	2120	303	693	11	12	359	0.874948	0.23052	0.12581	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	cmrg_genes	25302	18920	23	18867	11	53	12	18.4615	60	10	4	1	0	3	0.857143	0.121417	0.0582689	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	contig_primary_1_22_X	5821041	4862286	2627	4855073	1490	7213	1137	13.6168	9596	557	1785	18	33	631	0.945139	0.0539989	0.0306801	
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	t2t_lift	chm13_to_grch38	chm13	read_has_deamination	1612071	1290592	1050	1287833	683	2759	367	11.7402	3440	222	528	8	16	169	0.939377	0.0812919	0.0530067	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	all	5868360	4883518	3828	4874444	1493	9074	2335	20.4663	11024	1757	1361	11	44	633	0.86253	0.0783247	0.0306198	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	MHC	10071	7757	37	7761	14	-4	23		68	20	68	1	0	4	0.772727	0.474724	0.180064	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	alldifficult	1507764	991792	3211	988442	1075	3350	2136	38.9355	4766	1662	932	10	31	515	0.741444	0.322713	0.108639	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	cds	91458	84988	35	84926	9	62	26	29.5455	101	24	35	2	1	5	0.808	0.0411653	0.0105963	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	chrX_PAR	5544	3731	43	3693	9	38	34	47.2222	46	27	1	0	0	7	0.630137	1.13937	0.243112	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	gc_lt25_or_gt65	443437	393076	514	392526	178	550	336	37.9233	748	247	107	2	9	100	0.751759	0.130593	0.0453268	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	lowmap_or_segdup	507881	104677	2144	102820	451	1857	1693	47.6901	2621	1484	547	8	10	227	0.63849	2.0071	0.436715	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	lowmappability	405137	45051	1707	43582	332	1469	1375	48.3474	1813	1254	216	7	7	135	0.591131	3.65071	0.756023	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	notdifficult	5032409	4451624	1320	4444712	856	6912	464	6.29067	7720	178	521	1	26	313	0.977463	0.0296433	0.0192551	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	segdups	300796	80095	1819	78606	302	1489	1517	50.4657	2160	1335	482	7	5	194	0.618026	2.22062	0.382724	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	tandemrepeats_homopolymers	768443	607284	1594	605708	763	1576	831	34.5243	2339	497	425	4	20	358	0.824753	0.261793	0.12581	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	cmrg_genes	25302	18924	28	18867	11	57	17	22.973	60	16	1	1	1	3	0.789474	0.147742	0.0582689	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	contig_primary_1_22_X	5821041	4864253	3809	4855073	1490	9180	2319	20.167	10949	1744	1183	11	44	630	0.862601	0.0782447	0.0306801	
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	t2t_lift	cn1_to_grch38	cn1	read_has_deamination	1612071	1291126	1360	1287833	683	3293	677	17.0529	3821	544	392	3	25	161	0.875372	0.105224	0.0530067	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	all	5868360	4874404	1553	4874444	1493	-40	60		595	77	632	20	9	12	0.885417	0.0318502	0.0306198	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	MHC	10071	7761	14	7761	14	0	0		0	0	0	0	0	0		0.180064	0.180064	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	alldifficult	1507764	988356	1101	988442	1075	-86	26		367	42	451	18	7	9	0.897311	0.111273	0.108639	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	cds	91458	84911	9	84926	9	-15	0		9	0	24	0	1	1	1	0.0105982	0.0105963	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	chrX_PAR	5544	3684	9	3693	9	-9	0		3	0	12	0	0	0	1	0.243704	0.243112	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	gc_lt25_or_gt65	443437	392516	174	392526	178	-10	-4		66	4	77	7	3	2	0.942857	0.0443098	0.0453268	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	lowmap_or_segdup	507881	102624	460	102820	451	-196	9		208	15	398	12	3	9	0.932735	0.446238	0.436715	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	lowmappability	405137	43400	337	43582	332	-182	5		102	12	281	10	2	5	0.894737	0.770515	0.756023	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	notdifficult	5032409	4444790	899	4444712	856	78	43	35.5372	281	46	204	2	4	3	0.859327	0.0202218	0.0192551	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	segdups	300796	78517	310	78606	302	-89	8		186	10	269	8	3	9	0.94898	0.393266	0.382724	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	tandemrepeats_homopolymers	768443	605697	779	605708	763	-11	16		195	28	205	13	3	4	0.874439	0.128447	0.12581	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	cmrg_genes	25302	18857	11	18867	11	-10	0		6	1	16	1	0	0	0.857143	0.0582998	0.0582689	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_primary_1_22_X	5821041	4855029	1550	4855073	1490	-44	60		582	77	623	20	9	12	0.883156	0.0319155	0.0306801	
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Enoque65	untreated	grch38	negative_control	hs37d5_to_grch38	hs37d5	read_has_deamination	1612071	1287840	709	1287833	683	7	26	78.7879	183	31	174	7	3	5	0.85514	0.0550231	0.0530067	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	all	5988595	4894800	3375	4901565	1260	-6765	2115		10205	1334	16171	18	28	827	0.884392	0.0689032	0.0256995	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	MHC	10071	7748	20	7759	14	-11	6		3	3	9	2	0	5	0.5	0.257467	0.180111	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	alldifficult	1537851	991250	1988	988933	881	2317	1107	32.3306	4059	626	1248	13	17	511	0.866382	0.200153	0.0890066	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	cds	92104	85165	15	85116	6	49	9	15.5172	76	6	24	0	0	3	0.926829	0.0176098	0.00704871	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	chrX_PAR	5636	3714	75	3638	9	76	66	46.4789	88	58	4	0	0	8	0.60274	1.97941	0.246778	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	gc_lt25_or_gt65	446142	393546	349	393069	151	477	198	29.3333	696	111	130	2	5	94	0.862454	0.0886023	0.0384009	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	lowmap_or_segdup	536143	101904	982	101002	311	902	671	42.6573	1963	478	856	12	6	211	0.804179	0.954454	0.306969	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	lowmappability	432052	41192	645	40486	200	706	445	38.662	1185	367	393	8	4	90	0.763531	1.5417	0.49157	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	notdifficult	5038578	4458767	1207	4452089	772	6678	435	6.11556	7516	125	525	3	18	331	0.983641	0.0270629	0.0173372	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	segdups	328022	77308	747	76951	206	357	541	60.245	1326	370	787	11	3	185	0.78184	0.957017	0.266988	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	tandemrepeats_homopolymers	775165	608522	1368	607123	660	1399	708	33.6023	2369	360	617	5	12	365	0.868084	0.224303	0.108591	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	cmrg_genes	25428	18935	21	18863	8	72	13	15.2941	75	11	1	0	0	2	0.872093	0.110783	0.0423931	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_primary_1_22_X	5856415	4869854	2529	4861956	1248	7898	1281	13.9558	10130	681	1616	16	28	644	0.937009	0.0519048	0.0256621	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_GL_unplaced	12690	1522	119	1736	2	-214	117		35	108	240	0	0	9	0.244755	7.25168	0.115075	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_hs37d5_decoy	72169	4136	714	18523	7	-14387	707		0	539	14217	2	0	170	0	14.7216	0.0377766	
+Enoque65	untreated	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	read_has_deamination	1645714	1294453	1283	1295257	636	-804	647		3604	458	4209	10	16	215	0.887248	0.0990171	0.0490781	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	all	5988595	4917987	8159	4901565	1260	16422	6899	29.5828	16410	6911	0	0	19	7	0.703658	0.165626	0.0256995	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	MHC	10071	7882	27	7759	14	123	13	9.55882	119	17	0	0	4	0	0.875	0.341383	0.180111	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	alldifficult	1537851	998996	5330	988933	881	10063	4449	30.6574	10055	4457	0	0	13	5	0.692875	0.530704	0.0890066	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	cds	92104	85337	78	85116	6	221	72	24.5734	221	72	0	0	0	0	0.754266	0.0913189	0.00704871	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	chrX_PAR	5636	3740	78	3638	9	102	69	40.3509	102	69	0	0	0	0	0.596491	2.04295	0.246778	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	gc_lt25_or_gt65	446142	394417	654	393069	151	1348	503	27.1745	1346	505	0	0	4	2	0.727175	0.16554	0.0384009	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	lowmap_or_segdup	536143	108897	4589	101002	311	7895	4278	35.1434	7890	4283	0	0	6	1	0.648156	4.04367	0.306969	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	lowmappability	432052	47426	4298	40486	200	6940	4098	37.1263	6938	4100	0	0	3	1	0.628556	8.30949	0.49157	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	notdifficult	5038578	4460008	912	4452089	772	7919	140	1.73719	7911	148	0	0	11	3	0.981635	0.0204442	0.0173372	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	segdups	328022	83667	4082	76951	206	6716	3876	36.5937	6713	3879	0	0	4	1	0.63378	4.6519	0.266988	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	tandemrepeats_homopolymers	775165	610644	1807	607123	660	3521	1147	24.5716	3519	1149	0	0	7	5	0.753856	0.295044	0.108591	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	cmrg_genes	25428	18999	218	18863	8	136	210	60.6936	136	210	0	0	0	0	0.393064	1.13441	0.0423931	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_primary_1_22_X	5856415	4878222	5735	4861956	1248	16266	4487	21.621	16254	4499	0	0	19	7	0.783212	0.117425	0.0256621	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_GL_unplaced	12690	1808	1736	1736	2	72	1734	96.0133	72	1734	0	0	0	0	0.0398671	48.9842	0.115075	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_hs37d5_decoy	72169	18523	655	18523	7	0	648		0	648	0	0	0	0	0	3.41537	0.0377766	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_chm13	chm13	read_has_deamination	1645714	1300623	2728	1295257	636	5366	2092	28.0504	5361	2097	0	0	12	7	0.718825	0.209307	0.0490781	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	all	5988595	4917989	8157	4901565	1260	16424	6897	29.5742	16410	6911	0	0	21	7	0.703658	0.165586	0.0256995	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	MHC	10071	7882	27	7759	14	123	13	9.55882	119	17	0	0	4	0	0.875	0.341383	0.180111	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	alldifficult	1537851	998997	5329	988933	881	10064	4448	30.6505	10055	4457	0	0	14	5	0.692875	0.530605	0.0890066	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	cds	92104	85337	78	85116	6	221	72	24.5734	221	72	0	0	0	0	0.754266	0.0913189	0.00704871	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	chrX_PAR	5636	3740	78	3638	9	102	69	40.3509	102	69	0	0	0	0	0.596491	2.04295	0.246778	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	gc_lt25_or_gt65	446142	394417	654	393069	151	1348	503	27.1745	1346	505	0	0	4	2	0.727175	0.16554	0.0384009	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	lowmap_or_segdup	536143	108897	4589	101002	311	7895	4278	35.1434	7890	4283	0	0	6	1	0.648156	4.04367	0.306969	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	lowmappability	432052	47426	4298	40486	200	6940	4098	37.1263	6938	4100	0	0	3	1	0.628556	8.30949	0.49157	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	notdifficult	5038578	4460009	911	4452089	772	7920	139	1.72478	7911	148	0	0	12	3	0.981635	0.0204218	0.0173372	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	segdups	328022	83667	4082	76951	206	6716	3876	36.5937	6713	3879	0	0	4	1	0.63378	4.6519	0.266988	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	tandemrepeats_homopolymers	775165	610645	1806	607123	660	3522	1146	24.5501	3519	1149	0	0	8	5	0.753856	0.294881	0.108591	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	cmrg_genes	25428	18999	218	18863	8	136	210	60.6936	136	210	0	0	0	0	0.393064	1.13441	0.0423931	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_primary_1_22_X	5856415	4878224	5733	4861956	1248	16268	4485	21.6113	16254	4499	0	0	21	7	0.783212	0.117384	0.0256621	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_GL_unplaced	12690	1808	1736	1736	2	72	1734	96.0133	72	1734	0	0	0	0	0.0398671	48.9842	0.115075	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_hs37d5_decoy	72169	18523	655	18523	7	0	648		0	648	0	0	0	0	0	3.41537	0.0377766	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	read_has_deamination	1645714	1300624	2727	1295257	636	5367	2091	28.037	5361	2097	0	0	13	7	0.718825	0.20923	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	all	5988595	4735041	1961	4901565	1260	-166524	701		88889	1647	255377	982	54	90	0.981808	0.0413975	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	MHC	10071	7453	13	7759	14	-306	-1		224	10	530	11	0	0	0.957265	0.174123	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	alldifficult	1537851	969664	1198	988933	881	-19269	317		36879	972	56127	676	30	51	0.97432	0.123395	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	cds	92104	82249	27	85116	6	-2867	21		955	24	3822	3	0	0	0.975485	0.0328164	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	chrX_PAR	5636	3504	7	3638	9	-134	-2		139	4	274	5	1	0	0.972028	0.199373	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	gc_lt25_or_gt65	446142	381209	159	393069	151	-11860	8		4951	121	16812	112	9	8	0.976144	0.041692	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	lowmap_or_segdup	536143	113604	835	101002	311	12602	524	3.99208	24455	733	11855	207	9	7	0.970899	0.729646	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	lowmappability	432052	49208	631	40486	200	8722	431	4.70884	15461	567	6737	138	2	4	0.964624	1.26608	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	notdifficult	5038578	4299335	1028	4452089	772	-152754	256		60732	857	213448	639	32	70	0.986085	0.023905	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	segdups	328022	88761	587	76951	206	11810	381	3.12526	19671	511	7863	128	8	6	0.97468	0.656982	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	tandemrepeats_homopolymers	775165	585775	478	607123	660	-21348	-182		13857	339	35187	539	25	43	0.97612	0.0815348	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	cmrg_genes	25428	18303	25	18863	8	-560	17		548	22	1108	5	0	0	0.961404	0.136403	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	contig_primary_1_22_X	5856415	4708676	1933	4861956	1248	-153280	685		86053	1621	239297	972	54	90	0.981511	0.041035	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	contig_GL_unplaced	12690	1795	4	1736	2	59	2	3.27869	446	3	387	1	0	0	0.993318	0.222346	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	contig_hs37d5_decoy	72169	4459	9	18523	7	-14064	2		431	9	14495	7	0	0	0.979545	0.201432	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	read_has_deamination	1645714	1162857	945	1295257	636	-132400	309		26649	804	159022	522	24	51	0.970714	0.0811994	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	all	5988595	4962556	3834	4901565	1260	60991	2574	4.0494	96084	2864	34627	756	67	533	0.971056	0.0771989	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	MHC	10071	7462	21	7759	14	-297	7		226	13	520	9	0	3	0.945607	0.280636	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	alldifficult	1537851	1017554	2144	988933	881	28621	1263	4.22634	39814	1528	10906	552	40	327	0.96304	0.210258	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	cds	92104	85819	34	85116	6	703	28	3.83037	997	28	292	2	0	2	0.972683	0.0396026	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	chrX_PAR	5636	3791	70	3638	9	153	61	28.5047	217	62	61	4	1	4	0.777778	1.813	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	gc_lt25_or_gt65	446142	396640	322	393069	151	3571	171	4.56975	5439	216	1817	96	12	63	0.961804	0.0811161	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	lowmap_or_segdup	536143	122371	1475	101002	311	21369	1164	5.16576	25910	1176	4397	156	13	157	0.956583	1.191	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	lowmappability	432052	53618	1071	40486	200	13132	871	6.2201	16422	913	3227	105	6	69	0.947332	1.95835	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	notdifficult	5038578	4503739	1364	4452089	772	51650	592	1.13319	66045	938	14255	486	40	180	0.985996	0.0302768	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	segdups	328022	94763	1092	76951	206	17812	886	4.73847	20602	857	2661	100	9	138	0.960063	1.13922	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	tandemrepeats_homopolymers	775165	615201	1041	607123	660	8078	381	4.50408	15595	648	7335	449	31	213	0.960106	0.168927	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	cmrg_genes	25428	19346	38	18863	8	483	30	5.84795	595	31	111	2	0	1	0.950479	0.196038	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	contig_primary_1_22_X	5856415	4935290	3040	4861956	1248	73334	1792	2.38533	93255	2208	19587	750	67	401	0.976871	0.0615593	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	contig_GL_unplaced	12690	1838	118	1736	2	102	116	53.211	471	108	361	0	0	8	0.813472	6.03272	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	contig_hs37d5_decoy	72169	4299	650	18523	7	-14224	643		375	529	14479	6	0	120	0.414823	13.134	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	read_has_deamination	1645714	1308909	1535	1295257	636	13652	899	6.17827	28940	1190	15203	376	30	115	0.960504	0.117136	0.0490781	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	all	5988595	4895583	5430	4901565	1260	-5982	4170		11660	2858	16321	9	38	1359	0.803141	0.110793	0.0256995	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	MHC	10071	7702	33	7759	14	-57	19		14	17	68	1	0	3	0.451613	0.426632	0.180111	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	alldifficult	1537851	992521	3268	988933	881	3588	2387	39.9498	5426	1901	1345	7	28	521	0.740549	0.328182	0.0890066	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	cds	92104	85177	34	85116	6	61	28	31.4607	102	24	37	0	1	5	0.809524	0.039901	0.00704871	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	chrX_PAR	5636	3364	74	3638	9	-274	65		95	60	363	1	0	6	0.612903	2.15241	0.246778	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	gc_lt25_or_gt65	446142	393640	501	393069	151	571	350	38.0022	841	256	174	2	6	102	0.766636	0.127112	0.0384009	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	lowmap_or_segdup	536143	103099	2259	101002	311	2097	1948	48.1582	3266	1733	951	3	12	230	0.653331	2.14412	0.306969	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	lowmappability	432052	42646	1980	40486	200	2160	1780	45.1777	2525	1643	228	0	9	146	0.605806	4.43688	0.49157	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	notdifficult	5038578	4458702	1212	4452089	772	6613	440	6.23848	7698	147	789	3	21	317	0.981262	0.0271754	0.0173372	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	segdups	328022	78408	1963	76951	206	1457	1757	54.6671	2548	1566	897	3	5	199	0.619349	2.44242	0.266988	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	tandemrepeats_homopolymers	775165	608810	1546	607123	660	1687	886	34.4345	2597	547	565	6	19	364	0.826018	0.253295	0.108591	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	cmrg_genes	25428	18938	26	18863	8	75	18	19.3548	76	17	0	0	2	3	0.817204	0.137102	0.0423931	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_primary_1_22_X	5856415	4871093	3800	4861956	1248	9137	2552	21.8325	11575	1960	1838	8	38	638	0.85519	0.0779504	0.0256621	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_GL_unplaced	12690	492	199	1736	2	-1244	197		0	150	1197	0	0	47	0	28.7988	0.115075	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_hs37d5_decoy	72169	4736	1414	18523	7	-13787	1407		0	737	13116	1	0	671	0	22.9919	0.0377766	
+Enoque65	untreated	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	read_has_deamination	1645714	1294644	1796	1295257	636	-613	1160		4015	850	4314	4	24	338	0.825283	0.138533	0.0490781	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	all	5988595	4918182	8602	4901565	1260	16617	7342	30.644	16599	7360	0	0	24	6	0.692809	0.174597	0.0256995	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	MHC	10071	7846	34	7759	14	87	20	18.6916	86	21	0	0	1	0	0.803738	0.431472	0.180111	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	alldifficult	1537851	999184	5464	988933	881	10251	4583	30.8952	10236	4598	0	0	20	5	0.690036	0.543872	0.0890066	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	cds	92104	85347	81	85116	6	231	75	24.5098	231	75	0	0	0	0	0.754902	0.0948167	0.00704871	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	chrX_PAR	5636	3749	78	3638	9	111	69	38.3333	111	69	0	0	0	0	0.616667	2.03815	0.246778	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	gc_lt25_or_gt65	446142	394459	714	393069	151	1390	563	28.8274	1385	568	0	0	7	2	0.709165	0.18068	0.0384009	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	lowmap_or_segdup	536143	109013	4717	101002	311	8011	4406	35.4836	8004	4413	0	0	8	1	0.6446	4.14754	0.306969	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	lowmappability	432052	47637	4476	40486	200	7151	4276	37.4201	7146	4281	0	0	6	1	0.625361	8.58903	0.49157	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	notdifficult	5038578	4460137	923	4452089	772	8048	151	1.84169	8038	161	0	0	12	2	0.980363	0.0206901	0.0173372	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	segdups	328022	83769	4220	76951	206	6818	4014	37.0569	6816	4016	0	0	3	1	0.629247	4.79605	0.266988	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	tandemrepeats_homopolymers	775165	610666	1770	607123	660	3543	1110	23.8556	3536	1117	0	0	12	5	0.75994	0.28901	0.108591	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	cmrg_genes	25428	19175	28	18863	8	312	20	6.0241	312	20	0	0	0	0	0.939759	0.145811	0.0423931	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_primary_1_22_X	5856415	4878461	5891	4861956	1248	16505	4643	21.9548	16487	4661	0	0	24	6	0.779601	0.12061	0.0256621	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_GL_unplaced	12690	1736	1789	1736	2	0	1787		0	1787	0	0	0	0	0	50.7518	0.115075	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_hs37d5_decoy	72169	18523	906	18523	7	0	899		0	899	0	0	0	0	0	4.66313	0.0377766	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_cn1	cn1	read_has_deamination	1645714	1300706	2798	1295257	636	5449	2162	28.4063	5437	2174	0	0	18	6	0.714361	0.214652	0.0490781	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	all	5988595	4918185	8599	4901565	1260	16620	7339	30.6315	16599	7360	0	0	27	6	0.692809	0.174536	0.0256995	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	MHC	10071	7846	34	7759	14	87	20	18.6916	86	21	0	0	1	0	0.803738	0.431472	0.180111	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	alldifficult	1537851	999185	5463	988933	881	10252	4582	30.8885	10236	4598	0	0	21	5	0.690036	0.543773	0.0890066	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	cds	92104	85347	81	85116	6	231	75	24.5098	231	75	0	0	0	0	0.754902	0.0948167	0.00704871	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	chrX_PAR	5636	3749	78	3638	9	111	69	38.3333	111	69	0	0	0	0	0.616667	2.03815	0.246778	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	gc_lt25_or_gt65	446142	394459	714	393069	151	1390	563	28.8274	1385	568	0	0	7	2	0.709165	0.18068	0.0384009	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	lowmap_or_segdup	536143	109013	4717	101002	311	8011	4406	35.4836	8004	4413	0	0	8	1	0.6446	4.14754	0.306969	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	lowmappability	432052	47637	4476	40486	200	7151	4276	37.4201	7146	4281	0	0	6	1	0.625361	8.58903	0.49157	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	notdifficult	5038578	4460140	920	4452089	772	8051	148	1.8051	8038	161	0	0	15	2	0.980363	0.0206229	0.0173372	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	segdups	328022	83769	4220	76951	206	6818	4014	37.0569	6816	4016	0	0	3	1	0.629247	4.79605	0.266988	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	tandemrepeats_homopolymers	775165	610667	1769	607123	660	3544	1109	23.8341	3536	1117	0	0	13	5	0.75994	0.288847	0.108591	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	cmrg_genes	25428	19175	28	18863	8	312	20	6.0241	312	20	0	0	0	0	0.939759	0.145811	0.0423931	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_primary_1_22_X	5856415	4878464	5888	4861956	1248	16508	4640	21.9406	16487	4661	0	0	27	6	0.779601	0.120548	0.0256621	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_GL_unplaced	12690	1736	1789	1736	2	0	1787		0	1787	0	0	0	0	0	50.7518	0.115075	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_hs37d5_decoy	72169	18523	906	18523	7	0	899		0	899	0	0	0	0	0	4.66313	0.0377766	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	read_has_deamination	1645714	1300708	2796	1295257	636	5451	2160	28.38	5437	2174	0	0	20	6	0.714361	0.214499	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	all	5988595	4735389	1981	4901565	1260	-166176	721		89550	1664	255689	980	54	91	0.981757	0.0418165	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	MHC	10071	7400	13	7759	14	-359	-1		217	9	576	10	0	0	0.960177	0.175368	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	alldifficult	1537851	969764	1211	988933	881	-19169	330		37120	985	56268	676	30	51	0.97415	0.12472	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	cds	92104	82238	27	85116	6	-2878	21		956	24	3834	3	0	0	0.97551	0.0328208	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	chrX_PAR	5636	3159	6	3638	9	-479	-3		127	4	607	6	1	0	0.969466	0.189573	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	gc_lt25_or_gt65	446142	381168	159	393069	151	-11901	8		4958	122	16860	113	9	8	0.975984	0.0416965	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	lowmap_or_segdup	536143	113705	846	101002	311	12703	535	4.0414	24674	744	11974	206	10	7	0.970729	0.738536	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	lowmappability	432052	49502	644	40486	200	9016	444	4.69345	15629	578	6611	136	2	4	0.964336	1.28425	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	notdifficult	5038578	4299049	1031	4452089	772	-153040	259		60709	858	213711	637	32	70	0.986064	0.0239763	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	segdups	328022	88831	595	76951	206	11880	389	3.17059	19868	519	7991	127	9	6	0.974543	0.665355	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	tandemrepeats_homopolymers	775165	585848	478	607123	660	-21275	-182		13906	341	35162	542	24	43	0.976065	0.0815246	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	cmrg_genes	25428	18304	25	18863	8	-559	17		549	22	1108	5	0	0	0.961471	0.136396	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	contig_primary_1_22_X	5856415	4708640	1949	4861956	1248	-153316	701		86281	1635	239561	970	54	90	0.981403	0.0413749	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	contig_GL_unplaced	12690	772	4	1736	2	-964	2		318	3	1282	1	0	0	0.990654	0.515464	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	contig_hs37d5_decoy	72169	5948	13	18523	7	-12575	6		1003	12	13577	7	0	1	0.988177	0.218084	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	read_has_deamination	1645714	1162853	955	1295257	636	-132404	319		26791	813	159168	521	25	52	0.970548	0.0820582	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	all	5988595	4963445	5895	4901565	1260	61880	4635	6.96835	98051	4378	35173	741	77	1075	0.957258	0.118627	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	MHC	10071	7425	34	7759	14	-334	20		229	26	561	8	0	2	0.898039	0.455825	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	alldifficult	1537851	1018779	3433	988933	881	29846	2552	7.87703	41315	2790	11172	535	50	347	0.936742	0.33584	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	cds	92104	85836	54	85116	6	720	48	6.25	1026	47	303	2	1	4	0.956198	0.0628711	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	chrX_PAR	5636	3420	72	3638	9	-218	63		207	63	420	5	1	6	0.766667	2.06186	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	gc_lt25_or_gt65	446142	396650	470	393069	151	3581	319	8.17949	5569	354	1931	92	11	68	0.940233	0.118352	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	lowmap_or_segdup	536143	123603	2754	101002	311	22601	2443	9.75483	27346	2424	4577	149	20	188	0.918576	2.17954	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	lowmappability	432052	55067	2400	40486	200	14581	2200	13.1101	17833	2180	3135	97	11	128	0.891071	4.17631	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	notdifficult	5038578	4503456	1366	4452089	772	51367	594	1.14317	66143	956	14656	482	44	164	0.985752	0.0303231	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	segdups	328022	95918	2306	76951	206	18967	2100	9.9682	21942	2043	2822	96	12	165	0.914822	2.3477	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	tandemrepeats_homopolymers	775165	615395	1229	607123	660	8272	569	6.43592	15856	831	7404	442	36	216	0.950201	0.199311	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	cmrg_genes	25428	19358	39	18863	8	495	31	5.89354	601	35	106	4	2	2	0.944969	0.201062	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	contig_primary_1_22_X	5856415	4936310	4328	4861956	1248	74354	3080	3.97758	94797	3481	20109	735	77	411	0.96458	0.0876	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	contig_GL_unplaced	12690	724	197	1736	2	-1012	195		312	150	1279	0	0	45	0.675325	21.3898	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	contig_hs37d5_decoy	72169	5334	1342	18523	7	-13189	1335		934	724	13506	6	0	617	0.563329	20.1019	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	read_has_deamination	1645714	1309126	2059	1295257	636	13869	1423	9.30552	29429	1579	15349	367	40	251	0.949078	0.157034	0.0490781	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	all	5988595	4898829	2801	4901565	1260	-2736	1541		881	778	2851	3	4	770	0.531043	0.0571443	0.0256995	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	alldifficult	1537851	989491	1061	988933	881	558	180	24.3902	604	140	4	2	4	46	0.811828	0.107112	0.0890066	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	cds	92104	85130	8	85116	6	14	2	12.5	15	1	0	0	0	1	0.9375	0.00939651	0.00704871	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	chrX_PAR	5636	3650	14	3638	9	12	5	29.4118	12	5	0	0	0	0	0.705882	0.382096	0.246778	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	gc_lt25_or_gt65	446142	393159	171	393069	151	90	20	18.1818	96	15	0	1	1	7	0.864865	0.0434749	0.0384009	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	lowmap_or_segdup	536143	101374	476	101002	311	372	165	30.7263	412	129	3	1	2	39	0.761553	0.467354	0.306969	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	lowmappability	432052	40729	338	40486	200	243	138	36.2205	268	114	0	1	1	26	0.701571	0.823045	0.49157	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	notdifficult	5038578	4452357	799	4452089	772	268	27	9.15254	300	9	14	0	1	19	0.970874	0.0179423	0.0173372	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	segdups	328022	77229	344	76951	206	278	138	33.1731	318	101	3	0	1	38	0.75895	0.443453	0.266988	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	tandemrepeats_homopolymers	775165	607443	737	607123	660	320	77	19.3955	341	60	2	2	4	23	0.850374	0.121181	0.108591	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	cmrg_genes	25428	18882	9	18863	8	19	1	5	19	1	0	0	1	1	0.95	0.0476417	0.0423931	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_primary_1_22_X	5856415	4862703	1446	4861956	1248	747	198	20.9524	819	145	17	2	4	59	0.849585	0.0297277	0.0256621	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_GL_unplaced	12690	1769	65	1736	2	33	63	65.625	43	54	1	0	0	9	0.443299	3.54417	0.115075	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_hs37d5_decoy	72169	14989	1286	18523	7	-3534	1279		0	579	2833	1	0	701	0	7.90169	0.0377766	
+Enoque65	untreated	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	read_has_deamination	1645714	1294614	1099	1295257	636	-643	463		256	264	697	3	0	202	0.492308	0.0848182	0.0490781	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	all	5988595	4906735	6595	4901565	1260	5170	5335	50.7853	5169	5336	0	0	1	0	0.492051	0.134227	0.0256995	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	alldifficult	1537851	993767	3337	988933	881	4834	2456	33.69	4833	2457	0	0	1	0	0.662963	0.334669	0.0890066	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	cds	92104	85255	47	85116	6	139	41	22.7778	139	41	0	0	0	0	0.772222	0.0550984	0.00704871	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	chrX_PAR	5636	3707	57	3638	9	69	48	41.0256	69	48	0	0	0	0	0.589744	1.51435	0.246778	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	gc_lt25_or_gt65	446142	393659	403	393069	151	590	252	29.9287	590	252	0	0	0	0	0.700713	0.102268	0.0384009	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	lowmap_or_segdup	536143	105625	2756	101002	311	4623	2445	34.5925	4623	2445	0	0	0	0	0.654075	2.54288	0.306969	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	lowmappability	432052	44947	2625	40486	200	4461	2425	35.2164	4461	2425	0	0	0	0	0.647836	5.51795	0.49157	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	notdifficult	5038578	4452421	784	4452089	772	332	12	3.48837	331	13	0	0	1	0	0.962209	0.0176053	0.0173372	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	segdups	328022	81088	2528	76951	206	4137	2322	35.9498	4137	2322	0	0	0	0	0.640502	3.02334	0.266988	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	tandemrepeats_homopolymers	775165	608391	1161	607123	660	1268	501	28.3211	1267	502	0	0	1	0	0.716224	0.190468	0.108591	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	cmrg_genes	25428	19092	59	18863	8	229	51	18.2143	229	51	0	0	0	0	0.817857	0.308078	0.0423931	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_primary_1_22_X	5856415	4866983	3713	4861956	1248	5027	2465	32.9018	5026	2466	0	0	1	0	0.670849	0.0762314	0.0256621	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_GL_unplaced	12690	1827	1654	1736	2	91	1652	94.7791	91	1652	0	0	0	0	0.0522088	47.5151	0.115075	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_hs37d5_decoy	72169	18523	1225	18523	7	0	1218		0	1218	0	0	0	0	0	6.20316	0.0377766	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_grch38	grch38	read_has_deamination	1645714	1296733	2225	1295257	636	1476	1589	51.8434	1476	1589	0	0	0	0	0.481566	0.171291	0.0490781	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	all	5988595	4906737	6593	4901565	1260	5172	5333	50.7663	5169	5336	0	0	3	0	0.492051	0.134186	0.0256995	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	alldifficult	1537851	993769	3335	988933	881	4836	2454	33.6626	4833	2457	0	0	3	0	0.662963	0.334469	0.0890066	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	cds	92104	85255	47	85116	6	139	41	22.7778	139	41	0	0	0	0	0.772222	0.0550984	0.00704871	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	chrX_PAR	5636	3707	57	3638	9	69	48	41.0256	69	48	0	0	0	0	0.589744	1.51435	0.246778	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	gc_lt25_or_gt65	446142	393660	402	393069	151	591	251	29.81	590	252	0	0	1	0	0.700713	0.102014	0.0384009	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	lowmap_or_segdup	536143	105626	2755	101002	311	4624	2444	34.5784	4623	2445	0	0	1	0	0.654075	2.54196	0.306969	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	lowmappability	432052	44947	2625	40486	200	4461	2425	35.2164	4461	2425	0	0	0	0	0.647836	5.51795	0.49157	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	notdifficult	5038578	4452421	784	4452089	772	332	12	3.48837	331	13	0	0	1	0	0.962209	0.0176053	0.0173372	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	segdups	328022	81089	2527	76951	206	4138	2321	35.9344	4137	2322	0	0	1	0	0.640502	3.02215	0.266988	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	tandemrepeats_homopolymers	775165	608393	1159	607123	660	1270	499	28.208	1267	502	0	0	3	0	0.716224	0.19014	0.108591	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	cmrg_genes	25428	19092	59	18863	8	229	51	18.2143	229	51	0	0	0	0	0.817857	0.308078	0.0423931	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_primary_1_22_X	5856415	4866985	3711	4861956	1248	5029	2463	32.8751	5026	2466	0	0	3	0	0.670849	0.0761903	0.0256621	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_GL_unplaced	12690	1827	1654	1736	2	91	1652	94.7791	91	1652	0	0	0	0	0.0522088	47.5151	0.115075	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_hs37d5_decoy	72169	18523	1225	18523	7	0	1218		0	1218	0	0	0	0	0	6.20316	0.0377766	
+Enoque65	untreated	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	read_has_deamination	1645714	1296733	2225	1295257	636	1476	1589	51.8434	1476	1589	0	0	0	0	0.481566	0.171291	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	all	5988595	4749428	2304	4901565	1260	-152137	1044		91543	1745	243404	977	55	331	0.981294	0.0484876	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	MHC	10071	7460	14	7759	14	-299	0		226	10	525	10	0	0	0.957627	0.187316	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	alldifficult	1537851	971173	1221	988933	881	-17760	340		37340	993	55080	673	31	51	0.974095	0.125566	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	cds	92104	82276	27	85116	6	-2840	21		959	24	3799	3	0	0	0.975585	0.0328056	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	chrX_PAR	5636	3508	7	3638	9	-130	-2		139	4	270	5	1	0	0.972028	0.199147	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	gc_lt25_or_gt65	446142	381349	160	393069	151	-11720	9		4983	122	16704	112	9	8	0.976102	0.0419387	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	lowmap_or_segdup	536143	114727	855	101002	311	13725	544	3.81246	24868	751	11146	204	10	7	0.970686	0.739735	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	lowmappability	432052	49802	650	40486	200	9316	450	4.60782	15757	584	6439	136	2	4	0.964262	1.28835	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	notdifficult	5038578	4299832	1031	4452089	772	-152257	259		60755	858	212974	637	32	70	0.986074	0.0239719	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	segdups	328022	89801	603	76951	206	12850	397	2.9969	20052	525	7205	125	9	6	0.974486	0.667006	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	tandemrepeats_homopolymers	775165	586399	485	607123	660	-20724	-175		13972	346	34678	539	25	43	0.975835	0.0826398	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	cmrg_genes	25428	18304	25	18863	8	-559	17		549	22	1108	5	0	0	0.961471	0.136396	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	contig_primary_1_22_X	5856415	4710526	1959	4861956	1248	-151430	711		86517	1643	237912	967	55	90	0.981363	0.0415704	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	contig_GL_unplaced	12690	2080	4	1736	2	344	2	0.578035	515	3	171	1	0	0	0.994208	0.191939	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	contig_hs37d5_decoy	72169	16609	326	18523	7	-1914	319		2539	85	4212	7	0	241	0.967607	1.92501	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	read_has_deamination	1645714	1166314	1055	1295257	636	-128943	419		27245	847	156096	520	25	117	0.969849	0.0903742	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	all	5988595	4975765	3612	4901565	1260	74200	2352	3.07242	92065	2320	17333	500	37	569	0.97542	0.0725392	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	MHC	10071	7940	19	7759	14	181	5	2.68817	227	10	46	5	0	0	0.957806	0.238723	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	alldifficult	1537851	1023023	1672	988933	881	34090	791	2.26771	37774	1117	3663	347	21	42	0.971279	0.163171	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	cds	92104	85799	31	85116	6	683	25	3.53107	968	25	284	1	0	1	0.974824	0.0361179	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	chrX_PAR	5636	3766	17	3638	9	128	8	5.88235	150	9	22	1	0	0	0.943396	0.449379	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	gc_lt25_or_gt65	446142	396923	220	393069	151	3854	69	1.75886	5056	134	1199	68	5	8	0.974181	0.0553957	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	lowmap_or_segdup	536143	124960	1129	101002	311	23958	818	3.30158	25177	869	1196	74	6	29	0.966636	0.895399	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	lowmappability	432052	55758	856	40486	200	15272	656	4.11853	15974	689	683	52	2	21	0.958651	1.51199	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	notdifficult	5038578	4502369	1282	4452089	772	50280	510	1.00413	60943	865	10664	354	23	22	0.986005	0.0284658	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	segdups	328022	96213	807	76951	206	19262	601	3.02573	20282	617	996	40	4	28	0.970477	0.831787	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	tandemrepeats_homopolymers	775165	619285	772	607123	660	12162	112	0.912498	14215	397	2046	292	18	25	0.972831	0.124505	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	cmrg_genes	25428	19337	29	18863	8	474	21	4.24242	562	23	88	2	1	1	0.960684	0.149747	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	contig_primary_1_22_X	5856415	4936054	2544	4861956	1248	74098	1296	1.71897	87080	1772	12964	494	37	55	0.980057	0.0515126	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	contig_GL_unplaced	12690	2142	66	1736	2	406	64	13.617	543	56	129	0	0	8	0.906511	2.98913	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	contig_hs37d5_decoy	72169	16285	985	18523	7	-2238	978		2459	478	4191	6	0	506	0.837249	5.70353	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	read_has_deamination	1645714	1310733	1508	1295257	636	15476	872	5.33399	27416	1028	11822	274	16	134	0.963859	0.114918	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	all	5988595	4735342	1963	4901565	1260	-166223	703		89029	1648	255215	982	54	91	0.981826	0.0414371	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	MHC	10071	7452	13	7759	14	-307	-1		225	10	532	11	0	0	0.957447	0.174146	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	alldifficult	1537851	969680	1199	988933	881	-19253	318		36906	973	56138	676	30	51	0.974313	0.123496	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	cds	92104	82255	27	85116	6	-2861	21		956	24	3817	3	0	0	0.97551	0.032814	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	chrX_PAR	5636	3507	7	3638	9	-131	-2		140	4	272	5	1	0	0.972222	0.199203	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	gc_lt25_or_gt65	446142	381199	159	393069	151	-11870	8		4947	121	16818	112	9	8	0.976125	0.0416931	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	lowmap_or_segdup	536143	113677	836	101002	311	12675	525	3.97727	24481	734	11808	207	9	7	0.97089	0.730048	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	lowmappability	432052	49246	633	40486	200	8760	433	4.71011	15483	569	6721	138	2	4	0.964553	1.26907	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	notdifficult	5038578	4299327	1026	4452089	772	-152762	254		60742	855	213466	639	32	70	0.986119	0.0238585	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	segdups	328022	88832	588	76951	206	11881	382	3.11506	19693	512	7814	128	8	6	0.97466	0.657571	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	tandemrepeats_homopolymers	775165	585732	478	607123	660	-21391	-182		13850	339	35223	539	25	43	0.976108	0.0815407	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	cmrg_genes	25428	18301	25	18863	8	-562	17		546	22	1108	5	0	0	0.961268	0.136418	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	contig_primary_1_22_X	5856415	4708691	1932	4861956	1248	-153265	684		86087	1620	239316	972	54	90	0.981529	0.0410137	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	contig_GL_unplaced	12690	1804	4	1736	2	68	2	2.85714	458	3	390	1	0	0	0.993492	0.221239	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	contig_hs37d5_decoy	72169	4728	12	18523	7	-13795	5		524	11	14318	7	0	1	0.979439	0.253165	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	read_has_deamination	1645714	1162900	948	1295257	636	-132357	312		26685	806	159014	522	24	52	0.970681	0.0814539	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	all	5988595	4735653	1984	4901565	1260	-165912	724		89679	1665	255553	979	55	93	0.981772	0.0418774	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	MHC	10071	7402	11	7759	14	-357	-3		218	8	575	11	0	0	0.964602	0.148388	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	alldifficult	1537851	969751	1214	988933	881	-19182	333		37129	988	56291	675	31	51	0.97408	0.12503	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	cds	92104	82238	27	85116	6	-2878	21		956	24	3834	3	0	0	0.97551	0.0328208	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	chrX_PAR	5636	3160	6	3638	9	-478	-3		126	4	605	6	1	0	0.969231	0.189514	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	gc_lt25_or_gt65	446142	381173	160	393069	151	-11896	9		4964	122	16861	112	9	8	0.976013	0.0419581	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	lowmap_or_segdup	536143	113704	849	101002	311	12702	538	4.06344	24677	747	11978	206	10	7	0.970618	0.741142	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	lowmappability	432052	49511	649	40486	200	9025	449	4.73929	15638	583	6611	136	2	4	0.964059	1.29386	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	notdifficult	5038578	4299034	1031	4452089	772	-153055	259		60713	858	213730	637	32	70	0.986065	0.0239764	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	segdups	328022	88828	597	76951	206	11877	391	3.18715	19870	521	7996	127	9	6	0.97445	0.667599	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	tandemrepeats_homopolymers	775165	585821	481	607123	660	-21302	-179		13913	343	35197	540	25	43	0.97594	0.0820396	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	cmrg_genes	25428	18304	24	18863	8	-559	16		549	21	1108	5	0	0	0.963158	0.130947	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	contig_primary_1_22_X	5856415	4708615	1951	4861956	1248	-153341	703		86291	1637	239597	969	55	90	0.981382	0.0414175	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	contig_GL_unplaced	12690	787	5	1736	2	-949	3		329	4	1278	1	0	0	0.987988	0.631313	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	contig_hs37d5_decoy	72169	6218	13	18523	7	-12305	6		1107	10	13409	7	0	3	0.991047	0.208634	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	read_has_deamination	1645714	1162877	956	1295257	636	-132380	320		26813	814	159166	521	25	52	0.970536	0.0821424	0.0490781	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	all	5988595	4752783	2013	4901565	1260	-148782	753		92066	1694	240812	977	55	91	0.981933	0.0423362	0.0256995	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	MHC	10071	7460	14	7759	14	-299	0		226	10	525	10	0	0	0.957627	0.187316	0.180111	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	alldifficult	1537851	971185	1223	988933	881	-17748	342		37348	995	55076	673	31	51	0.97405	0.12577	0.0890066	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	cds	92104	82276	27	85116	6	-2840	21		959	24	3799	3	0	0	0.975585	0.0328056	0.00704871	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	chrX_PAR	5636	3508	7	3638	9	-130	-2		139	4	270	5	1	0	0.972028	0.199147	0.246778	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	gc_lt25_or_gt65	446142	381349	160	393069	151	-11720	9		4983	122	16704	112	9	8	0.976102	0.0419387	0.0384009	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	lowmap_or_segdup	536143	114737	856	101002	311	13735	545	3.81653	24875	752	11143	204	10	7	0.970656	0.740529	0.306969	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	lowmappability	432052	49808	650	40486	200	9322	450	4.60499	15763	584	6439	136	2	4	0.964275	1.2882	0.49157	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	notdifficult	5038578	4299845	1034	4452089	772	-152244	262		60756	861	212962	637	32	70	0.986027	0.0240416	0.0173372	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	segdups	328022	89808	604	76951	206	12857	398	3.00264	20056	526	7202	125	9	6	0.974444	0.668053	0.266988	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	tandemrepeats_homopolymers	775165	586405	486	607123	660	-20718	-174		13976	347	34676	539	25	43	0.975773	0.0828092	0.108591	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	cmrg_genes	25428	18304	25	18863	8	-559	17		549	22	1108	5	0	0	0.961471	0.136396	0.0423931	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	contig_primary_1_22_X	5856415	4710550	1963	4861956	1248	-151406	715		86526	1647	237897	967	55	90	0.981321	0.0416551	0.0256621	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	contig_GL_unplaced	12690	2080	4	1736	2	344	2	0.578035	515	3	171	1	0	0	0.994208	0.191939	0.115075	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	contig_hs37d5_decoy	72169	19940	31	18523	7	1417	24	1.66551	3053	30	1635	7	0	1	0.990269	0.155225	0.0377766	
+Enoque65	untreated	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	read_has_deamination	1645714	1167063	971	1295257	636	-128194	335		27355	828	155522	520	25	52	0.970621	0.0831311	0.0490781	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	all	5998782	5435424	806	5435424	806	0	0		0	0	0	0	0	0		0.0148265	0.0148265	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	alldifficult	1836297	1443850	694	1443850	694	0	0		0	0	0	0	0	0		0.0480428	0.0480428	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	cds	106894	101583	12	101583	12	0	0		0	0	0	0	0	0		0.0118116	0.0118116	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	chrX_PAR	5642	4619	10	4619	10	0	0		0	0	0	0	0	0		0.216029	0.216029	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	gc_lt25_or_gt65	487994	452733	97	452733	97	0	0		0	0	0	0	0	0		0.0214208	0.0214208	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	lowmap_or_segdup	573738	215360	337	215360	337	0	0		0	0	0	0	0	0		0.156238	0.156238	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	lowmappability	478912	134127	248	134127	248	0	0		0	0	0	0	0	0		0.184558	0.184558	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	notdifficult	5121120	4936873	419	4936873	419	0	0		0	0	0	0	0	0		0.00848643	0.00848643	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	segdups	329069	124441	219	124441	219	0	0		0	0	0	0	0	0		0.175678	0.175678	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	tandemrepeats_homopolymers	1070690	973876	492	973876	492	0	0		0	0	0	0	0	0		0.0504943	0.0504943	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	cmrg_genes	25486	21655	9	21655	9	0	0		0	0	0	0	0	0		0.0415436	0.0415436	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	contig_primary_1_22_X	5866799	5376910	805	5376910	805	0	0		0	0	0	0	0	0		0.0149692	0.0149692	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	contig_GL_unplaced	12712	3039	0	3039	0	0	0		0	0	0	0	0	0		0	0	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	contig_hs37d5_decoy	71864	30881	0	30881	0	0	0		0	0	0	0	0	0		0	0	
+Lindo300	none	hs37d5	direct	direct_hs37d5	-	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	direct	direct_grch38	-	all	5878620	5391769	1341	5391769	1341	0	0		0	0	0	0	0	0		0.0248651	0.0248651	
+Lindo300	none	grch38	direct	direct_grch38	-	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	
+Lindo300	none	grch38	direct	direct_grch38	-	alldifficult	1805634	1440806	1158	1440806	1158	0	0		0	0	0	0	0	0		0.0803071	0.0803071	
+Lindo300	none	grch38	direct	direct_grch38	-	cds	106149	101377	20	101377	20	0	0		0	0	0	0	0	0		0.0197244	0.0197244	
+Lindo300	none	grch38	direct	direct_grch38	-	chrX_PAR	5550	4672	10	4672	10	0	0		0	0	0	0	0	0		0.213584	0.213584	
+Lindo300	none	grch38	direct	direct_grch38	-	gc_lt25_or_gt65	485022	451889	157	451889	157	0	0		0	0	0	0	0	0		0.034731	0.034731	
+Lindo300	none	grch38	direct	direct_grch38	-	lowmap_or_segdup	545224	215645	715	215645	715	0	0		0	0	0	0	0	0		0.330468	0.330468	
+Lindo300	none	grch38	direct	direct_grch38	-	lowmappability	451535	136278	604	136278	604	0	0		0	0	0	0	0	0		0.441256	0.441256	
+Lindo300	none	grch38	direct	direct_grch38	-	notdifficult	5114809	4928281	604	4928281	604	0	0		0	0	0	0	0	0		0.0122543	0.0122543	
+Lindo300	none	grch38	direct	direct_grch38	-	segdups	301680	124842	470	124842	470	0	0		0	0	0	0	0	0		0.375064	0.375064	
+Lindo300	none	grch38	direct	direct_grch38	-	tandemrepeats_homopolymers	1062173	970876	738	970876	738	0	0		0	0	0	0	0	0		0.0759561	0.0759561	
+Lindo300	none	grch38	direct	direct_grch38	-	cmrg_genes	25360	21651	13	21651	13	0	0		0	0	0	0	0	0		0.0600074	0.0600074	
+Lindo300	none	grch38	direct	direct_grch38	-	contig_primary_1_22_X	5831216	5367169	1339	5367169	1339	0	0		0	0	0	0	0	0		0.0249418	0.0249418	
+Lindo300	none	grch38	direct	direct_grch38	-	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	direct	direct_grch38	-	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	direct	direct_grch38	-	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	all	5998782	5413934	2837	5435424	806	-21490	2031		7202	1209	27861	9	12	843	0.85626	0.0523744	0.0148265	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	MHC	10097	9020	23	9030	17	-10	6		2	1	6	1	0	6	0.666667	0.25434	0.187908	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	alldifficult	1836297	1444991	1703	1443850	694	1141	1009	46.9302	3875	538	2257	6	11	488	0.878087	0.117717	0.0480428	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	cds	106894	101587	16	101583	12	4	4	50	47	2	41	0	1	3	0.959184	0.0157476	0.0118116	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	chrX_PAR	5642	4701	87	4619	10	82	77	48.4277	93	71	5	0	0	6	0.567073	1.81704	0.216029	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	gc_lt25_or_gt65	487994	452927	285	452733	97	194	188	49.2147	502	85	205	0	1	104	0.855196	0.0628845	0.0214208	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	lowmap_or_segdup	573738	216227	1146	215360	337	867	809	48.2697	2895	488	1704	3	5	329	0.855749	0.527204	0.156238	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	lowmappability	478912	135286	890	134127	248	1159	642	35.6469	2414	461	1072	2	3	186	0.839652	0.653566	0.184558	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	notdifficult	5121120	4940765	603	4936873	419	3892	184	4.51423	4637	28	584	5	7	168	0.993998	0.0122031	0.00848643	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	segdups	329069	124049	853	124441	219	-392	634		1405	361	1521	3	2	278	0.795583	0.682935	0.175678	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	tandemrepeats_homopolymers	1070690	974165	1107	973876	492	289	615	68.031	1713	344	1148	5	7	283	0.832766	0.113507	0.0504943	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	cmrg_genes	25486	21704	18	21655	9	49	9	15.5172	56	5	3	0	1	5	0.918033	0.0828653	0.0415436	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_primary_1_22_X	5866799	5380884	1868	5376910	805	3974	1063	21.1038	7104	536	2594	9	12	548	0.929843	0.0347034	0.0149692	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_GL_unplaced	12712	2691	129	3039	0	-348	129		70	113	402	0	0	16	0.382514	4.57447	0	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_hs37d5_decoy	71864	5873	818	30881	0	-25008	818		0	549	24739	0	0	269	0	12.2254	0	
+Lindo300	none	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	all	5998782	5416723	6137	5435424	806	-18701	5331		9410	3389	26158	11	18	1971	0.735214	0.113169	0.0148265	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	MHC	10097	8977	30	9030	17	-53	13		16	14	64	6	0	5	0.533333	0.333074	0.187908	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	alldifficult	1836297	1447295	3530	1443850	694	3445	2836	45.152	6088	2247	2046	8	16	613	0.730414	0.24331	0.0480428	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	cds	106894	101643	51	101583	12	60	39	39.3939	110	32	43	0	2	9	0.774648	0.0501505	0.0118116	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	chrX_PAR	5642	4239	82	4619	10	-380	72		94	70	470	2	1	5	0.573171	1.89771	0.216029	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	gc_lt25_or_gt65	487994	453054	454	452733	97	321	357	52.6549	685	255	262	0	2	104	0.728723	0.100108	0.0214208	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	lowmap_or_segdup	573738	218502	2953	215360	337	3142	2616	45.4324	5077	2188	1499	8	11	447	0.69883	1.33345	0.156238	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	lowmappability	478912	137813	2728	134127	248	3686	2480	40.2206	4596	2150	577	3	10	343	0.681293	1.94107	0.184558	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	notdifficult	5121120	4940592	627	4936873	419	3719	208	5.29666	4833	39	942	3	6	178	0.991995	0.0126892	0.00848643	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	segdups	329069	125974	2580	124441	219	1533	2361	60.6317	3266	1996	1360	8	6	379	0.620677	2.00694	0.175678	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	tandemrepeats_homopolymers	1070690	974697	1480	973876	492	821	988	54.6158	2134	683	1004	4	10	319	0.757543	0.151612	0.0504943	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	cmrg_genes	25486	21718	29	21655	9	63	20	24.0964	67	16	0	0	2	6	0.807229	0.133352	0.0415436	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_primary_1_22_X	5866799	5383043	3683	5376910	805	6133	2878	31.9387	9312	2233	2523	11	18	674	0.806583	0.0683718	0.0149692	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_GL_unplaced	12712	1181	292	3039	0	-1858	292		0	202	1768	0	0	90	0	19.8235	0	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_hs37d5_decoy	71864	8056	2127	30881	0	-22825	2127		0	928	21626	0	0	1199	0	20.8878	0	
+Lindo300	none	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	all	5998782	5431269	2375	5435424	806	-4155	1569		636	611	3833	0	3	961	0.510024	0.0437092	0.0148265	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	alldifficult	1836297	1444292	938	1443850	694	442	244	35.5685	527	168	9	0	3	79	0.758273	0.0649032	0.0480428	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	cds	106894	101589	15	101583	12	6	3	33.3333	9	0	0	0	0	3	1	0.0147632	0.0118116	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	chrX_PAR	5642	4624	13	4619	10	5	3	37.5	7	1	0	0	0	2	0.875	0.280354	0.216029	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	gc_lt25_or_gt65	487994	452783	114	452733	97	50	17	25.3731	57	12	2	0	1	6	0.826087	0.0251713	0.0214208	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	lowmap_or_segdup	573738	215722	574	215360	337	362	237	39.5659	442	164	7	0	1	74	0.729373	0.265377	0.156238	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	lowmappability	478912	134453	465	134127	248	326	217	39.9632	386	161	4	0	1	57	0.705667	0.344654	0.184558	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	notdifficult	5121120	4936982	428	4936873	419	109	9	7.62712	128	2	12	0	0	7	0.984615	0.00866851	0.00848643	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	segdups	329069	124676	416	124441	219	235	197	45.6019	314	123	5	0	0	74	0.718535	0.332555	0.175678	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	tandemrepeats_homopolymers	1070690	974084	601	973876	492	208	109	34.3849	245	74	2	0	3	38	0.768025	0.0616609	0.0504943	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	cmrg_genes	25486	21667	9	21655	9	12	0	0	12	0	0	0	1	1	1	0.0415206	0.0415436	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_primary_1_22_X	5866799	5377416	1054	5376910	805	506	249	32.9801	605	169	19	0	3	83	0.781654	0.0195967	0.0149692	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_GL_unplaced	12712	3050	78	3039	0	11	78	87.6404	22	68	1	0	0	10	0.244444	2.49361	0	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_hs37d5_decoy	71864	26200	1242	30881	0	-4681	1242		0	374	3813	0	0	868	0	4.52591	0	
+Lindo300	none	hs37d5	negative_control	grch38_to_hs37d5	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	all	5878620	5395039	2206	5391769	1341	3270	865	20.919	6482	345	2673	19	13	552	0.949465	0.0408727	0.0248651	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	MHC	10097	9028	26	9030	17	-2	9		27	1	19	2	1	11	0.964286	0.287166	0.187908	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	alldifficult	1805634	1441063	1943	1440806	1158	257	785	75.3359	3223	333	2496	18	12	482	0.906355	0.134649	0.0803071	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	cds	106149	101359	27	101377	20	-18	7		38	1	50	0	1	7	0.974359	0.0266309	0.0197244	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	chrX_PAR	5550	3270	28	4672	10	-1402	18		33	16	1432	1	0	3	0.673469	0.848999	0.213584	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	gc_lt25_or_gt65	485022	451970	336	451889	157	81	179	68.8462	407	71	218	0	1	109	0.851464	0.074286	0.034731	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	lowmap_or_segdup	545224	215266	1296	215645	715	-379	581		2242	287	2312	15	8	317	0.886516	0.598443	0.330468	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	lowmappability	451535	137184	1010	136278	604	906	406	30.9451	1775	255	707	11	5	167	0.874384	0.730857	0.441256	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	notdifficult	5114809	4932507	797	4928281	604	4226	193	4.3675	4617	33	228	3	5	168	0.992903	0.0161555	0.0122543	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	segdups	301680	123446	917	124842	470	-1396	447		1051	198	2186	12	7	268	0.841473	0.737358	0.375064	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	tandemrepeats_homopolymers	1062173	970857	1232	970876	738	-19	494		1406	228	1148	11	5	282	0.860465	0.126737	0.0759561	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	cmrg_genes	25360	21678	22	21651	13	27	9	25	35	6	4	1	0	4	0.853659	0.101382	0.0600074	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	contig_primary_1_22_X	5831216	5370571	2181	5367169	1339	3402	842	19.8398	6442	333	2512	19	13	541	0.950849	0.0405937	0.0249418	
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	t2t_lift	chm13_to_grch38	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	all	5878620	5397954	3952	5391769	1341	6185	2611	29.6839	8737	1963	1883	21	16	685	0.816542	0.0731594	0.0248651	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	MHC	10097	8998	35	9030	17	-32	18		40	16	64	6	0	8	0.714286	0.387468	0.187908	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	alldifficult	1805634	1444155	3662	1440806	1158	3349	2504	42.7815	5369	1920	1418	18	14	616	0.736589	0.252933	0.0803071	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	cds	106149	101431	60	101377	20	54	40	42.5532	97	33	34	2	1	10	0.746154	0.0591185	0.0197244	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	chrX_PAR	5550	4712	40	4672	10	40	30	42.8571	45	28	3	0	2	4	0.616438	0.841751	0.213584	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	gc_lt25_or_gt65	485022	452196	496	451889	157	307	339	52.4768	573	236	160	3	2	108	0.708282	0.109567	0.034731	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	lowmap_or_segdup	545224	218651	2985	215645	715	3006	2270	43.025	4332	1850	893	13	9	442	0.700744	1.3468	0.330468	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	lowmappability	451535	139218	2555	136278	604	2940	1951	39.8896	3723	1643	467	8	7	323	0.693813	1.80218	0.441256	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	notdifficult	5114809	4932345	855	4928281	604	4064	251	5.81692	4872	85	638	4	6	176	0.982853	0.0173315	0.0122543	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	segdups	301680	126534	2514	124842	470	1692	2044	54.7109	2807	1688	749	10	8	374	0.624472	1.94811	0.375064	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	tandemrepeats_homopolymers	1062173	971694	1624	970876	738	818	886	51.9953	1875	575	736	10	7	328	0.765306	0.166852	0.0759561	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	cmrg_genes	25360	21701	34	21651	13	50	21	29.5775	58	16	2	1	0	6	0.783784	0.15643	0.0600074	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	contig_primary_1_22_X	5831216	5373509	3913	5367169	1339	6340	2574	28.8759	8635	1936	1636	21	16	675	0.816857	0.0727672	0.0249418	
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	t2t_lift	cn1_to_grch38	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	all	5878620	5391654	1411	5391769	1341	-115	70		571	74	677	13	5	14	0.885271	0.0261632	0.0248651	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	alldifficult	1805634	1440745	1197	1440806	1158	-61	39		447	42	499	12	4	13	0.91411	0.083013	0.0803071	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	cds	106149	101350	21	101377	20	-27	1		6	0	32	0	1	2	1	0.020716	0.0197244	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	chrX_PAR	5550	4670	10	4672	10	-2	0		3	0	5	0	0	0	1	0.213675	0.213584	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	gc_lt25_or_gt65	485022	451866	164	451889	157	-23	7		57	6	79	0	0	1	0.904762	0.0362808	0.034731	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	lowmap_or_segdup	545224	215501	735	215645	715	-144	20		316	20	450	10	3	13	0.940476	0.339906	0.330468	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	lowmappability	451535	136186	624	136278	604	-92	20		234	19	318	7	2	10	0.924901	0.456107	0.441256	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	notdifficult	5114809	4928235	643	4928281	604	-46	39		173	41	219	2	1	1	0.808411	0.0130456	0.0122543	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	segdups	301680	124789	486	124842	470	-53	16		255	12	298	6	3	13	0.955056	0.387947	0.375064	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	tandemrepeats_homopolymers	1062173	970865	759	970876	738	-11	21		217	26	227	6	1	2	0.893004	0.0781166	0.0759561	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	cmrg_genes	25360	21640	12	21651	13	-11	-1		6	0	17	1	0	0	1	0.0554221	0.0600074	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_primary_1_22_X	5831216	5367048	1409	5367169	1339	-121	70		553	74	665	13	5	14	0.881978	0.0262459	0.0249418	
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	grch38	negative_control	hs37d5_to_grch38	hs37d5	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	all	5998782	5413934	2837	5435424	806	-21490	2031		7202	1209	27861	9	12	843	0.85626	0.0523744	0.0148265	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	MHC	10097	9020	23	9030	17	-10	6		2	1	6	1	0	6	0.666667	0.25434	0.187908	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	alldifficult	1836297	1444991	1703	1443850	694	1141	1009	46.9302	3875	538	2257	6	11	488	0.878087	0.117717	0.0480428	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	cds	106894	101587	16	101583	12	4	4	50	47	2	41	0	1	3	0.959184	0.0157476	0.0118116	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	chrX_PAR	5642	4701	87	4619	10	82	77	48.4277	93	71	5	0	0	6	0.567073	1.81704	0.216029	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	gc_lt25_or_gt65	487994	452927	285	452733	97	194	188	49.2147	502	85	205	0	1	104	0.855196	0.0628845	0.0214208	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	lowmap_or_segdup	573738	216227	1146	215360	337	867	809	48.2697	2895	488	1704	3	5	329	0.855749	0.527204	0.156238	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	lowmappability	478912	135286	890	134127	248	1159	642	35.6469	2414	461	1072	2	3	186	0.839652	0.653566	0.184558	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	notdifficult	5121120	4940765	603	4936873	419	3892	184	4.51423	4637	28	584	5	7	168	0.993998	0.0122031	0.00848643	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	segdups	329069	124049	853	124441	219	-392	634		1405	361	1521	3	2	278	0.795583	0.682935	0.175678	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	tandemrepeats_homopolymers	1070690	974165	1107	973876	492	289	615	68.031	1713	344	1148	5	7	283	0.832766	0.113507	0.0504943	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	cmrg_genes	25486	21704	18	21655	9	49	9	15.5172	56	5	3	0	1	5	0.918033	0.0828653	0.0415436	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_primary_1_22_X	5866799	5380884	1868	5376910	805	3974	1063	21.1038	7104	536	2594	9	12	548	0.929843	0.0347034	0.0149692	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_GL_unplaced	12712	2691	129	3039	0	-348	129		70	113	402	0	0	16	0.382514	4.57447	0	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_hs37d5_decoy	71864	5873	818	30881	0	-25008	818		0	549	24739	0	0	269	0	12.2254	0	
+Lindo300	none	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	all	5998782	5452654	9753	5435424	806	17230	8947	34.1789	17222	8955	0	0	8	0	0.657906	0.178548	0.0148265	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	MHC	10097	9131	24	9030	17	101	7	6.48148	98	10	0	0	3	0	0.907407	0.262152	0.187908	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	alldifficult	1836297	1457389	6625	1443850	694	13539	5931	30.4622	13531	5939	0	0	8	0	0.694967	0.452523	0.0480428	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	cds	106894	101847	115	101583	12	264	103	28.0654	264	103	0	0	0	0	0.719346	0.112787	0.0118116	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	chrX_PAR	5642	4737	103	4619	10	118	93	44.0758	118	93	0	0	0	0	0.559242	2.1281	0.216029	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	gc_lt25_or_gt65	487994	454246	748	452733	97	1513	651	30.0832	1513	651	0	0	0	0	0.699168	0.164398	0.0214208	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	lowmap_or_segdup	573738	227806	6212	215360	337	12446	5875	32.067	12441	5880	0	0	5	0	0.679057	2.6545	0.156238	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	lowmappability	478912	145961	6062	134127	248	11834	5814	32.9442	11831	5817	0	0	3	0	0.670388	3.98755	0.184558	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	notdifficult	5121120	4942581	468	4936873	419	5708	49	0.851138	5705	52	0	0	3	0	0.990968	0.00946784	0.00848643	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	segdups	329069	133648	5491	124441	219	9207	5272	36.4114	9204	5275	0	0	3	0	0.635679	3.94641	0.175678	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	tandemrepeats_homopolymers	1070690	977949	2325	973876	492	4073	1833	31.0362	4069	1837	0	0	4	0	0.68896	0.237179	0.0504943	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	cmrg_genes	25486	21804	242	21655	9	149	233	60.9948	149	233	0	0	0	0	0.390052	1.0977	0.0415436	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_primary_1_22_X	5866799	5393871	6670	5376910	805	16961	5865	25.6944	16953	5873	0	0	8	0	0.742706	0.123506	0.0149692	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_GL_unplaced	12712	3175	2285	3039	0	136	2285	94.3825	136	2285	0	0	0	0	0.0561751	41.8498	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_hs37d5_decoy	71864	30881	717	30881	0	0	717		0	717	0	0	0	0	0	2.26913	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_chm13	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	all	5998782	5452655	9752	5435424	806	17231	8946	34.175	17222	8955	0	0	10	1	0.657906	0.178529	0.0148265	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	MHC	10097	9132	23	9030	17	102	6	5.55556	98	10	0	0	4	0	0.907407	0.251229	0.187908	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	alldifficult	1836297	1457390	6624	1443850	694	13540	5930	30.4571	13531	5939	0	0	10	1	0.694967	0.452455	0.0480428	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	cds	106894	101847	115	101583	12	264	103	28.0654	264	103	0	0	0	0	0.719346	0.112787	0.0118116	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	chrX_PAR	5642	4737	103	4619	10	118	93	44.0758	118	93	0	0	0	0	0.559242	2.1281	0.216029	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	gc_lt25_or_gt65	487994	454245	749	452733	97	1512	652	30.1294	1513	651	0	0	0	1	0.699168	0.164618	0.0214208	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	lowmap_or_segdup	573738	227807	6211	215360	337	12447	5874	32.0616	12441	5880	0	0	7	1	0.679057	2.65407	0.156238	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	lowmappability	478912	145963	6060	134127	248	11836	5812	32.9329	11831	5817	0	0	5	0	0.670388	3.98624	0.184558	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	notdifficult	5121120	4942581	468	4936873	419	5708	49	0.851138	5705	52	0	0	3	0	0.990968	0.00946784	0.00848643	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	segdups	329069	133649	5490	124441	219	9208	5271	36.4044	9204	5275	0	0	5	1	0.635679	3.94569	0.175678	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	tandemrepeats_homopolymers	1070690	977948	2326	973876	492	4072	1834	31.0532	4069	1837	0	0	4	1	0.68896	0.237281	0.0504943	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	cmrg_genes	25486	21804	242	21655	9	149	233	60.9948	149	233	0	0	0	0	0.390052	1.0977	0.0415436	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_primary_1_22_X	5866799	5393872	6669	5376910	805	16962	5864	25.69	16953	5873	0	0	10	1	0.742706	0.123488	0.0149692	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_GL_unplaced	12712	3175	2285	3039	0	136	2285	94.3825	136	2285	0	0	0	0	0.0561751	41.8498	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_hs37d5_decoy	71864	30881	717	30881	0	0	717		0	717	0	0	0	0	0	2.26913	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	all	5998782	5416723	6137	5435424	806	-18701	5331		9410	3389	26158	11	18	1971	0.735214	0.113169	0.0148265	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	MHC	10097	8977	30	9030	17	-53	13		16	14	64	6	0	5	0.533333	0.333074	0.187908	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	alldifficult	1836297	1447295	3530	1443850	694	3445	2836	45.152	6088	2247	2046	8	16	613	0.730414	0.24331	0.0480428	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	cds	106894	101643	51	101583	12	60	39	39.3939	110	32	43	0	2	9	0.774648	0.0501505	0.0118116	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	chrX_PAR	5642	4239	82	4619	10	-380	72		94	70	470	2	1	5	0.573171	1.89771	0.216029	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	gc_lt25_or_gt65	487994	453054	454	452733	97	321	357	52.6549	685	255	262	0	2	104	0.728723	0.100108	0.0214208	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	lowmap_or_segdup	573738	218502	2953	215360	337	3142	2616	45.4324	5077	2188	1499	8	11	447	0.69883	1.33345	0.156238	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	lowmappability	478912	137813	2728	134127	248	3686	2480	40.2206	4596	2150	577	3	10	343	0.681293	1.94107	0.184558	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	notdifficult	5121120	4940592	627	4936873	419	3719	208	5.29666	4833	39	942	3	6	178	0.991995	0.0126892	0.00848643	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	segdups	329069	125974	2580	124441	219	1533	2361	60.6317	3266	1996	1360	8	6	379	0.620677	2.00694	0.175678	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	tandemrepeats_homopolymers	1070690	974697	1480	973876	492	821	988	54.6158	2134	683	1004	4	10	319	0.757543	0.151612	0.0504943	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	cmrg_genes	25486	21718	29	21655	9	63	20	24.0964	67	16	0	0	2	6	0.807229	0.133352	0.0415436	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_primary_1_22_X	5866799	5383043	3683	5376910	805	6133	2878	31.9387	9312	2233	2523	11	18	674	0.806583	0.0683718	0.0149692	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_GL_unplaced	12712	1181	292	3039	0	-1858	292		0	202	1768	0	0	90	0	19.8235	0	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_hs37d5_decoy	71864	8056	2127	30881	0	-22825	2127		0	928	21626	0	0	1199	0	20.8878	0	
+Lindo300	none	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	all	5998782	5452767	10516	5435424	806	17343	9710	35.8925	17338	9715	0	0	5	0	0.64089	0.192485	0.0148265	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	MHC	10097	9097	36	9030	17	67	19	22.093	67	19	0	0	0	0	0.77907	0.394175	0.187908	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	alldifficult	1836297	1457620	6699	1443850	694	13770	6005	30.3666	13766	6009	0	0	4	0	0.696131	0.457482	0.0480428	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	cds	106894	101888	110	101583	12	305	98	24.3176	305	98	0	0	0	0	0.756824	0.107845	0.0118116	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	chrX_PAR	5642	4728	100	4619	10	109	90	45.2261	109	90	0	0	0	0	0.547739	2.07125	0.216029	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	gc_lt25_or_gt65	487994	454200	790	452733	97	1467	693	32.0833	1467	693	0	0	0	0	0.679167	0.17363	0.0214208	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	lowmap_or_segdup	573738	228020	6277	215360	337	12660	5940	31.9355	12658	5942	0	0	2	0	0.680538	2.67908	0.156238	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	lowmappability	478912	146214	6128	134127	248	12087	5880	32.7267	12085	5882	0	0	2	0	0.672622	4.02253	0.184558	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	notdifficult	5121120	4942672	472	4936873	419	5799	53	0.905673	5795	57	0	0	4	0	0.99026	0.00954858	0.00848643	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	segdups	329069	133786	5599	124441	219	9345	5380	36.5365	9345	5380	0	0	0	0	0.634635	4.01693	0.175678	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	tandemrepeats_homopolymers	1070690	977877	2214	973876	492	4001	1722	30.0891	3999	1724	0	0	2	0	0.698759	0.225897	0.0504943	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	cmrg_genes	25486	22012	32	21655	9	357	23	6.05263	357	23	0	0	0	0	0.939474	0.145164	0.0415436	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_primary_1_22_X	5866799	5394095	6788	5376910	805	17185	5983	25.8244	17180	5988	0	0	5	0	0.74154	0.125683	0.0149692	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_GL_unplaced	12712	3039	2339	3039	0	0	2339		0	2339	0	0	0	0	0	43.492	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_hs37d5_decoy	71864	30881	1351	30881	0	0	1351		0	1351	0	0	0	0	0	4.19149	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_cn1	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	all	5998782	5452769	10514	5435424	806	17345	9708	35.8851	17338	9715	0	0	7	0	0.64089	0.192448	0.0148265	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	MHC	10097	9098	35	9030	17	68	18	20.9302	67	19	0	0	1	0	0.77907	0.383226	0.187908	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	alldifficult	1836297	1457622	6697	1443850	694	13772	6003	30.3565	13766	6009	0	0	6	0	0.696131	0.457346	0.0480428	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	cds	106894	101888	110	101583	12	305	98	24.3176	305	98	0	0	0	0	0.756824	0.107845	0.0118116	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	chrX_PAR	5642	4728	100	4619	10	109	90	45.2261	109	90	0	0	0	0	0.547739	2.07125	0.216029	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	gc_lt25_or_gt65	487994	454200	790	452733	97	1467	693	32.0833	1467	693	0	0	0	0	0.679167	0.17363	0.0214208	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	lowmap_or_segdup	573738	228022	6275	215360	337	12662	5938	31.9247	12658	5942	0	0	4	0	0.680538	2.67822	0.156238	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	lowmappability	478912	146216	6126	134127	248	12089	5878	32.7155	12085	5882	0	0	4	0	0.672622	4.02122	0.184558	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	notdifficult	5121120	4942672	472	4936873	419	5799	53	0.905673	5795	57	0	0	4	0	0.99026	0.00954858	0.00848643	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	segdups	329069	133788	5597	124441	219	9347	5378	36.5229	9345	5380	0	0	2	0	0.634635	4.0155	0.175678	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	tandemrepeats_homopolymers	1070690	977878	2213	973876	492	4002	1721	30.0716	3999	1724	0	0	3	0	0.698759	0.225795	0.0504943	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	cmrg_genes	25486	22012	32	21655	9	357	23	6.05263	357	23	0	0	0	0	0.939474	0.145164	0.0415436	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_primary_1_22_X	5866799	5394097	6786	5376910	805	17187	5981	25.8158	17180	5988	0	0	7	0	0.74154	0.125646	0.0149692	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_GL_unplaced	12712	3039	2339	3039	0	0	2339		0	2339	0	0	0	0	0	43.492	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_hs37d5_decoy	71864	30881	1351	30881	0	0	1351		0	1351	0	0	0	0	0	4.19149	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	all	5998782	5431269	2375	5435424	806	-4155	1569		636	611	3833	0	3	961	0.510024	0.0437092	0.0148265	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	alldifficult	1836297	1444292	938	1443850	694	442	244	35.5685	527	168	9	0	3	79	0.758273	0.0649032	0.0480428	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	cds	106894	101589	15	101583	12	6	3	33.3333	9	0	0	0	0	3	1	0.0147632	0.0118116	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	chrX_PAR	5642	4624	13	4619	10	5	3	37.5	7	1	0	0	0	2	0.875	0.280354	0.216029	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	gc_lt25_or_gt65	487994	452783	114	452733	97	50	17	25.3731	57	12	2	0	1	6	0.826087	0.0251713	0.0214208	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	lowmap_or_segdup	573738	215722	574	215360	337	362	237	39.5659	442	164	7	0	1	74	0.729373	0.265377	0.156238	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	lowmappability	478912	134453	465	134127	248	326	217	39.9632	386	161	4	0	1	57	0.705667	0.344654	0.184558	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	notdifficult	5121120	4936982	428	4936873	419	109	9	7.62712	128	2	12	0	0	7	0.984615	0.00866851	0.00848643	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	segdups	329069	124676	416	124441	219	235	197	45.6019	314	123	5	0	0	74	0.718535	0.332555	0.175678	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	tandemrepeats_homopolymers	1070690	974084	601	973876	492	208	109	34.3849	245	74	2	0	3	38	0.768025	0.0616609	0.0504943	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	cmrg_genes	25486	21667	9	21655	9	12	0	0	12	0	0	0	1	1	1	0.0415206	0.0415436	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_primary_1_22_X	5866799	5377416	1054	5376910	805	506	249	32.9801	605	169	19	0	3	83	0.781654	0.0195967	0.0149692	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_GL_unplaced	12712	3050	78	3039	0	11	78	87.6404	22	68	1	0	0	10	0.244444	2.49361	0	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_hs37d5_decoy	71864	26200	1242	30881	0	-4681	1242		0	374	3813	0	0	868	0	4.52591	0	
+Lindo300	none	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	all	5998782	5441787	7630	5435424	806	6363	6824	51.7479	6363	6824	0	0	0	0	0.482521	0.140015	0.0148265	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	alldifficult	1836297	1450038	4080	1443850	694	6188	3386	35.3666	6188	3386	0	0	0	0	0.646334	0.280582	0.0480428	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	cds	106894	101779	66	101583	12	196	54	21.6	196	54	0	0	0	0	0.784	0.0648044	0.0118116	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	chrX_PAR	5642	4697	70	4619	10	78	60	43.4783	78	60	0	0	0	0	0.565217	1.46843	0.216029	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	gc_lt25_or_gt65	487994	453448	435	452733	97	715	338	32.0988	715	338	0	0	0	0	0.679012	0.0958397	0.0214208	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	lowmap_or_segdup	573738	221450	3719	215360	337	6090	3382	35.7052	6090	3382	0	0	0	0	0.642948	1.65165	0.156238	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	lowmappability	478912	140141	3623	134127	248	6014	3375	35.9463	6014	3375	0	0	0	0	0.640537	2.5201	0.184558	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	notdifficult	5121120	4937056	424	4936873	419	183	5	2.65957	183	5	0	0	0	0	0.973404	0.00858738	0.00848643	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	segdups	329069	129861	3407	124441	219	5420	3188	37.0353	5420	3188	0	0	0	0	0.629647	2.5565	0.175678	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	tandemrepeats_homopolymers	1070690	975732	1389	973876	492	1856	897	32.5826	1856	897	0	0	0	0	0.674174	0.142152	0.0504943	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	cmrg_genes	25486	21915	65	21655	9	260	56	17.7215	260	56	0	0	0	0	0.822785	0.295723	0.0415436	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_primary_1_22_X	5866799	5383130	4194	5376910	805	6220	3389	35.269	6220	3389	0	0	0	0	0.64731	0.0778494	0.0149692	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_GL_unplaced	12712	3117	2095	3039	0	78	2095	96.4105	78	2095	0	0	0	0	0.0358951	40.1957	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_hs37d5_decoy	71864	30881	1340	30881	0	0	1340		0	1340	0	0	0	0	0	4.15878	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_grch38	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	all	5998782	5441787	7630	5435424	806	6363	6824	51.7479	6363	6824	0	0	0	0	0.482521	0.140015	0.0148265	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	alldifficult	1836297	1450038	4080	1443850	694	6188	3386	35.3666	6188	3386	0	0	0	0	0.646334	0.280582	0.0480428	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	cds	106894	101779	66	101583	12	196	54	21.6	196	54	0	0	0	0	0.784	0.0648044	0.0118116	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	chrX_PAR	5642	4697	70	4619	10	78	60	43.4783	78	60	0	0	0	0	0.565217	1.46843	0.216029	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	gc_lt25_or_gt65	487994	453448	435	452733	97	715	338	32.0988	715	338	0	0	0	0	0.679012	0.0958397	0.0214208	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	lowmap_or_segdup	573738	221450	3719	215360	337	6090	3382	35.7052	6090	3382	0	0	0	0	0.642948	1.65165	0.156238	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	lowmappability	478912	140141	3623	134127	248	6014	3375	35.9463	6014	3375	0	0	0	0	0.640537	2.5201	0.184558	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	notdifficult	5121120	4937056	424	4936873	419	183	5	2.65957	183	5	0	0	0	0	0.973404	0.00858738	0.00848643	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	segdups	329069	129861	3407	124441	219	5420	3188	37.0353	5420	3188	0	0	0	0	0.629647	2.5565	0.175678	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	tandemrepeats_homopolymers	1070690	975732	1389	973876	492	1856	897	32.5826	1856	897	0	0	0	0	0.674174	0.142152	0.0504943	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	cmrg_genes	25486	21915	65	21655	9	260	56	17.7215	260	56	0	0	0	0	0.822785	0.295723	0.0415436	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_primary_1_22_X	5866799	5383130	4194	5376910	805	6220	3389	35.269	6220	3389	0	0	0	0	0.64731	0.0778494	0.0149692	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_GL_unplaced	12712	3117	2095	3039	0	78	2095	96.4105	78	2095	0	0	0	0	0.0358951	40.1957	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_hs37d5_decoy	71864	30881	1340	30881	0	0	1340		0	1340	0	0	0	0	0	4.15878	0	
+Lindo300	none	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	all	5998732	5426563	853	5426563	853	0	0		0	0	0	0	0	0		0.0157165	0.0157165	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	alldifficult	1836261	1440630	717	1440630	717	0	0		0	0	0	0	0	0		0.0497451	0.0497451	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	cds	106915	101559	14	101559	14	0	0		0	0	0	0	0	0		0.0137832	0.0137832	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	chrX_PAR	5642	4602	12	4602	12	0	0		0	0	0	0	0	0		0.260078	0.260078	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	gc_lt25_or_gt65	487979	452344	106	452344	106	0	0		0	0	0	0	0	0		0.023428	0.023428	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	lowmap_or_segdup	573732	213514	346	213514	346	0	0		0	0	0	0	0	0		0.161788	0.161788	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	lowmappability	478896	132537	256	132537	256	0	0		0	0	0	0	0	0		0.192781	0.192781	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	notdifficult	5121081	4929501	445	4929501	445	0	0		0	0	0	0	0	0		0.00902647	0.00902647	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	segdups	329072	123989	229	123989	229	0	0		0	0	0	0	0	0		0.184353	0.184353	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	tandemrepeats_homopolymers	1070663	972409	513	972409	513	0	0		0	0	0	0	0	0		0.0527278	0.0527278	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	cmrg_genes	25486	21610	8	21610	8	0	0		0	0	0	0	0	0		0.0370062	0.0370062	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	contig_primary_1_22_X	5866763	5368256	852	5368256	852	0	0		0	0	0	0	0	0		0.0158686	0.0158686	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	contig_GL_unplaced	12711	3035	0	3035	0	0	0		0	0	0	0	0	0		0	0	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	contig_hs37d5_decoy	71855	30726	1	30726	1	0	0		0	0	0	0	0	0		0.00325447	0.00325447	
+Lindo300	user	hs37d5	direct	direct_hs37d5	-	read_has_deamination	972737	867968	183	867968	183	0	0		0	0	0	0	0	0		0.0210793	0.0210793	
+Lindo300	user	grch38	direct	direct_grch38	-	all	5878577	5383075	1387	5383075	1387	0	0		0	0	0	0	0	0		0.0257593	0.0257593	
+Lindo300	user	grch38	direct	direct_grch38	-	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	
+Lindo300	user	grch38	direct	direct_grch38	-	alldifficult	1805598	1437582	1178	1437582	1178	0	0		0	0	0	0	0	0		0.0818761	0.0818761	
+Lindo300	user	grch38	direct	direct_grch38	-	cds	106170	101352	22	101352	22	0	0		0	0	0	0	0	0		0.0217018	0.0217018	
+Lindo300	user	grch38	direct	direct_grch38	-	chrX_PAR	5550	4655	12	4655	12	0	0		0	0	0	0	0	0		0.257124	0.257124	
+Lindo300	user	grch38	direct	direct_grch38	-	gc_lt25_or_gt65	485009	451505	165	451505	165	0	0		0	0	0	0	0	0		0.0365311	0.0365311	
+Lindo300	user	grch38	direct	direct_grch38	-	lowmap_or_segdup	545216	213801	724	213801	724	0	0		0	0	0	0	0	0		0.33749	0.33749	
+Lindo300	user	grch38	direct	direct_grch38	-	lowmappability	451515	134688	611	134688	611	0	0		0	0	0	0	0	0		0.451592	0.451592	
+Lindo300	user	grch38	direct	direct_grch38	-	notdifficult	5114769	4920911	627	4920911	627	0	0		0	0	0	0	0	0		0.0127399	0.0127399	
+Lindo300	user	grch38	direct	direct_grch38	-	segdups	301681	124401	479	124401	479	0	0		0	0	0	0	0	0		0.383568	0.383568	
+Lindo300	user	grch38	direct	direct_grch38	-	tandemrepeats_homopolymers	1062149	969408	756	969408	756	0	0		0	0	0	0	0	0		0.077925	0.077925	
+Lindo300	user	grch38	direct	direct_grch38	-	cmrg_genes	25360	21606	12	21606	12	0	0		0	0	0	0	0	0		0.0555093	0.0555093	
+Lindo300	user	grch38	direct	direct_grch38	-	contig_primary_1_22_X	5831177	5358523	1386	5358523	1386	0	0		0	0	0	0	0	0		0.0258586	0.0258586	
+Lindo300	user	grch38	direct	direct_grch38	-	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	direct	direct_grch38	-	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	direct	direct_grch38	-	read_has_deamination	952874	860972	282	860972	282	0	0		0	0	0	0	0	0		0.032743	0.032743	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	all	5998732	5405546	2878	5426563	853	-21017	2025		7426	1223	27629	12	18	832	0.858596	0.0532133	0.0157165	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	MHC	10098	9007	22	9016	16	-9	6		1	0	3	1	0	7	1	0.243659	0.177148	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	alldifficult	1836261	1441860	1727	1440630	717	1230	1010	45.0893	3924	550	2225	9	15	484	0.877068	0.119633	0.0497451	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	cds	106915	101573	19	101559	14	14	5	26.3158	55	2	38	0	1	4	0.964912	0.0187023	0.0137832	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	chrX_PAR	5642	4683	89	4602	12	81	77	48.7342	91	71	4	0	0	6	0.561728	1.86505	0.260078	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	gc_lt25_or_gt65	487979	452577	288	452344	106	233	182	43.8554	540	85	209	1	2	100	0.864	0.0635951	0.023428	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	lowmap_or_segdup	573732	214416	1155	213514	346	902	809	47.2823	2891	496	1668	8	4	325	0.853558	0.535786	0.161788	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	lowmappability	478896	133735	907	132537	256	1198	651	35.2082	2401	467	1013	6	3	193	0.837169	0.673638	0.192781	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	notdifficult	5121081	4933634	627	4929501	445	4133	182	4.21784	4846	35	561	5	12	164	0.992829	0.0127071	0.00902647	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	segdups	329072	123635	860	123989	229	-354	631		1408	367	1491	7	2	273	0.793239	0.690791	0.184353	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	tandemrepeats_homopolymers	1070663	972747	1135	972409	513	338	622	64.7917	1745	350	1130	5	11	288	0.832936	0.116544	0.0527278	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	cmrg_genes	25486	21661	17	21610	8	51	9	15	57	5	2	0	1	5	0.919355	0.0784205	0.0370062	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_primary_1_22_X	5866763	5372515	1914	5368256	852	4259	1062	19.9587	7326	552	2545	12	18	540	0.929931	0.0356131	0.0158686	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_GL_unplaced	12711	2684	130	3035	0	-351	130		71	114	406	0	0	16	0.383784	4.61976	0	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	contig_hs37d5_decoy	71855	5907	812	30726	1	-24819	811		0	546	24554	0	0	265	0	12.0851	0.00325447	
+Lindo300	user	hs37d5	t2t_lift	chm13_to_hs37d5	chm13	read_has_deamination	972737	865020	508	867968	183	-2948	325		1542	207	4367	5	8	131	0.881647	0.0586925	0.0210793	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	all	5998732	5408268	6120	5426563	853	-18295	5267		9624	3378	26015	15	22	1926	0.740194	0.113032	0.0157165	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	MHC	10098	8966	30	9016	16	-50	14		16	15	61	6	0	5	0.516129	0.333482	0.177148	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	alldifficult	1836261	1444092	3554	1440630	717	3462	2837	45.0389	6126	2251	2066	12	20	618	0.731288	0.245502	0.0497451	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	cds	106915	101620	51	101559	14	61	37	37.7551	112	32	45	1	2	8	0.777778	0.0501618	0.0137832	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	chrX_PAR	5642	4217	81	4602	12	-385	69		98	68	479	3	1	5	0.590361	1.8846	0.260078	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	gc_lt25_or_gt65	487979	452697	465	452344	106	353	359	50.4213	715	256	258	1	3	107	0.736354	0.102612	0.023428	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	lowmap_or_segdup	573732	216643	2961	213514	346	3129	2615	45.5258	5072	2192	1508	12	12	447	0.698238	1.34834	0.161788	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	lowmappability	478896	136221	2739	132537	256	3684	2483	40.2627	4585	2153	565	6	10	346	0.680469	1.97107	0.192781	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	notdifficult	5121081	4933418	656	4929501	445	3917	211	5.11143	5022	47	937	4	9	177	0.990728	0.0132953	0.00902647	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	segdups	329072	125528	2580	123989	229	1539	2351	60.437	3272	1995	1366	11	7	374	0.621227	2.01393	0.184353	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	tandemrepeats_homopolymers	1070663	973220	1512	972409	513	811	999	55.1934	2153	688	1025	6	13	330	0.757832	0.15512	0.0527278	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	cmrg_genes	25486	21677	29	21610	8	67	21	23.8636	71	17	0	0	2	6	0.806818	0.133604	0.0370062	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_primary_1_22_X	5866763	5374591	3727	5368256	852	6335	2875	31.2161	9522	2240	2537	15	22	672	0.809556	0.0692968	0.0158686	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_GL_unplaced	12711	1177	289	3035	0	-1858	289		0	202	1771	0	0	87	0	19.7135	0	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	contig_hs37d5_decoy	71855	8095	2070	30726	1	-22631	2069		0	910	21472	0	0	1159	0	20.364	0.00325447	
+Lindo300	user	hs37d5	t2t_lift	cn1_to_hs37d5	cn1	read_has_deamination	972737	865430	989	867968	183	-2538	806		1894	572	4194	4	6	244	0.768045	0.114148	0.0210793	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	all	5998732	5422464	2400	5426563	853	-4099	1547		634	614	3800	0	3	936	0.508013	0.0442407	0.0157165	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	alldifficult	1836261	1441069	959	1440630	717	439	242	35.536	522	166	7	0	3	79	0.758721	0.0665036	0.0497451	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	cds	106915	101565	17	101559	14	6	3	33.3333	9	0	0	0	0	3	1	0.0167352	0.0137832	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	chrX_PAR	5642	4607	15	4602	12	5	3	37.5	7	1	0	0	0	2	0.875	0.324535	0.260078	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	gc_lt25_or_gt65	487979	452395	123	452344	106	51	17	25	57	12	1	0	1	6	0.826087	0.0271812	0.023428	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	lowmap_or_segdup	573732	213877	580	213514	346	363	234	39.196	440	162	5	0	1	73	0.730897	0.27045	0.161788	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	lowmappability	478896	132859	469	132537	256	322	213	39.8131	379	159	3	0	1	55	0.704461	0.351764	0.192781	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	notdifficult	5121081	4929612	455	4929501	445	111	10	8.26446	126	3	8	0	0	7	0.976744	0.00922908	0.00902647	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	segdups	329072	124230	423	123989	229	241	194	44.5977	318	121	4	0	0	73	0.724374	0.339342	0.184353	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	tandemrepeats_homopolymers	1070663	972618	619	972409	513	209	106	33.6508	244	72	1	0	3	37	0.772152	0.0636022	0.0527278	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	cmrg_genes	25486	21623	8	21610	8	13	0	0	13	0	0	0	1	1	1	0.036984	0.0370062	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_primary_1_22_X	5866763	5368767	1100	5368256	852	511	248	32.6746	604	168	13	0	3	83	0.782383	0.0204847	0.0158686	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_GL_unplaced	12711	3044	79	3035	0	9	79	89.7727	21	68	1	0	0	11	0.235955	2.52962	0	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	contig_hs37d5_decoy	71855	26098	1221	30726	1	-4628	1220		0	378	3786	0	0	842	0	4.46942	0.00325447	
+Lindo300	user	hs37d5	negative_control	grch38_to_hs37d5	grch38	read_has_deamination	972737	867354	431	867968	183	-614	248		119	113	598	0	0	135	0.512931	0.0496667	0.0210793	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	all	5878577	5386607	2252	5383075	1387	3532	865	19.6725	6718	362	2664	19	17	539	0.94887	0.0417899	0.0257593	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	MHC	10098	9014	24	9016	16	-2	8		26	0	18	2	1	11	1	0.265545	0.177148	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	alldifficult	1805598	1437907	1965	1437582	1178	325	787	70.7734	3285	346	2501	18	14	473	0.904709	0.13647	0.0818761	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	cds	106170	101340	31	101352	22	-12	9		45	1	49	0	0	8	0.978261	0.0305807	0.0217018	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	chrX_PAR	5550	3261	29	4655	12	-1394	17		32	16	1423	2	0	3	0.666667	0.881459	0.257124	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	gc_lt25_or_gt65	485009	451622	337	451505	165	117	172	59.5156	443	71	224	1	2	104	0.861868	0.0745643	0.0365311	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	lowmap_or_segdup	545216	213430	1304	213801	724	-371	580		2247	294	2314	18	5	309	0.884298	0.607263	0.33749	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	lowmappability	451515	135582	1028	134688	611	894	417	31.8078	1768	261	705	13	3	172	0.871365	0.752507	0.451592	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	notdifficult	5114769	4925375	819	4920911	627	4464	192	4.12371	4831	40	214	1	10	163	0.991788	0.0166254	0.0127399	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	segdups	301681	123036	920	124401	479	-1365	441		1061	203	2173	15	5	258	0.839399	0.742199	0.383568	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	tandemrepeats_homopolymers	1062149	969420	1259	969408	756	12	503	97.6699	1443	234	1153	9	8	286	0.860465	0.129703	0.077925	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	cmrg_genes	25360	21631	21	21606	12	25	9	26.4706	35	6	6	1	0	4	0.853659	0.0969887	0.0555093	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	contig_primary_1_22_X	5831177	5362189	2227	5358523	1386	3666	841	18.6599	6678	350	2502	19	17	527	0.950199	0.0415143	0.0258586	
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	t2t_lift	chm13_to_grch38	chm13	read_has_deamination	952874	861836	417	860972	282	864	135	13.5135	1420	61	480	2	9	85	0.958812	0.0483617	0.032743	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	all	5878577	5389495	3996	5383075	1387	6420	2609	28.8958	8949	1971	1867	24	20	682	0.819505	0.0740893	0.0257593	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	MHC	10098	8990	33	9016	16	-26	17		41	17	61	6	0	6	0.706897	0.365732	0.177148	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	alldifficult	1805598	1440976	3686	1437582	1178	3394	2508	42.4941	5405	1925	1407	21	18	622	0.737381	0.255146	0.0818761	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	cds	106170	101407	59	101352	22	55	37	40.2174	100	33	37	4	1	9	0.75188	0.0581476	0.0217018	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	chrX_PAR	5550	4698	41	4655	12	43	29	40.2778	48	27	3	0	2	4	0.64	0.865161	0.257124	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	gc_lt25_or_gt65	485009	451857	505	451505	165	352	340	49.1329	606	237	147	4	3	110	0.718861	0.111636	0.0365311	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	lowmap_or_segdup	545216	216813	2994	213801	724	3012	2270	42.9761	4327	1853	881	17	10	444	0.700162	1.3621	0.33749	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	lowmappability	451515	137616	2568	134688	611	2928	1957	40.0614	3717	1646	465	13	7	331	0.693082	1.83188	0.451592	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	notdifficult	5114769	4925177	879	4920911	627	4266	252	5.57769	5066	91	636	3	9	173	0.982354	0.0178439	0.0127399	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	segdups	301681	126111	2516	124401	479	1710	2037	54.3635	2811	1688	738	14	9	372	0.624806	1.95604	0.383568	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	tandemrepeats_homopolymers	1062149	970239	1653	969408	756	831	897	51.9097	1897	579	737	11	10	339	0.766155	0.170081	0.077925	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	cmrg_genes	25360	21657	34	21606	12	51	22	30.137	60	17	3	1	0	6	0.779221	0.156747	0.0555093	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	contig_primary_1_22_X	5831177	5365091	3958	5358523	1386	6568	2572	28.14	8845	1944	1625	24	20	672	0.819816	0.0737188	0.0258586	
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	t2t_lift	cn1_to_grch38	cn1	read_has_deamination	952874	862330	738	860972	282	1358	456	25.1378	1775	364	322	3	8	103	0.829827	0.0855089	0.032743	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	all	5878577	5382965	1456	5383075	1387	-110	69		578	77	681	15	5	12	0.882443	0.027041	0.0257593	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	alldifficult	1805598	1437521	1217	1437582	1178	-61	39		452	45	505	14	4	12	0.909457	0.084588	0.0818761	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	cds	106170	101325	24	101352	22	-27	2		6	0	31	0	0	2	1	0.0236805	0.0217018	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	chrX_PAR	5550	4656	12	4655	12	1	0	0	4	0	3	0	0	0	1	0.257069	0.257124	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	gc_lt25_or_gt65	485009	451485	171	451505	165	-20	6		58	6	77	1	0	1	0.90625	0.0378607	0.0365311	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	lowmap_or_segdup	545216	213646	745	213801	724	-155	21		313	22	458	11	2	12	0.934328	0.347496	0.33749	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	lowmappability	451515	134587	633	134688	611	-101	22		233	21	325	8	1	10	0.917323	0.468126	0.451592	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	notdifficult	5114769	4920879	665	4920911	627	-32	38		179	42	213	2	2	0	0.809955	0.013512	0.0127399	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	segdups	301681	124343	496	124401	479	-58	17		253	13	301	6	2	12	0.951128	0.397312	0.383568	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	tandemrepeats_homopolymers	1062149	969405	775	969408	756	-3	19		226	27	229	8	2	2	0.893281	0.0798821	0.077925	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	cmrg_genes	25360	21595	11	21606	12	-11	-1		6	0	17	1	0	0	1	0.0509118	0.0555093	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_primary_1_22_X	5831177	5358412	1455	5358523	1386	-111	69		560	77	664	15	5	12	0.879121	0.0271462	0.0258586	
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_GL_unplaced	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	contig_hs37d5_decoy	0	0	0	0	0	0	0		0	0	0	0	0	0				
+Lindo300	user	grch38	negative_control	hs37d5_to_grch38	hs37d5	read_has_deamination	952874	860951	294	860972	282	-21	12		102	15	122	4	0	1	0.871795	0.0341366	0.032743	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	all	5998732	5405546	2878	5426563	853	-21017	2025		7426	1223	27629	12	18	832	0.858596	0.0532133	0.0157165	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	MHC	10098	9007	22	9016	16	-9	6		1	0	3	1	0	7	1	0.243659	0.177148	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	alldifficult	1836261	1441860	1727	1440630	717	1230	1010	45.0893	3924	550	2225	9	15	484	0.877068	0.119633	0.0497451	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	cds	106915	101573	19	101559	14	14	5	26.3158	55	2	38	0	1	4	0.964912	0.0187023	0.0137832	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	chrX_PAR	5642	4683	89	4602	12	81	77	48.7342	91	71	4	0	0	6	0.561728	1.86505	0.260078	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	gc_lt25_or_gt65	487979	452577	288	452344	106	233	182	43.8554	540	85	209	1	2	100	0.864	0.0635951	0.023428	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	lowmap_or_segdup	573732	214416	1155	213514	346	902	809	47.2823	2891	496	1668	8	4	325	0.853558	0.535786	0.161788	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	lowmappability	478896	133735	907	132537	256	1198	651	35.2082	2401	467	1013	6	3	193	0.837169	0.673638	0.192781	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	notdifficult	5121081	4933634	627	4929501	445	4133	182	4.21784	4846	35	561	5	12	164	0.992829	0.0127071	0.00902647	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	segdups	329072	123635	860	123989	229	-354	631		1408	367	1491	7	2	273	0.793239	0.690791	0.184353	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	tandemrepeats_homopolymers	1070663	972747	1135	972409	513	338	622	64.7917	1745	350	1130	5	11	288	0.832936	0.116544	0.0527278	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	cmrg_genes	25486	21661	17	21610	8	51	9	15	57	5	2	0	1	5	0.919355	0.0784205	0.0370062	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_primary_1_22_X	5866763	5372515	1914	5368256	852	4259	1062	19.9587	7326	552	2545	12	18	540	0.929931	0.0356131	0.0158686	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_GL_unplaced	12711	2684	130	3035	0	-351	130		71	114	406	0	0	16	0.383784	4.61976	0	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	contig_hs37d5_decoy	71855	5907	812	30726	1	-24819	811		0	546	24554	0	0	265	0	12.0851	0.00325447	
+Lindo300	user	hs37d5	reconstructed	recon_chm13_mq25_hd5	chm13	read_has_deamination	972737	865020	508	867968	183	-2948	325		1542	207	4367	5	8	131	0.881647	0.0586925	0.0210793	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	all	5998732	5443963	9800	5426563	853	17400	8947	33.9583	17387	8960	0	0	13	0	0.659923	0.179692	0.0157165	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	MHC	10098	9119	22	9016	16	103	6	5.50459	100	9	0	0	3	0	0.917431	0.240674	0.177148	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	alldifficult	1836261	1454149	6654	1440630	717	13519	5937	30.515	13508	5948	0	0	11	0	0.694285	0.455503	0.0497451	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	cds	106915	101829	115	101559	14	270	101	27.2237	270	101	0	0	0	0	0.727763	0.112807	0.0137832	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	chrX_PAR	5642	4720	104	4602	12	118	92	43.8095	118	92	0	0	0	0	0.561905	2.15589	0.260078	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	gc_lt25_or_gt65	487979	453897	751	452344	106	1553	645	29.3449	1552	646	0	0	1	0	0.706096	0.165183	0.023428	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	lowmap_or_segdup	573732	225881	6223	213514	346	12367	5877	32.2133	12361	5883	0	0	6	0	0.677538	2.68113	0.161788	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	lowmappability	478896	144284	6069	132537	256	11747	5813	33.1036	11743	5817	0	0	4	0	0.668736	4.0365	0.192781	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	notdifficult	5121081	4935423	499	4929501	445	5922	54	0.903614	5915	61	0	0	7	0	0.989793	0.0101096	0.00902647	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	segdups	329072	133154	5501	123989	229	9165	5272	36.5173	9162	5275	0	0	3	0	0.634619	3.9674	0.184353	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	tandemrepeats_homopolymers	1070663	976502	2349	972409	513	4093	1836	30.9664	4088	1841	0	0	5	0	0.689492	0.239975	0.0527278	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	cmrg_genes	25486	21760	240	21610	8	150	232	60.733	150	232	0	0	0	0	0.39267	1.09091	0.0370062	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_primary_1_22_X	5866763	5385385	6726	5368256	852	17129	5874	25.5358	17116	5887	0	0	13	0	0.744077	0.124738	0.0158686	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_GL_unplaced	12711	3173	2279	3035	0	138	2279	94.2904	138	2279	0	0	0	0	0.0570956	41.8012	0	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	contig_hs37d5_decoy	71855	30726	715	30726	1	0	714		0	714	0	0	0	0	0	2.2741	0.00325447	
+Lindo300	user	hs37d5	union_baseline	union_mapq_chm13	chm13	read_has_deamination	972737	871309	1743	867968	183	3341	1560	31.8302	3336	1565	0	0	5	0	0.680677	0.199644	0.0210793	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	all	5998732	5443965	9798	5426563	853	17402	8945	33.9507	17387	8960	0	0	16	1	0.659923	0.179656	0.0157165	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	MHC	10098	9120	21	9016	16	104	5	4.58716	100	9	0	0	4	0	0.917431	0.229734	0.177148	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	alldifficult	1836261	1454151	6652	1440630	717	13521	5935	30.5047	13508	5948	0	0	14	1	0.694285	0.455366	0.0497451	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	cds	106915	101829	115	101559	14	270	101	27.2237	270	101	0	0	0	0	0.727763	0.112807	0.0137832	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	chrX_PAR	5642	4720	104	4602	12	118	92	43.8095	118	92	0	0	0	0	0.561905	2.15589	0.260078	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	gc_lt25_or_gt65	487979	453897	751	452344	106	1553	645	29.3449	1552	646	0	0	2	1	0.706096	0.165183	0.023428	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	lowmap_or_segdup	573732	225882	6222	213514	346	12368	5876	32.2078	12361	5883	0	0	8	1	0.677538	2.68069	0.161788	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	lowmappability	478896	144286	6067	132537	256	11749	5811	33.0923	11743	5817	0	0	6	0	0.668736	4.03517	0.192781	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	notdifficult	5121081	4935424	498	4929501	445	5923	53	0.886881	5915	61	0	0	8	0	0.989793	0.0100893	0.00902647	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	segdups	329072	133154	5501	123989	229	9165	5272	36.5173	9162	5275	0	0	4	1	0.634619	3.9674	0.184353	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	tandemrepeats_homopolymers	1070663	976502	2349	972409	513	4093	1836	30.9664	4088	1841	0	0	6	1	0.689492	0.239975	0.0527278	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	cmrg_genes	25486	21760	240	21610	8	150	232	60.733	150	232	0	0	0	0	0.39267	1.09091	0.0370062	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_primary_1_22_X	5866763	5385387	6724	5368256	852	17131	5872	25.5271	17116	5887	0	0	16	1	0.744077	0.124701	0.0158686	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_GL_unplaced	12711	3173	2279	3035	0	138	2279	94.2904	138	2279	0	0	0	0	0.0570956	41.8012	0	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	contig_hs37d5_decoy	71855	30726	715	30726	1	0	714		0	714	0	0	0	0	0	2.2741	0.00325447	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_chm13	chm13	read_has_deamination	972737	871310	1742	867968	183	3342	1559	31.8098	3336	1565	0	0	6	0	0.680677	0.19953	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	all	5998732	5351817	1274	5426563	853	-74746	421		28774	877	103470	506	79	129	0.970423	0.0237993	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	MHC	10098	8947	10	9016	16	-69	-6		121	6	192	10	2	0	0.952756	0.111645	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	alldifficult	1836261	1418655	898	1440630	717	-21975	181		14714	566	36656	418	64	97	0.962958	0.0632593	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	cds	106915	101076	16	101559	14	-483	2		214	10	697	8	1	1	0.955357	0.0158272	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	chrX_PAR	5642	4532	5	4602	12	-70	-7		69	2	141	7	2	0	0.971831	0.110205	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	gc_lt25_or_gt65	487979	449500	141	452344	106	-2844	35		2083	94	4920	66	9	16	0.956821	0.0313584	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	lowmap_or_segdup	573732	198198	353	213514	346	-15316	7		7915	245	23239	230	16	8	0.969975	0.177788	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	lowmappability	478896	119166	285	132537	256	-13371	29		6073	208	19447	176	9	6	0.966884	0.238592	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	notdifficult	5121081	4892834	837	4929501	445	-36667	392		20765	591	57377	254	50	105	0.972326	0.0171037	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	segdups	329072	116770	194	123989	229	-7219	-35		4136	116	11363	143	12	4	0.972719	0.165863	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	tandemrepeats_homopolymers	1070663	961958	601	972409	513	-10451	88		7627	345	18045	290	59	92	0.956724	0.0624377	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	cmrg_genes	25486	21313	10	21610	8	-297	2		148	7	446	4	1	0	0.954839	0.0468977	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	contig_primary_1_22_X	5866763	5319528	1267	5368256	852	-48728	415		28216	870	76893	506	78	129	0.970089	0.0238122	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	contig_GL_unplaced	12711	2455	2	3035	0	-580	2		86	2	666	0	0	0	0.977273	0.0814001	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	contig_hs37d5_decoy	71855	5920	2	30726	1	-24806	1		113	2	24920	0	1	0	0.982609	0.0337724	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_chm13	chm13	read_has_deamination	972737	841022	380	867968	183	-26946	197		4836	279	31749	115	14	47	0.945455	0.0451627	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	all	5998732	5417180	3189	5426563	853	-9383	2336		34936	2073	43655	401	87	751	0.943987	0.0588336	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	MHC	10098	8948	13	9016	16	-68	-3		122	6	190	9	2	2	0.953125	0.145073	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	alldifficult	1836261	1443511	1851	1440630	717	2881	1134	28.2441	18154	1097	14898	338	71	446	0.943016	0.128065	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	cds	106915	101661	24	101559	14	102	10	8.92857	255	12	150	5	2	5	0.955056	0.0236023	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	chrX_PAR	5642	4708	84	4602	12	106	72	40.4494	153	72	44	3	2	5	0.68	1.75292	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	gc_lt25_or_gt65	487979	453105	309	452344	106	761	203	21.0581	2527	175	1687	51	10	89	0.935233	0.0681496	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	lowmap_or_segdup	573732	212414	1173	213514	346	-1100	827		10603	732	11424	184	19	298	0.935421	0.549191	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	lowmappability	478896	130636	945	132537	256	-1901	689		8343	667	10078	144	11	177	0.925971	0.718189	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	notdifficult	5121081	4945532	962	4929501	445	16031	517	3.12424	24606	619	8475	202	54	154	0.975461	0.0194481	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	segdups	329072	123296	836	123989	229	-693	607		5439	479	5892	112	14	254	0.91906	0.673477	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	tandemrepeats_homopolymers	1070663	974108	1159	972409	513	1699	646	27.548	9083	679	7181	236	63	266	0.930445	0.118839	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	cmrg_genes	25486	21683	18	21610	8	73	10	12.0482	195	11	120	3	2	4	0.946602	0.0829455	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	contig_primary_1_22_X	5866763	5384406	2254	5368256	852	16150	1402	7.98769	34296	1402	17745	401	87	488	0.960726	0.0418441	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	contig_GL_unplaced	12711	2550	130	3035	0	-485	130		154	115	624	0	0	15	0.572491	4.85075	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	contig_hs37d5_decoy	71855	5700	780	30726	1	-25026	779		101	542	24890	0	0	237	0.157076	12.037	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_chm13	chm13	read_has_deamination	972737	865534	683	867968	183	-2434	500		6032	477	8357	86	21	130	0.926717	0.0788486	0.0210793	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	all	5998732	5408268	6120	5426563	853	-18295	5267		9624	3378	26015	15	22	1926	0.740194	0.113032	0.0157165	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	MHC	10098	8966	30	9016	16	-50	14		16	15	61	6	0	5	0.516129	0.333482	0.177148	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	alldifficult	1836261	1444092	3554	1440630	717	3462	2837	45.0389	6126	2251	2066	12	20	618	0.731288	0.245502	0.0497451	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	cds	106915	101620	51	101559	14	61	37	37.7551	112	32	45	1	2	8	0.777778	0.0501618	0.0137832	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	chrX_PAR	5642	4217	81	4602	12	-385	69		98	68	479	3	1	5	0.590361	1.8846	0.260078	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	gc_lt25_or_gt65	487979	452697	465	452344	106	353	359	50.4213	715	256	258	1	3	107	0.736354	0.102612	0.023428	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	lowmap_or_segdup	573732	216643	2961	213514	346	3129	2615	45.5258	5072	2192	1508	12	12	447	0.698238	1.34834	0.161788	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	lowmappability	478896	136221	2739	132537	256	3684	2483	40.2627	4585	2153	565	6	10	346	0.680469	1.97107	0.192781	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	notdifficult	5121081	4933418	656	4929501	445	3917	211	5.11143	5022	47	937	4	9	177	0.990728	0.0132953	0.00902647	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	segdups	329072	125528	2580	123989	229	1539	2351	60.437	3272	1995	1366	11	7	374	0.621227	2.01393	0.184353	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	tandemrepeats_homopolymers	1070663	973220	1512	972409	513	811	999	55.1934	2153	688	1025	6	13	330	0.757832	0.15512	0.0527278	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	cmrg_genes	25486	21677	29	21610	8	67	21	23.8636	71	17	0	0	2	6	0.806818	0.133604	0.0370062	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_primary_1_22_X	5866763	5374591	3727	5368256	852	6335	2875	31.2161	9522	2240	2537	15	22	672	0.809556	0.0692968	0.0158686	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_GL_unplaced	12711	1177	289	3035	0	-1858	289		0	202	1771	0	0	87	0	19.7135	0	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	contig_hs37d5_decoy	71855	8095	2070	30726	1	-22631	2069		0	910	21472	0	0	1159	0	20.364	0.00325447	
+Lindo300	user	hs37d5	reconstructed	recon_cn1_mq25_hd5	cn1	read_has_deamination	972737	865430	989	867968	183	-2538	806		1894	572	4194	4	6	244	0.768045	0.114148	0.0210793	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	all	5998732	5444093	10557	5426563	853	17530	9704	35.6319	17521	9713	0	0	10	1	0.64335	0.193541	0.0157165	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	MHC	10098	9087	36	9016	16	71	20	21.978	71	20	0	0	0	0	0.78022	0.394607	0.177148	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	alldifficult	1836261	1454408	6724	1440630	717	13778	6007	30.3614	13771	6014	0	0	8	1	0.696032	0.460191	0.0497451	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	cds	106915	101865	110	101559	14	306	96	23.8806	306	96	0	0	0	0	0.761194	0.10787	0.0137832	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	chrX_PAR	5642	4715	100	4602	12	113	88	43.7811	113	88	0	0	0	0	0.562189	2.07684	0.260078	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	gc_lt25_or_gt65	487979	453844	798	452344	106	1500	692	31.5693	1500	692	0	0	1	1	0.684307	0.175523	0.023428	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	lowmap_or_segdup	573732	226134	6289	213514	346	12620	5943	32.0153	12618	5945	0	0	3	1	0.679739	2.70584	0.161788	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	lowmappability	478896	144578	6140	132537	256	12041	5884	32.8257	12039	5886	0	0	3	1	0.671632	4.07383	0.192781	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	notdifficult	5121081	4935498	501	4929501	445	5997	56	0.925161	5989	64	0	0	8	0	0.989427	0.0101499	0.00902647	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	segdups	329072	133323	5607	123989	229	9334	5378	36.5552	9334	5378	0	0	0	0	0.634448	4.03585	0.184353	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	tandemrepeats_homopolymers	1070663	976422	2240	972409	513	4013	1727	30.0871	4009	1731	0	0	4	0	0.698432	0.228884	0.0527278	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	cmrg_genes	25486	21972	32	21610	8	362	24	6.21762	362	24	0	0	0	0	0.937824	0.145428	0.0370062	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_primary_1_22_X	5866763	5385627	6839	5368256	852	17371	5987	25.6315	17362	5996	0	0	10	1	0.7433	0.126825	0.0158686	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_GL_unplaced	12711	3035	2333	3035	0	0	2333		0	2333	0	0	0	0	0	43.4613	0	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	contig_hs37d5_decoy	71855	30726	1348	30726	1	0	1347		0	1347	0	0	0	0	0	4.20278	0.00325447	
+Lindo300	user	hs37d5	union_baseline	union_mapq_cn1	cn1	read_has_deamination	972737	871306	1908	867968	183	3338	1725	34.0707	3334	1729	0	0	5	1	0.658503	0.218503	0.0210793	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	all	5998732	5444096	10554	5426563	853	17533	9701	35.6209	17521	9713	0	0	13	1	0.64335	0.193486	0.0157165	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	MHC	10098	9088	35	9016	16	72	19	20.8791	71	20	0	0	1	0	0.78022	0.383646	0.177148	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	alldifficult	1836261	1454411	6721	1440630	717	13781	6004	30.3462	13771	6014	0	0	11	1	0.696032	0.459986	0.0497451	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	cds	106915	101865	110	101559	14	306	96	23.8806	306	96	0	0	0	0	0.761194	0.10787	0.0137832	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	chrX_PAR	5642	4715	100	4602	12	113	88	43.7811	113	88	0	0	0	0	0.562189	2.07684	0.260078	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	gc_lt25_or_gt65	487979	453844	798	452344	106	1500	692	31.5693	1500	692	0	0	1	1	0.684307	0.175523	0.023428	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	lowmap_or_segdup	573732	226137	6286	213514	346	12623	5940	31.9991	12618	5945	0	0	6	1	0.679739	2.70455	0.161788	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	lowmappability	478896	144581	6137	132537	256	12044	5881	32.8089	12039	5886	0	0	6	1	0.671632	4.07184	0.192781	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	notdifficult	5121081	4935499	500	4929501	445	5998	55	0.90864	5989	64	0	0	9	0	0.989427	0.0101297	0.00902647	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	segdups	329072	133325	5605	123989	229	9336	5376	36.5416	9334	5378	0	0	2	0	0.634448	4.03441	0.184353	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	tandemrepeats_homopolymers	1070663	976424	2238	972409	513	4015	1725	30.0523	4009	1731	0	0	6	0	0.698432	0.22868	0.0527278	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	cmrg_genes	25486	21972	32	21610	8	362	24	6.21762	362	24	0	0	0	0	0.937824	0.145428	0.0370062	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_primary_1_22_X	5866763	5385630	6836	5368256	852	17374	5984	25.6186	17362	5996	0	0	13	1	0.7433	0.126769	0.0158686	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_GL_unplaced	12711	3035	2333	3035	0	0	2333		0	2333	0	0	0	0	0	43.4613	0	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	contig_hs37d5_decoy	71855	30726	1348	30726	1	0	1347		0	1347	0	0	0	0	0	4.20278	0.00325447	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_cn1	cn1	read_has_deamination	972737	871306	1908	867968	183	3338	1725	34.0707	3334	1729	0	0	5	1	0.658503	0.218503	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	all	5998732	5353066	1274	5426563	853	-73497	421		28920	879	102365	510	77	129	0.970502	0.0237938	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	MHC	10098	8898	7	9016	16	-118	-9		118	4	238	11	2	0	0.967213	0.0786075	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	alldifficult	1836261	1418711	898	1440630	717	-21919	181		14753	568	36637	422	62	97	0.962927	0.0632569	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	cds	106915	101069	16	101559	14	-490	2		216	10	706	8	1	1	0.955752	0.0158283	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	chrX_PAR	5642	4070	4	4602	12	-532	-8		66	2	598	10	0	0	0.970588	0.0981836	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	gc_lt25_or_gt65	487979	449440	141	452344	106	-2904	35		2082	95	4979	67	9	16	0.956362	0.0313625	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	lowmap_or_segdup	573732	198255	353	213514	346	-15259	7		7954	247	23219	234	14	8	0.969882	0.177737	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	lowmappability	478896	119528	289	132537	256	-13009	33		6116	212	19128	176	9	6	0.966498	0.241201	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	notdifficult	5121081	4892469	837	4929501	445	-37032	392		20767	591	57744	254	50	105	0.972329	0.017105	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	segdups	329072	116793	194	123989	229	-7196	-35		4170	118	11372	147	10	4	0.972481	0.16583	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	tandemrepeats_homopolymers	1070663	961995	599	972409	513	-10414	86		7627	345	18007	293	58	92	0.956724	0.0622277	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	cmrg_genes	25486	21315	10	21610	8	-295	2		149	7	445	4	1	0	0.955128	0.0468933	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	contig_primary_1_22_X	5866763	5319443	1267	5368256	852	-48813	415		28261	872	77021	510	76	129	0.970068	0.0238126	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	contig_GL_unplaced	12711	1134	2	3035	0	-1901	2		71	2	1972	0	0	0	0.972603	0.176056	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	contig_hs37d5_decoy	71855	8682	2	30726	1	-22044	1		227	2	22272	0	1	0	0.991266	0.0230309	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_cn1	cn1	read_has_deamination	972737	841115	378	867968	183	-26853	195		4856	279	31676	117	14	47	0.945667	0.0449202	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	all	5998732	5419460	6410	5426563	853	-7103	5557		37187	4215	42539	409	87	1838	0.898193	0.118138	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	MHC	10098	8916	24	9016	16	-100	8		134	18	235	9	2	1	0.881579	0.268456	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	alldifficult	1836261	1445541	3674	1440630	717	4911	2957	37.5826	20358	2792	14944	338	72	575	0.879395	0.253517	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	cds	106915	101709	56	101559	14	150	42	21.875	316	42	160	6	3	9	0.882682	0.0550287	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	chrX_PAR	5642	4238	79	4602	12	-364	67		157	70	517	7	1	5	0.69163	1.82997	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	gc_lt25_or_gt65	487979	453196	489	452344	106	852	383	31.0121	2710	346	1769	52	9	98	0.88678	0.107784	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	lowmap_or_segdup	573732	214501	2974	213514	346	987	2628	72.6971	12785	2422	11407	185	24	415	0.840731	1.36751	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	lowmappability	478896	133019	2768	132537	256	482	2512	83.9011	10529	2351	9743	143	17	321	0.817469	2.03849	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	notdifficult	5121081	4945205	974	4929501	445	15704	529	3.25879	24722	629	8911	207	51	158	0.975188	0.019692	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	segdups	329072	125073	2552	123989	229	1084	2323	68.1832	7316	2101	5894	116	17	355	0.776893	1.99961	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	tandemrepeats_homopolymers	1070663	974477	1538	972409	513	2068	1025	33.1393	9495	1013	7181	234	61	307	0.903597	0.15758	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	cmrg_genes	25486	21716	29	21610	8	106	21	16.5354	214	23	106	4	3	5	0.902954	0.133364	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	contig_primary_1_22_X	5866763	5386254	4057	5368256	852	17998	3205	15.1158	36453	3083	17924	409	87	618	0.92202	0.0752647	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	contig_GL_unplaced	12711	1057	287	3035	0	-1978	287		67	202	1960	0	0	85	0.249071	21.3542	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	contig_hs37d5_decoy	71855	7660	2029	30726	1	-23066	2028		209	901	22148	0	0	1127	0.188288	20.9413	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_cn1	cn1	read_has_deamination	972737	865831	1152	867968	183	-2137	969		6391	843	8309	93	17	236	0.883467	0.132875	0.0210793	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	all	5998732	5422464	2400	5426563	853	-4099	1547		634	614	3800	0	3	936	0.508013	0.0442407	0.0157165	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	alldifficult	1836261	1441069	959	1440630	717	439	242	35.536	522	166	7	0	3	79	0.758721	0.0665036	0.0497451	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	cds	106915	101565	17	101559	14	6	3	33.3333	9	0	0	0	0	3	1	0.0167352	0.0137832	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	chrX_PAR	5642	4607	15	4602	12	5	3	37.5	7	1	0	0	0	2	0.875	0.324535	0.260078	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	gc_lt25_or_gt65	487979	452395	123	452344	106	51	17	25	57	12	1	0	1	6	0.826087	0.0271812	0.023428	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	lowmap_or_segdup	573732	213877	580	213514	346	363	234	39.196	440	162	5	0	1	73	0.730897	0.27045	0.161788	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	lowmappability	478896	132859	469	132537	256	322	213	39.8131	379	159	3	0	1	55	0.704461	0.351764	0.192781	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	notdifficult	5121081	4929612	455	4929501	445	111	10	8.26446	126	3	8	0	0	7	0.976744	0.00922908	0.00902647	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	segdups	329072	124230	423	123989	229	241	194	44.5977	318	121	4	0	0	73	0.724374	0.339342	0.184353	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	tandemrepeats_homopolymers	1070663	972618	619	972409	513	209	106	33.6508	244	72	1	0	3	37	0.772152	0.0636022	0.0527278	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	cmrg_genes	25486	21623	8	21610	8	13	0	0	13	0	0	0	1	1	1	0.036984	0.0370062	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_primary_1_22_X	5866763	5368767	1100	5368256	852	511	248	32.6746	604	168	13	0	3	83	0.782383	0.0204847	0.0158686	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_GL_unplaced	12711	3044	79	3035	0	9	79	89.7727	21	68	1	0	0	11	0.235955	2.52962	0	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	contig_hs37d5_decoy	71855	26098	1221	30726	1	-4628	1220		0	378	3786	0	0	842	0	4.46942	0.00325447	
+Lindo300	user	hs37d5	reconstructed	recon_grch38_mq25_hd5	grch38	read_has_deamination	972737	867354	431	867968	183	-614	248		119	113	598	0	0	135	0.512931	0.0496667	0.0210793	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	all	5998732	5432916	7680	5426563	853	6353	6827	51.7982	6353	6827	0	0	0	0	0.482018	0.141161	0.0157165	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	alldifficult	1836261	1446805	4100	1440630	717	6175	3383	35.3944	6175	3383	0	0	0	0	0.646056	0.282582	0.0497451	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	cds	106915	101753	67	101559	14	194	53	21.4575	194	53	0	0	0	0	0.785425	0.0658024	0.0137832	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	chrX_PAR	5642	4681	73	4602	12	79	61	43.5714	79	61	0	0	0	0	0.564286	1.53555	0.260078	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	gc_lt25_or_gt65	487979	453060	442	452344	106	716	336	31.9392	716	336	0	0	0	0	0.680608	0.0974637	0.023428	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	lowmap_or_segdup	573732	219590	3725	213514	346	6076	3379	35.7377	6076	3379	0	0	0	0	0.642623	1.66805	0.161788	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	lowmappability	478896	138532	3629	132537	256	5995	3373	36.0056	5995	3373	0	0	0	0	0.639944	2.55274	0.192781	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	notdifficult	5121081	4929687	451	4929501	445	186	6	3.125	186	6	0	0	0	0	0.96875	0.00914782	0.00902647	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	segdups	329072	129401	3415	123989	229	5412	3186	37.0551	5412	3186	0	0	0	0	0.629449	2.57123	0.184353	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	tandemrepeats_homopolymers	1070663	974268	1408	972409	513	1859	895	32.4982	1859	895	0	0	0	0	0.675018	0.14431	0.0527278	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	cmrg_genes	25486	21870	64	21610	8	260	56	17.7215	260	56	0	0	0	0	0.822785	0.291784	0.0370062	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_primary_1_22_X	5866763	5374467	4239	5368256	852	6211	3387	35.2886	6211	3387	0	0	0	0	0.647114	0.0788108	0.0158686	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_GL_unplaced	12711	3111	2090	3035	0	76	2090	96.4912	76	2090	0	0	0	0	0.0350877	40.1846	0	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	contig_hs37d5_decoy	71855	30726	1351	30726	1	0	1350		0	1350	0	0	0	0	0	4.21174	0.00325447	
+Lindo300	user	hs37d5	union_baseline	union_mapq_grch38	grch38	read_has_deamination	972737	869146	1385	867968	183	1178	1202	50.5042	1178	1202	0	0	0	0	0.494958	0.159098	0.0210793	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	all	5998732	5432916	7680	5426563	853	6353	6827	51.7982	6353	6827	0	0	0	0	0.482018	0.141161	0.0157165	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	alldifficult	1836261	1446805	4100	1440630	717	6175	3383	35.3944	6175	3383	0	0	0	0	0.646056	0.282582	0.0497451	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	cds	106915	101753	67	101559	14	194	53	21.4575	194	53	0	0	0	0	0.785425	0.0658024	0.0137832	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	chrX_PAR	5642	4681	73	4602	12	79	61	43.5714	79	61	0	0	0	0	0.564286	1.53555	0.260078	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	gc_lt25_or_gt65	487979	453060	442	452344	106	716	336	31.9392	716	336	0	0	0	0	0.680608	0.0974637	0.023428	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	lowmap_or_segdup	573732	219590	3725	213514	346	6076	3379	35.7377	6076	3379	0	0	0	0	0.642623	1.66805	0.161788	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	lowmappability	478896	138532	3629	132537	256	5995	3373	36.0056	5995	3373	0	0	0	0	0.639944	2.55274	0.192781	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	notdifficult	5121081	4929687	451	4929501	445	186	6	3.125	186	6	0	0	0	0	0.96875	0.00914782	0.00902647	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	segdups	329072	129401	3415	123989	229	5412	3186	37.0551	5412	3186	0	0	0	0	0.629449	2.57123	0.184353	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	tandemrepeats_homopolymers	1070663	974268	1408	972409	513	1859	895	32.4982	1859	895	0	0	0	0	0.675018	0.14431	0.0527278	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	cmrg_genes	25486	21870	64	21610	8	260	56	17.7215	260	56	0	0	0	0	0.822785	0.291784	0.0370062	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_primary_1_22_X	5866763	5374467	4239	5368256	852	6211	3387	35.2886	6211	3387	0	0	0	0	0.647114	0.0788108	0.0158686	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_GL_unplaced	12711	3111	2090	3035	0	76	2090	96.4912	76	2090	0	0	0	0	0.0350877	40.1846	0	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	contig_hs37d5_decoy	71855	30726	1351	30726	1	0	1350		0	1350	0	0	0	0	0	4.21174	0.00325447	
+Lindo300	user	hs37d5	union_baseline	union_mapq_nm_grch38	grch38	read_has_deamination	972737	869146	1385	867968	183	1178	1202	50.5042	1178	1202	0	0	0	0	0.494958	0.159098	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	all	5998732	5374164	1620	5426563	853	-52399	767		29443	940	81512	503	80	410	0.969062	0.0301351	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	MHC	10098	8956	11	9016	16	-60	-5		127	6	189	9	2	0	0.954887	0.122672	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	alldifficult	1836261	1420659	906	1440630	717	-19971	189		14824	573	34763	416	65	97	0.962785	0.0637326	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	cds	106915	101112	16	101559	14	-447	2		216	10	663	8	1	1	0.955752	0.0158215	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	chrX_PAR	5642	4536	5	4602	12	-66	-7		69	2	137	7	2	0	0.971831	0.110108	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	gc_lt25_or_gt65	487979	449677	142	452344	106	-2667	36		2092	95	4752	66	9	16	0.956561	0.0315683	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	lowmap_or_segdup	573732	199659	361	213514	346	-13855	15		8015	252	21879	228	17	8	0.969517	0.180482	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	lowmappability	478896	120004	293	132537	256	-12533	37		6155	215	18691	175	9	6	0.966248	0.243564	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	notdifficult	5121081	4893388	839	4929501	445	-36113	394		20783	592	56841	253	50	105	0.972304	0.0171426	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	segdups	329072	118079	199	123989	229	-5910	-30		4218	120	10137	141	13	4	0.972337	0.168248	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	tandemrepeats_homopolymers	1070663	962947	604	972409	513	-9462	91		7664	348	17094	289	60	92	0.956565	0.0626848	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	cmrg_genes	25486	21316	10	21610	8	-294	2		150	7	445	4	1	0	0.955414	0.0468911	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	contig_primary_1_22_X	5866763	5321861	1277	5368256	852	-46395	425		28337	878	74682	503	79	129	0.969947	0.0239896	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	contig_GL_unplaced	12711	2830	2	3035	0	-205	2		97	2	302	0	0	0	0.979798	0.0706215	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	contig_hs37d5_decoy	71855	25444	338	30726	1	-5282	337		646	57	5648	0	1	281	0.918919	1.31099	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_as100_hd5_bwaaln_src_bwamem_realign_grch38	grch38	read_has_deamination	972737	844405	433	867968	183	-23563	250		4924	287	28410	114	15	92	0.944924	0.0512524	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	all	5998732	5446241	2835	5426563	853	19678	1982	9.15051	30000	1421	9568	193	59	813	0.954775	0.0520272	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	MHC	10098	9134	19	9016	16	118	3	2.47934	127	6	10	2	1	0	0.954887	0.207582	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	alldifficult	1836261	1453312	1342	1440630	717	12682	625	4.69678	15303	733	2577	152	46	90	0.95429	0.0922556	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	cds	106915	101752	25	101559	14	193	11	5.39216	225	10	29	2	1	4	0.957447	0.0245635	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	chrX_PAR	5642	4671	14	4602	12	69	2	2.8169	75	3	6	1	2	2	0.961538	0.298826	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	gc_lt25_or_gt65	487979	454101	191	452344	106	1757	85	4.61455	2142	105	384	21	7	8	0.953271	0.0420434	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	lowmap_or_segdup	573732	219770	752	213514	346	6256	406	6.09427	8430	410	2114	64	10	70	0.95362	0.341009	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	lowmappability	478896	137226	623	132537	256	4689	367	7.2587	6517	371	1779	53	5	54	0.946138	0.451944	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	notdifficult	5121081	4948790	914	4929501	445	19289	469	2.37372	20884	595	1603	118	36	28	0.972299	0.0184658	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	segdups	329072	126797	486	123989	229	2808	257	8.38499	4521	238	1652	42	8	69	0.949989	0.381826	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	tandemrepeats_homopolymers	1070663	978954	816	972409	513	6545	303	4.42465	7882	415	1331	118	45	51	0.949982	0.0832849	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	cmrg_genes	25486	21729	12	21610	8	119	4	3.25203	163	7	45	2	2	1	0.958824	0.0551953	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	contig_primary_1_22_X	5866763	5393425	1742	5368256	852	25169	890	3.41533	28883	1040	3671	193	59	102	0.965244	0.0322882	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	contig_GL_unplaced	12711	2911	79	3035	0	-124	79		116	69	230	0	0	10	0.627027	2.64214	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	contig_hs37d5_decoy	71855	25050	1011	30726	1	-5676	1010		631	309	5606	0	0	701	0.671277	3.87936	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_rules_mq30_hd5_noAS_bwaaln_src_bwamem_realign_grch38	grch38	read_has_deamination	972737	870522	618	867968	183	2554	435	14.5534	5029	373	2363	50	11	123	0.930951	0.0709415	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	all	5998732	5351706	1372	5426563	853	-74857	519		29001	965	103801	503	83	140	0.967797	0.0256301	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	MHC	10098	8937	10	9016	16	-79	-6		118	6	199	10	2	0	0.951613	0.111769	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	alldifficult	1836261	1418957	935	1440630	717	-21673	218		14887	603	36530	415	68	98	0.961072	0.0658501	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	cds	106915	101075	15	101559	14	-484	1		216	10	701	8	2	1	0.955752	0.0148383	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	chrX_PAR	5642	4542	11	4602	12	-60	-1		79	8	141	7	2	0	0.908046	0.241599	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	gc_lt25_or_gt65	487979	449526	146	452344	106	-2818	40		2103	99	4915	65	10	16	0.955041	0.0324681	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	lowmap_or_segdup	573732	198493	390	213514	346	-15021	44		8078	282	23109	228	19	9	0.966268	0.196095	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	lowmappability	478896	119413	322	132537	256	-13124	66		6223	245	19351	175	11	7	0.962121	0.268927	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	notdifficult	5121081	4893067	839	4929501	445	-36434	394		20854	593	57233	254	50	105	0.97235	0.0171438	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	segdups	329072	116882	218	123989	229	-7107	-11		4196	139	11312	141	14	5	0.967935	0.186166	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	tandemrepeats_homopolymers	1070663	962041	620	972409	513	-10368	107		7699	364	18036	288	61	92	0.954856	0.0644048	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	cmrg_genes	25486	21320	9	21610	8	-290	1		152	7	444	4	2	0	0.955975	0.0421961	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	contig_primary_1_22_X	5866763	5319956	1304	5368256	852	-48300	452		28433	907	76685	503	82	130	0.969087	0.0245055	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	contig_GL_unplaced	12711	2412	9	3035	0	-623	9		88	9	711	0	0	0	0.907216	0.371747	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	contig_hs37d5_decoy	71855	5431	55	30726	1	-25295	54		120	45	25406	0	1	10	0.727273	1.00255	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_chm13_to_hs37d5	chm13	read_has_deamination	972737	840939	380	867968	183	-27029	197		4839	279	31836	114	15	47	0.945487	0.0451672	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	all	5998732	5352863	1691	5426563	853	-73700	838		29363	1182	102901	506	82	244	0.961303	0.0315806	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	MHC	10098	8871	9	9016	16	-145	-7		119	6	266	11	2	0	0.952	0.101351	0.177148	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	alldifficult	1836261	1419184	1122	1440630	717	-21446	405		15144	786	36553	418	67	104	0.950659	0.0789971	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	cds	106915	101065	19	101559	14	-494	5		219	14	714	8	2	1	0.939914	0.0187962	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	chrX_PAR	5642	4090	10	4602	12	-512	-2		73	8	585	10	0	0	0.901235	0.243902	0.260078	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	gc_lt25_or_gt65	487979	449480	161	452344	106	-2864	55		2120	114	4978	65	10	16	0.94897	0.0358063	0.023428	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	lowmap_or_segdup	573732	198708	577	213514	346	-14806	231		8336	465	23145	231	18	15	0.947165	0.289535	0.161788	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	lowmappability	478896	119984	513	132537	256	-12553	257		6495	430	19047	174	12	13	0.937906	0.425737	0.192781	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	notdifficult	5121081	4892681	836	4929501	445	-36820	391		20852	590	57617	254	50	105	0.972484	0.0170838	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	segdups	329072	117047	405	123989	229	-6942	176		4424	321	11367	144	12	11	0.93235	0.344822	0.184353	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	tandemrepeats_homopolymers	1070663	962158	658	972409	513	-10251	145		7755	404	17974	291	61	93	0.950484	0.0683412	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	cmrg_genes	25486	21320	9	21610	8	-290	1		153	8	446	4	3	0	0.950311	0.0421961	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	contig_primary_1_22_X	5866763	5320013	1489	5368256	852	-48243	637		28684	1088	76872	506	81	136	0.963456	0.0279808	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	contig_GL_unplaced	12711	1053	21	3035	0	-1982	21		72	16	2049	0	0	5	0.818182	1.95531	0	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	contig_hs37d5_decoy	71855	7988	177	30726	1	-22738	176		244	74	22880	0	1	103	0.767296	2.16779	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	upstream_workflow_bwamem_cn1_to_hs37d5	cn1	read_has_deamination	972737	840954	379	867968	183	-27014	196		4861	279	31843	115	15	47	0.94572	0.0450476	0.0210793	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	all	5998732	5378107	1288	5426563	853	-48456	435		29560	889	77967	503	80	129	0.970804	0.0239432	0.0157165	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	MHC	10098	8956	11	9016	16	-60	-5		127	6	189	9	2	0	0.954887	0.122672	0.177148	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	alldifficult	1836261	1420665	905	1440630	717	-19965	188		14825	572	34758	416	65	97	0.96285	0.063662	0.0497451	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	cds	106915	101112	16	101559	14	-447	2		216	10	663	8	1	1	0.955752	0.0158215	0.0137832	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	chrX_PAR	5642	4536	5	4602	12	-66	-7		69	2	137	7	2	0	0.971831	0.110108	0.260078	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	gc_lt25_or_gt65	487979	449678	142	452344	106	-2666	36		2092	95	4751	66	9	16	0.956561	0.0315682	0.023428	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	lowmap_or_segdup	573732	199663	360	213514	346	-13851	14		8016	251	21876	228	17	8	0.969638	0.179979	0.161788	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	lowmappability	478896	120006	292	132537	256	-12531	36		6155	214	18689	175	9	6	0.9664	0.242731	0.192781	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	notdifficult	5121081	4893396	839	4929501	445	-36105	394		20784	592	56834	253	50	105	0.972305	0.0171426	0.00902647	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	segdups	329072	118082	199	123989	229	-5907	-30		4219	120	10135	141	13	4	0.972344	0.168243	0.184353	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	tandemrepeats_homopolymers	1070663	962948	603	972409	513	-9461	90		7664	347	17093	289	60	92	0.956685	0.062581	0.0527278	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	cmrg_genes	25486	21316	10	21610	8	-294	2		150	7	445	4	1	0	0.955414	0.0468911	0.0370062	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	contig_primary_1_22_X	5866763	5321873	1276	5368256	852	-46383	424		28339	877	74672	503	79	129	0.969982	0.0239708	0.0158686	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	contig_GL_unplaced	12711	2831	2	3035	0	-204	2		97	2	301	0	0	0	0.979798	0.0705965	0	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	contig_hs37d5_decoy	71855	29374	7	30726	1	-1352	6		761	7	2114	0	1	0	0.990885	0.0238249	0.00325447	
+Lindo300	user	hs37d5	upstream_preset	direct_hs37d5_bwamem	-	read_has_deamination	972737	845000	383	867968	183	-22968	200		4938	282	27874	114	15	47	0.945977	0.0453049	0.0210793	

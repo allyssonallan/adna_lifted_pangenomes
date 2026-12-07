@@ -6,6 +6,7 @@
 | `01_figure1.R` | Main Figures 1-4 and Supplementary Figs 11-12 |
 | `02_supplementary_figures.R` | ===== Supplementary Fig. 1: authentication and QC ===== |
 | `03_supplementary_figure10.R` | ---- a: duplicate-rule sensitivity (all primary-library comparisons) |
+| `04_revision_figures.R` | Supplementary Figs 13-17 (referee revision): assembles the plots in `analysis/revision/<track>/plots/` with panel letters |
 | `theme_adna.R` | One colour per reference, reused in every panel (Okabe-Ito based, colour-vision-deficiency safe). CN1 is the focal series. |
 
 Run from the repository root (`make figures`, `make workbook`). Inputs are `fig_data/` and `wb/`; outputs go to `fig/`

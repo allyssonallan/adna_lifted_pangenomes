@@ -1,0 +1,3 @@
+sample	rerun_conf	original_conf	common	rerun_only	original_only	common_same_position	common_same_mapq	committed_conf	deferred	deferred_taken_from_direct	dup_hash_rerun
+Lindo125	1096082	1096082	1096082	0	0	1096082	1096082	1059763	9274908	36319	0
+Lindo300	25316420	25316420	25316420	0	0	25316420	25316420	24602699	27964078	713721	0

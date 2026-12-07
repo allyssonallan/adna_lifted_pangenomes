@@ -1,0 +1,617 @@
+level	group	sample	reference	baseline	metric	n_libraries	rel_pct	ci_low	ci_high	ci_type	libs_below0	libs_ci_below0	libs_ci_above0	median_reads	abs_mean	shared_all
+group	Africa		chm13	hs37d5	indels	2	-2.3235	-2.9401	-1.7069	bootstrap over libraries (median)	2	2	0	3.6192e+06		
+group	Americas_exome		chm13	hs37d5	indels	23	-7.8742	-9.5909	-6.271	bootstrap over libraries (median)	23	22	0	3.4319e+06		
+group	Americas_shotgun		chm13	hs37d5	indels	2	-4.0776	-5.7875	-2.3676	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		chm13	hs37d5	indels	5	-5.5444	-6.0093	-2.9303	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		chm13	hs37d5	indels	4	-6.3267	-7.0614	-4.3412	bootstrap over libraries (median)	4	4	0	1.1407e+07		
+group	Africa		cn1	chm13	indels	2	0.13936	-0.58031	0.85903	bootstrap over libraries (median)	1	1	0	3.6192e+06		
+group	Americas_exome		cn1	chm13	indels	23	-1.5909	-2.0756	-0.81819	bootstrap over libraries (median)	19	8	1	3.4319e+06		
+group	Americas_shotgun		cn1	chm13	indels	2	-1.602	-1.6294	-1.5746	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		cn1	chm13	indels	5	-3.526	-6.9157	-2.6348	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		cn1	chm13	indels	4	2.5482	2.1598	3.2619	bootstrap over libraries (median)	0	0	4	1.1407e+07		
+group	Africa		cn1	hs37d5	indels	2	-2.1918	-2.2773	-2.1064	bootstrap over libraries (median)	2	2	0	3.6192e+06		
+group	Americas_exome		cn1	hs37d5	indels	23	-9.7039	-11.45	-8.2213	bootstrap over libraries (median)	23	22	0	3.4319e+06		
+group	Americas_shotgun		cn1	hs37d5	indels	2	-5.6138	-7.3226	-3.905	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		cn1	hs37d5	indels	5	-9.1898	-12.509	-5.4879	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		cn1	hs37d5	indels	4	-3.751	-4.4063	-2.2752	bootstrap over libraries (median)	4	4	0	1.1407e+07		
+group	Africa		grch38	hs37d5	indels	2	-0.2488	-0.31329	-0.18431	bootstrap over libraries (median)	2	2	0	3.6192e+06		
+group	Americas_exome		grch38	hs37d5	indels	23	-2.3854	-2.7344	-1.7241	bootstrap over libraries (median)	23	23	0	3.4319e+06		
+group	Americas_shotgun		grch38	hs37d5	indels	2	-0.35783	-0.53941	-0.17624	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		grch38	hs37d5	indels	5	-0.31487	-0.39306	-0.20756	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		grch38	hs37d5	indels	4	-0.31299	-0.38313	-0.1585	bootstrap over libraries (median)	4	4	0	1.1407e+07		
+group	Africa		chm13	hs37d5	other_mm	2	-2.6234	-4.3795	-0.86723	bootstrap over libraries (median)	2	2	0	3.6192e+06		
+group	Americas_exome		chm13	hs37d5	other_mm	23	-1.7057	-2.1608	-1.3887	bootstrap over libraries (median)	23	22	0	3.4319e+06		
+group	Americas_shotgun		chm13	hs37d5	other_mm	2	-2.9403	-3.0704	-2.8102	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		chm13	hs37d5	other_mm	5	-3.4723	-4.0812	-2.2783	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		chm13	hs37d5	other_mm	4	-4.643	-6.1687	-2.1747	bootstrap over libraries (median)	4	4	0	1.1407e+07		
+group	Africa		cn1	chm13	other_mm	2	0.68999	-0.37554	1.7555	bootstrap over libraries (median)	1	1	1	3.6192e+06		
+group	Americas_exome		cn1	chm13	other_mm	23	-1.4517	-1.5962	-0.88095	bootstrap over libraries (median)	23	22	0	3.4319e+06		
+group	Americas_shotgun		cn1	chm13	other_mm	2	-1.902	-2.0829	-1.7211	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		cn1	chm13	other_mm	5	-3.2875	-6.3339	-2.6172	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		cn1	chm13	other_mm	4	2.5509	1.1407	3.1918	bootstrap over libraries (median)	0	0	4	1.1407e+07		
+group	Africa		cn1	hs37d5	other_mm	2	-1.9702	-2.7009	-1.2395	bootstrap over libraries (median)	2	2	0	3.6192e+06		
+group	Americas_exome		cn1	hs37d5	other_mm	23	-3.3296	-3.5725	-2.1841	bootstrap over libraries (median)	23	23	0	3.4319e+06		
+group	Americas_shotgun		cn1	hs37d5	other_mm	2	-4.7862	-5.0894	-4.483	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		cn1	hs37d5	other_mm	5	-6.2716	-10.157	-4.8359	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		cn1	hs37d5	other_mm	4	-2.2142	-3.1738	-1.0588	bootstrap over libraries (median)	4	4	0	1.1407e+07		
+group	Africa		grch38	hs37d5	other_mm	2	-0.13321	-0.16121	-0.1052	bootstrap over libraries (median)	2	2	0	3.6192e+06		
+group	Americas_exome		grch38	hs37d5	other_mm	23	-0.33461	-0.36509	-0.25397	bootstrap over libraries (median)	23	23	0	3.4319e+06		
+group	Americas_shotgun		grch38	hs37d5	other_mm	2	-0.12816	-0.13701	-0.1193	bootstrap over libraries (median)	2	2	0	4.1148e+06		
+group	East Asia		grch38	hs37d5	other_mm	5	-0.16004	-0.18011	-0.10082	bootstrap over libraries (median)	5	5	0	8.1273e+06		
+group	Europe		grch38	hs37d5	other_mm	4	-0.13592	-0.19786	-0.069725	bootstrap over libraries (median)	4	4	0	1.1407e+07		
+library	Africa	AFR_Mota	chm13	hs37d5	indels	1	-1.7069	-2.1688	-1.2574	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	chm13	hs37d5	indels	1	-2.9401	-3.8177	-2.083	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	chm13	hs37d5	indels	1	-3.9421	-6.7092	-0.99531	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	chm13	hs37d5	indels	1	-6.5866	-8.373	-4.7898	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	chm13	hs37d5	indels	1	-0.48682	-1.8176	0.90653	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	chm13	hs37d5	indels	1	-5.5088	-7.2482	-3.7304	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	chm13	hs37d5	indels	1	-8.5367	-10.123	-6.9195	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	chm13	hs37d5	indels	1	-9.7391	-11.452	-7.9306	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	chm13	hs37d5	indels	1	-6.3469	-7.0932	-5.575	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	chm13	hs37d5	indels	1	-12.161	-14.976	-9.1656	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	chm13	hs37d5	indels	1	-7.8742	-10.273	-5.1842	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	chm13	hs37d5	indels	1	-1.3916	-2.0064	-0.77802	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	chm13	hs37d5	indels	1	-7.0346	-9.2206	-4.8407	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	chm13	hs37d5	indels	1	-10.094	-11.918	-8.2379	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	chm13	hs37d5	indels	1	-10.613	-12.584	-8.6973	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	chm13	hs37d5	indels	1	-5.9869	-8.7472	-3.2186	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	chm13	hs37d5	indels	1	-4.9081	-6.5594	-3.1414	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	chm13	hs37d5	indels	1	-8.9399	-11.73	-6.1227	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	chm13	hs37d5	indels	1	-10.455	-11.949	-8.822	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	chm13	hs37d5	indels	1	-12.139	-14.081	-10.055	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	chm13	hs37d5	indels	1	-9.8732	-11.431	-8.4034	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	chm13	hs37d5	indels	1	-9.5909	-10.775	-8.3374	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	chm13	hs37d5	indels	1	-6.271	-7.6253	-4.8642	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	chm13	hs37d5	indels	1	-5.3206	-6.3494	-4.3424	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	chm13	hs37d5	indels	1	-9.3085	-10.425	-8.0915	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	chm13	hs37d5	indels	1	-5.7875	-6.4191	-5.1869	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	chm13	hs37d5	indels	1	-2.3676	-2.8328	-1.9084	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	chm13	hs37d5	indels	1	-6.0093	-6.7661	-5.2888	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	chm13	hs37d5	indels	1	-2.9303	-3.2736	-2.5903	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	chm13	hs37d5	indels	1	-3.9761	-4.5093	-3.4585	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	chm13	hs37d5	indels	1	-5.5444	-6.3695	-4.7901	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	chm13	hs37d5	indels	1	-5.8737	-6.4419	-5.2967	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	chm13	hs37d5	indels	1	-7.0614	-7.6225	-6.5073	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	chm13	hs37d5	indels	1	-5.9831	-6.4539	-5.4981	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	chm13	hs37d5	indels	1	-4.3412	-4.7642	-3.9214	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	chm13	hs37d5	indels	1	-6.6703	-7.2331	-6.1288	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library	Africa	AFR_Mota	cn1	chm13	indels	1	-0.58031	-1.0709	-0.11101	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	cn1	chm13	indels	1	0.85903	-0.0092839	1.7441	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	cn1	chm13	indels	1	-1.0166	-3.8106	1.6524	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	cn1	chm13	indels	1	-2.0201	-3.7496	-0.24999	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	cn1	chm13	indels	1	0.20383	-0.95134	1.3794	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	cn1	chm13	indels	1	1.8247	0.090671	3.6043	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	cn1	chm13	indels	1	-2.0756	-3.629	-0.49003	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	cn1	chm13	indels	1	-3.0815	-4.9536	-1.1845	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	cn1	chm13	indels	1	-3.3719	-4.158	-2.6192	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	cn1	chm13	indels	1	-1.5909	-4.2454	1.1906	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	cn1	chm13	indels	1	-1.9862	-4.5008	0.68788	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	cn1	chm13	indels	1	0.026754	-0.535	0.58042	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	cn1	chm13	indels	1	-1.2765	-3.2939	0.77224	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	cn1	chm13	indels	1	-0.81819	-2.5981	0.89464	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	cn1	chm13	indels	1	-1.7783	-3.7611	0.35141	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	cn1	chm13	indels	1	-0.74627	-3.3925	2.0042	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	cn1	chm13	indels	1	0.19948	-1.3157	1.8481	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	cn1	chm13	indels	1	-1.979	-5.0233	1.1011	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	cn1	chm13	indels	1	-1.1109	-2.6464	0.36839	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	cn1	chm13	indels	1	-0.094238	-1.9993	1.884	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	cn1	chm13	indels	1	-2.7019	-4.1798	-1.2349	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	cn1	chm13	indels	1	-3.2197	-4.5237	-1.9356	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	cn1	chm13	indels	1	-0.64798	-1.9395	0.55769	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	cn1	chm13	indels	1	-3.1904	-4.1629	-2.1533	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	cn1	chm13	indels	1	-3.3905	-4.6588	-2.095	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	cn1	chm13	indels	1	-1.6294	-2.2682	-0.94562	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	cn1	chm13	indels	1	-1.5746	-2.0276	-1.1068	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	cn1	chm13	indels	1	-6.9157	-7.6803	-6.1252	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	cn1	chm13	indels	1	-2.6348	-2.9981	-2.2747	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	cn1	chm13	indels	1	-3.526	-4.0823	-2.9482	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	cn1	chm13	indels	1	-4.4929	-5.2693	-3.6581	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	cn1	chm13	indels	1	-3.523	-4.1412	-2.8855	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	cn1	chm13	indels	1	3.2619	2.6504	3.8506	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	cn1	chm13	indels	1	2.6707	2.1525	3.2054	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	cn1	chm13	indels	1	2.1598	1.7032	2.6029	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	cn1	chm13	indels	1	2.4258	1.7962	3.0185	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library	Africa	AFR_Mota	cn1	hs37d5	indels	1	-2.2773	-2.7571	-1.8039	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	cn1	hs37d5	indels	1	-2.1064	-2.958	-1.2113	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	cn1	hs37d5	indels	1	-4.9186	-7.9611	-1.9346	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	cn1	hs37d5	indels	1	-8.4737	-10.159	-6.6937	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	cn1	hs37d5	indels	1	-0.28398	-1.651	1.1204	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	cn1	hs37d5	indels	1	-3.7847	-5.4775	-2.0074	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	cn1	hs37d5	indels	1	-10.435	-11.96	-8.9004	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	cn1	hs37d5	indels	1	-12.52	-14.348	-10.692	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	cn1	hs37d5	indels	1	-9.5048	-10.246	-8.763	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	cn1	hs37d5	indels	1	-13.559	-16.513	-10.701	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	cn1	hs37d5	indels	1	-9.7039	-12.146	-7.173	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	cn1	hs37d5	indels	1	-1.3653	-2.005	-0.71203	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	cn1	hs37d5	indels	1	-8.2213	-10.325	-6.0951	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	cn1	hs37d5	indels	1	-10.83	-12.75	-8.893	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	cn1	hs37d5	indels	1	-12.203	-14.102	-10.159	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	cn1	hs37d5	indels	1	-6.6885	-9.5878	-3.8439	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	cn1	hs37d5	indels	1	-4.7184	-6.42	-2.9629	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	cn1	hs37d5	indels	1	-10.742	-13.603	-7.902	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	cn1	hs37d5	indels	1	-11.45	-12.976	-9.8652	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	cn1	hs37d5	indels	1	-12.222	-14.203	-10.116	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	cn1	hs37d5	indels	1	-12.308	-13.716	-10.845	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	cn1	hs37d5	indels	1	-12.502	-13.658	-11.273	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	cn1	hs37d5	indels	1	-6.8784	-8.1778	-5.5073	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	cn1	hs37d5	indels	1	-8.3412	-9.3256	-7.3501	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	cn1	hs37d5	indels	1	-12.383	-13.596	-11.235	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	cn1	hs37d5	indels	1	-7.3226	-7.9437	-6.728	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	cn1	hs37d5	indels	1	-3.905	-4.3753	-3.4355	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	cn1	hs37d5	indels	1	-12.509	-13.266	-11.764	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	cn1	hs37d5	indels	1	-5.4879	-5.8388	-5.1267	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	cn1	hs37d5	indels	1	-7.3619	-7.881	-6.8688	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	cn1	hs37d5	indels	1	-9.7882	-10.542	-8.9843	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	cn1	hs37d5	indels	1	-9.1898	-9.7977	-8.6148	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	cn1	hs37d5	indels	1	-4.0298	-4.5663	-3.4894	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	cn1	hs37d5	indels	1	-3.4722	-3.9498	-2.9994	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	cn1	hs37d5	indels	1	-2.2752	-2.7251	-1.8552	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	cn1	hs37d5	indels	1	-4.4063	-4.9702	-3.8585	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library	Africa	AFR_Mota	grch38	hs37d5	indels	1	-0.31329	-0.39945	-0.23446	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	grch38	hs37d5	indels	1	-0.18431	-0.31787	-0.053226	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	grch38	hs37d5	indels	1	-2.3146	-3.1644	-1.4403	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	grch38	hs37d5	indels	1	-1.518	-2.055	-1.0438	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	grch38	hs37d5	indels	1	-0.52738	-0.93308	-0.21177	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	grch38	hs37d5	indels	1	-1.7241	-2.3037	-1.1923	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	grch38	hs37d5	indels	1	-2.5289	-3.1253	-1.9707	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	grch38	hs37d5	indels	1	-2.3887	-3.0198	-1.8408	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	grch38	hs37d5	indels	1	-0.75558	-0.95623	-0.5701	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	grch38	hs37d5	indels	1	-5.7394	-7.4009	-4.233	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	grch38	hs37d5	indels	1	-2.7344	-3.5108	-1.9949	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	grch38	hs37d5	indels	1	-0.49466	-0.69011	-0.319	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	grch38	hs37d5	indels	1	-2.8882	-3.6845	-2.1144	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	grch38	hs37d5	indels	1	-3.2632	-4.1071	-2.425	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	grch38	hs37d5	indels	1	-3.3445	-4.132	-2.5791	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	grch38	hs37d5	indels	1	-2.3854	-3.3932	-1.4766	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	grch38	hs37d5	indels	1	-1.6242	-2.2829	-0.97843	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	grch38	hs37d5	indels	1	-3.2862	-4.4245	-2.2095	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	grch38	hs37d5	indels	1	-2.8116	-3.5119	-2.1433	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	grch38	hs37d5	indels	1	-4.102	-5.155	-3.1198	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	grch38	hs37d5	indels	1	-2.4267	-2.9699	-1.9315	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	grch38	hs37d5	indels	1	-1.95	-2.3368	-1.5916	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	grch38	hs37d5	indels	1	-2.0123	-2.5272	-1.5112	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	grch38	hs37d5	indels	1	-0.68919	-0.94376	-0.44895	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	grch38	hs37d5	indels	1	-1.7265	-2.0987	-1.3779	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	grch38	hs37d5	indels	1	-0.53941	-0.69858	-0.40303	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	grch38	hs37d5	indels	1	-0.17624	-0.2469	-0.10469	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	grch38	hs37d5	indels	1	-0.32157	-0.44715	-0.19171	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	grch38	hs37d5	indels	1	-0.21054	-0.26768	-0.15267	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	grch38	hs37d5	indels	1	-0.20756	-0.28726	-0.1279	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	grch38	hs37d5	indels	1	-0.31487	-0.43822	-0.19118	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	grch38	hs37d5	indels	1	-0.39306	-0.50615	-0.28893	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	grch38	hs37d5	indels	1	-0.32084	-0.40842	-0.23937	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	grch38	hs37d5	indels	1	-0.30515	-0.38552	-0.2298	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	grch38	hs37d5	indels	1	-0.1585	-0.22002	-0.095409	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	grch38	hs37d5	indels	1	-0.38313	-0.47577	-0.29563	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library	Africa	AFR_Mota	chm13	hs37d5	other_mm	1	-0.86723	-1.1619	-0.5577	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	chm13	hs37d5	other_mm	1	-4.3795	-5.0361	-3.6861	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	chm13	hs37d5	other_mm	1	-1.5444	-2.0709	-1.012	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	chm13	hs37d5	other_mm	1	-1.3887	-1.685	-1.0866	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	chm13	hs37d5	other_mm	1	-0.61323	-1.2071	0.011072	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	chm13	hs37d5	other_mm	1	-1.613	-2.1019	-1.1257	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	chm13	hs37d5	other_mm	1	-2.347	-2.8691	-1.7895	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	chm13	hs37d5	other_mm	1	-1.7057	-2.0866	-1.3382	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	chm13	hs37d5	other_mm	1	-2.722	-3.0597	-2.3897	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	chm13	hs37d5	other_mm	1	-1.8457	-2.5423	-1.1229	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	chm13	hs37d5	other_mm	1	-1.1939	-1.6191	-0.76018	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	chm13	hs37d5	other_mm	1	-0.43774	-0.62123	-0.25635	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	chm13	hs37d5	other_mm	1	-1.4982	-2.0511	-0.96053	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	chm13	hs37d5	other_mm	1	-2.1608	-2.7698	-1.5885	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	chm13	hs37d5	other_mm	1	-2.4794	-3.0362	-1.8844	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	chm13	hs37d5	other_mm	1	-1.6314	-2.469	-0.80327	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	chm13	hs37d5	other_mm	1	-0.44954	-0.71839	-0.17746	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	chm13	hs37d5	other_mm	1	-1.9515	-2.6556	-1.3053	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	chm13	hs37d5	other_mm	1	-2.3642	-2.7968	-1.9065	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	chm13	hs37d5	other_mm	1	-2.0767	-2.6051	-1.5092	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	chm13	hs37d5	other_mm	1	-2.592	-3.0584	-2.112	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	chm13	hs37d5	other_mm	1	-2.7796	-3.2304	-2.3487	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	chm13	hs37d5	other_mm	1	-1.251	-1.603	-0.89258	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	chm13	hs37d5	other_mm	1	-1.3142	-1.5334	-1.1037	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	chm13	hs37d5	other_mm	1	-2.6177	-2.9791	-2.2529	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	chm13	hs37d5	other_mm	1	-2.8102	-3.0944	-2.5207	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	chm13	hs37d5	other_mm	1	-3.0704	-3.427	-2.6983	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	chm13	hs37d5	other_mm	1	-4.0812	-4.5635	-3.6035	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	chm13	hs37d5	other_mm	1	-2.2783	-2.5318	-2.0258	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	chm13	hs37d5	other_mm	1	-3.0855	-3.4507	-2.722	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	chm13	hs37d5	other_mm	1	-3.4723	-3.8619	-3.0576	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	chm13	hs37d5	other_mm	1	-4.0488	-4.4485	-3.6688	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	chm13	hs37d5	other_mm	1	-5.413	-5.8146	-5.0022	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	chm13	hs37d5	other_mm	1	-3.873	-4.1959	-3.5754	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	chm13	hs37d5	other_mm	1	-2.1747	-2.3733	-1.9733	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	chm13	hs37d5	other_mm	1	-6.1687	-6.6472	-5.6725	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library	Africa	AFR_Mota	cn1	chm13	other_mm	1	-0.37554	-0.69822	-0.053061	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	cn1	chm13	other_mm	1	1.7555	1.0862	2.4927	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	cn1	chm13	other_mm	1	-0.6497	-1.2388	-0.099203	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	cn1	chm13	other_mm	1	-0.59743	-0.90538	-0.27724	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	cn1	chm13	other_mm	1	-0.46827	-1.0147	0.085449	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	cn1	chm13	other_mm	1	-1.0053	-1.5436	-0.46704	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	cn1	chm13	other_mm	1	-1.891	-2.4662	-1.2934	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	cn1	chm13	other_mm	1	-1.1554	-1.5351	-0.76249	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	cn1	chm13	other_mm	1	-2.2757	-2.6234	-1.9081	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	cn1	chm13	other_mm	1	-1.7182	-2.3535	-1.0881	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	cn1	chm13	other_mm	1	-0.79818	-1.2504	-0.31984	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	cn1	chm13	other_mm	1	-0.41946	-0.60822	-0.23237	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	cn1	chm13	other_mm	1	-1.5962	-2.1575	-1.0376	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	cn1	chm13	other_mm	1	-1.4408	-2.0342	-0.89311	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	cn1	chm13	other_mm	1	-1.4687	-2.0584	-0.88582	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	cn1	chm13	other_mm	1	-1.7264	-2.4862	-0.9408	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	cn1	chm13	other_mm	1	-0.53713	-0.8094	-0.27572	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	cn1	chm13	other_mm	1	-1.4517	-2.1713	-0.77009	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	cn1	chm13	other_mm	1	-1.4548	-1.9263	-0.99	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	cn1	chm13	other_mm	1	-1.5275	-2.1127	-0.94239	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	cn1	chm13	other_mm	1	-2.1602	-2.7104	-1.617	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	cn1	chm13	other_mm	1	-2.0649	-2.5815	-1.5587	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	cn1	chm13	other_mm	1	-0.88095	-1.2418	-0.54826	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	cn1	chm13	other_mm	1	-1.0995	-1.3339	-0.87296	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	cn1	chm13	other_mm	1	-2.0125	-2.4071	-1.6456	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	cn1	chm13	other_mm	1	-1.7211	-2.0234	-1.4208	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	cn1	chm13	other_mm	1	-2.0829	-2.4802	-1.6955	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	cn1	chm13	other_mm	1	-6.3339	-6.8119	-5.8098	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	cn1	chm13	other_mm	1	-2.6172	-2.8929	-2.3448	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	cn1	chm13	other_mm	1	-3.2875	-3.6958	-2.8575	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	cn1	chm13	other_mm	1	-2.8768	-3.2851	-2.4388	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	cn1	chm13	other_mm	1	-3.4115	-3.8795	-2.9567	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	cn1	chm13	other_mm	1	3.0267	2.5506	3.4951	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	cn1	chm13	other_mm	1	2.0752	1.7461	2.4109	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	cn1	chm13	other_mm	1	1.1407	0.9247	1.3452	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	cn1	chm13	other_mm	1	3.1918	2.6229	3.739	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library	Africa	AFR_Mota	cn1	hs37d5	other_mm	1	-1.2395	-1.5348	-0.92379	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	cn1	hs37d5	other_mm	1	-2.7009	-3.3705	-2.0611	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	cn1	hs37d5	other_mm	1	-2.1841	-2.7538	-1.636	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	cn1	hs37d5	other_mm	1	-1.9778	-2.2633	-1.6744	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	cn1	hs37d5	other_mm	1	-1.0786	-1.6724	-0.49315	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	cn1	hs37d5	other_mm	1	-2.6021	-3.1261	-2.1149	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	cn1	hs37d5	other_mm	1	-4.1937	-4.7493	-3.6577	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	cn1	hs37d5	other_mm	1	-2.8414	-3.2092	-2.4708	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	cn1	hs37d5	other_mm	1	-4.9357	-5.296	-4.5839	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	cn1	hs37d5	other_mm	1	-3.5321	-4.1906	-2.8807	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	cn1	hs37d5	other_mm	1	-1.9826	-2.4335	-1.5335	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	cn1	hs37d5	other_mm	1	-0.85537	-1.0432	-0.66624	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	cn1	hs37d5	other_mm	1	-3.0705	-3.6318	-2.5439	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	cn1	hs37d5	other_mm	1	-3.5705	-4.0978	-3.0207	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	cn1	hs37d5	other_mm	1	-3.9117	-4.4491	-3.3505	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	cn1	hs37d5	other_mm	1	-3.3296	-4.1406	-2.5367	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	cn1	hs37d5	other_mm	1	-0.98426	-1.2336	-0.74064	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	cn1	hs37d5	other_mm	1	-3.3748	-4.0651	-2.6924	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	cn1	hs37d5	other_mm	1	-3.7846	-4.2543	-3.3535	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	cn1	hs37d5	other_mm	1	-3.5725	-4.1587	-3.0002	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	cn1	hs37d5	other_mm	1	-4.6962	-5.1771	-4.1785	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	cn1	hs37d5	other_mm	1	-4.7871	-5.2342	-4.3251	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	cn1	hs37d5	other_mm	1	-2.121	-2.4778	-1.7793	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	cn1	hs37d5	other_mm	1	-2.3993	-2.6098	-2.1822	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	cn1	hs37d5	other_mm	1	-4.5775	-4.9621	-4.2136	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	cn1	hs37d5	other_mm	1	-4.483	-4.7821	-4.1844	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	cn1	hs37d5	other_mm	1	-5.0894	-5.4601	-4.7244	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	cn1	hs37d5	other_mm	1	-10.157	-10.62	-9.685	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	cn1	hs37d5	other_mm	1	-4.8359	-5.0896	-4.5751	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	cn1	hs37d5	other_mm	1	-6.2716	-6.6476	-5.8907	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	cn1	hs37d5	other_mm	1	-6.2492	-6.6454	-5.8405	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	cn1	hs37d5	other_mm	1	-7.3222	-7.7196	-6.8924	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	cn1	hs37d5	other_mm	1	-2.5502	-2.9427	-2.1617	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	cn1	hs37d5	other_mm	1	-1.8782	-2.168	-1.5806	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	cn1	hs37d5	other_mm	1	-1.0588	-1.26	-0.86602	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	cn1	hs37d5	other_mm	1	-3.1738	-3.6494	-2.7003	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library	Africa	AFR_Mota	grch38	hs37d5	other_mm	1	-0.16121	-0.1934	-0.13138	1-Mb block bootstrap				6.6867e+06		6.7054e+06
+library	Africa	AFR_NAII	grch38	hs37d5	other_mm	1	-0.1052	-0.18562	-0.031687	1-Mb block bootstrap				5.5157e+05		5.7691e+05
+library	Americas_exome	Lindo125	grch38	hs37d5	other_mm	1	-0.33506	-0.46065	-0.21551	1-Mb block bootstrap				5.4095e+05		1.0789e+06
+library	Americas_exome	Lindo158	grch38	hs37d5	other_mm	1	-0.17723	-0.2308	-0.12522	1-Mb block bootstrap				3.4319e+06		7.5684e+07
+library	Americas_exome	Lindo163	grch38	hs37d5	other_mm	1	-0.19163	-0.29901	-0.097918	1-Mb block bootstrap				61859		8.4226e+05
+library	Americas_exome	Lindo167	grch38	hs37d5	other_mm	1	-0.30296	-0.40466	-0.20696	1-Mb block bootstrap				5.1012e+05		1.0909e+06
+library	Americas_exome	Lindo168	grch38	hs37d5	other_mm	1	-0.39192	-0.49824	-0.28393	1-Mb block bootstrap				1.3235e+07		1.3488e+08
+library	Americas_exome	Lindo181	grch38	hs37d5	other_mm	1	-0.25888	-0.33298	-0.1804	1-Mb block bootstrap				1.1178e+07		9.857e+07
+library	Americas_exome	Lindo300	grch38	hs37d5	other_mm	1	-0.15842	-0.20186	-0.10886	1-Mb block bootstrap				5.2394e+06		2.4992e+07
+library	Americas_exome	Lindo302	grch38	hs37d5	other_mm	1	-0.49551	-0.65918	-0.33056	1-Mb block bootstrap				1.0169e+07		1.5213e+07
+library	Americas_exome	Lindo311	grch38	hs37d5	other_mm	1	-0.35419	-0.44067	-0.26854	1-Mb block bootstrap				2.1064e+06		7.8505e+06
+library	Americas_exome	Lindo318	grch38	hs37d5	other_mm	1	-0.095333	-0.13483	-0.059242	1-Mb block bootstrap				5.6494e+05		1.181e+07
+library	Americas_exome	Lindo322	grch38	hs37d5	other_mm	1	-0.44045	-0.55311	-0.31628	1-Mb block bootstrap				1.3395e+06		6.7736e+06
+library	Americas_exome	Lindo357	grch38	hs37d5	other_mm	1	-0.50307	-0.62733	-0.38299	1-Mb block bootstrap				7.2852e+06		2.8455e+07
+library	Americas_exome	Lindo365	grch38	hs37d5	other_mm	1	-0.43419	-0.5426	-0.31975	1-Mb block bootstrap				1.0335e+07		3.4996e+07
+library	Americas_exome	Lindo386	grch38	hs37d5	other_mm	1	-0.3165	-0.48526	-0.15308	1-Mb block bootstrap				2.8809e+05		9.8426e+05
+library	Americas_exome	Lindo406	grch38	hs37d5	other_mm	1	-0.18582	-0.24519	-0.12891	1-Mb block bootstrap				1.1574e+06		8.9102e+06
+library	Americas_exome	Lindo412	grch38	hs37d5	other_mm	1	-0.38343	-0.52536	-0.23934	1-Mb block bootstrap				5.5782e+05		7.0203e+06
+library	Americas_exome	Lindo413	grch38	hs37d5	other_mm	1	-0.35227	-0.44765	-0.26675	1-Mb block bootstrap				4.9843e+06		5.0619e+07
+library	Americas_exome	Lindo443	grch38	hs37d5	other_mm	1	-0.427	-0.54127	-0.31579	1-Mb block bootstrap				2.2931e+07		8.1352e+07
+library	Americas_exome	Lindo468	grch38	hs37d5	other_mm	1	-0.36509	-0.4534	-0.26767	1-Mb block bootstrap				1.8162e+07		1.1826e+08
+library	Americas_exome	Lindo470	grch38	hs37d5	other_mm	1	-0.33461	-0.41238	-0.26506	1-Mb block bootstrap				1.8065e+07		1.4257e+08
+library	Americas_exome	Lindo507	grch38	hs37d5	other_mm	1	-0.23725	-0.30166	-0.16847	1-Mb block bootstrap				1.5703e+06		1.1817e+07
+library	Americas_exome	Lindo525	grch38	hs37d5	other_mm	1	-0.10986	-0.14135	-0.081269	1-Mb block bootstrap				3.0022e+06		1.2844e+08
+library	Americas_exome	Lindo532	grch38	hs37d5	other_mm	1	-0.25397	-0.30663	-0.20578	1-Mb block bootstrap				5.5831e+06		1.0477e+08
+library	Americas_shotgun	AMR_Anzick1	grch38	hs37d5	other_mm	1	-0.1193	-0.15266	-0.084071	1-Mb block bootstrap				4.2931e+06		4.9251e+06
+library	Americas_shotgun	Enoque65	grch38	hs37d5	other_mm	1	-0.13701	-0.17929	-0.094189	1-Mb block bootstrap				3.9364e+06		4.6186e+06
+library	East Asia	EAS_AKG3420	grch38	hs37d5	other_mm	1	-0.18011	-0.24773	-0.11276	1-Mb block bootstrap				4.3758e+06		4.5097e+06
+library	East Asia	EAS_AMY001	grch38	hs37d5	other_mm	1	-0.10082	-0.12872	-0.073085	1-Mb block bootstrap				9.2846e+06		1.0281e+07
+library	East Asia	EAS_JpKo2	grch38	hs37d5	other_mm	1	-0.13479	-0.17666	-0.092619	1-Mb block bootstrap				8.1273e+06		8.1588e+06
+library	East Asia	EAS_JpOd181	grch38	hs37d5	other_mm	1	-0.16004	-0.20171	-0.12258	1-Mb block bootstrap				5.7643e+06		5.8616e+06
+library	East Asia	EAS_MKT008	grch38	hs37d5	other_mm	1	-0.17611	-0.22615	-0.134	1-Mb block bootstrap				9.0548e+06		9.7241e+06
+library	Europe	EUR_BA64	grch38	hs37d5	other_mm	1	-0.15752	-0.21304	-0.10106	1-Mb block bootstrap				1.1337e+07		1.1505e+07
+library	Europe	EUR_LugarCanto42	grch38	hs37d5	other_mm	1	-0.11432	-0.1496	-0.079217	1-Mb block bootstrap				1.2695e+07		1.2786e+07
+library	Europe	EUR_PEI2	grch38	hs37d5	other_mm	1	-0.069725	-0.092788	-0.048844	1-Mb block bootstrap				4.2811e+06		4.6929e+06
+library	Europe	EUR_RM127	grch38	hs37d5	other_mm	1	-0.19786	-0.24409	-0.15324	1-Mb block bootstrap				1.1476e+07		1.1656e+07
+library_absolute	Africa	AFR_Mota	chm13	abs	indels	1								6.6867e+06	0.013607	6.7054e+06
+library_absolute	Africa	AFR_NAII	chm13	abs	indels	1								5.5157e+05	0.02005	5.7691e+05
+library_absolute	Americas_exome	Lindo125	chm13	abs	indels	1								5.4095e+05	0.0049099	1.0789e+06
+library_absolute	Americas_exome	Lindo158	chm13	abs	indels	1								3.4319e+06	0.0052359	7.5684e+07
+library_absolute	Americas_exome	Lindo163	chm13	abs	indels	1								61859	0.039655	8.4226e+05
+library_absolute	Americas_exome	Lindo167	chm13	abs	indels	1								5.1012e+05	0.0088097	1.0909e+06
+library_absolute	Americas_exome	Lindo168	chm13	abs	indels	1								1.3235e+07	0.0038259	1.3488e+08
+library_absolute	Americas_exome	Lindo181	chm13	abs	indels	1								1.1178e+07	0.0046885	9.857e+07
+library_absolute	Americas_exome	Lindo300	chm13	abs	indels	1								5.2394e+06	0.0092262	2.4992e+07
+library_absolute	Americas_exome	Lindo302	chm13	abs	indels	1								1.0169e+07	0.0023673	1.5213e+07
+library_absolute	Americas_exome	Lindo311	chm13	abs	indels	1								2.1064e+06	0.0042547	7.8505e+06
+library_absolute	Americas_exome	Lindo318	chm13	abs	indels	1								5.6494e+05	0.026465	1.181e+07
+library_absolute	Americas_exome	Lindo322	chm13	abs	indels	1								1.3395e+06	0.004854	6.7736e+06
+library_absolute	Americas_exome	Lindo357	chm13	abs	indels	1								7.2852e+06	0.0038083	2.8455e+07
+library_absolute	Americas_exome	Lindo365	chm13	abs	indels	1								1.0335e+07	0.0038195	3.4996e+07
+library_absolute	Americas_exome	Lindo386	chm13	abs	indels	1								2.8809e+05	0.006977	9.8426e+05
+library_absolute	Americas_exome	Lindo406	chm13	abs	indels	1								1.1574e+06	0.0069302	8.9102e+06
+library_absolute	Americas_exome	Lindo412	chm13	abs	indels	1								5.5782e+05	0.0046197	7.0203e+06
+library_absolute	Americas_exome	Lindo413	chm13	abs	indels	1								4.9843e+06	0.0052013	5.0619e+07
+library_absolute	Americas_exome	Lindo443	chm13	abs	indels	1								2.2931e+07	0.0033318	8.1352e+07
+library_absolute	Americas_exome	Lindo468	chm13	abs	indels	1								1.8162e+07	0.004744	1.1826e+08
+library_absolute	Americas_exome	Lindo470	chm13	abs	indels	1								1.8065e+07	0.0056977	1.4257e+08
+library_absolute	Americas_exome	Lindo507	chm13	abs	indels	1								1.5703e+06	0.0081569	1.1817e+07
+library_absolute	Americas_exome	Lindo525	chm13	abs	indels	1								3.0022e+06	0.0080077	1.2844e+08
+library_absolute	Americas_exome	Lindo532	chm13	abs	indels	1								5.5831e+06	0.0052404	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	chm13	abs	indels	1								4.2931e+06	0.010822	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	chm13	abs	indels	1								3.9364e+06	0.01168	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	chm13	abs	indels	1								4.3758e+06	0.012825	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	chm13	abs	indels	1								9.2846e+06	0.01882	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	chm13	abs	indels	1								8.1273e+06	0.012751	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	chm13	abs	indels	1								5.7643e+06	0.0083788	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	chm13	abs	indels	1								9.0548e+06	0.011689	9.7241e+06
+library_absolute	Europe	EUR_BA64	chm13	abs	indels	1								1.1337e+07	0.011268	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	chm13	abs	indels	1								1.2695e+07	0.01211	1.2786e+07
+library_absolute	Europe	EUR_PEI2	chm13	abs	indels	1								4.2811e+06	0.028618	4.6929e+06
+library_absolute	Europe	EUR_RM127	chm13	abs	indels	1								1.1476e+07	0.012842	1.1656e+07
+library_absolute	Africa	AFR_Mota	cn1	abs	indels	1								6.6867e+06	0.013528	6.7054e+06
+library_absolute	Africa	AFR_NAII	cn1	abs	indels	1								5.5157e+05	0.020222	5.7691e+05
+library_absolute	Americas_exome	Lindo125	cn1	abs	indels	1								5.4095e+05	0.00486	1.0789e+06
+library_absolute	Americas_exome	Lindo158	cn1	abs	indels	1								3.4319e+06	0.0051301	7.5684e+07
+library_absolute	Americas_exome	Lindo163	cn1	abs	indels	1								61859	0.039736	8.4226e+05
+library_absolute	Americas_exome	Lindo167	cn1	abs	indels	1								5.1012e+05	0.0089704	1.0909e+06
+library_absolute	Americas_exome	Lindo168	cn1	abs	indels	1								1.3235e+07	0.0037465	1.3488e+08
+library_absolute	Americas_exome	Lindo181	cn1	abs	indels	1								1.1178e+07	0.004544	9.857e+07
+library_absolute	Americas_exome	Lindo300	cn1	abs	indels	1								5.2394e+06	0.0089151	2.4992e+07
+library_absolute	Americas_exome	Lindo302	cn1	abs	indels	1								1.0169e+07	0.0023296	1.5213e+07
+library_absolute	Americas_exome	Lindo311	cn1	abs	indels	1								2.1064e+06	0.0041702	7.8505e+06
+library_absolute	Americas_exome	Lindo318	cn1	abs	indels	1								5.6494e+05	0.026472	1.181e+07
+library_absolute	Americas_exome	Lindo322	cn1	abs	indels	1								1.3395e+06	0.004792	6.7736e+06
+library_absolute	Americas_exome	Lindo357	cn1	abs	indels	1								7.2852e+06	0.0037771	2.8455e+07
+library_absolute	Americas_exome	Lindo365	cn1	abs	indels	1								1.0335e+07	0.0037515	3.4996e+07
+library_absolute	Americas_exome	Lindo386	cn1	abs	indels	1								2.8809e+05	0.006925	9.8426e+05
+library_absolute	Americas_exome	Lindo406	cn1	abs	indels	1								1.1574e+06	0.006944	8.9102e+06
+library_absolute	Americas_exome	Lindo412	cn1	abs	indels	1								5.5782e+05	0.0045283	7.0203e+06
+library_absolute	Americas_exome	Lindo413	cn1	abs	indels	1								4.9843e+06	0.0051436	5.0619e+07
+library_absolute	Americas_exome	Lindo443	cn1	abs	indels	1								2.2931e+07	0.0033287	8.1352e+07
+library_absolute	Americas_exome	Lindo468	cn1	abs	indels	1								1.8162e+07	0.0046159	1.1826e+08
+library_absolute	Americas_exome	Lindo470	cn1	abs	indels	1								1.8065e+07	0.0055142	1.4257e+08
+library_absolute	Americas_exome	Lindo507	cn1	abs	indels	1								1.5703e+06	0.0081041	1.1817e+07
+library_absolute	Americas_exome	Lindo525	cn1	abs	indels	1								3.0022e+06	0.0077522	1.2844e+08
+library_absolute	Americas_exome	Lindo532	cn1	abs	indels	1								5.5831e+06	0.0050627	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	cn1	abs	indels	1								4.2931e+06	0.010645	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	cn1	abs	indels	1								3.9364e+06	0.011496	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	cn1	abs	indels	1								4.3758e+06	0.011938	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	cn1	abs	indels	1								9.2846e+06	0.018325	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	cn1	abs	indels	1								8.1273e+06	0.012301	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	cn1	abs	indels	1								5.7643e+06	0.0080023	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	cn1	abs	indels	1								9.0548e+06	0.011278	9.7241e+06
+library_absolute	Europe	EUR_BA64	cn1	abs	indels	1								1.1337e+07	0.011635	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	cn1	abs	indels	1								1.2695e+07	0.012433	1.2786e+07
+library_absolute	Europe	EUR_PEI2	cn1	abs	indels	1								4.2811e+06	0.029236	4.6929e+06
+library_absolute	Europe	EUR_RM127	cn1	abs	indels	1								1.1476e+07	0.013153	1.1656e+07
+library_absolute	Africa	AFR_Mota	grch38	abs	indels	1								6.6867e+06	0.0138	6.7054e+06
+library_absolute	Africa	AFR_NAII	grch38	abs	indels	1								5.5157e+05	0.020619	5.7691e+05
+library_absolute	Americas_exome	Lindo125	grch38	abs	indels	1								5.4095e+05	0.0049931	1.0789e+06
+library_absolute	Americas_exome	Lindo158	grch38	abs	indels	1								3.4319e+06	0.00552	7.5684e+07
+library_absolute	Americas_exome	Lindo163	grch38	abs	indels	1								61859	0.039639	8.4226e+05
+library_absolute	Americas_exome	Lindo167	grch38	abs	indels	1								5.1012e+05	0.0091625	1.0909e+06
+library_absolute	Americas_exome	Lindo168	grch38	abs	indels	1								1.3235e+07	0.0040772	1.3488e+08
+library_absolute	Americas_exome	Lindo181	grch38	abs	indels	1								1.1178e+07	0.0050703	9.857e+07
+library_absolute	Americas_exome	Lindo300	grch38	abs	indels	1								5.2394e+06	0.009777	2.4992e+07
+library_absolute	Americas_exome	Lindo302	grch38	abs	indels	1								1.0169e+07	0.0025404	1.5213e+07
+library_absolute	Americas_exome	Lindo311	grch38	abs	indels	1								2.1064e+06	0.004492	7.8505e+06
+library_absolute	Americas_exome	Lindo318	grch38	abs	indels	1								5.6494e+05	0.026705	1.181e+07
+library_absolute	Americas_exome	Lindo322	grch38	abs	indels	1								1.3395e+06	0.0050705	6.7736e+06
+library_absolute	Americas_exome	Lindo357	grch38	abs	indels	1								7.2852e+06	0.0040976	2.8455e+07
+library_absolute	Americas_exome	Lindo365	grch38	abs	indels	1								1.0335e+07	0.00413	3.4996e+07
+library_absolute	Americas_exome	Lindo386	grch38	abs	indels	1								2.8809e+05	0.0072443	9.8426e+05
+library_absolute	Americas_exome	Lindo406	grch38	abs	indels	1								1.1574e+06	0.0071695	8.9102e+06
+library_absolute	Americas_exome	Lindo412	grch38	abs	indels	1								5.5782e+05	0.0049066	7.0203e+06
+library_absolute	Americas_exome	Lindo413	grch38	abs	indels	1								4.9843e+06	0.0056453	5.0619e+07
+library_absolute	Americas_exome	Lindo443	grch38	abs	indels	1								2.2931e+07	0.0036366	8.1352e+07
+library_absolute	Americas_exome	Lindo468	grch38	abs	indels	1								1.8162e+07	0.005136	1.1826e+08
+library_absolute	Americas_exome	Lindo470	grch38	abs	indels	1								1.8065e+07	0.0061792	1.4257e+08
+library_absolute	Americas_exome	Lindo507	grch38	abs	indels	1								1.5703e+06	0.0085276	1.1817e+07
+library_absolute	Americas_exome	Lindo525	grch38	abs	indels	1								3.0022e+06	0.0083994	1.2844e+08
+library_absolute	Americas_exome	Lindo532	grch38	abs	indels	1								5.5831e+06	0.0056785	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	grch38	abs	indels	1								4.2931e+06	0.011425	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	grch38	abs	indels	1								3.9364e+06	0.011943	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	grch38	abs	indels	1								4.3758e+06	0.013601	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	grch38	abs	indels	1								9.2846e+06	0.019348	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	grch38	abs	indels	1								8.1273e+06	0.013251	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	grch38	abs	indels	1								5.7643e+06	0.0088427	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	grch38	abs	indels	1								9.0548e+06	0.01237	9.7241e+06
+library_absolute	Europe	EUR_BA64	grch38	abs	indels	1								1.1337e+07	0.012085	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	grch38	abs	indels	1								1.2695e+07	0.012841	1.2786e+07
+library_absolute	Europe	EUR_PEI2	grch38	abs	indels	1								4.2811e+06	0.029869	4.6929e+06
+library_absolute	Europe	EUR_RM127	grch38	abs	indels	1								1.1476e+07	0.013707	1.1656e+07
+library_absolute	Africa	AFR_Mota	hs37d5	abs	indels	1								6.6867e+06	0.013843	6.7054e+06
+library_absolute	Africa	AFR_NAII	hs37d5	abs	indels	1								5.5157e+05	0.020657	5.7691e+05
+library_absolute	Americas_exome	Lindo125	hs37d5	abs	indels	1								5.4095e+05	0.0051114	1.0789e+06
+library_absolute	Americas_exome	Lindo158	hs37d5	abs	indels	1								3.4319e+06	0.0056051	7.5684e+07
+library_absolute	Americas_exome	Lindo163	hs37d5	abs	indels	1								61859	0.039849	8.4226e+05
+library_absolute	Americas_exome	Lindo167	hs37d5	abs	indels	1								5.1012e+05	0.0093233	1.0909e+06
+library_absolute	Americas_exome	Lindo168	hs37d5	abs	indels	1								1.3235e+07	0.004183	1.3488e+08
+library_absolute	Americas_exome	Lindo181	hs37d5	abs	indels	1								1.1178e+07	0.0051944	9.857e+07
+library_absolute	Americas_exome	Lindo300	hs37d5	abs	indels	1								5.2394e+06	0.0098514	2.4992e+07
+library_absolute	Americas_exome	Lindo302	hs37d5	abs	indels	1								1.0169e+07	0.002695	1.5213e+07
+library_absolute	Americas_exome	Lindo311	hs37d5	abs	indels	1								2.1064e+06	0.0046183	7.8505e+06
+library_absolute	Americas_exome	Lindo318	hs37d5	abs	indels	1								5.6494e+05	0.026838	1.181e+07
+library_absolute	Americas_exome	Lindo322	hs37d5	abs	indels	1								1.3395e+06	0.0052213	6.7736e+06
+library_absolute	Americas_exome	Lindo357	hs37d5	abs	indels	1								7.2852e+06	0.0042358	2.8455e+07
+library_absolute	Americas_exome	Lindo365	hs37d5	abs	indels	1								1.0335e+07	0.004273	3.4996e+07
+library_absolute	Americas_exome	Lindo386	hs37d5	abs	indels	1								2.8809e+05	0.0074213	9.8426e+05
+library_absolute	Americas_exome	Lindo406	hs37d5	abs	indels	1								1.1574e+06	0.0072879	8.9102e+06
+library_absolute	Americas_exome	Lindo412	hs37d5	abs	indels	1								5.5782e+05	0.0050733	7.0203e+06
+library_absolute	Americas_exome	Lindo413	hs37d5	abs	indels	1								4.9843e+06	0.0058087	5.0619e+07
+library_absolute	Americas_exome	Lindo443	hs37d5	abs	indels	1								2.2931e+07	0.0037921	8.1352e+07
+library_absolute	Americas_exome	Lindo468	hs37d5	abs	indels	1								1.8162e+07	0.0052637	1.1826e+08
+library_absolute	Americas_exome	Lindo470	hs37d5	abs	indels	1								1.8065e+07	0.0063021	1.4257e+08
+library_absolute	Americas_exome	Lindo507	hs37d5	abs	indels	1								1.5703e+06	0.0087027	1.1817e+07
+library_absolute	Americas_exome	Lindo525	hs37d5	abs	indels	1								3.0022e+06	0.0084577	1.2844e+08
+library_absolute	Americas_exome	Lindo532	hs37d5	abs	indels	1								5.5831e+06	0.0057783	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	hs37d5	abs	indels	1								4.2931e+06	0.011487	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	hs37d5	abs	indels	1								3.9364e+06	0.011964	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	hs37d5	abs	indels	1								4.3758e+06	0.013645	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	hs37d5	abs	indels	1								9.2846e+06	0.019389	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	hs37d5	abs	indels	1								8.1273e+06	0.013279	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	hs37d5	abs	indels	1								5.7643e+06	0.0088706	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	hs37d5	abs	indels	1								9.0548e+06	0.012419	9.7241e+06
+library_absolute	Europe	EUR_BA64	hs37d5	abs	indels	1								1.1337e+07	0.012124	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	hs37d5	abs	indels	1								1.2695e+07	0.012881	1.2786e+07
+library_absolute	Europe	EUR_PEI2	hs37d5	abs	indels	1								4.2811e+06	0.029916	4.6929e+06
+library_absolute	Europe	EUR_RM127	hs37d5	abs	indels	1								1.1476e+07	0.01376	1.1656e+07
+library_absolute	Africa	AFR_Mota	chm13	abs	other_mm	1								6.6867e+06	0.096929	6.7054e+06
+library_absolute	Africa	AFR_NAII	chm13	abs	other_mm	1								5.5157e+05	0.075803	5.7691e+05
+library_absolute	Americas_exome	Lindo125	chm13	abs	other_mm	1								5.4095e+05	0.16133	1.0789e+06
+library_absolute	Americas_exome	Lindo158	chm13	abs	other_mm	1								3.4319e+06	0.18856	7.5684e+07
+library_absolute	Americas_exome	Lindo163	chm13	abs	other_mm	1								61859	0.29344	8.4226e+05
+library_absolute	Americas_exome	Lindo167	chm13	abs	other_mm	1								5.1012e+05	0.16107	1.0909e+06
+library_absolute	Americas_exome	Lindo168	chm13	abs	other_mm	1								1.3235e+07	0.088108	1.3488e+08
+library_absolute	Americas_exome	Lindo181	chm13	abs	other_mm	1								1.1178e+07	0.17068	9.857e+07
+library_absolute	Americas_exome	Lindo300	chm13	abs	other_mm	1								5.2394e+06	0.13466	2.4992e+07
+library_absolute	Americas_exome	Lindo302	chm13	abs	other_mm	1								1.0169e+07	0.098251	1.5213e+07
+library_absolute	Americas_exome	Lindo311	chm13	abs	other_mm	1								2.1064e+06	0.15429	7.8505e+06
+library_absolute	Americas_exome	Lindo318	chm13	abs	other_mm	1								5.6494e+05	0.403	1.181e+07
+library_absolute	Americas_exome	Lindo322	chm13	abs	other_mm	1								1.3395e+06	0.12221	6.7736e+06
+library_absolute	Americas_exome	Lindo357	chm13	abs	other_mm	1								7.2852e+06	0.1047	2.8455e+07
+library_absolute	Americas_exome	Lindo365	chm13	abs	other_mm	1								1.0335e+07	0.11266	3.4996e+07
+library_absolute	Americas_exome	Lindo386	chm13	abs	other_mm	1								2.8809e+05	0.1327	9.8426e+05
+library_absolute	Americas_exome	Lindo406	chm13	abs	other_mm	1								1.1574e+06	0.28375	8.9102e+06
+library_absolute	Americas_exome	Lindo412	chm13	abs	other_mm	1								5.5782e+05	0.11781	7.0203e+06
+library_absolute	Americas_exome	Lindo413	chm13	abs	other_mm	1								4.9843e+06	0.14697	5.0619e+07
+library_absolute	Americas_exome	Lindo443	chm13	abs	other_mm	1								2.2931e+07	0.11751	8.1352e+07
+library_absolute	Americas_exome	Lindo468	chm13	abs	other_mm	1								1.8162e+07	0.1131	1.1826e+08
+library_absolute	Americas_exome	Lindo470	chm13	abs	other_mm	1								1.8065e+07	0.12264	1.4257e+08
+library_absolute	Americas_exome	Lindo507	chm13	abs	other_mm	1								1.5703e+06	0.21072	1.1817e+07
+library_absolute	Americas_exome	Lindo525	chm13	abs	other_mm	1								3.0022e+06	0.18909	1.2844e+08
+library_absolute	Americas_exome	Lindo532	chm13	abs	other_mm	1								5.5831e+06	0.12465	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	chm13	abs	other_mm	1								4.2931e+06	0.152	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	chm13	abs	other_mm	1								3.9364e+06	0.07674	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	chm13	abs	other_mm	1								4.3758e+06	0.099554	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	chm13	abs	other_mm	1								9.2846e+06	0.14511	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	chm13	abs	other_mm	1								8.1273e+06	0.088736	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	chm13	abs	other_mm	1								5.7643e+06	0.086114	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	chm13	abs	other_mm	1								9.0548e+06	0.099824	9.7241e+06
+library_absolute	Europe	EUR_BA64	chm13	abs	other_mm	1								1.1337e+07	0.090041	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	chm13	abs	other_mm	1								1.2695e+07	0.12121	1.2786e+07
+library_absolute	Europe	EUR_PEI2	chm13	abs	other_mm	1								4.2811e+06	0.29167	4.6929e+06
+library_absolute	Europe	EUR_RM127	chm13	abs	other_mm	1								1.1476e+07	0.091821	1.1656e+07
+library_absolute	Africa	AFR_Mota	cn1	abs	other_mm	1								6.6867e+06	0.096565	6.7054e+06
+library_absolute	Africa	AFR_NAII	cn1	abs	other_mm	1								5.5157e+05	0.077134	5.7691e+05
+library_absolute	Americas_exome	Lindo125	cn1	abs	other_mm	1								5.4095e+05	0.16028	1.0789e+06
+library_absolute	Americas_exome	Lindo158	cn1	abs	other_mm	1								3.4319e+06	0.18743	7.5684e+07
+library_absolute	Americas_exome	Lindo163	cn1	abs	other_mm	1								61859	0.29207	8.4226e+05
+library_absolute	Americas_exome	Lindo167	cn1	abs	other_mm	1								5.1012e+05	0.15945	1.0909e+06
+library_absolute	Americas_exome	Lindo168	cn1	abs	other_mm	1								1.3235e+07	0.086441	1.3488e+08
+library_absolute	Americas_exome	Lindo181	cn1	abs	other_mm	1								1.1178e+07	0.16871	9.857e+07
+library_absolute	Americas_exome	Lindo300	cn1	abs	other_mm	1								5.2394e+06	0.1316	2.4992e+07
+library_absolute	Americas_exome	Lindo302	cn1	abs	other_mm	1								1.0169e+07	0.096563	1.5213e+07
+library_absolute	Americas_exome	Lindo311	cn1	abs	other_mm	1								2.1064e+06	0.15306	7.8505e+06
+library_absolute	Americas_exome	Lindo318	cn1	abs	other_mm	1								5.6494e+05	0.40131	1.181e+07
+library_absolute	Americas_exome	Lindo322	cn1	abs	other_mm	1								1.3395e+06	0.12026	6.7736e+06
+library_absolute	Americas_exome	Lindo357	cn1	abs	other_mm	1								7.2852e+06	0.10319	2.8455e+07
+library_absolute	Americas_exome	Lindo365	cn1	abs	other_mm	1								1.0335e+07	0.111	3.4996e+07
+library_absolute	Americas_exome	Lindo386	cn1	abs	other_mm	1								2.8809e+05	0.13041	9.8426e+05
+library_absolute	Americas_exome	Lindo406	cn1	abs	other_mm	1								1.1574e+06	0.28222	8.9102e+06
+library_absolute	Americas_exome	Lindo412	cn1	abs	other_mm	1								5.5782e+05	0.1161	7.0203e+06
+library_absolute	Americas_exome	Lindo413	cn1	abs	other_mm	1								4.9843e+06	0.14483	5.0619e+07
+library_absolute	Americas_exome	Lindo443	cn1	abs	other_mm	1								2.2931e+07	0.11571	8.1352e+07
+library_absolute	Americas_exome	Lindo468	cn1	abs	other_mm	1								1.8162e+07	0.11066	1.1826e+08
+library_absolute	Americas_exome	Lindo470	cn1	abs	other_mm	1								1.8065e+07	0.12011	1.4257e+08
+library_absolute	Americas_exome	Lindo507	cn1	abs	other_mm	1								1.5703e+06	0.20886	1.1817e+07
+library_absolute	Americas_exome	Lindo525	cn1	abs	other_mm	1								3.0022e+06	0.18701	1.2844e+08
+library_absolute	Americas_exome	Lindo532	cn1	abs	other_mm	1								5.5831e+06	0.12214	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	cn1	abs	other_mm	1								4.2931e+06	0.14938	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	cn1	abs	other_mm	1								3.9364e+06	0.075141	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	cn1	abs	other_mm	1								4.3758e+06	0.093248	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	cn1	abs	other_mm	1								9.2846e+06	0.14131	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	cn1	abs	other_mm	1								8.1273e+06	0.085819	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	cn1	abs	other_mm	1								5.7643e+06	0.083636	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	cn1	abs	other_mm	1								9.0548e+06	0.096418	9.7241e+06
+library_absolute	Europe	EUR_BA64	cn1	abs	other_mm	1								1.1337e+07	0.092766	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	cn1	abs	other_mm	1								1.2695e+07	0.12373	1.2786e+07
+library_absolute	Europe	EUR_PEI2	cn1	abs	other_mm	1								4.2811e+06	0.295	4.6929e+06
+library_absolute	Europe	EUR_RM127	cn1	abs	other_mm	1								1.1476e+07	0.094752	1.1656e+07
+library_absolute	Africa	AFR_Mota	grch38	abs	other_mm	1								6.6867e+06	0.097619	6.7054e+06
+library_absolute	Africa	AFR_NAII	grch38	abs	other_mm	1								5.5157e+05	0.079192	5.7691e+05
+library_absolute	Americas_exome	Lindo125	grch38	abs	other_mm	1								5.4095e+05	0.16331	1.0789e+06
+library_absolute	Americas_exome	Lindo158	grch38	abs	other_mm	1								3.4319e+06	0.19087	7.5684e+07
+library_absolute	Americas_exome	Lindo163	grch38	abs	other_mm	1								61859	0.29469	8.4226e+05
+library_absolute	Americas_exome	Lindo167	grch38	abs	other_mm	1								5.1012e+05	0.16321	1.0909e+06
+library_absolute	Americas_exome	Lindo168	grch38	abs	other_mm	1								1.3235e+07	0.089872	1.3488e+08
+library_absolute	Americas_exome	Lindo181	grch38	abs	other_mm	1								1.1178e+07	0.17319	9.857e+07
+library_absolute	Americas_exome	Lindo300	grch38	abs	other_mm	1								5.2394e+06	0.13821	2.4992e+07
+library_absolute	Americas_exome	Lindo302	grch38	abs	other_mm	1								1.0169e+07	0.099602	1.5213e+07
+library_absolute	Americas_exome	Lindo311	grch38	abs	other_mm	1								2.1064e+06	0.1556	7.8505e+06
+library_absolute	Americas_exome	Lindo318	grch38	abs	other_mm	1								5.6494e+05	0.40439	1.181e+07
+library_absolute	Americas_exome	Lindo322	grch38	abs	other_mm	1								1.3395e+06	0.12352	6.7736e+06
+library_absolute	Americas_exome	Lindo357	grch38	abs	other_mm	1								7.2852e+06	0.10648	2.8455e+07
+library_absolute	Americas_exome	Lindo365	grch38	abs	other_mm	1								1.0335e+07	0.11502	3.4996e+07
+library_absolute	Americas_exome	Lindo386	grch38	abs	other_mm	1								2.8809e+05	0.13447	9.8426e+05
+library_absolute	Americas_exome	Lindo406	grch38	abs	other_mm	1								1.1574e+06	0.2845	8.9102e+06
+library_absolute	Americas_exome	Lindo412	grch38	abs	other_mm	1								5.5782e+05	0.1197	7.0203e+06
+library_absolute	Americas_exome	Lindo413	grch38	abs	other_mm	1								4.9843e+06	0.15	5.0619e+07
+library_absolute	Americas_exome	Lindo443	grch38	abs	other_mm	1								2.2931e+07	0.11949	8.1352e+07
+library_absolute	Americas_exome	Lindo468	grch38	abs	other_mm	1								1.8162e+07	0.11568	1.1826e+08
+library_absolute	Americas_exome	Lindo470	grch38	abs	other_mm	1								1.8065e+07	0.12572	1.4257e+08
+library_absolute	Americas_exome	Lindo507	grch38	abs	other_mm	1								1.5703e+06	0.21288	1.1817e+07
+library_absolute	Americas_exome	Lindo525	grch38	abs	other_mm	1								3.0022e+06	0.1914	1.2844e+08
+library_absolute	Americas_exome	Lindo532	grch38	abs	other_mm	1								5.5831e+06	0.12768	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	grch38	abs	other_mm	1								4.2931e+06	0.1562	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	grch38	abs	other_mm	1								3.9364e+06	0.079062	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	grch38	abs	other_mm	1								4.3758e+06	0.1036	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	grch38	abs	other_mm	1								9.2846e+06	0.14834	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	grch38	abs	other_mm	1								8.1273e+06	0.091438	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	grch38	abs	other_mm	1								5.7643e+06	0.089068	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	grch38	abs	other_mm	1								9.0548e+06	0.10385	9.7241e+06
+library_absolute	Europe	EUR_BA64	grch38	abs	other_mm	1								1.1337e+07	0.095044	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	grch38	abs	other_mm	1								1.2695e+07	0.12595	1.2786e+07
+library_absolute	Europe	EUR_PEI2	grch38	abs	other_mm	1								4.2811e+06	0.29795	4.6929e+06
+library_absolute	Europe	EUR_RM127	grch38	abs	other_mm	1								1.1476e+07	0.097664	1.1656e+07
+library_absolute	Africa	AFR_Mota	hs37d5	abs	other_mm	1								6.6867e+06	0.097777	6.7054e+06
+library_absolute	Africa	AFR_NAII	hs37d5	abs	other_mm	1								5.5157e+05	0.079275	5.7691e+05
+library_absolute	Americas_exome	Lindo125	hs37d5	abs	other_mm	1								5.4095e+05	0.16386	1.0789e+06
+library_absolute	Americas_exome	Lindo158	hs37d5	abs	other_mm	1								3.4319e+06	0.19121	7.5684e+07
+library_absolute	Americas_exome	Lindo163	hs37d5	abs	other_mm	1								61859	0.29525	8.4226e+05
+library_absolute	Americas_exome	Lindo167	hs37d5	abs	other_mm	1								5.1012e+05	0.16371	1.0909e+06
+library_absolute	Americas_exome	Lindo168	hs37d5	abs	other_mm	1								1.3235e+07	0.090225	1.3488e+08
+library_absolute	Americas_exome	Lindo181	hs37d5	abs	other_mm	1								1.1178e+07	0.17364	9.857e+07
+library_absolute	Americas_exome	Lindo300	hs37d5	abs	other_mm	1								5.2394e+06	0.13843	2.4992e+07
+library_absolute	Americas_exome	Lindo302	hs37d5	abs	other_mm	1								1.0169e+07	0.1001	1.5213e+07
+library_absolute	Americas_exome	Lindo311	hs37d5	abs	other_mm	1								2.1064e+06	0.15615	7.8505e+06
+library_absolute	Americas_exome	Lindo318	hs37d5	abs	other_mm	1								5.6494e+05	0.40477	1.181e+07
+library_absolute	Americas_exome	Lindo322	hs37d5	abs	other_mm	1								1.3395e+06	0.12407	6.7736e+06
+library_absolute	Americas_exome	Lindo357	hs37d5	abs	other_mm	1								7.2852e+06	0.10701	2.8455e+07
+library_absolute	Americas_exome	Lindo365	hs37d5	abs	other_mm	1								1.0335e+07	0.11552	3.4996e+07
+library_absolute	Americas_exome	Lindo386	hs37d5	abs	other_mm	1								2.8809e+05	0.1349	9.8426e+05
+library_absolute	Americas_exome	Lindo406	hs37d5	abs	other_mm	1								1.1574e+06	0.28503	8.9102e+06
+library_absolute	Americas_exome	Lindo412	hs37d5	abs	other_mm	1								5.5782e+05	0.12016	7.0203e+06
+library_absolute	Americas_exome	Lindo413	hs37d5	abs	other_mm	1								4.9843e+06	0.15053	5.0619e+07
+library_absolute	Americas_exome	Lindo443	hs37d5	abs	other_mm	1								2.2931e+07	0.12	8.1352e+07
+library_absolute	Americas_exome	Lindo468	hs37d5	abs	other_mm	1								1.8162e+07	0.11611	1.1826e+08
+library_absolute	Americas_exome	Lindo470	hs37d5	abs	other_mm	1								1.8065e+07	0.12614	1.4257e+08
+library_absolute	Americas_exome	Lindo507	hs37d5	abs	other_mm	1								1.5703e+06	0.21339	1.1817e+07
+library_absolute	Americas_exome	Lindo525	hs37d5	abs	other_mm	1								3.0022e+06	0.19161	1.2844e+08
+library_absolute	Americas_exome	Lindo532	hs37d5	abs	other_mm	1								5.5831e+06	0.128	1.0477e+08
+library_absolute	Americas_shotgun	AMR_Anzick1	hs37d5	abs	other_mm	1								4.2931e+06	0.15639	4.9251e+06
+library_absolute	Americas_shotgun	Enoque65	hs37d5	abs	other_mm	1								3.9364e+06	0.079171	4.6186e+06
+library_absolute	East Asia	EAS_AKG3420	hs37d5	abs	other_mm	1								4.3758e+06	0.10379	4.5097e+06
+library_absolute	East Asia	EAS_AMY001	hs37d5	abs	other_mm	1								9.2846e+06	0.14849	1.0281e+07
+library_absolute	East Asia	EAS_JpKo2	hs37d5	abs	other_mm	1								8.1273e+06	0.091561	8.1588e+06
+library_absolute	East Asia	EAS_JpOd181	hs37d5	abs	other_mm	1								5.7643e+06	0.089211	5.8616e+06
+library_absolute	East Asia	EAS_MKT008	hs37d5	abs	other_mm	1								9.0548e+06	0.10404	9.7241e+06
+library_absolute	Europe	EUR_BA64	hs37d5	abs	other_mm	1								1.1337e+07	0.095194	1.1505e+07
+library_absolute	Europe	EUR_LugarCanto42	hs37d5	abs	other_mm	1								1.2695e+07	0.12609	1.2786e+07
+library_absolute	Europe	EUR_PEI2	hs37d5	abs	other_mm	1								4.2811e+06	0.29816	4.6929e+06
+library_absolute	Europe	EUR_RM127	hs37d5	abs	other_mm	1								1.1476e+07	0.097858	1.1656e+07

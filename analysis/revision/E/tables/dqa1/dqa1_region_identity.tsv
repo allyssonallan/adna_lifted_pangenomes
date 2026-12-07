@@ -1,0 +1,5 @@
+assembly	cds_len_bp	cds_diff_vs_grch38	cds_insertions_vs_grch38_bp	exon_diff_vs_grch38	protein_aa_diff_vs_grch38	cds_diff_DQA1_vs_own_DQA2	window_qcov	window_mismatches	window_ins_bp	window_del_bp	window_block_identity	strand
+grch38	765	0	0	0	0	49						
+hs37d5	765	0	0	0	0	49	1.0	0	0	0	1.0	+
+chm13	762	46	0	117	181	66	0.7467	1083	201	324	0.91533	+
+cn1	765	0	0	1	0	49	1.0	470	111	130	0.97171	+

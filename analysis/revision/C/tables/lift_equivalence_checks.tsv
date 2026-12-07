@@ -1,0 +1,10 @@
+sample	source	n_reads	n_committed_recon	diff_aligned	diff_contig_or_pos	diff_mapq	diff_confident_correct
+simE_untreated	chm13	7984644	6726618	0	0	0	0
+simE_untreated	cn1	7984644	6709186	0	0	0	0
+simE_untreated	grch38	7984644	6609089	0	0	0	0
+simL_none	chm13	7998337	7165324	0	0	0	0
+simL_none	cn1	7998337	7150967	0	0	0	0
+simL_none	grch38	7998337	7152653	0	0	0	0
+simL_user	chm13	7998293	7157017	0	0	0	0
+simL_user	cn1	7998293	7142403	0	0	0	0
+simL_user	grch38	7998293	7143371	0	0	0	0

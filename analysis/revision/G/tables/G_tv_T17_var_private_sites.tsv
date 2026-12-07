@@ -1,0 +1,19 @@
+build	comparison	site_set	contig_class	n_sites	pct_of_site_set	pct_known_1kg	ts_tv_ratio	n_sites_ge5_passing_libraries	pct_excess_het_of_sites_ge5_libraries	pct_all_het	pct_in_segdups	pct_in_cds
+hs37d5	direct_vs_from_chm13	removed_by_lift (direct only)	hs37d5_decoy_contig	474	64.58	0.0	0.0	115	50.43	49.58	0.0	0.0
+hs37d5	direct_vs_from_chm13	removed_by_lift (direct only)	primary_chromosome	179	24.39	26.82	0.0	39	64.1	60.89	82.12	13.97
+hs37d5	direct_vs_from_chm13	removed_by_lift (direct only)	unplaced_or_unlocalized_contig	81	11.04	0.0	0.0	24	37.5	53.09	0.0	0.0
+hs37d5	direct_vs_from_chm13	added_by_lift (lifted only)	primary_chromosome	439	95.02	57.63	0.0	116	27.59	39.86	72.67	25.74
+hs37d5	direct_vs_from_chm13	added_by_lift (lifted only)	unplaced_or_unlocalized_contig	23	4.98	0.0	0.0	8	50.0	52.17	0.0	0.0
+hs37d5	direct_vs_from_cn1	removed_by_lift (direct only)	hs37d5_decoy_contig	359	60.03	0.0	0.0	86	50.0	47.35	0.0	0.0
+hs37d5	direct_vs_from_cn1	removed_by_lift (direct only)	primary_chromosome	159	26.59	49.06	0.0	38	57.89	55.35	76.73	23.27
+hs37d5	direct_vs_from_cn1	removed_by_lift (direct only)	unplaced_or_unlocalized_contig	80	13.38	0.0	0.0	21	42.86	51.25	0.0	0.0
+hs37d5	direct_vs_from_cn1	added_by_lift (lifted only)	hs37d5_decoy_contig	5	0.33	0.0	0.0	2	100.0	80.0	0.0	0.0
+hs37d5	direct_vs_from_cn1	added_by_lift (lifted only)	primary_chromosome	1531	99.67	25.93	0.0	625	24.16	31.61	90.53	13.0
+grch38	direct_vs_from_chm13	removed_by_lift (direct only)	primary_chromosome	564	72.4	20.21	0.0	131	54.2	52.48	56.56	10.99
+grch38	direct_vs_from_chm13	removed_by_lift (direct only)	unplaced_or_unlocalized_contig	215	27.6	0.0	0.0	52	44.23	46.51	0.0	0.0
+grch38	direct_vs_from_chm13	added_by_lift (lifted only)	primary_chromosome	434	95.59	44.93	0.0	118	24.58	38.25	75.58	25.58
+grch38	direct_vs_from_chm13	added_by_lift (lifted only)	unplaced_or_unlocalized_contig	20	4.41	0.0	0.0	0		50.0	0.0	0.0
+grch38	direct_vs_from_cn1	removed_by_lift (direct only)	primary_chromosome	426	67.41	17.37	0.0	85	58.82	56.34	54.93	19.95
+grch38	direct_vs_from_cn1	removed_by_lift (direct only)	unplaced_or_unlocalized_contig	206	32.59	0.0	0.0	48	39.58	44.17	0.0	0.0
+grch38	direct_vs_from_cn1	added_by_lift (lifted only)	primary_chromosome	1115	99.38	21.79	0.0	401	21.95	32.29	87.8	16.77
+grch38	direct_vs_from_cn1	added_by_lift (lifted only)	unplaced_or_unlocalized_contig	7	0.62	0.0	0.0	0		85.71	0.0	0.0

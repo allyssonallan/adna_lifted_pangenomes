@@ -34,7 +34,7 @@ Requirements: Linux, and conda, mamba or micromamba. What is deterministic, what
 | Directory | Content |
 |---|---|
 | `scripts/` | core pipeline: references, chains, mapping, ancient-DNA lift-over, QC, reference comparison, new sequence, variant calling |
-| `analysis/` | five analysis tracks: `coverage/`, `simulation/`, `variants/`, `mhc/`, `pipeline_survey/` (methods as run, results, code), and `review_checks/` (tests of an external critique) |
+| `analysis/` | five analysis tracks: `coverage/`, `simulation/`, `variants/`, `mhc/`, `pipeline_survey/` (methods as run, results, code), `review_checks/` (tests of an external critique) and `revision/` (referee-revision tracks B–G) |
 | `workflow/` | read download and the driver of the full re-run |
 | `config/` | sample sheet, read manifest with checksums, reference sources, settings |
 | `envs/` | conda environments (`paper.yml`, exports and exact lock files of the environments used) |

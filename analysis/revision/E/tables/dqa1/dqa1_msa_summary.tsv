@@ -1,0 +1,5 @@
+assembly	cds_msa_differences_vs_grch38	protein_msa_differences_vs_grch38	cds_msa_differences_vs_own_DQA2
+grch38	0	0	49
+hs37d5	0	0	49
+chm13	46	29	66
+cn1	0	0	49

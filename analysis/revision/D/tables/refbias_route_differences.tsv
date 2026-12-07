@@ -1,0 +1,1945 @@
+library	library_group	route_a	route_b	site_class	metric	diff_a_minus_b	ci_lo	ci_hi
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.0521161	0.043935	0.0604783
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-0.000599198	-0.00106446	-0.000215581
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.151843	0.127551	0.177111
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.0951257	0.0754748	0.11551
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.0528716	0.0446079	0.0618301
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	-0.000748082	-0.00126855	-0.000310553
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.0989637	0.0804098	0.120906
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.14561	0.121996	0.168359
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.0522556	0.0440088	0.0604604
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-0.000600734	-0.00106712	-0.000217236
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.151677	0.127648	0.176919
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.0953544	0.0762254	0.11494
+Brazil12	sensitivity_Brazil	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.0535438	0.0452	0.0628457
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-0.000750001	-0.00126692	-0.000312768
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.0991755	0.0805113	0.120604
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.146718	0.123444	0.169803
+Brazil12	sensitivity_Brazil	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	all	alt37_fraction	0.0737035	0.0650699	0.0829988
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00135933	-0.00280118	-0.000351185
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.308964	0.274833	0.346754
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.149387	0.125997	0.175085
+Brazil12	sensitivity_Brazil	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	all	alt37_fraction	0.0760885	0.0662021	0.0866411
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00121119	-0.00259018	-0.00014823
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.159184	0.135031	0.186343
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.302712	0.271271	0.336922
+Brazil12	sensitivity_Brazil	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000859453	0	0.00212975
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	0.000463899	-0.000199531	0.00168823
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.0021148	0	0.00569915
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0019726	0	0.00524084
+Brazil12	sensitivity_Brazil	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.0215874	-0.0255679	-0.0177619
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000760131	-9.13485e-05	0.00212423
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.157121	-0.182932	-0.133878
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.0542616	-0.0671057	-0.042387
+Brazil12	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.0232169	-0.0282286	-0.0188668
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000463111	-0.000466025	0.00178503
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.0602199	-0.0747325	-0.0469756
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.157102	-0.181865	-0.136371
+Brazil12	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.00145967	0.00118512	0.00173867
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.80691e-06	-4.89397e-05	6.79884e-05
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00329596	0.00269984	0.00394794
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00209459	0.00157496	0.00262701
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.0015369	0.00125215	0.0018343
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	-2.68178e-05	-0.000111676	5.51329e-05
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00240089	0.00185335	0.0029782
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00310374	0.00253775	0.00370406
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.0014481	0.0011828	0.00172525
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-1.62394e-05	-6.56689e-05	5.86652e-05
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00328963	0.00271174	0.00392471
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.00207547	0.0016027	0.00258814
+Brazil2	sensitivity_Brazil	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.00152173	0.00124171	0.0018044
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-3.13037e-05	-0.00011476	5.19867e-05
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00237093	0.00183846	0.00292905
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00315291	0.00260658	0.00372658
+Brazil2	sensitivity_Brazil	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00266562	0.00228883	0.00305055
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-1.78797e-05	-0.000234444	0.000180508
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00856683	0.00757263	0.00968192
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00491059	0.00414506	0.0057424
+Brazil2	sensitivity_Brazil	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00272404	0.00236432	0.00310487
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-4.47038e-06	-0.000183228	0.000159085
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00461552	0.00380361	0.00546362
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00857326	0.00762492	0.00964368
+Brazil2	sensitivity_Brazil	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000121874	3.08278e-05	0.000241966
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	7.03859e-05	4.49871e-06	0.000161202
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000116276	0	0.000320354
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000114306	-0.000119576	0.00038265
+Brazil2	sensitivity_Brazil	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00120595	-0.00144629	-0.000974227
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	1.50728e-05	-0.000170832	0.000225561
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00527086	-0.00610039	-0.00445033
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.002816	-0.00345264	-0.00226508
+Brazil2	sensitivity_Brazil	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.00118713	-0.00146351	-0.000943807
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	-2.23475e-05	-0.000186091	0.000145315
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00221463	-0.0028872	-0.00162272
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00546952	-0.00644329	-0.00468013
+Brazil2	sensitivity_Brazil	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.00422629	0.00334849	0.00521582
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	0.00015601	-9.924e-05	0.000519908
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00950809	0.00759038	0.0115872
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00577611	0.00444578	0.00734917
+Enoque65	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00437568	0.00349655	0.00536315
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	2.87516e-05	-0.000334858	0.000418971
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.0067075	0.00520898	0.00852462
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00878747	0.00706039	0.0107727
+Enoque65	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.00419549	0.00334366	0.00512989
+Enoque65	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	0.000172439	-6.97527e-05	0.000541367
+Enoque65	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00938838	0.00757393	0.0113734
+Enoque65	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.00567193	0.00434831	0.00724329
+Enoque65	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.00429506	0.00345	0.00529437
+Enoque65	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	4.51799e-05	-0.00030463	0.000433806
+Enoque65	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00658906	0.00509712	0.00834474
+Enoque65	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00858453	0.00694675	0.0105427
+Enoque65	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00607357	0.00509146	0.00723204
+Enoque65	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction			
+Enoque65	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-1.64283e-05	-0.000487453	0.000450128
+Enoque65	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.0195075	0.0165466	0.0224696
+Enoque65	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0104895	0.00830747	0.0127216
+Enoque65	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00635743	0.00539417	0.00754408
+Enoque65	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction			
+Enoque65	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	0	-0.000453901	0.0004555
+Enoque65	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.0106338	0.00847516	0.0130245
+Enoque65	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0203978	0.0172945	0.0238427
+Enoque65	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000130407	-2.10652e-05	0.00031577
+Enoque65	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction			
+Enoque65	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-1.64283e-05	-5.13721e-05	0
+Enoque65	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000230497	0	0.000587103
+Enoque65	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000202937	0	0.000507458
+Enoque65	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00184728	-0.00238017	-0.00134672
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000172439	-0.000114329	0.000551608
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00999943	-0.0121946	-0.00779847
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00471335	-0.00637272	-0.00305094
+Enoque65	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.00198175	-0.00250364	-0.00148111
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	2.87516e-05	-0.00034251	0.00044478
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00392629	-0.00555	-0.0023776
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.0116103	-0.0143158	-0.00906887
+Enoque65	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.00157242	7.08058e-05	0.00381363
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-7.6529e-05	-0.000250814	0
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00409139	0.000549701	0.00954781
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000539324	0	0.00177528
+Lindo125	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000477141	0	0.00123656
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00058883	0	0.00196022
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00107737	0	0.00279691
+Lindo125	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.00190323	0.000445049	0.00409665
+Lindo125	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	0	0	0
+Lindo125	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00467013	0.00101134	0.0102253
+Lindo125	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000539324	0	0.00177528
+Lindo125	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000476758	0	0.00123497
+Lindo125	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	0	0	0
+Lindo125	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00058883	0	0.00196022
+Lindo125	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00107737	0	0.00279691
+Lindo125	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00142952	-0.000989065	0.00419465
+Lindo125	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000381779	-0.000946046	8.07264e-05
+Lindo125	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00678462	-0.000312021	0.0163501
+Lindo125	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	-0.00108251	-0.00376663	0.00114171
+Lindo125	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	-0.000471677	-0.00207753	0.00104377
+Lindo125	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000381779	-0.000929687	7.53129e-05
+Lindo125	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	-0.00183253	-0.00544011	0.00123463
+Lindo125	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00119048	-0.00205011	0.00431429
+Lindo125	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-0.000377467	-0.000878777	0
+Lindo125	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000305596	-0.000723207	0
+Lindo125	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo125	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo125	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	0.000142904	-0.00153356	0.00186965
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.00030525	-0.000135877	0.000862134
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00269322	-0.00988541	0.00257357
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	0.00162183	0	0.00423055
+Lindo125	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	0.000948818	-0.000352599	0.00238526
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000381779	-7.53129e-05	0.000929687
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	0.00242136	0	0.00604618
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.000113109	-0.00277891	0.00288342
+Lindo125	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.00121106	0.000630769	0.00181912
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	2.36798e-05	-0.000325947	0.000599149
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.39723e-05	-6.37704e-05	0
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00295408	0.00158365	0.00446345
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000540123	-0.000903925	0.00403661
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00182211	0.000880785	0.0030333
+Lindo158	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	-0.000150557	-0.00154413	0.00113538
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00122752	0.000487004	0.00222434
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	-0.00233349	-0.00678232	9.20166e-05
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0.00025614	-0.000512562	0.00133641
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00349361	-0.0138068	0
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00180215	0.000824658	0.00301964
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000540123	-0.000903925	0.00403661
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00247939	0.00125717	0.00407119
+Lindo158	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	-0.00325477	-0.0112404	0.000457788
+Lindo158	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.00121047	0.000630479	0.00181737
+Lindo158	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	2.36798e-05	-0.000325947	0.000599149
+Lindo158	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-2.39238e-05	-6.36876e-05	0
+Lindo158	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo158	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00295282	0.00158232	0.00446157
+Lindo158	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.000540123	-0.000903925	0.00403661
+Lindo158	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.00182211	0.000880785	0.0030333
+Lindo158	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	-0.000150557	-0.00154413	0.00113538
+Lindo158	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.00100812	0.000170983	0.00203753
+Lindo158	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	-0.00117522	-0.00411728	0.00028826
+Lindo158	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-0.000190648	-0.00137512	0.00117965
+Lindo158	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo158	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.0018014	0.000824147	0.00301836
+Lindo158	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.000540123	-0.000903925	0.00403661
+Lindo158	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00247939	0.00125717	0.00407119
+Lindo158	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	-0.00325477	-0.0112404	0.000457788
+Lindo158	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.0019421	0.000968766	0.00290951
+Lindo158	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	-0.00755976	-0.0236303	0
+Lindo158	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000250651	-0.000613839	4.50381e-05
+Lindo158	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo158	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00840068	0.0053381	0.0116417
+Lindo158	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	-0.0220395	-0.0725588	0
+Lindo158	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00388594	0.00187469	0.00612399
+Lindo158	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo158	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00220766	0.0010833	0.00348069
+Lindo158	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	-2.3912e-05	-0.00322797	0.00335553
+Lindo158	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-7.83106e-05	-0.00106964	0.00112027
+Lindo158	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00340104	-0.0107744	0
+Lindo158	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00427705	0.00252825	0.00633792
+Lindo158	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo158	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00789173	0.0054748	0.0107157
+Lindo158	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00318227	0	0.012107
+Lindo158	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-0.000120147	-0.000385976	8.58351e-05
+Lindo158	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo158	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000119765	-0.00030091	0
+Lindo158	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo158	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000105703	0	0.000343597
+Lindo158	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo158	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo158	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000731034	-0.00152723	8.01199e-05
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0.00758344	0	0.023332
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000226679	-6.01146e-05	0.000573735
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.0054466	-0.0081885	-0.00284292
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0.0225796	0	0.0726226
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00206383	-0.00378139	-0.000347989
+Lindo158	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.000150557	-0.00154413	0.00113538
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000980143	-0.00185145	-0.000124871
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.00230958	-0.00785741	0.00188677
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.00033445	-0.000357792	0.00118084
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	-9.25712e-05	-0.0121652	0.00897671
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.0024749	-0.00405788	-0.00112469
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0.000540123	-0.000903925	0.00403661
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00541234	-0.00770305	-0.00348905
+Lindo158	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00643704	-0.0183697	0
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	-0.00107257	-0.00361387	0
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-0.000949252	-0.00326843	0
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	-0.00107257	-0.00361387	0
+Lindo163	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-0.000949252	-0.00326843	0
+Lindo163	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	-0.00213742	-0.00564356	0
+Lindo163	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo163	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00188713	-0.00538349	0
+Lindo163	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo163	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0	-0.00449149	0.00555476
+Lindo163	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo163	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00188713	-0.00523858	0
+Lindo163	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0138691	0	0.0426128
+Lindo163	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo163	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo163	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	0.00106485	0	0.00344528
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000937883	0	0.00319135
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	0	-0.00555476	0.00449149
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.00188713	0	0.00523858
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.0138691	-0.0426128	0
+Lindo163	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000161896	-0.000275431	0.000796248
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-7.14477e-05	-0.000232825	0
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.000638196	0	0.00221644
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000549113	0	0.00190818
+Lindo167	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000260704	0	0.000851417
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000638196	0	0.00221644
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.000549113	0	0.00190818
+Lindo167	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000161651	-0.000275662	0.000796227
+Lindo167	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-7.14477e-05	-0.000232825	0
+Lindo167	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00063653	0	0.00220403
+Lindo167	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000547645	0	0.00190015
+Lindo167	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000260517	0	0.000851366
+Lindo167	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	0	0	0
+Lindo167	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00063653	0	0.00220403
+Lindo167	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.000547645	0	0.00190015
+Lindo167	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.000656646	-0.000341809	0.0018534
+Lindo167	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo167	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-7.14477e-05	-0.000405026	0.000260289
+Lindo167	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00464565	0.000671767	0.00937831
+Lindo167	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000549113	-0.00208998	0.00359742
+Lindo167	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00032356	-0.000557769	0.00140864
+Lindo167	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo167	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00014281	-0.000374397	0
+Lindo167	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	-6.13547e-05	-0.00373568	0.00346154
+Lindo167	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00268097	-0.000311768	0.00662924
+Lindo167	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000260704	0	0.000851923
+Lindo167	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo167	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo167	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000638196	0	0.00214153
+Lindo167	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000549113	0	0.00190685
+Lindo167	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00049475	-0.00154024	0.000454709
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0	-0.000291322	0.000297909
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00400745	-0.00852372	-0.00056167
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	0	-0.0027651	0.00254754
+Lindo167	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-6.2856e-05	-0.000890263	0.000699391
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.00014281	0	0.000374397
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	0.000699551	-0.00234935	0.0044855
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00213185	-0.00575262	0.000857551
+Lindo167	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.00063792	0.000288471	0.00106815
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.00240002	-0.000254545	0.00694676
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-5.30218e-05	-0.000100123	-1.90956e-05
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000286884	-0.000938618	0.000338153
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00195833	0.000960847	0.00329385
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0066659	-0.000544133	0.0196434
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000672823	0.000358445	0.00106533
+Lindo168	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00103198	0.000188738	0.00223493
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000505536	0.000289717	0.000737433
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.00120409	0.000131854	0.00267479
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	1.414e-05	-5.24363e-05	8.53618e-05
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-3.3288e-05	-0.000540346	0.000423583
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00072977	0.000380866	0.00117566
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00236516	0.000239486	0.00606063
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00116097	0.000721631	0.00165101
+Lindo168	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00185022	0.000368193	0.00383657
+Lindo168	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000622529	0.000276668	0.00105897
+Lindo168	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.00226193	-0.000456782	0.00677838
+Lindo168	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-5.95555e-05	-0.000107787	-2.3506e-05
+Lindo168	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	-0.000594381	-0.00149334	0.000197982
+Lindo168	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00195166	0.000983631	0.00331399
+Lindo168	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.0066659	-0.000544133	0.0196434
+Lindo168	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000548725	0.000212922	0.000935415
+Lindo168	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.00103198	0.000188738	0.00223493
+Lindo168	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000602686	0.000323138	0.000915177
+Lindo168	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0.000989907	-4.89935e-05	0.00244385
+Lindo168	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	7.70644e-05	-4.35406e-05	0.000257094
+Lindo168	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	-0.000513801	-0.00132662	0
+Lindo168	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000725311	0.000379266	0.00116537
+Lindo168	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.00236516	0.000239486	0.00606063
+Lindo168	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00115039	0.000700012	0.0016465
+Lindo168	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.00185022	0.000368193	0.00383657
+Lindo168	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00148635	0.000829674	0.00222092
+Lindo168	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00298864	0.000445832	0.00710421
+Lindo168	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000198611	-0.000419308	1.36051e-05
+Lindo168	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-3.3288e-05	-0.000828459	0.000908862
+Lindo168	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00703664	0.00465524	0.00982121
+Lindo168	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0084081	0.00148806	0.0198559
+Lindo168	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00238682	0.00112765	0.0038867
+Lindo168	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00102738	-3.71072e-06	0.00250678
+Lindo168	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.000802358	0.000211118	0.00147602
+Lindo168	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.00111754	-8.41451e-05	0.00216179
+Lindo168	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000239233	-0.000525123	4.62292e-05
+Lindo168	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000471559	-0.00215756	0.000781832
+Lindo168	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00185495	0.000547383	0.00339879
+Lindo168	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00148274	-0.000201103	0.00342308
+Lindo168	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00407284	0.00274815	0.00569878
+Lindo168	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00365952	0.00164324	0.00586816
+Lindo168	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000125694	-0.000210097	0.000653116
+Lindo168	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0.000138094	0	0.000427206
+Lindo168	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-8.73362e-05	-0.000181917	-2.07822e-05
+Lindo168	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0.000307497	0	0.000974093
+Lindo168	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000626018	0	0.00185894
+Lindo168	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo168	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000588925	0	0.00168027
+Lindo168	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000848425	-0.00147346	-0.000314223
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.000588622	-0.00153601	0.000331989
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000145589	-6.39328e-05	0.000358629
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	-0.000253596	-0.00119772	0.000525574
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00507832	-0.00721424	-0.00317186
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.0017422	-0.00387809	0.000796029
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.001714	-0.00324176	-0.000529103
+Lindo168	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	4.60066e-06	-0.000993318	0.000889559
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000296822	-0.000912917	0.000245478
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	8.65515e-05	-0.00115936	0.00170829
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000253373	-3.1807e-05	0.000540756
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.000438271	-0.000909118	0.00219425
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00112518	-0.00269157	2.74131e-05
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0.000882419	-0.00181207	0.00475039
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00291187	-0.00439771	-0.00168933
+Lindo168	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.0018093	-0.00319727	-0.00059688
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000417116	0.000181017	0.000731728
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.000532003	-0.000230567	0.00157569
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-3.60205e-05	-8.82015e-05	-3.26193e-06
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00109899	0.000570984	0.00180693
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00097185	-0.00108155	0.00345492
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000477114	0.000232426	0.000801649
+Lindo181	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000902398	-0.00109504	0.00331874
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000307322	0.000147101	0.000506657
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.000714557	0.000128947	0.00160493
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	-2.78285e-05	-0.000113435	4.1077e-05
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000363903	-5.46325e-05	0.000764077
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00138607	0	0.00359314
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.000736911	0.000431738	0.00116018
+Lindo181	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00172005	0.000303308	0.0038418
+Lindo181	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000398626	0.000159203	0.000702704
+Lindo181	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.000532003	-0.000230567	0.00157569
+Lindo181	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-6.86772e-05	-0.000178972	-3.09116e-06
+Lindo181	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo181	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00107362	0.000523814	0.00179047
+Lindo181	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.00097185	-0.00108155	0.00345492
+Lindo181	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000454806	0.000207182	0.00078424
+Lindo181	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.000902398	-0.00109504	0.00331874
+Lindo181	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000291083	0.000112772	0.000521539
+Lindo181	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0.000714557	0.000128947	0.00160493
+Lindo181	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-7.1974e-05	-0.00020211	4.00641e-05
+Lindo181	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo181	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000339365	-8.96926e-05	0.000732922
+Lindo181	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.00138607	0	0.00359314
+Lindo181	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.000714262	0.000404937	0.00112967
+Lindo181	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.00172005	0.000303308	0.0038418
+Lindo181	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.000981072	0.000493691	0.00152714
+Lindo181	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00180598	0.000697919	0.00301443
+Lindo181	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000175028	-0.000367773	-2.85131e-05
+Lindo181	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000154622	-0.000548081	0
+Lindo181	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00424111	0.00288639	0.00576832
+Lindo181	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0054036	0.0022742	0.008722
+Lindo181	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00122776	0.00059408	0.00197745
+Lindo181	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00226393	0.000336988	0.00479478
+Lindo181	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00046076	-2.0999e-05	0.000953908
+Lindo181	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.00146582	0.000288623	0.00275499
+Lindo181	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000168567	-0.00042919	6.75832e-05
+Lindo181	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000324044	-0.000861465	0
+Lindo181	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000537675	-0.000732221	0.00167343
+Lindo181	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.002769	0.000513984	0.00565735
+Lindo181	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00263569	0.00178024	0.00355298
+Lindo181	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00392226	0.00113122	0.00715964
+Lindo181	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	2.91226e-05	-0.00027358	0.000357382
+Lindo181	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo181	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-7.20198e-05	-0.000270439	8.77561e-05
+Lindo181	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo181	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000357757	2.24584e-05	0.00101009
+Lindo181	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo181	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000303741	0	0.000905051
+Lindo181	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000563956	-0.00104605	-0.000120216
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.00127397	-0.00240442	-0.000278095
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000139008	-6.92837e-06	0.000335598
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.000154622	0	0.000548081
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00314212	-0.00453778	-0.00192904
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.00443175	-0.00748247	-0.00178722
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.000750642	-0.00144617	-0.000161176
+Lindo181	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.00136153	-0.00362087	0.000270344
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000153438	-0.000612159	0.000327881
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.000751266	-0.00184285	0.000140594
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000140739	-9.71094e-05	0.00041195
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.000324044	0	0.000861465
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.000173772	-0.00124017	0.00100304
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.00138294	-0.00360228	0
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00189877	-0.00281521	-0.00107395
+Lindo181	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00220221	-0.00509614	-2.77844e-05
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000593225	0.000360269	0.000849193
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.0307692	0	0.102188
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.19912e-05	-4.99253e-05	0
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00160152	0.000996835	0.00224735
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0540541	0	0.194444
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000912251	0.000508975	0.00136696
+Lindo300	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00068807	0.00044743	0.000967904
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	-0.013318	-0.0476267	0
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0.000130446	-2.95346e-05	0.000434117
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.047619	-0.170075	0
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000966132	0.000500071	0.00147127
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00133263	0.000861632	0.00186666
+Lindo300	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.00058025	0.000358758	0.000826771
+Lindo300	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.0298507	0	0.0965593
+Lindo300	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-1.46746e-05	-3.86119e-05	0
+Lindo300	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo300	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00155076	0.000962364	0.00218652
+Lindo300	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.0540541	0	0.194444
+Lindo300	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000868113	0.000483902	0.00130271
+Lindo300	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000643582	0.00040971	0.000918849
+Lindo300	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	-0.0357243	0.0464823
+Lindo300	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	8.93293e-05	-0.000150578	0.0004136
+Lindo300	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	-0.125042	0.160769
+Lindo300	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000857167	0.000356034	0.00136051
+Lindo300	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00128839	0.000826361	0.00184747
+Lindo300	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00131663	0.000910019	0.00180517
+Lindo300	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	-0.0499274	-0.189663	0.0360994
+Lindo300	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	4.39043e-06	-0.000403174	0.000494605
+Lindo300	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo300	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00478625	0.00363412	0.00603313
+Lindo300	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	-0.0790021	-0.245058	0.112812
+Lindo300	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00187337	0.00112976	0.00263077
+Lindo300	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	-0.1	-0.350649	0.0214846
+Lindo300	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00121056	0.000768168	0.00166174
+Lindo300	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	-0.0840849	-0.219699	0
+Lindo300	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	0.000149454	-0.000340922	0.000699567
+Lindo300	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.047619	-0.170075	0
+Lindo300	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00164373	0.000592876	0.00263295
+Lindo300	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	-0.111969	-0.288266	0
+Lindo300	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00340936	0.00254004	0.00425732
+Lindo300	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	-0.112903	-0.350649	0
+Lindo300	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.00010782	-6.90488e-05	0.000348563
+Lindo300	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	-0.013318	-0.056473	0
+Lindo300	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	0.000197798	-7.18908e-05	0.000686472
+Lindo300	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.047619	-0.197857	0
+Lindo300	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000159299	0	0.000371786
+Lindo300	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	8.79468e-05	0	0.000221945
+Lindo300	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000723402	-0.00114398	-0.000354199
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0.0806967	-0.0066534	0.233135
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	-2.63816e-05	-0.000531143	0.00037805
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00318473	-0.00424062	-0.00225029
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0.133056	0	0.301734
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.000961123	-0.00157375	-0.000340235
+Lindo300	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	0.1	-0.0214846	0.350649
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000522486	-0.00090835	-0.000120913
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0.0707669	0	0.205905
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	-1.90084e-05	-0.000511932	0.00040776
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.000677594	-0.00150041	0.000303709
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0.111969	0	0.288266
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00207673	-0.002822	-0.00140724
+Lindo300	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	0.112903	0	0.350649
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000953658	0.000361243	0.00188922
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.000458012	8.56833e-05	0.000973626
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-9.18858e-06	-4.54943e-05	1.30433e-05
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00229299	0.0008704	0.00454554
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00123438	0.000227631	0.00268368
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00071701	0.000395363	0.00106811
+Lindo302	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000620225	0	0.00165287
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000744583	0.00045102	0.0011588
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.000187636	0	0.000487365
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	2.06304e-05	-5.07352e-06	6.0193e-05
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000742399	0.000419395	0.00111354
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000498275	0	0.00130324
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00158665	0.000950532	0.00241497
+Lindo302	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000628435	-1.73811e-06	0.00166634
+Lindo302	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000943992	0.000358122	0.00187485
+Lindo302	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.000365738	0	0.000868221
+Lindo302	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-4.58214e-06	-4.26278e-05	1.88748e-05
+Lindo302	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo302	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.0022537	0.00086318	0.00451597
+Lindo302	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.000985119	0	0.00230736
+Lindo302	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000653515	0.000350111	0.000997619
+Lindo302	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.000309923	0	0.00113316
+Lindo302	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000723574	0.000415244	0.00112066
+Lindo302	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	9.53626e-05	-2.20075e-07	0.000338126
+Lindo302	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-3.89511e-05	-0.000176888	5.06621e-05
+Lindo302	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo302	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000633006	0.000304061	0.00097056
+Lindo302	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.000249016	0	0.000885235
+Lindo302	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00161458	0.000952479	0.0024697
+Lindo302	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.000318132	-3.01925e-05	0.00113647
+Lindo302	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00221219	0.00119673	0.00341084
+Lindo302	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00333887	0.00112707	0.00650363
+Lindo302	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000178949	-0.000536439	0.000113703
+Lindo302	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000391212	-0.00136976	5.32384e-05
+Lindo302	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00895396	0.00622478	0.0125981
+Lindo302	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00975367	0.00409365	0.0175677
+Lindo302	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0029618	0.00200313	0.00402169
+Lindo302	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00334394	-0.000273878	0.00709302
+Lindo302	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.0012928	0.000352099	0.00210646
+Lindo302	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.00126152	0.000143734	0.00248111
+Lindo302	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00028206	-0.000716369	8.50066e-05
+Lindo302	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00131401	-0.00324449	6.33859e-06
+Lindo302	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00216564	-0.000527605	0.00410661
+Lindo302	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00364959	0.00152181	0.00606488
+Lindo302	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00609848	0.00464458	0.00755579
+Lindo302	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00580737	0.00276851	0.00939473
+Lindo302	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-2.41109e-05	-0.000447903	0.000402362
+Lindo302	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	9.22737e-05	0	0.00029983
+Lindo302	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000178949	-0.000448046	0
+Lindo302	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo302	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000534868	3.70499e-05	0.00147765
+Lindo302	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000249259	0	0.000808702
+Lindo302	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000405563	0	0.00119515
+Lindo302	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000310302	0	0.00103115
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00125853	-0.0019288	-0.00064912
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.00288086	-0.00559596	-0.000883915
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000169761	-0.000118153	0.000504495
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.000391212	-5.32384e-05	0.00136976
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00666098	-0.00918073	-0.00456647
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.00851929	-0.0153205	-0.00349998
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00224479	-0.00322385	-0.00137101
+Lindo302	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.00272372	-0.00613569	0.000687521
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000548218	-0.00128323	0.000386371
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.00107389	-0.00224672	2.40439e-05
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.00030269	-4.88149e-05	0.000730201
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.00131401	-6.33859e-06	0.00324449
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00142325	-0.003328	0.00116959
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.00315131	-0.00547984	-0.00117778
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00451183	-0.00567076	-0.00336144
+Lindo302	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00517894	-0.00868284	-0.00221769
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000272741	5.23616e-05	0.000603397
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.000695002	0.000134253	0.00150568
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000498457	0	0.00118073
+Lindo311	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000218209	0	0.000503212
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000556162	0	0.00129594
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.000498457	0	0.00118073
+Lindo311	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000272524	5.23186e-05	0.000602827
+Lindo311	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	0	0	0
+Lindo311	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.000693007	0.000133194	0.00150557
+Lindo311	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000497075	0	0.00117907
+Lindo311	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000238597	0	0.000540722
+Lindo311	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	1.65868e-05	-3.59941e-05	0.000100446
+Lindo311	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000554565	0	0.00129013
+Lindo311	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.000497075	0	0.00117907
+Lindo311	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.000942529	0.000278079	0.00158595
+Lindo311	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	-0.00360781	-0.0201553	0.00899183
+Lindo311	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-8.28925e-05	-0.000208582	3.00623e-05
+Lindo311	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.0176143	-0.060227	0
+Lindo311	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00450545	0.0020394	0.00720599
+Lindo311	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0076679	0	0.027787
+Lindo311	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00201063	0.000469747	0.00349116
+Lindo311	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00115309	0.000524656	0.00178544
+Lindo311	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	-0.00691633	-0.0229641	0
+Lindo311	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-3.31694e-05	-0.000353209	0.00030173
+Lindo311	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.0176143	-0.060227	0
+Lindo311	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.002857	0.00138694	0.0044372
+Lindo311	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00376896	0.00219004	0.00542971
+Lindo311	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.00025219	-7.95406e-05	0.00067693
+Lindo311	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-1.65868e-05	-0.000101503	3.96283e-05
+Lindo311	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000695002	0	0.00184619
+Lindo311	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000622898	0	0.00161492
+Lindo311	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000669787	-0.00125241	-4.80105e-05
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0.00360781	-0.00899183	0.0201553
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	8.28925e-05	-3.00623e-05	0.000208582
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.0176143	0	0.060227
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00381045	-0.00629218	-0.00143047
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.0076679	-0.027787	0
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00151217	-0.00289204	-8.75019e-05
+Lindo311	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000934881	-0.00154006	-0.000362602
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0.00691633	0	0.0229641
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	3.31694e-05	-0.00030173	0.000353209
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.0176143	0	0.060227
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00230083	-0.0038779	-0.000971953
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00327051	-0.00479361	-0.00176686
+Lindo311	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000697475	-0.000496763	0.00241337
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-0.000236063	-0.000615821	0
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00301211	0	0.00723378
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00215009	0	0.00552352
+Lindo318	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00104465	0	0.00253723
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00228238	0	0.00607942
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00278312	0	0.00624759
+Lindo318	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000697424	-0.000495869	0.00241336
+Lindo318	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-0.000235727	-0.00061407	0
+Lindo318	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00301211	0	0.00723378
+Lindo318	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.00215009	0	0.00552352
+Lindo318	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000966542	-9.07677e-05	0.00252045
+Lindo318	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-0.000477548	-0.00153812	0
+Lindo318	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00228238	0	0.00607942
+Lindo318	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00278312	0	0.00624759
+Lindo318	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.0022038	0.000442419	0.00414981
+Lindo318	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo318	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000157488	-0.000668452	0.000298568
+Lindo318	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00847433	0.00367894	0.0139362
+Lindo318	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00429369	0.000837215	0.00829522
+Lindo318	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00201128	0.000410577	0.00396789
+Lindo318	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo318	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	0	-0.000353967	0.000367761
+Lindo318	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00455771	0.000808498	0.00891529
+Lindo318	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00668867	0.00209353	0.0121656
+Lindo318	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-0.000115478	-0.000383269	0
+Lindo318	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo318	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-7.88e-05	-0.000271896	0
+Lindo318	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo318	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo318	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00150632	-0.00273056	-0.000410513
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	-7.85757e-05	-0.00041901	0.000178738
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00546222	-0.00927442	-0.00184427
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.0021436	-0.00480743	0
+Lindo318	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000966624	-0.00207807	3.55735e-07
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0	-0.000367761	0.000353967
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00227533	-0.00505553	0
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00390555	-0.00849792	-0.000602723
+Lindo318	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000745927	0.00019202	0.00144488
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.87885e-05	-0.00010508	0
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00160603	0.000226465	0.00324604
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000920769	0.000216104	0.0018624
+Lindo322	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000823187	0.000321096	0.00142158
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000934596	0.000220551	0.00189684
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00183774	0.000749176	0.00316212
+Lindo322	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000745214	0.000191964	0.00144278
+Lindo322	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-2.8596e-05	-0.000103028	0
+Lindo322	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00160603	0.000226465	0.00324604
+Lindo322	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000920769	0.000216104	0.0018624
+Lindo322	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000822169	0.000339981	0.00140582
+Lindo322	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	0	-8.05374e-05	8.24126e-05
+Lindo322	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000934596	0.000220551	0.00189684
+Lindo322	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00183774	0.000749176	0.00316212
+Lindo322	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00140067	-4.07884e-07	0.00260358
+Lindo322	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000287265	-0.00112206	0.000258209
+Lindo322	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00560117	0.00314419	0.00830438
+Lindo322	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00224132	0.000550841	0.00397792
+Lindo322	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00147806	0.00021074	0.00261504
+Lindo322	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000287265	-0.0010791	0.000208108
+Lindo322	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00241316	0.000949082	0.004052
+Lindo322	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00637569	0.00387057	0.00926703
+Lindo322	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-0.000538883	-0.0015297	3.92211e-05
+Lindo322	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000401786	-0.00114293	3.00034e-05
+Lindo322	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo322	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo322	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000654739	-0.00167669	0.000533358
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000258476	-0.000274317	0.00106202
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00399514	-0.00622057	-0.00201316
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00132055	-0.00283818	0.00015093
+Lindo322	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.00065487	-0.00170213	0.000588345
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000287265	-0.000208108	0.0010791
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00147856	-0.0029005	-0.000229083
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00453795	-0.00706161	-0.00222207
+Lindo322	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.00091938	0.000519522	0.00140273
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.00158798	0.000158236	0.00423575
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-1.92526e-05	-5.09078e-05	0
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00238575	0.00138299	0.00364278
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00357204	0.000351685	0.00969848
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000968832	0.000443202	0.0016031
+Lindo357	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00128301	0	0.00310113
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00085671	0.000513704	0.00128491
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	-0.000424935	-0.0026384	0.00107348
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0.000204065	-6.11682e-06	0.000531964
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00206115	-0.00664258	0
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00120661	0.000687833	0.00185394
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00117414	0	0.00286213
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00164294	0.000983118	0.00251149
+Lindo357	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00128301	0	0.00310113
+Lindo357	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000918485	0.000516518	0.00139337
+Lindo357	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.00158798	0.000158236	0.00423575
+Lindo357	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-2.56156e-05	-5.96875e-05	0
+Lindo357	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo357	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.0024333	0.00144408	0.00372612
+Lindo357	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.00357204	0.000351685	0.00969848
+Lindo357	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000924924	0.000404499	0.00151287
+Lindo357	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.00128301	0	0.00310113
+Lindo357	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000840724	0.000523673	0.00125358
+Lindo357	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	-7.5021e-05	-0.00239808	0.00166166
+Lindo357	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	0.000141576	-0.000109962	0.000468561
+Lindo357	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	-0.00206115	-0.00664258	0
+Lindo357	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.0011578	0.000684646	0.00179494
+Lindo357	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.00117414	0	0.00286213
+Lindo357	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00163944	0.00102289	0.00244715
+Lindo357	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.00214113	0	0.00467691
+Lindo357	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00278563	0.00191084	0.00372642
+Lindo357	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00554096	0.00188713	0.0113595
+Lindo357	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000194654	-0.000476892	7.14056e-06
+Lindo357	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000155886	-0.000523223	0
+Lindo357	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.0116142	0.00860607	0.0150627
+Lindo357	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0134849	0.00496184	0.0275459
+Lindo357	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00419585	0.00277711	0.00569814
+Lindo357	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.0059322	0.00284492	0.00967272
+Lindo357	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00182493	0.00105016	0.00260829
+Lindo357	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.00242523	-0.000656355	0.00539357
+Lindo357	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000357835	-0.000955266	0.00015201
+Lindo357	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00262425	-0.00726841	0
+Lindo357	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00388049	0.00222781	0.00560474
+Lindo357	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00494324	0.00204041	0.00837895
+Lindo357	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00742588	0.00568129	0.00930814
+Lindo357	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.009749	0.00491426	0.0157659
+Lindo357	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	3.97806e-05	-0.000382702	0.000507337
+Lindo357	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo357	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000141059	-0.000398291	0
+Lindo357	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo357	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000511244	0	0.00149541
+Lindo357	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo357	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000459942	0	0.0013478
+Lindo357	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00186624	-0.00260847	-0.00116106
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.00395298	-0.00737042	-0.00143115
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000175401	-2.69534e-05	0.000455869
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.000155886	0	0.000523223
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00922842	-0.0119268	-0.00674893
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.00991289	-0.0186268	-0.0039729
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00322702	-0.00466095	-0.0019617
+Lindo357	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.0046492	-0.00805802	-0.00185258
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000968223	-0.00162572	-0.000302638
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.00285017	-0.00529844	-0.000945555
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.0005619	0.000161016	0.0011167
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.000563098	0	0.00154375
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00267389	-0.00429009	-0.00124899
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.00376909	-0.00685048	-0.00117478
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00578294	-0.00747071	-0.00424036
+Lindo357	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00846599	-0.0144218	-0.00367651
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000524612	0.000237282	0.000877646
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.000271413	-6.55486e-05	0.000612181
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.25665e-05	-7.19386e-05	0
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00141758	0.000711623	0.0022734
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000668892	-0.000159269	0.0015064
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000580192	0.000193732	0.00118767
+Lindo365	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000519752	0	0.00119391
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000547803	0.0002515	0.000971585
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.00020501	0	0.000472838
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	4.08676e-05	-1.55904e-05	0.000144614
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000550422	0.000132243	0.00120486
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000500826	0	0.0011551
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00115883	0.000537109	0.00207898
+Lindo365	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000519752	0	0.00119391
+Lindo365	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000528947	0.000239432	0.000883389
+Lindo365	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.000271413	-6.55486e-05	0.000612181
+Lindo365	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-4.29544e-05	-0.000109378	3.77552e-06
+Lindo365	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo365	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00144338	0.000741674	0.00230389
+Lindo365	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.000668892	-0.000159269	0.0015064
+Lindo365	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000604452	0.000222863	0.00120657
+Lindo365	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.000519752	0	0.00119391
+Lindo365	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000599308	0.000291963	0.0010432
+Lindo365	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0.00020501	0	0.000472838
+Lindo365	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	6.17546e-05	-5.02635e-05	0.000219737
+Lindo365	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo365	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000545342	0.00012846	0.0011893
+Lindo365	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.000500826	0	0.0011551
+Lindo365	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00118213	0.000565886	0.00209164
+Lindo365	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.000519752	0	0.00119391
+Lindo365	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00108348	0.000499454	0.001756
+Lindo365	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.000932731	-0.000434217	0.00245661
+Lindo365	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000157806	-0.000356199	7.51295e-06
+Lindo365	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000789967	-0.0025205	0
+Lindo365	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00485819	0.00300572	0.00699782
+Lindo365	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00320346	0.000620851	0.00687578
+Lindo365	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00184035	0.000859526	0.00302638
+Lindo365	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00302412	0.000516195	0.00667109
+Lindo365	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.000995324	0.000442935	0.0015962
+Lindo365	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.00160637	0.000508823	0.00307669
+Lindo365	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000124022	-0.000367342	8.24438e-05
+Lindo365	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000161234	-0.00095731	0.000396962
+Lindo365	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00172338	0.00046181	0.00307977
+Lindo365	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00303097	0.000519055	0.00656442
+Lindo365	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00396833	0.00269031	0.00556073
+Lindo365	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00426733	0.00150544	0.0080488
+Lindo365	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	3.19686e-05	-0.000258008	0.000394039
+Lindo365	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo365	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-8.85766e-05	-0.000254685	3.31272e-05
+Lindo365	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo365	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000424236	2.799e-05	0.00120674
+Lindo365	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo365	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000361363	0	0.00109878
+Lindo365	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000558869	-0.00111333	-7.18698e-05
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.000661318	-0.00208462	0.000650902
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.00013524	-2.48577e-05	0.000327291
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.000789967	0	0.0025205
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.0034406	-0.00528721	-0.00190737
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.00253457	-0.00604417	-0.000171827
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00126015	-0.00232858	-0.000447313
+Lindo365	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.00250437	-0.00610179	-0.000203986
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000447521	-0.000908589	1.2722e-05
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.00140136	-0.0028101	-0.000363709
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.00016489	-3.75365e-05	0.000408784
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.000161234	-0.000396962	0.00095731
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00117295	-0.00231347	-8.78235e-05
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.00253015	-0.00616608	-0.000255711
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.0028095	-0.00407407	-0.00173264
+Lindo365	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00374758	-0.00742034	-0.00126936
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000167621	0	0.00055434
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00120398	0	0.00403001
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo386	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	-0.000167423	-0.000548725	0
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	-0.000124585	-0.00042132	0
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo386	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.00016777	0	0.00055434
+Lindo386	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	0	0	0
+Lindo386	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00120349	0	0.00402827
+Lindo386	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo386	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	-0.000167573	-0.000550409	0
+Lindo386	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-0.000124585	-0.00042132	0
+Lindo386	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo386	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo386	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00100974	0	0.00250069
+Lindo386	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo386	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo386	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00315857	0	0.0075682
+Lindo386	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00190331	0	0.00498777
+Lindo386	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.000253586	-0.00142663	0.00205932
+Lindo386	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo386	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000124585	-0.00042132	0
+Lindo386	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	-0.000218341	-0.00533546	0.00446602
+Lindo386	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00318592	0	0.0075627
+Lindo386	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000421158	0	0.00139469
+Lindo386	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction			
+Lindo386	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo386	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000979916	0	0.00334816
+Lindo386	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000953779	0	0.00312126
+Lindo386	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000842119	-0.0021995	0
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0	0	0
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00195459	-0.00504549	0
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00190331	-0.00498777	0
+Lindo386	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000421009	-0.00220188	0.00121003
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0	0	0
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	0.000218341	-0.00446602	0.00533546
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00318592	-0.0075627	0
+Lindo386	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000596262	4.75046e-06	0.00120362
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	-0.0197628	-0.100963	0
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-8.55122e-05	-0.000235501	0
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00144758	0.000225222	0.00287588
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	-0.0555556	-0.250893	0
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00110451	0.000227043	0.00212139
+Lindo406	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	-0.0238095	-0.166667	0
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.0012896	0.00043913	0.00221729
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	-5.70227e-05	-0.00018999	0
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000952946	-0.000143168	0.00225282
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00285963	0.00126373	0.00468296
+Lindo406	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000595723	4.73978e-06	0.0012036
+Lindo406	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	-0.0197628	-0.100963	0
+Lindo406	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-8.55122e-05	-0.000235501	0
+Lindo406	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00144391	0.000225194	0.00287588
+Lindo406	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	-0.0555556	-0.250893	0
+Lindo406	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.00110218	0.000226761	0.00211721
+Lindo406	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	-0.0238095	-0.166667	0
+Lindo406	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.00128869	0.00043821	0.00221725
+Lindo406	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-5.70227e-05	-0.00018999	0
+Lindo406	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00095033	-0.000146433	0.00225282
+Lindo406	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.0028536	0.00125815	0.00467358
+Lindo406	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00177108	0.000747717	0.00288192
+Lindo406	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo406	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000312385	-0.000884948	2.50993e-05
+Lindo406	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00884283	0.00485096	0.0134226
+Lindo406	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00371353	0.00132874	0.0065092
+Lindo406	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.0020062	0.00078472	0.00322386
+Lindo406	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo406	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000510986	-0.00126963	0
+Lindo406	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.0031811	0.000625693	0.00631065
+Lindo406	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00767057	0.00453377	0.011397
+Lindo406	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000217939	0	0.000716669
+Lindo406	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo406	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000497254	0	0.00165875
+Lindo406	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000442508	0	0.00151399
+Lindo406	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00117481	-0.00213232	-0.000354285
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.0197628	-0.100963	0
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000226873	-5.7195e-05	0.000784432
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00739525	-0.0115476	-0.00371116
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.0555556	-0.250893	0
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00260901	-0.00523166	-0.00063915
+Lindo406	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.0238095	-0.166667	0
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000716597	-0.00152422	8.81929e-05
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000453963	-2.85759e-05	0.00120348
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00222815	-0.00491205	-6.32509e-05
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00481093	-0.0078374	-0.00216268
+Lindo406	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000481844	0	0.00124008
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00116542	0	0.00307432
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.0010693	0	0.00281287
+Lindo412	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000722523	0	0.00159217
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00116542	0	0.00307432
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00160199	0	0.00352283
+Lindo412	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000481747	0	0.00124008
+Lindo412	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	0	0	0
+Lindo412	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00116542	0	0.00307432
+Lindo412	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.0010693	0	0.00281287
+Lindo412	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.0010593	0.000239941	0.00198282
+Lindo412	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	7.82016e-05	0	0.000258453
+Lindo412	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00116542	0	0.00307432
+Lindo412	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00213338	0.000496309	0.00430636
+Lindo412	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00187702	0.000648235	0.00325375
+Lindo412	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	0.00033449	-0.000332844	0.00144475
+Lindo412	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00606138	0.00247054	0.0103074
+Lindo412	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00388299	0.00110351	0.00701189
+Lindo412	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00356109	0.0017793	0.00537623
+Lindo412	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	0.000412838	-0.000303422	0.00156862
+Lindo412	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00469725	0.00175677	0.00821036
+Lindo412	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0108612	0.00508176	0.0166033
+Lindo412	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-9.62648e-05	-0.000357179	0
+Lindo412	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-7.82016e-05	-0.000272403	0
+Lindo412	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0	0	0
+Lindo412	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0	0	0
+Lindo412	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00139518	-0.00260323	-0.000351482
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	-0.00033449	-0.00144475	0.000332844
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00489596	-0.0083039	-0.00186426
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00281368	-0.00544826	-0.000529149
+Lindo412	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.00283857	-0.0044425	-0.00122555
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	-0.000412838	-0.00156862	0.000303422
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00353183	-0.00656333	-0.00115279
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction			
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00925923	-0.0151899	-0.00401299
+Lindo412	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000522911	0.000265316	0.000778716
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	5.3935e-05	-0.0012512	0.0014504
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-9.42713e-06	-3.30558e-05	0
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00117996	0.000600178	0.00175206
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0014231	0	0.00442813
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000639755	0.000297169	0.00102291
+Lindo413	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000158495	-0.0043006	0.00451554
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00052994	0.000273601	0.000781109
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.000509154	0	0.00164648
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	1.88582e-05	0	5.80809e-05
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000656259	0.000282215	0.00106426
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0014231	0	0.00442813
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00104585	0.000528229	0.00156259
+Lindo413	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00156316	0	0.00501523
+Lindo413	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000482806	0.000221042	0.0007453
+Lindo413	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	5.3935e-05	-0.0012512	0.0014504
+Lindo413	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-7.83861e-05	-0.000221193	0
+Lindo413	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00111395	0.000540474	0.00168962
+Lindo413	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.0014231	0	0.00442813
+Lindo413	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000639398	0.000295768	0.00102386
+Lindo413	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.000158495	-0.0043006	0.00451554
+Lindo413	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.00048511	0.000219999	0.0007478
+Lindo413	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0.000509154	0	0.00164648
+Lindo413	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-3.13415e-05	-0.000181844	7.04316e-05
+Lindo413	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000590388	0.000250777	0.000961792
+Lindo413	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.0014231	0	0.00442813
+Lindo413	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.000987335	0.000479926	0.00151852
+Lindo413	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.00156316	0	0.00501523
+Lindo413	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.0011556	0.000675283	0.0016367
+Lindo413	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.000402733	-0.00241885	0.00260166
+Lindo413	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-5.34572e-05	-0.000313447	0.000207893
+Lindo413	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00420425	0.00288178	0.00561208
+Lindo413	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00066335	-0.00734547	0.00640574
+Lindo413	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00170803	0.00106126	0.00240603
+Lindo413	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00156316	0	0.00501523
+Lindo413	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.000473695	-0.000501857	0.00122358
+Lindo413	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.000509154	0	0.00164648
+Lindo413	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00042047	-0.000750317	-0.00015542
+Lindo413	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	-5.4303e-05	-0.00303405	0.00181331
+Lindo413	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0014231	0	0.00442813
+Lindo413	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00405883	0.00303165	0.00515874
+Lindo413	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00156316	0	0.00501523
+Lindo413	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-9.10063e-05	-0.00030562	9.75517e-05
+Lindo413	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo413	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-8.16983e-05	-0.000270241	0.000100968
+Lindo413	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000131397	0	0.000328838
+Lindo413	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo413	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000116465	0	0.000295076
+Lindo413	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000632687	-0.00104518	-0.000241164
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.000348798	-0.00318525	0.00262949
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	4.403e-05	-0.000218662	0.000303965
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00302429	-0.00439809	-0.00183202
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0.000759748	-0.00457288	0.00808536
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00106827	-0.0017219	-0.000533403
+Lindo413	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.00140467	-0.00522482	0
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	5.62454e-05	-0.000631338	0.00106908
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0	0	0
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000439328	0.0001708	0.00076616
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	0.000710562	-0.00108258	0.00366817
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00301298	-0.00410734	-0.00204424
+Lindo413	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000975893	0.000489453	0.00164095
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.00123084	0.000310935	0.00257331
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.99439e-05	-6.38856e-05	-6.83448e-06
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	-5.79635e-05	-0.000183057	0
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00235263	0.00116538	0.00394995
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00296618	0.000820121	0.00613356
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000724776	0.000371908	0.00115182
+Lindo443	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00145726	0.000406993	0.00298926
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000578652	0.000404361	0.000784716
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.000587931	0.000151228	0.00118186
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	3.72549e-05	-5.42859e-06	9.11131e-05
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000109564	-0.000266535	0
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000789707	0.000420638	0.00121808
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00138057	0.000390643	0.00278756
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00111413	0.000734309	0.00154794
+Lindo443	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00158932	0.000529022	0.00309917
+Lindo443	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000948311	0.000467599	0.00162538
+Lindo443	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.00123126	0.000311022	0.00257252
+Lindo443	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-4.01717e-05	-8.14685e-05	-8.87913e-06
+Lindo443	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	-5.79603e-05	-0.000183057	0
+Lindo443	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.0022942	0.00112325	0.00392203
+Lindo443	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.00296528	0.000820091	0.00612945
+Lindo443	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000663489	0.000303206	0.00104992
+Lindo443	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.00145726	0.000406993	0.00298926
+Lindo443	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000507291	0.000297721	0.000728172
+Lindo443	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0.000561321	6.31348e-05	0.00117836
+Lindo443	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-0.000107083	-0.000467085	0.000101531
+Lindo443	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	-0.000193126	-0.00074527	0.00024448
+Lindo443	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000733325	0.000365935	0.00115323
+Lindo443	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.00138025	0.000390487	0.00278654
+Lindo443	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00106431	0.000702549	0.00149588
+Lindo443	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.00158932	0.000529004	0.00309917
+Lindo443	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00203898	0.0012998	0.00286604
+Lindo443	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00294457	0.00158934	0.00507257
+Lindo443	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000266835	-0.000535067	-5.12002e-05
+Lindo443	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000823228	-0.00169207	-0.000132224
+Lindo443	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.0077983	0.00589822	0.0100108
+Lindo443	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0079973	0.00482311	0.0128117
+Lindo443	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00297778	0.00223698	0.00386957
+Lindo443	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00414746	0.00236749	0.00617514
+Lindo443	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00104489	0.000345323	0.00165679
+Lindo443	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.0021031	0.00113867	0.00312663
+Lindo443	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000203715	-0.000460684	-2.87161e-06
+Lindo443	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000745926	-0.00168545	-0.000101641
+Lindo443	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00188385	-0.000284427	0.00336922
+Lindo443	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00403814	0.00251309	0.00592224
+Lindo443	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00484309	0.00394943	0.00585151
+Lindo443	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00625438	0.00414994	0.00858238
+Lindo443	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-5.1054e-05	-0.000420569	0.000304546
+Lindo443	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	-5.50745e-05	-0.00030771	0.000121399
+Lindo443	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000204415	-0.000471236	-6.12373e-06
+Lindo443	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000257301	-0.000870701	0
+Lindo443	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000448881	4.29803e-05	0.00119094
+Lindo443	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000121433	0	0.000333832
+Lindo443	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000377823	-4.9475e-08	0.00104282
+Lindo443	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	6.52261e-05	0	0.000232057
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.00106308	-0.00153498	-0.000605715
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.00171373	-0.00264936	-0.000913237
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000236891	2.26263e-05	0.000502871
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.000765264	6.60326e-05	0.0016331
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00544567	-0.00696446	-0.00416905
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.00503113	-0.00701215	-0.00338372
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.002253	-0.00304499	-0.00162325
+Lindo443	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.00269021	-0.0038712	-0.00144456
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000466236	-0.0010354	0.000251871
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.00151517	-0.00234064	-0.000785702
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.00024097	2.29142e-05	0.000509528
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.000636362	2.26055e-05	0.00158048
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00109414	-0.00251267	0.000949936
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.00265757	-0.00369359	-0.00159692
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00372896	-0.00454992	-0.00295958
+Lindo443	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00466506	-0.00660896	-0.0030314
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000319268	0.000197551	0.000459069
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.000222249	-3.30054e-05	0.000544587
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-1.81265e-05	-5.08734e-05	0
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	8.18673e-05	-0.000175359	0.000371847
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.000853547	0.00054459	0.0012021
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000503094	0	0.00130373
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000461126	0.000216152	0.000728659
+Lindo468	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000506146	0	0.0013108
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00039694	0.000258066	0.000564998
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.000221082	0	0.000517758
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	2.56885e-06	-1.56415e-05	2.27596e-05
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000587483	0.000336423	0.000888073
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000503094	0	0.00130373
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.000826887	0.000538519	0.00118361
+Lindo468	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000607255	0	0.00140354
+Lindo468	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000307292	0.000190692	0.00044052
+Lindo468	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.00025791	3.47202e-05	0.000577189
+Lindo468	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-1.86696e-05	-5.95457e-05	1.01904e-05
+Lindo468	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0.000162812	0	0.000424656
+Lindo468	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.000792538	0.00052682	0.0011092
+Lindo468	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.000503094	0	0.00130373
+Lindo468	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000416914	0.00020131	0.000664324
+Lindo468	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.000506146	0	0.0013108
+Lindo468	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000365512	0.000207237	0.000552338
+Lindo468	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0.000387961	0.000112713	0.000798525
+Lindo468	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-0.000121474	-0.000382131	2.4305e-05
+Lindo468	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0.000237827	0	0.000816646
+Lindo468	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000541218	0.000314112	0.00082194
+Lindo468	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.000503094	0	0.00130373
+Lindo468	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.000807277	0.000529364	0.00114082
+Lindo468	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.000809353	0.000112303	0.00168471
+Lindo468	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00105417	0.000662026	0.00158971
+Lindo468	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00121864	8.7096e-05	0.00258943
+Lindo468	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-3.45738e-05	-0.000178286	8.43254e-05
+Lindo468	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000731825	-0.00161706	0
+Lindo468	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00416955	0.00309867	0.00553009
+Lindo468	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00411301	0.00141329	0.00760617
+Lindo468	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00169823	0.000942593	0.00270365
+Lindo468	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00139949	0.000198733	0.00293029
+Lindo468	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.000772729	0.000114368	0.00136822
+Lindo468	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.000946035	0.000232666	0.00176593
+Lindo468	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-7.90763e-05	-0.000235485	6.19512e-05
+Lindo468	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000489072	-0.00142925	0.000250975
+Lindo468	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00085961	-0.00102098	0.00236868
+Lindo468	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00157466	0.000351201	0.00315718
+Lindo468	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00295557	0.00208758	0.00402408
+Lindo468	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00299348	0.0013699	0.00493425
+Lindo468	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.000133704	-0.000160245	0.000589405
+Lindo468	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	-3.56612e-05	-0.000113527	0
+Lindo468	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-6.99036e-05	-0.000183737	1.08069e-05
+Lindo468	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-8.09447e-05	-0.000267768	0
+Lindo468	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000517613	-1.70218e-05	0.00150582
+Lindo468	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo468	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000501508	1.92424e-05	0.00139155
+Lindo468	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000734898	-0.00122119	-0.000362952
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.000996392	-0.0023162	8.44232e-05
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	1.64473e-05	-0.00010017	0.000150708
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.000813693	8.13176e-05	0.00175462
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00331601	-0.00457918	-0.00229185
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.00360991	-0.0069255	-0.00101822
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00123711	-0.00223986	-0.000520228
+Lindo468	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.000893345	-0.00193733	-8.55758e-05
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000375788	-0.00094611	0.000261936
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.000724953	-0.00137782	-9.79933e-05
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	8.16452e-05	-5.94582e-05	0.000236672
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.000489072	-0.000250975	0.00142925
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.000272127	-0.00175068	0.00162927
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.00107156	-0.00217936	-0.000204607
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00212869	-0.00314224	-0.00134769
+Lindo468	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00238623	-0.0039962	-0.00109354
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000376547	0.000245382	0.000517475
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.000691248	-6.16567e-05	0.00171313
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-1.92156e-05	-4.97538e-05	-2.0153e-06
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00106096	0.000628818	0.00158777
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.0018812	-0.000166218	0.00475898
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000425621	0.000248512	0.000633595
+Lindo470	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00034877	-0.000559221	0.0011634
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000299984	0.000195325	0.000414395
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	-0.000213324	-0.00157757	0.000736178
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	2.70993e-06	-4.27383e-05	6.61301e-05
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00144567	-0.00464885	0
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000453994	0.000269976	0.000666726
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000266729	-0.000749499	0.0010431
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.000654558	0.000418888	0.000895817
+Lindo470	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00090514	-0.000171601	0.00213652
+Lindo470	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000357735	0.000220893	0.000501681
+Lindo470	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.000691366	-6.16567e-05	0.00171326
+Lindo470	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-3.99737e-05	-9.79946e-05	-2.03864e-06
+Lindo470	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo470	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00103216	0.000598794	0.00154416
+Lindo470	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.0018812	-0.000166218	0.00475898
+Lindo470	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000400375	0.000235485	0.00060258
+Lindo470	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.00034877	-0.000559221	0.0011634
+Lindo470	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000342272	0.000211363	0.000507274
+Lindo470	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	-0.000167122	-0.00153191	0.000790416
+Lindo470	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	3.83959e-05	-5.92721e-05	0.000168116
+Lindo470	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	-0.00133072	-0.00453166	0.000327563
+Lindo470	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000425778	0.000251897	0.00063548
+Lindo470	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.000266729	-0.000749499	0.0010431
+Lindo470	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.000628991	0.00042351	0.000868932
+Lindo470	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.00090514	-0.000171601	0.00213652
+Lindo470	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00086483	0.000512065	0.00127345
+Lindo470	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00118134	5.1129e-05	0.00281249
+Lindo470	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000139032	-0.000285287	-8.33293e-06
+Lindo470	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00033437	-0.000818873	0
+Lindo470	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00377447	0.00263686	0.00511798
+Lindo470	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00322988	0.000275902	0.00778402
+Lindo470	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00139095	0.000863746	0.00210521
+Lindo470	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000668071	-0.0004639	0.00173012
+Lindo470	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.000546493	8.42113e-05	0.00103526
+Lindo470	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	-0.000486015	-0.00221362	0.000995892
+Lindo470	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000119049	-0.00033577	6.43868e-05
+Lindo470	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.0033575	-0.00732116	-0.000322697
+Lindo470	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000867844	-0.000220697	0.00190998
+Lindo470	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00051054	-0.00054252	0.00141665
+Lindo470	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00255674	0.00181715	0.0034365
+Lindo470	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00222842	0.000636785	0.00408483
+Lindo470	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	6.11121e-05	-0.000186026	0.000425646
+Lindo470	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	-4.6202e-05	-0.000149153	0
+Lindo470	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-8.37116e-05	-0.000202978	1.79425e-05
+Lindo470	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000114943	-0.000393186	0
+Lindo470	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000399011	1.40543e-05	0.00114116
+Lindo470	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo470	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000368406	2.41294e-05	0.00102401
+Lindo470	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000488283	-0.000853355	-0.000190026
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.000490092	-0.00119063	0.000101124
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000119816	-9.01985e-06	0.000264006
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.00033437	0	0.000818873
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00271351	-0.00381839	-0.00176716
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.00134868	-0.00322474	6.43581e-05
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.000965332	-0.00168403	-0.000460337
+Lindo470	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.000319301	-0.0010743	0.000519878
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000246509	-0.000697808	0.000186518
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0.000272691	-0.000683467	0.00149
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000121758	-6.79777e-05	0.000343341
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.00191183	0	0.00473333
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00041385	-0.00143326	0.000679032
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.000243811	-0.000686851	0.000236009
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00190219	-0.00273807	-0.00122586
+Lindo470	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00132328	-0.0025698	-0.000322183
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000694926	0.000132732	0.00124825
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-7.29655e-05	-0.00026979	0
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.0021623	0.000656192	0.00381336
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00136576	0.00049561	0.00228432
+Lindo507	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.00120927	0.000589313	0.00187794
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00156463	0.000568813	0.00259152
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00255372	0.0012459	0.00391478
+Lindo507	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000663384	8.68482e-05	0.00123461
+Lindo507	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-9.70066e-05	-0.000289931	0
+Lindo507	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.0021609	0.000654579	0.00381326
+Lindo507	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.00136468	0.000494841	0.00228427
+Lindo507	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.00123955	0.000615577	0.00191271
+Lindo507	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	2.4275e-05	-5.66206e-05	0.000143881
+Lindo507	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00156339	0.000568802	0.00259142
+Lindo507	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.0025517	0.00124585	0.0039147
+Lindo507	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00134198	0.000552599	0.0020932
+Lindo507	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000242891	-0.000516157	0
+Lindo507	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.0068091	0.00399188	0.00950065
+Lindo507	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0030069	0.00147009	0.00478959
+Lindo507	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00156225	0.000725925	0.00245359
+Lindo507	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000314278	-0.000793432	0
+Lindo507	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00314942	0.00158053	0.00492844
+Lindo507	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00520871	0.00309615	0.00763484
+Lindo507	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-0.000136672	-0.000430268	0.000135363
+Lindo507	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000170122	-0.000366305	-2.26284e-05
+Lindo507	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000196123	0	0.00064354
+Lindo507	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000171195	0	0.000556855
+Lindo507	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000647055	-0.00116924	-0.000165437
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000169925	-2.89579e-05	0.000391296
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00464679	-0.00695865	-0.00242587
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00164114	-0.00308695	-0.000568545
+Lindo507	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000352976	-0.000973791	0.000202029
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000314278	0	0.000793432
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00158479	-0.00295964	-0.000561825
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00265498	-0.00448989	-0.00113299
+Lindo507	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.00180993	0.00123398	0.00256258
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	-0.0256158	-0.13997	0.0555556
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	0.00021325	-3.31492e-05	0.000589785
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.0240385	-0.147738	0.0625284
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00435325	0.00291121	0.00616341
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.00308272	0.00191638	0.00456105
+Lindo525	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.0024059	0.00159668	0.00343446
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	-0.12792	-0.282051	0
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	0.000196518	-6.42098e-05	0.000574201
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.14011	-0.318902	0
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.00338976	0.0020439	0.00504718
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00505707	0.00337575	0.00717097
+Lindo525	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.00188581	0.00129914	0.00263969
+Lindo525	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	-0.0383142	-0.143309	0
+Lindo525	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	0.000229727	-1.6764e-05	0.000619975
+Lindo525	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	-0.037296	-0.156245	0
+Lindo525	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00448934	0.00293438	0.00628492
+Lindo525	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.00320097	0.00200956	0.00469321
+Lindo525	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.00250305	0.00170337	0.00354257
+Lindo525	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	-0.12792	-0.282051	0
+Lindo525	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	0.000229727	-1.75193e-05	0.000616356
+Lindo525	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	-0.14011	-0.318902	0
+Lindo525	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00352585	0.00218132	0.00522058
+Lindo525	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00517532	0.00347256	0.00729958
+Lindo525	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00222106	0.00131711	0.00320897
+Lindo525	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo525	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.00041491	-0.000992591	0.000197807
+Lindo525	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo525	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.010159	0.00782173	0.0127915
+Lindo525	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00457798	0.00273223	0.0065871
+Lindo525	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00372569	0.00270587	0.00487663
+Lindo525	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo525	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-8.72407e-05	-0.000499931	0.000379266
+Lindo525	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo525	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00593095	0.00423947	0.00800723
+Lindo525	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.0125576	0.00986654	0.0155714
+Lindo525	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	-0.000268967	-0.000565032	-6.40492e-05
+Lindo525	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo525	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.0001669	-0.000381452	-3.23071e-05
+Lindo525	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo525	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	-0.000136089	-0.00043068	0
+Lindo525	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	-0.000118249	-0.000368988	0
+Lindo525	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000411125	-0.00111362	0.000273604
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.0256158	-0.13997	0.0555556
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000628159	0.000200618	0.00113185
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	-0.0240385	-0.147738	0.0625284
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.0058057	-0.00774395	-0.00403562
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00149525	-0.00296509	-8.71718e-05
+Lindo525	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction			
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.00131978	-0.00197171	-0.000733658
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.12792	-0.282051	0
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000283759	6.38174e-05	0.000564432
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	-0.14011	-0.318902	0
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00254119	-0.00390006	-0.00130425
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00750049	-0.00986614	-0.00546246
+Lindo525	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction			
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000726424	0.000447702	0.00101959
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.0144314	-0.0190449	0.0618065
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.08353e-05	-4.75357e-05	0
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	0.0261438	-0.0217611	0.107946
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00167041	0.000961025	0.00240454
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000369959	-0.0523089	0.0377468
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000868431	0.000442584	0.00134361
+Lindo532	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	-0.0210554	0.0383859
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000527839	0.000292657	0.00076056
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0	-0.0158974	0.0145982
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	2.61993e-05	-4.89133e-05	0.000138686
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00702371	-0.0217439	0
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000825298	0.000381335	0.00128548
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00980392	-0.0313282	0.0422611
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00133347	0.000725757	0.00197009
+Lindo532	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	-0.0210554	0.0383859
+Lindo532	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000690665	0.000400634	0.000982124
+Lindo532	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.0144314	-0.0190449	0.0618065
+Lindo532	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-6.78674e-05	-0.00017636	-6.59095e-06
+Lindo532	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	0.0261438	-0.0217611	0.107946
+Lindo532	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00167578	0.00101746	0.00236349
+Lindo532	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.000369959	-0.0523089	0.0377468
+Lindo532	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000821237	0.00044828	0.0012366
+Lindo532	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0	-0.0210554	0.0383859
+Lindo532	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000541363	0.000311772	0.000796368
+Lindo532	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0	-0.0158974	0.0145982
+Lindo532	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	6.95299e-06	-0.000129244	0.000160539
+Lindo532	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	-0.00702371	-0.0217439	0
+Lindo532	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.000773927	0.000399689	0.0012002
+Lindo532	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.00980392	-0.0313282	0.0422611
+Lindo532	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00133235	0.000770398	0.00193197
+Lindo532	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0	-0.0210554	0.0383859
+Lindo532	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00153366	0.00101315	0.00208688
+Lindo532	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	-0.00381679	-0.0148874	0
+Lindo532	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	0.000200379	-6.83831e-05	0.000559598
+Lindo532	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo532	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00467202	0.0032685	0.00618131
+Lindo532	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	-0.00942685	-0.0449082	0
+Lindo532	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00217424	0.00126457	0.00307818
+Lindo532	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo532	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00150747	0.00105467	0.00200546
+Lindo532	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo532	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	0.000275212	-2.98633e-05	0.000670422
+Lindo532	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo532	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00197993	0.00106484	0.00291918
+Lindo532	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo532	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00462512	0.00340203	0.0057864
+Lindo532	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo532	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	0.00019479	1.78753e-05	0.000412737
+Lindo532	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	0	0	0
+Lindo532	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	0.000167273	-2.82667e-05	0.000502477
+Lindo532	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	0	0	0
+Lindo532	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00025386	-5.87434e-05	0.000614501
+Lindo532	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0	0	0
+Lindo532	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000295007	4.5613e-05	0.000612894
+Lindo532	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0	0	0
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000807235	-0.00121677	-0.000424177
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	0.0182482	-0.0123928	0.0653711
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	-0.000221214	-0.000585183	4.58353e-05
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.0261438	-0.0217611	0.107946
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00300161	-0.00413866	-0.00191014
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	0.00979681	-0.0303056	0.0454848
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00130581	-0.00201896	-0.000580185
+Lindo532	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	0	-0.0210554	0.0383859
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000979633	-0.00137551	-0.000602767
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	0	-0.0158974	0.0145982
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	-0.000249012	-0.000650858	4.30134e-05
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	-0.00702371	-0.0217439	0
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.00115464	-0.00191431	-0.000402736
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	0.00980392	-0.0313282	0.0422611
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00329165	-0.00425404	-0.00227099
+Lindo532	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	0	-0.0210554	0.0383859
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	all	alt37_fraction	0.000692505	0.000500828	0.000963174
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	all	het_split_alt_fraction	0.000879698	0.000310921	0.00164808
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	alt37_fraction	-2.04166e-05	-5.1175e-05	-6.07069e-07
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	t2t_same	het_split_alt_fraction	8.89273e-06	-0.000197002	0.000219547
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	alt37_fraction	0.00177133	0.00128328	0.00248632
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00222687	0.000835471	0.00423923
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	alt37_fraction	0.000790296	0.00062145	0.000990882
+POOLED_primary24	primary24	hs37d5_from_chm13	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.000846816	0.000334633	0.00146492
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	all	alt37_fraction	0.000617579	0.000496963	0.000752043
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	all	het_split_alt_fraction	0.000279198	-9.93316e-05	0.000623309
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	alt37_fraction	3.25471e-05	-1.35274e-05	9.51503e-05
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000494386	-0.00120068	-7.35451e-05
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	alt37_fraction	0.000847973	0.000669202	0.00106284
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.000999638	0.000456931	0.00165439
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	alt37_fraction	0.00130475	0.00106094	0.00159235
+POOLED_primary24	primary24	hs37d5_from_cn1	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00114169	0.000635361	0.00173639
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	all	alt37_fraction	0.000679092	0.00048766	0.000947894
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	all	het_split_alt_fraction	0.000860337	0.000296132	0.00162016
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	t2t_same	alt37_fraction	-3.29834e-05	-7.67934e-05	-1.01e-06
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	t2t_same	het_split_alt_fraction	-2.03873e-05	-0.000218405	0.000185251
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	chm13_alt	alt37_fraction	0.00174634	0.00126034	0.00248681
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	chm13_alt	het_split_alt_fraction	0.00220933	0.000810392	0.00422102
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	cn1_alt	alt37_fraction	0.000751248	0.000602132	0.000947952
+POOLED_primary24	primary24	grch38_from_chm13	grch38_direct	cn1_alt	het_split_alt_fraction	0.000829223	0.000314639	0.00143827
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	all	alt37_fraction	0.000611967	0.000503637	0.000743747
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	all	het_split_alt_fraction	0.000316421	-8.24779e-05	0.000671792
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	t2t_same	alt37_fraction	-1.71122e-05	-0.000115696	6.48543e-05
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	t2t_same	het_split_alt_fraction	-0.000462309	-0.00122986	2.12542e-05
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	chm13_alt	alt37_fraction	0.00080862	0.000650124	0.00100718
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	chm13_alt	het_split_alt_fraction	0.000982134	0.000451935	0.00162637
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	cn1_alt	alt37_fraction	0.00128685	0.00107284	0.00156608
+POOLED_primary24	primary24	grch38_from_cn1	grch38_direct	cn1_alt	het_split_alt_fraction	0.00119413	0.000655717	0.00179973
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	all	alt37_fraction	0.00151615	0.00109489	0.00199974
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	all	het_split_alt_fraction	0.00206154	0.00112449	0.00330504
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000142644	-0.000278119	-3.1704e-05
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.000552598	-0.000977537	-0.000192303
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00615244	0.00486931	0.00769305
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00597747	0.00364145	0.00920623
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00236724	0.00184023	0.00310934
+POOLED_primary24	primary24	chm13_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00240578	0.00144837	0.00347084
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	all	alt37_fraction	0.00109302	0.000605557	0.00154462
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	all	het_split_alt_fraction	0.00115968	0.000520984	0.0017804
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	t2t_same	alt37_fraction	-0.000145909	-0.000330798	8.46973e-06
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-0.00111398	-0.00216268	-0.00034103
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.00180207	0.000446858	0.00292535
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	0.00251114	0.00162104	0.003544
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.00451776	0.00380278	0.00538222
+POOLED_primary24	primary24	cn1_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	0.00428813	0.00309463	0.00564106
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	all	alt37_fraction	3.97079e-05	-0.000219842	0.000379783
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	all	het_split_alt_fraction	-2.01444e-05	-0.000116267	4.49537e-05
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	t2t_same	alt37_fraction	-9.00899e-05	-0.000213099	6.98909e-06
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	t2t_same	het_split_alt_fraction	-9.30079e-05	-0.000325178	5.89061e-05
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	chm13_alt	alt37_fraction	0.000409307	3.72342e-05	0.00112529
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	chm13_alt	het_split_alt_fraction	5.13086e-05	0	0.00012078
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	cn1_alt	alt37_fraction	0.000363892	2.95433e-05	0.000999277
+POOLED_primary24	primary24	grch38_direct	hs37d5_direct	cn1_alt	het_split_alt_fraction	3.48651e-05	0	9.64554e-05
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	all	alt37_fraction	-0.000823645	-0.00120119	-0.000480265
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	all	het_split_alt_fraction	-0.00118184	-0.00179088	-0.000675176
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	alt37_fraction	0.000122227	1.51841e-05	0.000253004
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	t2t_same	het_split_alt_fraction	0.000561491	0.000162755	0.00104921
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	alt37_fraction	-0.00438111	-0.00554849	-0.00333277
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	chm13_alt	het_split_alt_fraction	-0.0037506	-0.00518256	-0.00253121
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	alt37_fraction	-0.00157695	-0.00228914	-0.00111923
+POOLED_primary24	primary24	hs37d5_from_chm13	chm13_direct	cn1_alt	het_split_alt_fraction	-0.00155897	-0.00243396	-0.000834046
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	all	alt37_fraction	-0.000475442	-0.000896419	7.79499e-06
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	all	het_split_alt_fraction	-0.000880486	-0.00141639	-0.000382563
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	alt37_fraction	0.000178456	2.23615e-05	0.000368072
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	t2t_same	het_split_alt_fraction	0.000619592	0.000100413	0.00130708
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	alt37_fraction	-0.000954097	-0.00203032	0.000358251
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	chm13_alt	het_split_alt_fraction	-0.0015115	-0.00240097	-0.000776691
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	alt37_fraction	-0.00321302	-0.00401038	-0.00257194
+POOLED_primary24	primary24	hs37d5_from_cn1	cn1_direct	cn1_alt	het_split_alt_fraction	-0.00314644	-0.00433023	-0.00213125

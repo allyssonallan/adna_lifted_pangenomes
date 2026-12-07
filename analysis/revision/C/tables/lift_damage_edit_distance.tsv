@@ -1,0 +1,577 @@
+length_profile	damage_level	coord	kind	arm	source	stratum	n_reads	n_correct	n_incorrect	n_correct_direct	n_incorrect_direct	gained_correct_net	gained_incorrect_net	pct_gained_incorrect_net	new_conf_correct	new_conf_incorrect	lost_conf_correct	lost_conf_incorrect	both_conf_now_correct_was_incorrect	both_conf_now_incorrect_was_correct	precision_new_conf	err_rate_pct	err_rate_direct_pct	n_commit_changed_vs_NM
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	all	5988595	4894800	3375	4901565	1260	-6765	2115		10205	1334	16171	18	28	827	0.884392	0.0689032	0.0256995	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	MHC	10071	7748	20	7759	14	-11	6		3	3	9	2	0	5	0.5	0.257467	0.180111	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	alldifficult	1537851	991250	1988	988933	881	2317	1107	32.3306	4059	626	1248	13	17	511	0.866382	0.200153	0.0890066	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	cds	92104	85165	15	85116	6	49	9	15.5172	76	6	24	0	0	3	0.926829	0.0176098	0.00704871	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	chrX_PAR	5636	3714	75	3638	9	76	66	46.4789	88	58	4	0	0	8	0.60274	1.97941	0.246778	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	gc_lt25_or_gt65	446142	393546	349	393069	151	477	198	29.3333	696	111	130	2	5	94	0.862454	0.0886023	0.0384009	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	lowmap_or_segdup	536143	101904	982	101002	311	902	671	42.6573	1963	478	856	12	6	211	0.804179	0.954454	0.306969	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	lowmappability	432052	41192	645	40486	200	706	445	38.662	1185	367	393	8	4	90	0.763531	1.5417	0.49157	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	notdifficult	5038578	4458767	1207	4452089	772	6678	435	6.11556	7516	125	525	3	18	331	0.983641	0.0270629	0.0173372	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	segdups	328022	77308	747	76951	206	357	541	60.245	1326	370	787	11	3	185	0.78184	0.957017	0.266988	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	tandemrepeats_homopolymers	775165	608522	1368	607123	660	1399	708	33.6023	2369	360	617	5	12	365	0.868084	0.224303	0.108591	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	cmrg_genes	25428	18935	21	18863	8	72	13	15.2941	75	11	1	0	0	2	0.872093	0.110783	0.0423931	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_primary_1_22_X	5856415	4869854	2529	4861956	1248	7898	1281	13.9558	10130	681	1616	16	28	644	0.937009	0.0519048	0.0256621	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_GL_unplaced	12690	1522	119	1736	2	-214	117		35	108	240	0	0	9	0.244755	7.25168	0.115075	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_hs37d5_decoy	72169	4136	714	18523	7	-14387	707		0	539	14217	2	0	170	0	14.7216	0.0377766	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	read_has_deamination	1645714	1294453	1283	1295257	636	-804	647		3604	458	4209	10	16	215	0.887248	0.0990171	0.0490781	19457
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	all	5988595	4894802	3377	4901565	1260	-6763	2117		10209	1334	16171	18	28	829	0.884432	0.068944	0.0256995	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	MHC	10071	7748	20	7759	14	-11	6		3	3	9	2	0	5	0.5	0.257467	0.180111	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	alldifficult	1537851	991249	1990	988933	881	2316	1109	32.3796	4060	626	1248	13	17	513	0.866411	0.200355	0.0890066	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	cds	92104	85165	15	85116	6	49	9	15.5172	76	6	24	0	0	3	0.926829	0.0176098	0.00704871	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	chrX_PAR	5636	3714	75	3638	9	76	66	46.4789	88	58	4	0	0	8	0.60274	1.97941	0.246778	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	gc_lt25_or_gt65	446142	393546	349	393069	151	477	198	29.3333	696	111	130	2	5	94	0.862454	0.0886023	0.0384009	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	lowmap_or_segdup	536143	101902	984	101002	311	900	673	42.7845	1963	478	856	12	6	213	0.804179	0.956398	0.306969	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	lowmappability	432052	41191	646	40486	200	705	446	38.7489	1185	367	393	8	4	91	0.763531	1.54409	0.49157	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	notdifficult	5038578	4458771	1207	4452089	772	6682	435	6.11213	7520	125	525	3	18	331	0.983649	0.0270629	0.0173372	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	segdups	328022	77307	748	76951	206	356	542	60.3563	1326	370	787	11	3	186	0.78184	0.958299	0.266988	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	tandemrepeats_homopolymers	775165	608521	1370	607123	660	1398	710	33.6812	2370	360	617	5	12	367	0.868132	0.22463	0.108591	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	cmrg_genes	25428	18935	21	18863	8	72	13	15.2941	75	11	1	0	0	2	0.872093	0.110783	0.0423931	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_primary_1_22_X	5856415	4869856	2531	4861956	1248	7900	1283	13.9715	10134	681	1616	16	28	646	0.937032	0.0519458	0.0256621	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_GL_unplaced	12690	1522	119	1736	2	-214	117		35	108	240	0	0	9	0.244755	7.25168	0.115075	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_hs37d5_decoy	72169	4136	714	18523	7	-14387	707		0	539	14217	2	0	170	0	14.7216	0.0377766	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	read_has_deamination	1645714	1294455	1285	1295257	636	-802	649		3608	458	4209	10	16	217	0.887359	0.0991711	0.0490781	19467
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	all	5988595	4894803	3377	4901565	1260	-6762	2117		10210	1334	16171	18	28	829	0.884442	0.068944	0.0256995	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	MHC	10071	7748	20	7759	14	-11	6		3	3	9	2	0	5	0.5	0.257467	0.180111	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	alldifficult	1537851	991249	1990	988933	881	2316	1109	32.3796	4060	626	1248	13	17	513	0.866411	0.200355	0.0890066	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	cds	92104	85165	15	85116	6	49	9	15.5172	76	6	24	0	0	3	0.926829	0.0176098	0.00704871	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	chrX_PAR	5636	3714	75	3638	9	76	66	46.4789	88	58	4	0	0	8	0.60274	1.97941	0.246778	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	gc_lt25_or_gt65	446142	393546	349	393069	151	477	198	29.3333	696	111	130	2	5	94	0.862454	0.0886023	0.0384009	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	lowmap_or_segdup	536143	101902	984	101002	311	900	673	42.7845	1963	478	856	12	6	213	0.804179	0.956398	0.306969	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	lowmappability	432052	41191	646	40486	200	705	446	38.7489	1185	367	393	8	4	91	0.763531	1.54409	0.49157	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	notdifficult	5038578	4458772	1207	4452089	772	6683	435	6.11127	7521	125	525	3	18	331	0.983652	0.0270629	0.0173372	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	segdups	328022	77307	748	76951	206	356	542	60.3563	1326	370	787	11	3	186	0.78184	0.958299	0.266988	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	tandemrepeats_homopolymers	775165	608521	1370	607123	660	1398	710	33.6812	2370	360	617	5	12	367	0.868132	0.22463	0.108591	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	cmrg_genes	25428	18935	21	18863	8	72	13	15.2941	75	11	1	0	0	2	0.872093	0.110783	0.0423931	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_primary_1_22_X	5856415	4869857	2531	4861956	1248	7901	1283	13.9699	10135	681	1616	16	28	646	0.937038	0.0519458	0.0256621	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_GL_unplaced	12690	1522	119	1736	2	-214	117		35	108	240	0	0	9	0.244755	7.25168	0.115075	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_hs37d5_decoy	72169	4136	714	18523	7	-14387	707		0	539	14217	2	0	170	0	14.7216	0.0377766	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	read_has_deamination	1645714	1294455	1285	1295257	636	-802	649		3608	458	4209	10	16	217	0.887359	0.0991711	0.0490781	19469
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	all	5988595	4894807	3378	4901565	1260	-6758	2118		10215	1334	16171	18	28	830	0.884492	0.0689643	0.0256995	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	MHC	10071	7748	20	7759	14	-11	6		3	3	9	2	0	5	0.5	0.257467	0.180111	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	alldifficult	1537851	991251	1991	988933	881	2318	1110	32.3804	4063	626	1248	13	17	514	0.866496	0.200455	0.0890066	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	cds	92104	85165	15	85116	6	49	9	15.5172	76	6	24	0	0	3	0.926829	0.0176098	0.00704871	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	chrX_PAR	5636	3714	75	3638	9	76	66	46.4789	88	58	4	0	0	8	0.60274	1.97941	0.246778	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	gc_lt25_or_gt65	446142	393546	349	393069	151	477	198	29.3333	696	111	130	2	5	94	0.862454	0.0886023	0.0384009	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	lowmap_or_segdup	536143	101903	984	101002	311	901	673	42.7573	1964	478	856	12	6	213	0.804259	0.956389	0.306969	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	lowmappability	432052	41191	646	40486	200	705	446	38.7489	1185	367	393	8	4	91	0.763531	1.54409	0.49157	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	notdifficult	5038578	4458775	1207	4452089	772	6686	435	6.10869	7524	125	525	3	18	331	0.983658	0.0270629	0.0173372	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	segdups	328022	77308	748	76951	206	357	542	60.2892	1327	370	787	11	3	186	0.781968	0.958286	0.266988	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	tandemrepeats_homopolymers	775165	608522	1371	607123	660	1399	711	33.6967	2372	360	617	5	12	368	0.868228	0.224794	0.108591	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	cmrg_genes	25428	18935	21	18863	8	72	13	15.2941	75	11	1	0	0	2	0.872093	0.110783	0.0423931	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_primary_1_22_X	5856415	4869861	2532	4861956	1248	7905	1284	13.9732	10140	681	1616	16	28	647	0.937067	0.0519663	0.0256621	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_GL_unplaced	12690	1522	119	1736	2	-214	117		35	108	240	0	0	9	0.244755	7.25168	0.115075	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_hs37d5_decoy	72169	4136	714	18523	7	-14387	707		0	539	14217	2	0	170	0	14.7216	0.0377766	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	read_has_deamination	1645714	1294457	1285	1295257	636	-800	649		3610	458	4209	10	16	217	0.887414	0.099171	0.0490781	19476
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	all	5988595	4895583	5430	4901565	1260	-5982	4170		11660	2858	16321	9	38	1359	0.803141	0.110793	0.0256995	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	MHC	10071	7702	33	7759	14	-57	19		14	17	68	1	0	3	0.451613	0.426632	0.180111	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	alldifficult	1537851	992521	3268	988933	881	3588	2387	39.9498	5426	1901	1345	7	28	521	0.740549	0.328182	0.0890066	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	cds	92104	85177	34	85116	6	61	28	31.4607	102	24	37	0	1	5	0.809524	0.039901	0.00704871	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	chrX_PAR	5636	3364	74	3638	9	-274	65		95	60	363	1	0	6	0.612903	2.15241	0.246778	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	gc_lt25_or_gt65	446142	393640	501	393069	151	571	350	38.0022	841	256	174	2	6	102	0.766636	0.127112	0.0384009	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	lowmap_or_segdup	536143	103099	2259	101002	311	2097	1948	48.1582	3266	1733	951	3	12	230	0.653331	2.14412	0.306969	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	lowmappability	432052	42646	1980	40486	200	2160	1780	45.1777	2525	1643	228	0	9	146	0.605806	4.43688	0.49157	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	notdifficult	5038578	4458702	1212	4452089	772	6613	440	6.23848	7698	147	789	3	21	317	0.981262	0.0271754	0.0173372	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	segdups	328022	78408	1963	76951	206	1457	1757	54.6671	2548	1566	897	3	5	199	0.619349	2.44242	0.266988	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	tandemrepeats_homopolymers	775165	608810	1546	607123	660	1687	886	34.4345	2597	547	565	6	19	364	0.826018	0.253295	0.108591	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	cmrg_genes	25428	18938	26	18863	8	75	18	19.3548	76	17	0	0	2	3	0.817204	0.137102	0.0423931	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_primary_1_22_X	5856415	4871093	3800	4861956	1248	9137	2552	21.8325	11575	1960	1838	8	38	638	0.85519	0.0779504	0.0256621	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_GL_unplaced	12690	492	199	1736	2	-1244	197		0	150	1197	0	0	47	0	28.7988	0.115075	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_hs37d5_decoy	72169	4736	1414	18523	7	-13787	1407		0	737	13116	1	0	671	0	22.9919	0.0377766	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	read_has_deamination	1645714	1294644	1796	1295257	636	-613	1160		4015	850	4314	4	24	338	0.825283	0.138533	0.0490781	19411
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	all	5988595	4895576	5446	4901565	1260	-5989	4186		11666	2861	16321	9	38	1372	0.803056	0.11112	0.0256995	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	MHC	10071	7702	33	7759	14	-57	19		14	17	68	1	0	3	0.451613	0.426632	0.180111	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	alldifficult	1537851	992522	3270	988933	881	3589	2389	39.9632	5429	1901	1345	7	28	523	0.740655	0.328382	0.0890066	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	cds	92104	85177	34	85116	6	61	28	31.4607	102	24	37	0	1	5	0.809524	0.039901	0.00704871	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	chrX_PAR	5636	3364	74	3638	9	-274	65		95	60	363	1	0	6	0.612903	2.15241	0.246778	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	gc_lt25_or_gt65	446142	393641	501	393069	151	572	350	37.961	842	256	174	2	6	102	0.766849	0.127112	0.0384009	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	lowmap_or_segdup	536143	103098	2261	101002	311	2096	1950	48.1957	3267	1733	951	3	12	232	0.6534	2.146	0.306969	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	lowmappability	432052	42646	1981	40486	200	2160	1781	45.1916	2526	1643	228	0	9	147	0.605901	4.43902	0.49157	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	notdifficult	5038578	4458706	1212	4452089	772	6617	440	6.23494	7702	147	789	3	21	317	0.981271	0.0271754	0.0173372	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	segdups	328022	78408	1964	76951	206	1457	1758	54.6812	2549	1566	897	3	5	200	0.619441	2.44364	0.266988	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	tandemrepeats_homopolymers	775165	608810	1548	607123	660	1687	888	34.4854	2599	547	565	6	19	366	0.826128	0.253622	0.108591	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	cmrg_genes	25428	18938	26	18863	8	75	18	19.3548	76	17	0	0	2	3	0.817204	0.137102	0.0423931	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_primary_1_22_X	5856415	4871097	3802	4861956	1248	9141	2554	21.8384	11581	1960	1838	8	38	640	0.855254	0.0779914	0.0256621	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_GL_unplaced	12690	492	199	1736	2	-1244	197		0	150	1197	0	0	47	0	28.7988	0.115075	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_hs37d5_decoy	72169	4725	1428	18523	7	-13798	1421		0	740	13116	1	0	682	0	23.2082	0.0377766	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	read_has_deamination	1645714	1294640	1809	1295257	636	-617	1173		4021	853	4314	4	24	348	0.82499	0.139535	0.0490781	19437
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	all	5988595	4895576	5452	4901565	1260	-5989	4192		11668	2865	16321	9	38	1374	0.802862	0.111242	0.0256995	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	MHC	10071	7702	33	7759	14	-57	19		14	17	68	1	0	3	0.451613	0.426632	0.180111	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	alldifficult	1537851	992522	3270	988933	881	3589	2389	39.9632	5429	1901	1345	7	28	523	0.740655	0.328382	0.0890066	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	cds	92104	85177	34	85116	6	61	28	31.4607	102	24	37	0	1	5	0.809524	0.039901	0.00704871	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	chrX_PAR	5636	3364	74	3638	9	-274	65		95	60	363	1	0	6	0.612903	2.15241	0.246778	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	gc_lt25_or_gt65	446142	393641	501	393069	151	572	350	37.961	842	256	174	2	6	102	0.766849	0.127112	0.0384009	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	lowmap_or_segdup	536143	103098	2261	101002	311	2096	1950	48.1957	3267	1733	951	3	12	232	0.6534	2.146	0.306969	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	lowmappability	432052	42646	1981	40486	200	2160	1781	45.1916	2526	1643	228	0	9	147	0.605901	4.43902	0.49157	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	notdifficult	5038578	4458708	1212	4452089	772	6619	440	6.23318	7704	147	789	3	21	317	0.981276	0.0271754	0.0173372	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	segdups	328022	78408	1964	76951	206	1457	1758	54.6812	2549	1566	897	3	5	200	0.619441	2.44364	0.266988	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	tandemrepeats_homopolymers	775165	608810	1548	607123	660	1687	888	34.4854	2599	547	565	6	19	366	0.826128	0.253622	0.108591	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	cmrg_genes	25428	18938	26	18863	8	75	18	19.3548	76	17	0	0	2	3	0.817204	0.137102	0.0423931	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_primary_1_22_X	5856415	4871099	3802	4861956	1248	9143	2554	21.8347	11583	1960	1838	8	38	640	0.855276	0.0779913	0.0256621	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_GL_unplaced	12690	492	199	1736	2	-1244	197		0	150	1197	0	0	47	0	28.7988	0.115075	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_hs37d5_decoy	72169	4723	1434	18523	7	-13800	1427		0	744	13116	1	0	684	0	23.2906	0.0377766	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	read_has_deamination	1645714	1294641	1812	1295257	636	-616	1176		4022	856	4314	4	24	348	0.824518	0.139766	0.0490781	19448
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	all	5988595	4895556	5486	4901565	1260	-6009	4226		11670	2877	16321	9	38	1396	0.802227	0.111935	0.0256995	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	MHC	10071	7702	33	7759	14	-57	19		14	17	68	1	0	3	0.451613	0.426632	0.180111	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	alldifficult	1537851	992518	3277	988933	881	3585	2396	40.0602	5430	1903	1345	7	28	528	0.740488	0.329084	0.0890066	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	cds	92104	85177	34	85116	6	61	28	31.4607	102	24	37	0	1	5	0.809524	0.039901	0.00704871	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	chrX_PAR	5636	3363	75	3638	9	-275	66		95	60	363	1	0	7	0.612903	2.1815	0.246778	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	gc_lt25_or_gt65	446142	393639	503	393069	151	570	352	38.1779	842	256	174	2	6	104	0.766849	0.127619	0.0384009	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	lowmap_or_segdup	536143	103096	2265	101002	311	2094	1954	48.2708	3268	1734	951	3	12	235	0.653339	2.14975	0.306969	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	lowmappability	432052	42646	1982	40486	200	2160	1782	45.2055	2526	1644	228	0	9	147	0.605755	4.44116	0.49157	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	notdifficult	5038578	4458709	1212	4452089	772	6620	440	6.23229	7705	147	789	3	21	317	0.981279	0.0271754	0.0173372	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	segdups	328022	78406	1968	76951	206	1455	1762	54.7715	2550	1567	897	3	5	203	0.619383	2.44855	0.266988	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	tandemrepeats_homopolymers	775165	608806	1553	607123	660	1683	893	34.6661	2599	548	565	6	19	370	0.825866	0.25444	0.108591	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	cmrg_genes	25428	18938	26	18863	8	75	18	19.3548	76	17	0	0	2	3	0.817204	0.137102	0.0423931	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_primary_1_22_X	5856415	4871096	3809	4861956	1248	9140	2561	21.887	11585	1962	1838	8	38	645	0.855171	0.0781349	0.0256621	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_GL_unplaced	12690	491	200	1736	2	-1245	198		0	150	1197	0	0	48	0	28.9436	0.115075	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_hs37d5_decoy	72169	4707	1460	18523	7	-13816	1453		0	754	13116	1	0	700	0	23.6744	0.0377766	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	read_has_deamination	1645714	1294638	1821	1295257	636	-619	1185		4023	861	4314	4	24	352	0.82371	0.14046	0.0490781	19486
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	all	5988595	4898829	2801	4901565	1260	-2736	1541		881	778	2851	3	4	770	0.531043	0.0571443	0.0256995	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	alldifficult	1537851	989491	1061	988933	881	558	180	24.3902	604	140	4	2	4	46	0.811828	0.107112	0.0890066	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	cds	92104	85130	8	85116	6	14	2	12.5	15	1	0	0	0	1	0.9375	0.00939651	0.00704871	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	chrX_PAR	5636	3650	14	3638	9	12	5	29.4118	12	5	0	0	0	0	0.705882	0.382096	0.246778	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	gc_lt25_or_gt65	446142	393159	171	393069	151	90	20	18.1818	96	15	0	1	1	7	0.864865	0.0434749	0.0384009	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	lowmap_or_segdup	536143	101374	476	101002	311	372	165	30.7263	412	129	3	1	2	39	0.761553	0.467354	0.306969	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	lowmappability	432052	40729	338	40486	200	243	138	36.2205	268	114	0	1	1	26	0.701571	0.823045	0.49157	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	notdifficult	5038578	4452357	799	4452089	772	268	27	9.15254	300	9	14	0	1	19	0.970874	0.0179423	0.0173372	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	segdups	328022	77229	344	76951	206	278	138	33.1731	318	101	3	0	1	38	0.75895	0.443453	0.266988	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	tandemrepeats_homopolymers	775165	607443	737	607123	660	320	77	19.3955	341	60	2	2	4	23	0.850374	0.121181	0.108591	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	cmrg_genes	25428	18882	9	18863	8	19	1	5	19	1	0	0	1	1	0.95	0.0476417	0.0423931	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_primary_1_22_X	5856415	4862703	1446	4861956	1248	747	198	20.9524	819	145	17	2	4	59	0.849585	0.0297277	0.0256621	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_GL_unplaced	12690	1769	65	1736	2	33	63	65.625	43	54	1	0	0	9	0.443299	3.54417	0.115075	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_hs37d5_decoy	72169	14989	1286	18523	7	-3534	1279		0	579	2833	1	0	701	0	7.90169	0.0377766	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	read_has_deamination	1645714	1294614	1099	1295257	636	-643	463		256	264	697	3	0	202	0.492308	0.0848182	0.0490781	20467
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	all	5988595	4898828	2803	4901565	1260	-2737	1543		881	779	2851	3	4	771	0.530723	0.057185	0.0256995	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	alldifficult	1537851	989491	1061	988933	881	558	180	24.3902	604	140	4	2	4	46	0.811828	0.107112	0.0890066	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	cds	92104	85130	8	85116	6	14	2	12.5	15	1	0	0	0	1	0.9375	0.00939651	0.00704871	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	chrX_PAR	5636	3650	14	3638	9	12	5	29.4118	12	5	0	0	0	0	0.705882	0.382096	0.246778	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	gc_lt25_or_gt65	446142	393159	171	393069	151	90	20	18.1818	96	15	0	1	1	7	0.864865	0.0434749	0.0384009	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	lowmap_or_segdup	536143	101374	476	101002	311	372	165	30.7263	412	129	3	1	2	39	0.761553	0.467354	0.306969	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	lowmappability	432052	40729	338	40486	200	243	138	36.2205	268	114	0	1	1	26	0.701571	0.823045	0.49157	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	notdifficult	5038578	4452357	799	4452089	772	268	27	9.15254	300	9	14	0	1	19	0.970874	0.0179423	0.0173372	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	segdups	328022	77229	344	76951	206	278	138	33.1731	318	101	3	0	1	38	0.75895	0.443453	0.266988	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	tandemrepeats_homopolymers	775165	607443	737	607123	660	320	77	19.3955	341	60	2	2	4	23	0.850374	0.121181	0.108591	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	cmrg_genes	25428	18882	9	18863	8	19	1	5	19	1	0	0	1	1	0.95	0.0476417	0.0423931	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_primary_1_22_X	5856415	4862703	1446	4861956	1248	747	198	20.9524	819	145	17	2	4	59	0.849585	0.0297277	0.0256621	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_GL_unplaced	12690	1769	65	1736	2	33	63	65.625	43	54	1	0	0	9	0.443299	3.54417	0.115075	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_hs37d5_decoy	72169	14988	1288	18523	7	-3535	1281		0	580	2833	1	0	702	0	7.91349	0.0377766	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	read_has_deamination	1645714	1294613	1101	1295257	636	-644	465		256	265	697	3	0	203	0.491363	0.0849725	0.0490781	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	all	5988595	4898828	2803	4901565	1260	-2737	1543		881	779	2851	3	4	771	0.530723	0.057185	0.0256995	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	alldifficult	1537851	989491	1061	988933	881	558	180	24.3902	604	140	4	2	4	46	0.811828	0.107112	0.0890066	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	cds	92104	85130	8	85116	6	14	2	12.5	15	1	0	0	0	1	0.9375	0.00939651	0.00704871	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	chrX_PAR	5636	3650	14	3638	9	12	5	29.4118	12	5	0	0	0	0	0.705882	0.382096	0.246778	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	gc_lt25_or_gt65	446142	393159	171	393069	151	90	20	18.1818	96	15	0	1	1	7	0.864865	0.0434749	0.0384009	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	lowmap_or_segdup	536143	101374	476	101002	311	372	165	30.7263	412	129	3	1	2	39	0.761553	0.467354	0.306969	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	lowmappability	432052	40729	338	40486	200	243	138	36.2205	268	114	0	1	1	26	0.701571	0.823045	0.49157	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	notdifficult	5038578	4452357	799	4452089	772	268	27	9.15254	300	9	14	0	1	19	0.970874	0.0179423	0.0173372	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	segdups	328022	77229	344	76951	206	278	138	33.1731	318	101	3	0	1	38	0.75895	0.443453	0.266988	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	tandemrepeats_homopolymers	775165	607443	737	607123	660	320	77	19.3955	341	60	2	2	4	23	0.850374	0.121181	0.108591	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	cmrg_genes	25428	18882	9	18863	8	19	1	5	19	1	0	0	1	1	0.95	0.0476417	0.0423931	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_primary_1_22_X	5856415	4862703	1446	4861956	1248	747	198	20.9524	819	145	17	2	4	59	0.849585	0.0297277	0.0256621	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_GL_unplaced	12690	1769	65	1736	2	33	63	65.625	43	54	1	0	0	9	0.443299	3.54417	0.115075	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_hs37d5_decoy	72169	14988	1288	18523	7	-3535	1281		0	580	2833	1	0	702	0	7.91349	0.0377766	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	read_has_deamination	1645714	1294613	1101	1295257	636	-644	465		256	265	697	3	0	203	0.491363	0.0849725	0.0490781	20473
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	all	5988595	4898826	2806	4901565	1260	-2739	1546		881	780	2851	3	4	773	0.530403	0.0572462	0.0256995	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	MHC	10071	7761	14	7759	14	2	0	0	2	0	0	0	0	0	1	0.180064	0.180111	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	alldifficult	1537851	989491	1061	988933	881	558	180	24.3902	604	140	4	2	4	46	0.811828	0.107112	0.0890066	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	cds	92104	85130	8	85116	6	14	2	12.5	15	1	0	0	0	1	0.9375	0.00939651	0.00704871	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	chrX_PAR	5636	3650	14	3638	9	12	5	29.4118	12	5	0	0	0	0	0.705882	0.382096	0.246778	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	gc_lt25_or_gt65	446142	393159	171	393069	151	90	20	18.1818	96	15	0	1	1	7	0.864865	0.0434749	0.0384009	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	lowmap_or_segdup	536143	101374	476	101002	311	372	165	30.7263	412	129	3	1	2	39	0.761553	0.467354	0.306969	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	lowmappability	432052	40729	338	40486	200	243	138	36.2205	268	114	0	1	1	26	0.701571	0.823045	0.49157	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	notdifficult	5038578	4452357	799	4452089	772	268	27	9.15254	300	9	14	0	1	19	0.970874	0.0179423	0.0173372	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	segdups	328022	77229	344	76951	206	278	138	33.1731	318	101	3	0	1	38	0.75895	0.443453	0.266988	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	tandemrepeats_homopolymers	775165	607443	737	607123	660	320	77	19.3955	341	60	2	2	4	23	0.850374	0.121181	0.108591	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	cmrg_genes	25428	18882	9	18863	8	19	1	5	19	1	0	0	1	1	0.95	0.0476417	0.0423931	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_primary_1_22_X	5856415	4862703	1446	4861956	1248	747	198	20.9524	819	145	17	2	4	59	0.849585	0.0297277	0.0256621	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_GL_unplaced	12690	1769	65	1736	2	33	63	65.625	43	54	1	0	0	9	0.443299	3.54417	0.115075	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_hs37d5_decoy	72169	14986	1291	18523	7	-3537	1284		0	581	2833	1	0	704	0	7.93144	0.0377766	20478
+Enoque65	untreated	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	read_has_deamination	1645714	1294613	1101	1295257	636	-644	465		256	265	697	3	0	203	0.491363	0.0849725	0.0490781	20478
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	all	5998782	5413934	2837	5435424	806	-21490	2031		7202	1209	27861	9	12	843	0.85626	0.0523744	0.0148265	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	MHC	10097	9020	23	9030	17	-10	6		2	1	6	1	0	6	0.666667	0.25434	0.187908	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	alldifficult	1836297	1444991	1703	1443850	694	1141	1009	46.9302	3875	538	2257	6	11	488	0.878087	0.117717	0.0480428	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	cds	106894	101587	16	101583	12	4	4	50	47	2	41	0	1	3	0.959184	0.0157476	0.0118116	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	chrX_PAR	5642	4701	87	4619	10	82	77	48.4277	93	71	5	0	0	6	0.567073	1.81704	0.216029	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	gc_lt25_or_gt65	487994	452927	285	452733	97	194	188	49.2147	502	85	205	0	1	104	0.855196	0.0628845	0.0214208	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	lowmap_or_segdup	573738	216227	1146	215360	337	867	809	48.2697	2895	488	1704	3	5	329	0.855749	0.527204	0.156238	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	lowmappability	478912	135286	890	134127	248	1159	642	35.6469	2414	461	1072	2	3	186	0.839652	0.653566	0.184558	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	notdifficult	5121120	4940765	603	4936873	419	3892	184	4.51423	4637	28	584	5	7	168	0.993998	0.0122031	0.00848643	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	segdups	329069	124049	853	124441	219	-392	634		1405	361	1521	3	2	278	0.795583	0.682935	0.175678	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	tandemrepeats_homopolymers	1070690	974165	1107	973876	492	289	615	68.031	1713	344	1148	5	7	283	0.832766	0.113507	0.0504943	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	cmrg_genes	25486	21704	18	21655	9	49	9	15.5172	56	5	3	0	1	5	0.918033	0.0828653	0.0415436	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_primary_1_22_X	5866799	5380884	1868	5376910	805	3974	1063	21.1038	7104	536	2594	9	12	548	0.929843	0.0347034	0.0149692	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_GL_unplaced	12712	2691	129	3039	0	-348	129		70	113	402	0	0	16	0.382514	4.57447	0	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_hs37d5_decoy	71864	5873	818	30881	0	-25008	818		0	549	24739	0	0	269	0	12.2254	0	0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				0
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	all	5998782	5413933	2840	5435424	806	-21491	2034		7203	1210	27861	9	12	845	0.856175	0.0524297	0.0148265	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	MHC	10097	9020	23	9030	17	-10	6		2	1	6	1	0	6	0.666667	0.25434	0.187908	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	alldifficult	1836297	1444991	1705	1443850	694	1141	1011	46.9796	3876	539	2257	6	11	489	0.877916	0.117855	0.0480428	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	cds	106894	101587	16	101583	12	4	4	50	47	2	41	0	1	3	0.959184	0.0157476	0.0118116	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	chrX_PAR	5642	4701	87	4619	10	82	77	48.4277	93	71	5	0	0	6	0.567073	1.81704	0.216029	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	gc_lt25_or_gt65	487994	452928	285	452733	97	195	188	49.0862	503	85	205	0	1	104	0.855442	0.0628843	0.0214208	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	lowmap_or_segdup	573738	216226	1148	215360	337	866	811	48.3602	2895	489	1704	3	5	330	0.855496	0.528122	0.156238	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	lowmappability	478912	135285	892	134127	248	1158	644	35.7381	2414	462	1072	2	3	187	0.83936	0.65503	0.184558	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	notdifficult	5121120	4940764	604	4936873	419	3891	185	4.53876	4637	28	584	5	7	169	0.993998	0.0122233	0.00848643	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	segdups	329069	124049	854	124441	219	-392	635		1405	362	1521	3	2	278	0.795133	0.683731	0.175678	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	tandemrepeats_homopolymers	1070690	974165	1109	973876	492	289	617	68.1015	1714	345	1148	5	7	284	0.832443	0.113712	0.0504943	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	cmrg_genes	25486	21704	18	21655	9	49	9	15.5172	56	5	3	0	1	5	0.918033	0.0828653	0.0415436	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_primary_1_22_X	5866799	5380883	1871	5376910	805	3973	1066	21.155	7105	537	2594	9	12	550	0.92973	0.0347592	0.0149692	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_GL_unplaced	12712	2691	129	3039	0	-348	129		70	113	402	0	0	16	0.382514	4.57447	0	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_hs37d5_decoy	71864	5873	818	30881	0	-25008	818		0	549	24739	0	0	269	0	12.2254	0	16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				16
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	all	5998782	5413930	2845	5435424	806	-21494	2039		7205	1210	27861	9	12	850	0.856209	0.052522	0.0148265	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	MHC	10097	9020	23	9030	17	-10	6		2	1	6	1	0	6	0.666667	0.25434	0.187908	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	alldifficult	1836297	1444987	1710	1443850	694	1137	1016	47.19	3877	539	2257	6	11	494	0.877944	0.1182	0.0480428	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	cds	106894	101587	16	101583	12	4	4	50	47	2	41	0	1	3	0.959184	0.0157476	0.0118116	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	chrX_PAR	5642	4701	87	4619	10	82	77	48.4277	93	71	5	0	0	6	0.567073	1.81704	0.216029	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	gc_lt25_or_gt65	487994	452928	285	452733	97	195	188	49.0862	503	85	205	0	1	104	0.855442	0.0628843	0.0214208	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	lowmap_or_segdup	573738	216224	1150	215360	337	864	813	48.4794	2895	489	1704	3	5	332	0.855496	0.529042	0.156238	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	lowmappability	478912	135284	893	134127	248	1157	645	35.7936	2414	462	1072	2	3	188	0.83936	0.655764	0.184558	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	notdifficult	5121120	4940762	607	4936873	419	3889	188	4.61123	4638	28	584	5	7	172	0.993999	0.012284	0.00848643	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	segdups	329069	124048	855	124441	219	-393	636		1405	362	1521	3	2	279	0.795133	0.684531	0.175678	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	tandemrepeats_homopolymers	1070690	974162	1113	973876	492	286	621	68.4675	1715	345	1148	5	7	288	0.832524	0.114122	0.0504943	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	cmrg_genes	25486	21704	18	21655	9	49	9	15.5172	56	5	3	0	1	5	0.918033	0.0828653	0.0415436	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_primary_1_22_X	5866799	5380880	1876	5376910	805	3970	1071	21.2458	7107	537	2594	9	12	555	0.929749	0.034852	0.0149692	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_GL_unplaced	12712	2691	129	3039	0	-348	129		70	113	402	0	0	16	0.382514	4.57447	0	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_hs37d5_decoy	71864	5873	818	30881	0	-25008	818		0	549	24739	0	0	269	0	12.2254	0	29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				29
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	all	5998782	5413866	2934	5435424	806	-21558	2128		7222	1218	27861	9	12	931	0.855687	0.0541648	0.0148265	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	MHC	10097	9019	24	9030	17	-11	7		2	1	6	1	0	7	0.666667	0.265399	0.187908	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	alldifficult	1836297	1444945	1763	1443850	694	1095	1069	49.3993	3885	542	2257	6	11	544	0.877569	0.121863	0.0480428	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	cds	106894	101587	16	101583	12	4	4	50	47	2	41	0	1	3	0.959184	0.0157476	0.0118116	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	chrX_PAR	5642	4700	88	4619	10	81	78	49.0566	93	71	5	0	0	7	0.567073	1.83793	0.216029	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	gc_lt25_or_gt65	487994	452917	300	452733	97	184	203	52.4548	506	86	205	0	1	118	0.85473	0.0661935	0.0214208	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	lowmap_or_segdup	573738	216201	1180	215360	337	841	843	50.0594	2900	491	1704	3	5	360	0.855205	0.542826	0.156238	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	lowmappability	478912	135271	911	134127	248	1144	663	36.6906	2417	464	1072	2	3	204	0.838945	0.668958	0.184558	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	notdifficult	5121120	4940751	630	4936873	419	3878	211	5.16019	4649	29	584	5	7	194	0.993801	0.0127495	0.00848643	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	segdups	329069	124033	875	124441	219	-408	656		1409	363	1521	3	2	298	0.795147	0.700516	0.175678	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	tandemrepeats_homopolymers	1070690	974132	1149	973876	492	256	657	71.9606	1718	348	1148	5	7	321	0.831559	0.117812	0.0504943	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	cmrg_genes	25486	21703	19	21655	9	48	10	17.2414	56	5	3	0	1	6	0.918033	0.0874689	0.0415436	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_primary_1_22_X	5866799	5380838	1938	5376910	805	3928	1133	22.3869	7124	540	2594	9	12	614	0.929541	0.0360037	0.0149692	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_GL_unplaced	12712	2691	129	3039	0	-348	129		70	113	402	0	0	16	0.382514	4.57447	0	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_hs37d5_decoy	71864	5851	845	30881	0	-25030	845		0	554	24739	0	0	291	0	12.6195	0	209
+Lindo300	none	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				209
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	all	5998782	5416723	6137	5435424	806	-18701	5331		9410	3389	26158	11	18	1971	0.735214	0.113169	0.0148265	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	MHC	10097	8977	30	9030	17	-53	13		16	14	64	6	0	5	0.533333	0.333074	0.187908	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	alldifficult	1836297	1447295	3530	1443850	694	3445	2836	45.152	6088	2247	2046	8	16	613	0.730414	0.24331	0.0480428	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	cds	106894	101643	51	101583	12	60	39	39.3939	110	32	43	0	2	9	0.774648	0.0501505	0.0118116	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	chrX_PAR	5642	4239	82	4619	10	-380	72		94	70	470	2	1	5	0.573171	1.89771	0.216029	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	gc_lt25_or_gt65	487994	453054	454	452733	97	321	357	52.6549	685	255	262	0	2	104	0.728723	0.100108	0.0214208	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	lowmap_or_segdup	573738	218502	2953	215360	337	3142	2616	45.4324	5077	2188	1499	8	11	447	0.69883	1.33345	0.156238	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	lowmappability	478912	137813	2728	134127	248	3686	2480	40.2206	4596	2150	577	3	10	343	0.681293	1.94107	0.184558	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	notdifficult	5121120	4940592	627	4936873	419	3719	208	5.29666	4833	39	942	3	6	178	0.991995	0.0126892	0.00848643	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	segdups	329069	125974	2580	124441	219	1533	2361	60.6317	3266	1996	1360	8	6	379	0.620677	2.00694	0.175678	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	tandemrepeats_homopolymers	1070690	974697	1480	973876	492	821	988	54.6158	2134	683	1004	4	10	319	0.757543	0.151612	0.0504943	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	cmrg_genes	25486	21718	29	21655	9	63	20	24.0964	67	16	0	0	2	6	0.807229	0.133352	0.0415436	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_primary_1_22_X	5866799	5383043	3683	5376910	805	6133	2878	31.9387	9312	2233	2523	11	18	674	0.806583	0.0683718	0.0149692	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_GL_unplaced	12712	1181	292	3039	0	-1858	292		0	202	1768	0	0	90	0	19.8235	0	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_hs37d5_decoy	71864	8056	2127	30881	0	-22825	2127		0	928	21626	0	0	1199	0	20.8878	0	0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				0
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	all	5998782	5416713	6152	5435424	806	-18711	5346		9411	3393	26158	11	18	1982	0.735005	0.113446	0.0148265	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	MHC	10097	8977	30	9030	17	-53	13		16	14	64	6	0	5	0.533333	0.333074	0.187908	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	alldifficult	1836297	1447295	3531	1443850	694	3445	2837	45.1608	6089	2247	2046	8	16	614	0.730446	0.243379	0.0480428	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	cds	106894	101643	51	101583	12	60	39	39.3939	110	32	43	0	2	9	0.774648	0.0501505	0.0118116	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	chrX_PAR	5642	4239	82	4619	10	-380	72		94	70	470	2	1	5	0.573171	1.89771	0.216029	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	gc_lt25_or_gt65	487994	453055	454	452733	97	322	357	52.5773	686	255	262	0	2	104	0.729012	0.100108	0.0214208	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	lowmap_or_segdup	573738	218501	2954	215360	337	3141	2617	45.4498	5077	2188	1499	8	11	448	0.69883	1.33391	0.156238	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	lowmappability	478912	137813	2728	134127	248	3686	2480	40.2206	4596	2150	577	3	10	343	0.681293	1.94107	0.184558	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	notdifficult	5121120	4940591	628	4936873	419	3718	209	5.32213	4833	39	942	3	6	179	0.991995	0.0127094	0.00848643	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	segdups	329069	125973	2581	124441	219	1532	2362	60.6574	3266	1996	1360	8	6	380	0.620677	2.00772	0.175678	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	tandemrepeats_homopolymers	1070690	974698	1480	973876	492	822	988	54.5856	2135	683	1004	4	10	319	0.75763	0.151612	0.0504943	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	cmrg_genes	25486	21718	29	21655	9	63	20	24.0964	67	16	0	0	2	6	0.807229	0.133352	0.0415436	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_primary_1_22_X	5866799	5383042	3685	5376910	805	6132	2880	31.9574	9313	2233	2523	11	18	676	0.8066	0.0684089	0.0149692	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_GL_unplaced	12712	1181	292	3039	0	-1858	292		0	202	1768	0	0	90	0	19.8235	0	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_hs37d5_decoy	71864	8047	2140	30881	0	-22834	2140		0	932	21626	0	0	1208	0	21.0072	0	26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				26
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	all	5998782	5416702	6166	5435424	806	-18722	5360		9412	3395	26158	11	18	1994	0.734911	0.113704	0.0148265	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	MHC	10097	8977	30	9030	17	-53	13		16	14	64	6	0	5	0.533333	0.333074	0.187908	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	alldifficult	1836297	1447290	3536	1443850	694	3440	2842	45.2404	6089	2247	2046	8	16	619	0.730446	0.243723	0.0480428	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	cds	106894	101643	51	101583	12	60	39	39.3939	110	32	43	0	2	9	0.774648	0.0501505	0.0118116	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	chrX_PAR	5642	4239	82	4619	10	-380	72		94	70	470	2	1	5	0.573171	1.89771	0.216029	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	gc_lt25_or_gt65	487994	453055	454	452733	97	322	357	52.5773	686	255	262	0	2	104	0.729012	0.100108	0.0214208	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	lowmap_or_segdup	573738	218498	2957	215360	337	3138	2620	45.5019	5077	2188	1499	8	11	451	0.69883	1.33526	0.156238	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	lowmappability	478912	137811	2730	134127	248	3684	2482	40.253	4596	2150	577	3	10	345	0.681293	1.94249	0.184558	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	notdifficult	5121120	4940589	631	4936873	419	3716	212	5.39715	4834	39	942	3	6	182	0.991997	0.0127701	0.00848643	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	segdups	329069	125971	2583	124441	219	1530	2364	60.7088	3266	1996	1360	8	6	382	0.620677	2.00927	0.175678	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	tandemrepeats_homopolymers	1070690	974696	1482	973876	492	820	990	54.6961	2135	683	1004	4	10	321	0.75763	0.151817	0.0504943	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	cmrg_genes	25486	21718	29	21655	9	63	20	24.0964	67	16	0	0	2	6	0.807229	0.133352	0.0415436	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_primary_1_22_X	5866799	5383038	3690	5376910	805	6128	2885	32.0093	9314	2233	2523	11	18	681	0.806616	0.0685017	0.0149692	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_GL_unplaced	12712	1181	292	3039	0	-1858	292		0	202	1768	0	0	90	0	19.8235	0	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_hs37d5_decoy	71864	8040	2149	30881	0	-22841	2149		0	934	21626	0	0	1215	0	21.0914	0	47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				47
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	all	5998782	5416491	6487	5435424	806	-18933	5681		9430	3487	26158	11	19	2224	0.730046	0.119621	0.0148265	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	MHC	10097	8977	30	9030	17	-53	13		16	14	64	6	0	5	0.533333	0.333074	0.187908	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	alldifficult	1836297	1447241	3600	1443850	694	3391	2906	46.149	6098	2253	2046	8	17	678	0.730212	0.248132	0.0480428	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	cds	106894	101642	52	101583	12	59	40	40.404	110	32	43	0	2	10	0.774648	0.0511338	0.0118116	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	chrX_PAR	5642	4239	82	4619	10	-380	72		94	70	470	2	1	5	0.573171	1.89771	0.216029	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	gc_lt25_or_gt65	487994	453040	471	452733	97	307	374	54.9192	687	256	262	0	2	120	0.728526	0.103856	0.0214208	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	lowmap_or_segdup	573738	218470	2997	215360	337	3110	2660	46.1005	5083	2194	1499	8	12	486	0.698502	1.35325	0.156238	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	lowmappability	478912	137796	2756	134127	248	3669	2508	40.6022	4601	2156	577	3	10	365	0.680923	1.96084	0.184558	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	notdifficult	5121120	4940579	653	4936873	419	3706	234	5.93909	4846	39	942	3	6	204	0.992016	0.0132153	0.00848643	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	segdups	329069	125950	2613	124441	219	1509	2394	61.3374	3270	2001	1360	8	7	408	0.620376	2.03247	0.175678	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	tandemrepeats_homopolymers	1070690	974659	1524	973876	492	783	1032	56.8595	2137	686	1004	4	10	360	0.756996	0.156118	0.0504943	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	cmrg_genes	25486	21718	29	21655	9	63	20	24.0964	67	16	0	0	2	6	0.807229	0.133352	0.0415436	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_primary_1_22_X	5866799	5382991	3761	5376910	805	6081	2956	32.71	9332	2239	2523	11	19	747	0.806499	0.0698194	0.0149692	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_GL_unplaced	12712	1170	303	3039	0	-1869	303		0	202	1768	0	0	101	0	20.5703	0	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_hs37d5_decoy	71864	7887	2388	30881	0	-22994	2388		0	1020	21626	0	0	1368	0	23.2409	0	472
+Lindo300	none	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				472
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	all	5998782	5431269	2375	5435424	806	-4155	1569		636	611	3833	0	3	961	0.510024	0.0437092	0.0148265	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	alldifficult	1836297	1444292	938	1443850	694	442	244	35.5685	527	168	9	0	3	79	0.758273	0.0649032	0.0480428	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	cds	106894	101589	15	101583	12	6	3	33.3333	9	0	0	0	0	3	1	0.0147632	0.0118116	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	chrX_PAR	5642	4624	13	4619	10	5	3	37.5	7	1	0	0	0	2	0.875	0.280354	0.216029	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	gc_lt25_or_gt65	487994	452783	114	452733	97	50	17	25.3731	57	12	2	0	1	6	0.826087	0.0251713	0.0214208	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	lowmap_or_segdup	573738	215722	574	215360	337	362	237	39.5659	442	164	7	0	1	74	0.729373	0.265377	0.156238	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	lowmappability	478912	134453	465	134127	248	326	217	39.9632	386	161	4	0	1	57	0.705667	0.344654	0.184558	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	notdifficult	5121120	4936982	428	4936873	419	109	9	7.62712	128	2	12	0	0	7	0.984615	0.00866851	0.00848643	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	segdups	329069	124676	416	124441	219	235	197	45.6019	314	123	5	0	0	74	0.718535	0.332555	0.175678	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	tandemrepeats_homopolymers	1070690	974084	601	973876	492	208	109	34.3849	245	74	2	0	3	38	0.768025	0.0616609	0.0504943	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	cmrg_genes	25486	21667	9	21655	9	12	0	0	12	0	0	0	1	1	1	0.0415206	0.0415436	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_primary_1_22_X	5866799	5377416	1054	5376910	805	506	249	32.9801	605	169	19	0	3	83	0.781654	0.0195967	0.0149692	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_GL_unplaced	12712	3050	78	3039	0	11	78	87.6404	22	68	1	0	0	10	0.244444	2.49361	0	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_hs37d5_decoy	71864	26200	1242	30881	0	-4681	1242		0	374	3813	0	0	868	0	4.52591	0	0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				0
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	all	5998782	5431267	2381	5435424	806	-4157	1575		636	615	3833	0	3	963	0.508393	0.0438195	0.0148265	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	alldifficult	1836297	1444292	938	1443850	694	442	244	35.5685	527	168	9	0	3	79	0.758273	0.0649032	0.0480428	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	cds	106894	101589	15	101583	12	6	3	33.3333	9	0	0	0	0	3	1	0.0147632	0.0118116	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	chrX_PAR	5642	4624	13	4619	10	5	3	37.5	7	1	0	0	0	2	0.875	0.280354	0.216029	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	gc_lt25_or_gt65	487994	452783	114	452733	97	50	17	25.3731	57	12	2	0	1	6	0.826087	0.0251713	0.0214208	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	lowmap_or_segdup	573738	215722	574	215360	337	362	237	39.5659	442	164	7	0	1	74	0.729373	0.265377	0.156238	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	lowmappability	478912	134453	465	134127	248	326	217	39.9632	386	161	4	0	1	57	0.705667	0.344654	0.184558	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	notdifficult	5121120	4936982	428	4936873	419	109	9	7.62712	128	2	12	0	0	7	0.984615	0.00866851	0.00848643	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	segdups	329069	124676	416	124441	219	235	197	45.6019	314	123	5	0	0	74	0.718535	0.332555	0.175678	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	tandemrepeats_homopolymers	1070690	974084	601	973876	492	208	109	34.3849	245	74	2	0	3	38	0.768025	0.0616609	0.0504943	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	cmrg_genes	25486	21667	9	21655	9	12	0	0	12	0	0	0	1	1	1	0.0415206	0.0415436	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_primary_1_22_X	5866799	5377416	1054	5376910	805	506	249	32.9801	605	169	19	0	3	83	0.781654	0.0195967	0.0149692	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_GL_unplaced	12712	3050	78	3039	0	11	78	87.6404	22	68	1	0	0	10	0.244444	2.49361	0	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_hs37d5_decoy	71864	26198	1248	30881	0	-4683	1248		0	378	3813	0	0	870	0	4.54711	0	34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				34
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	all	5998782	5431265	2384	5435424	806	-4159	1578		636	616	3833	0	3	965	0.507987	0.0438748	0.0148265	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	alldifficult	1836297	1444292	938	1443850	694	442	244	35.5685	527	168	9	0	3	79	0.758273	0.0649032	0.0480428	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	cds	106894	101589	15	101583	12	6	3	33.3333	9	0	0	0	0	3	1	0.0147632	0.0118116	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	chrX_PAR	5642	4624	13	4619	10	5	3	37.5	7	1	0	0	0	2	0.875	0.280354	0.216029	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	gc_lt25_or_gt65	487994	452783	114	452733	97	50	17	25.3731	57	12	2	0	1	6	0.826087	0.0251713	0.0214208	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	lowmap_or_segdup	573738	215722	574	215360	337	362	237	39.5659	442	164	7	0	1	74	0.729373	0.265377	0.156238	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	lowmappability	478912	134453	465	134127	248	326	217	39.9632	386	161	4	0	1	57	0.705667	0.344654	0.184558	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	notdifficult	5121120	4936982	428	4936873	419	109	9	7.62712	128	2	12	0	0	7	0.984615	0.00866851	0.00848643	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	segdups	329069	124676	416	124441	219	235	197	45.6019	314	123	5	0	0	74	0.718535	0.332555	0.175678	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	tandemrepeats_homopolymers	1070690	974084	601	973876	492	208	109	34.3849	245	74	2	0	3	38	0.768025	0.0616609	0.0504943	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	cmrg_genes	25486	21667	9	21655	9	12	0	0	12	0	0	0	1	1	1	0.0415206	0.0415436	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_primary_1_22_X	5866799	5377416	1054	5376910	805	506	249	32.9801	605	169	19	0	3	83	0.781654	0.0195967	0.0149692	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_GL_unplaced	12712	3050	78	3039	0	11	78	87.6404	22	68	1	0	0	10	0.244444	2.49361	0	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_hs37d5_decoy	71864	26196	1251	30881	0	-4685	1251		0	379	3813	0	0	872	0	4.55788	0	55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				55
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	all	5998782	5431172	2504	5435424	806	-4252	1698		636	643	3833	0	3	1058	0.497263	0.046083	0.0148265	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	MHC	10097	9030	17	9030	17	0	0		0	0	0	0	0	0		0.187908	0.187908	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	alldifficult	1836297	1444288	942	1443850	694	438	248	36.1516	527	168	9	0	3	83	0.758273	0.0651799	0.0480428	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	cds	106894	101589	15	101583	12	6	3	33.3333	9	0	0	0	0	3	1	0.0147632	0.0118116	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	chrX_PAR	5642	4624	13	4619	10	5	3	37.5	7	1	0	0	0	2	0.875	0.280354	0.216029	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	gc_lt25_or_gt65	487994	452782	115	452733	97	49	18	26.8657	57	12	2	0	1	7	0.826087	0.0253921	0.0214208	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	lowmap_or_segdup	573738	215720	576	215360	337	360	239	39.8998	442	164	7	0	1	76	0.729373	0.266302	0.156238	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	lowmappability	478912	134453	465	134127	248	326	217	39.9632	386	161	4	0	1	57	0.705667	0.344654	0.184558	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	notdifficult	5121120	4936981	429	4936873	419	108	10	8.47458	128	2	12	0	0	8	0.984615	0.00868877	0.00848643	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	segdups	329069	124674	418	124441	219	233	199	46.0648	314	123	5	0	0	76	0.718535	0.334154	0.175678	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	tandemrepeats_homopolymers	1070690	974081	604	973876	492	205	112	35.3312	245	74	2	0	3	41	0.768025	0.0619687	0.0504943	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	cmrg_genes	25486	21667	9	21655	9	12	0	0	12	0	0	0	1	1	1	0.0415206	0.0415436	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_primary_1_22_X	5866799	5377412	1058	5376910	805	502	253	33.5099	605	169	19	0	3	87	0.781654	0.019671	0.0149692	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_GL_unplaced	12712	3050	78	3039	0	11	78	87.6404	22	68	1	0	0	10	0.244444	2.49361	0	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_hs37d5_decoy	71864	26107	1367	30881	0	-4774	1367		0	406	3813	0	0	961	0	4.97561	0	402
+Lindo300	none	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	read_has_deamination	0	0	0	0	0	0	0		0	0	0	0	0	0				402
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	all	5998732	5405546	2878	5426563	853	-21017	2025		7426	1223	27629	12	18	832	0.858596	0.0532133	0.0157165	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	MHC	10098	9007	22	9016	16	-9	6		1	0	3	1	0	7	1	0.243659	0.177148	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	alldifficult	1836261	1441860	1727	1440630	717	1230	1010	45.0893	3924	550	2225	9	15	484	0.877068	0.119633	0.0497451	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	cds	106915	101573	19	101559	14	14	5	26.3158	55	2	38	0	1	4	0.964912	0.0187023	0.0137832	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	chrX_PAR	5642	4683	89	4602	12	81	77	48.7342	91	71	4	0	0	6	0.561728	1.86505	0.260078	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	gc_lt25_or_gt65	487979	452577	288	452344	106	233	182	43.8554	540	85	209	1	2	100	0.864	0.0635951	0.023428	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	lowmap_or_segdup	573732	214416	1155	213514	346	902	809	47.2823	2891	496	1668	8	4	325	0.853558	0.535786	0.161788	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	lowmappability	478896	133735	907	132537	256	1198	651	35.2082	2401	467	1013	6	3	193	0.837169	0.673638	0.192781	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	notdifficult	5121081	4933634	627	4929501	445	4133	182	4.21784	4846	35	561	5	12	164	0.992829	0.0127071	0.00902647	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	segdups	329072	123635	860	123989	229	-354	631		1408	367	1491	7	2	273	0.793239	0.690791	0.184353	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	tandemrepeats_homopolymers	1070663	972747	1135	972409	513	338	622	64.7917	1745	350	1130	5	11	288	0.832936	0.116544	0.0527278	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	cmrg_genes	25486	21661	17	21610	8	51	9	15	57	5	2	0	1	5	0.919355	0.0784205	0.0370062	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_primary_1_22_X	5866763	5372515	1914	5368256	852	4259	1062	19.9587	7326	552	2545	12	18	540	0.929931	0.0356131	0.0158686	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_GL_unplaced	12711	2684	130	3035	0	-351	130		71	114	406	0	0	16	0.383784	4.61976	0	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	contig_hs37d5_decoy	71855	5907	812	30726	1	-24819	811		0	546	24554	0	0	265	0	12.0851	0.00325447	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM	chm13	read_has_deamination	972737	865020	508	867968	183	-2948	325		1542	207	4367	5	8	131	0.881647	0.0586925	0.0210793	1384
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	all	5998732	5405545	2885	5426563	853	-21018	2032		7432	1223	27629	12	18	839	0.858694	0.0533427	0.0157165	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	MHC	10098	9007	22	9016	16	-9	6		1	0	3	1	0	7	1	0.243659	0.177148	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	alldifficult	1836261	1441859	1731	1440630	717	1229	1014	45.2073	3927	550	2225	9	15	488	0.87715	0.119909	0.0497451	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	cds	106915	101573	19	101559	14	14	5	26.3158	55	2	38	0	1	4	0.964912	0.0187023	0.0137832	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	chrX_PAR	5642	4683	89	4602	12	81	77	48.7342	91	71	4	0	0	6	0.561728	1.86505	0.260078	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	gc_lt25_or_gt65	487979	452578	289	452344	106	234	183	43.8849	542	85	209	1	2	101	0.864434	0.0638156	0.023428	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	lowmap_or_segdup	573732	214413	1159	213514	346	899	813	47.4883	2892	496	1668	8	4	329	0.853601	0.537639	0.161788	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	lowmappability	478896	133733	910	132537	256	1196	654	35.3514	2402	467	1013	6	3	196	0.837226	0.675861	0.192781	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	notdifficult	5121081	4933636	629	4929501	445	4135	184	4.26025	4850	35	561	5	12	166	0.992835	0.0127476	0.00902647	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	segdups	329072	123633	862	123989	229	-356	633		1408	367	1491	7	2	275	0.793239	0.692397	0.184353	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	tandemrepeats_homopolymers	1070663	972746	1137	972409	513	337	624	64.9324	1746	350	1130	5	11	290	0.833015	0.116749	0.0527278	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	cmrg_genes	25486	21661	17	21610	8	51	9	15	57	5	2	0	1	5	0.919355	0.0784205	0.0370062	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_primary_1_22_X	5866763	5372515	1920	5368256	852	4259	1068	20.0488	7332	552	2545	12	18	546	0.929985	0.0357247	0.0158686	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_GL_unplaced	12711	2684	130	3035	0	-351	130		71	114	406	0	0	16	0.383784	4.61976	0	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	contig_hs37d5_decoy	71855	5906	813	30726	1	-24820	812		0	546	24554	0	0	266	0	12.1	0.00325447	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal3	chm13	read_has_deamination	972737	865020	513	867968	183	-2948	330		1547	207	4367	5	8	136	0.881984	0.0592698	0.0210793	1435
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	all	5998732	5405544	2889	5426563	853	-21019	2036		7434	1224	27629	12	18	842	0.858628	0.0534166	0.0157165	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	MHC	10098	9007	22	9016	16	-9	6		1	0	3	1	0	7	1	0.243659	0.177148	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	alldifficult	1836261	1441857	1735	1440630	717	1227	1018	45.3452	3928	551	2225	9	15	491	0.876981	0.120186	0.0497451	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	cds	106915	101573	19	101559	14	14	5	26.3158	55	2	38	0	1	4	0.964912	0.0187023	0.0137832	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	chrX_PAR	5642	4683	89	4602	12	81	77	48.7342	91	71	4	0	0	6	0.561728	1.86505	0.260078	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	gc_lt25_or_gt65	487979	452577	291	452344	106	233	185	44.2584	542	86	209	1	2	102	0.863057	0.0642571	0.023428	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	lowmap_or_segdup	573732	214411	1162	213514	346	897	816	47.6357	2892	497	1668	8	4	331	0.853349	0.539029	0.161788	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	lowmappability	478896	133733	911	132537	256	1196	655	35.3863	2402	468	1013	6	3	196	0.836934	0.676599	0.192781	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	notdifficult	5121081	4933637	630	4929501	445	4136	185	4.28142	4852	35	561	5	12	167	0.992838	0.0127679	0.00902647	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	segdups	329072	123631	864	123989	229	-358	635		1408	367	1491	7	2	277	0.793239	0.694004	0.184353	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	tandemrepeats_homopolymers	1070663	972745	1140	972409	513	336	627	65.109	1747	351	1130	5	11	292	0.832698	0.117057	0.0527278	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	cmrg_genes	25486	21661	17	21610	8	51	9	15	57	5	2	0	1	5	0.919355	0.0784205	0.0370062	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_primary_1_22_X	5866763	5372514	1924	5368256	852	4258	1072	20.1126	7334	553	2545	12	18	549	0.929885	0.0357991	0.0158686	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_GL_unplaced	12711	2684	130	3035	0	-351	130		71	114	406	0	0	16	0.383784	4.61976	0	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	contig_hs37d5_decoy	71855	5906	813	30726	1	-24820	812		0	546	24554	0	0	266	0	12.1	0.00325447	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_terminal5	chm13	read_has_deamination	972737	865021	514	867968	183	-2947	331		1549	207	4367	5	8	137	0.882118	0.0593852	0.0210793	1460
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	all	5998732	5405494	2975	5426563	853	-21069	2122		7462	1232	27629	12	20	922	0.858293	0.0550063	0.0157165	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	MHC	10098	9006	24	9016	16	-10	8		2	0	3	1	0	9	1	0.265781	0.177148	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	alldifficult	1836261	1441820	1786	1440630	717	1190	1069	47.3218	3938	555	2225	9	16	539	0.876475	0.123718	0.0497451	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	cds	106915	101573	19	101559	14	14	5	26.3158	55	2	38	0	1	4	0.964912	0.0187023	0.0137832	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	chrX_PAR	5642	4682	90	4602	12	80	78	49.3671	91	71	4	0	0	7	0.561728	1.886	0.260078	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	gc_lt25_or_gt65	487979	452573	300	452344	106	229	194	45.8629	546	87	209	1	2	110	0.862559	0.0662437	0.023428	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	lowmap_or_segdup	573732	214386	1193	213514	346	872	847	49.2728	2896	499	1668	8	5	361	0.853019	0.553393	0.161788	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	lowmappability	478896	133721	927	132537	256	1184	671	36.1725	2404	470	1013	6	3	210	0.836465	0.688462	0.192781	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	notdifficult	5121081	4933634	657	4929501	445	4133	212	4.87917	4874	37	561	5	13	193	0.992466	0.013315	0.00902647	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	segdups	329072	123613	886	123989	229	-376	657		1411	368	1491	7	3	299	0.793142	0.711652	0.184353	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	tandemrepeats_homopolymers	1070663	972722	1173	972409	513	313	660	67.8314	1753	355	1130	5	11	321	0.831594	0.120444	0.0527278	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	cmrg_genes	25486	21661	17	21610	8	51	9	15	57	5	2	0	1	5	0.919355	0.0784205	0.0370062	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_primary_1_22_X	5866763	5372484	1986	5368256	852	4228	1134	21.1488	7362	557	2545	12	20	609	0.929663	0.0369525	0.0158686	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_GL_unplaced	12711	2684	130	3035	0	-351	130		71	114	406	0	0	16	0.383784	4.61976	0	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	contig_hs37d5_decoy	71855	5886	837	30726	1	-24840	836		0	550	24554	0	0	286	0	12.4498	0.00325447	1711
+Lindo300	user	hs37d5	damage_edit_distance	chm13_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	chm13	read_has_deamination	972737	865020	528	867968	183	-2948	345		1562	207	4367	5	10	153	0.882985	0.0610018	0.0210793	1711
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	all	5998732	5408268	6120	5426563	853	-18295	5267		9624	3378	26015	15	22	1926	0.740194	0.113032	0.0157165	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	MHC	10098	8966	30	9016	16	-50	14		16	15	61	6	0	5	0.516129	0.333482	0.177148	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	alldifficult	1836261	1444092	3554	1440630	717	3462	2837	45.0389	6126	2251	2066	12	20	618	0.731288	0.245502	0.0497451	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	cds	106915	101620	51	101559	14	61	37	37.7551	112	32	45	1	2	8	0.777778	0.0501618	0.0137832	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	chrX_PAR	5642	4217	81	4602	12	-385	69		98	68	479	3	1	5	0.590361	1.8846	0.260078	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	gc_lt25_or_gt65	487979	452697	465	452344	106	353	359	50.4213	715	256	258	1	3	107	0.736354	0.102612	0.023428	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	lowmap_or_segdup	573732	216643	2961	213514	346	3129	2615	45.5258	5072	2192	1508	12	12	447	0.698238	1.34834	0.161788	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	lowmappability	478896	136221	2739	132537	256	3684	2483	40.2627	4585	2153	565	6	10	346	0.680469	1.97107	0.192781	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	notdifficult	5121081	4933418	656	4929501	445	3917	211	5.11143	5022	47	937	4	9	177	0.990728	0.0132953	0.00902647	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	segdups	329072	125528	2580	123989	229	1539	2351	60.437	3272	1995	1366	11	7	374	0.621227	2.01393	0.184353	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	tandemrepeats_homopolymers	1070663	973220	1512	972409	513	811	999	55.1934	2153	688	1025	6	13	330	0.757832	0.15512	0.0527278	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	cmrg_genes	25486	21677	29	21610	8	67	21	23.8636	71	17	0	0	2	6	0.806818	0.133604	0.0370062	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_primary_1_22_X	5866763	5374591	3727	5368256	852	6335	2875	31.2161	9522	2240	2537	15	22	672	0.809556	0.0692968	0.0158686	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_GL_unplaced	12711	1177	289	3035	0	-1858	289		0	202	1771	0	0	87	0	19.7135	0	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	contig_hs37d5_decoy	71855	8095	2070	30726	1	-22631	2069		0	910	21472	0	0	1159	0	20.364	0.00325447	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM	cn1	read_has_deamination	972737	865430	989	867968	183	-2538	806		1894	572	4194	4	6	244	0.768045	0.114148	0.0210793	1387
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	all	5998732	5408250	6158	5426563	853	-18313	5305		9629	3393	26015	15	22	1949	0.739441	0.113734	0.0157165	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	MHC	10098	8966	30	9016	16	-50	14		16	15	61	6	0	5	0.516129	0.333482	0.177148	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	alldifficult	1836261	1444092	3561	1440630	717	3462	2844	45.0999	6129	2255	2066	12	20	621	0.731035	0.245984	0.0497451	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	cds	106915	101619	52	101559	14	60	38	38.7755	112	32	45	1	2	9	0.777778	0.0511454	0.0137832	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	chrX_PAR	5642	4217	81	4602	12	-385	69		98	68	479	3	1	5	0.590361	1.8846	0.260078	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	gc_lt25_or_gt65	487979	452698	467	452344	106	354	361	50.4895	717	257	258	1	3	108	0.73614	0.103053	0.023428	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	lowmap_or_segdup	573732	216641	2968	213514	346	3127	2622	45.6079	5073	2196	1508	12	12	450	0.697895	1.35149	0.161788	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	lowmappability	478896	136221	2744	132537	256	3684	2488	40.3111	4586	2157	565	6	10	347	0.680113	1.9746	0.192781	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	notdifficult	5121081	4933419	658	4929501	445	3918	213	5.15614	5025	47	937	4	9	179	0.990733	0.0133358	0.00902647	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	segdups	329072	125526	2584	123989	229	1537	2355	60.5087	3272	1997	1366	11	7	376	0.620991	2.01702	0.184353	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	tandemrepeats_homopolymers	1070663	973220	1515	972409	513	811	1002	55.2675	2154	690	1025	6	13	331	0.757384	0.155427	0.0527278	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	cmrg_genes	25486	21677	29	21610	8	67	21	23.8636	71	17	0	0	2	6	0.806818	0.133604	0.0370062	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_primary_1_22_X	5866763	5374591	3736	5368256	852	6335	2884	31.2832	9527	2244	2537	15	22	677	0.809362	0.069464	0.0158686	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_GL_unplaced	12711	1177	289	3035	0	-1858	289		0	202	1771	0	0	87	0	19.7135	0	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	contig_hs37d5_decoy	71855	8077	2099	30726	1	-22649	2098		0	921	21472	0	0	1177	0	20.627	0.00325447	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal3	cn1	read_has_deamination	972737	865422	1011	867968	183	-2546	828		1898	582	4194	4	6	256	0.765323	0.116685	0.0210793	1466
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	all	5998732	5408246	6169	5426563	853	-18317	5316		9633	3396	26015	15	22	1957	0.739351	0.113937	0.0157165	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	MHC	10098	8966	30	9016	16	-50	14		16	15	61	6	0	5	0.516129	0.333482	0.177148	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	alldifficult	1836261	1444092	3564	1440630	717	3462	2847	45.126	6132	2255	2066	12	20	624	0.731132	0.246191	0.0497451	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	cds	106915	101619	52	101559	14	60	38	38.7755	112	32	45	1	2	9	0.777778	0.0511454	0.0137832	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	chrX_PAR	5642	4217	81	4602	12	-385	69		98	68	479	3	1	5	0.590361	1.8846	0.260078	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	gc_lt25_or_gt65	487979	452697	468	452344	106	353	362	50.6294	717	257	258	1	3	109	0.73614	0.103274	0.023428	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	lowmap_or_segdup	573732	216639	2970	213514	346	3125	2624	45.6427	5073	2196	1508	12	12	452	0.697895	1.3524	0.161788	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	lowmappability	478896	136221	2744	132537	256	3684	2488	40.3111	4586	2157	565	6	10	347	0.680113	1.9746	0.192781	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	notdifficult	5121081	4933422	659	4929501	445	3921	214	5.17533	5029	47	937	4	9	180	0.990741	0.0133561	0.00902647	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	segdups	329072	125524	2586	123989	229	1535	2357	60.5601	3272	1997	1366	11	7	378	0.620991	2.01858	0.184353	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	tandemrepeats_homopolymers	1070663	973221	1517	972409	513	812	1004	55.2863	2157	690	1025	6	13	333	0.75764	0.155632	0.0527278	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	cmrg_genes	25486	21677	29	21610	8	67	21	23.8636	71	17	0	0	2	6	0.806818	0.133604	0.0370062	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_primary_1_22_X	5866763	5374592	3739	5368256	852	6336	2887	31.3022	9531	2244	2537	15	22	680	0.809427	0.0695197	0.0158686	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_GL_unplaced	12711	1177	289	3035	0	-1858	289		0	202	1771	0	0	87	0	19.7135	0	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	contig_hs37d5_decoy	71855	8072	2107	30726	1	-22654	2106		0	924	21472	0	0	1182	0	20.6995	0.00325447	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_terminal5	cn1	read_has_deamination	972737	865423	1014	867968	183	-2545	831		1902	582	4194	4	6	259	0.7657	0.117031	0.0210793	1496
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	all	5998732	5408025	6515	5426563	853	-18538	5662		9658	3496	26015	15	25	2206	0.734225	0.120324	0.0157165	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	MHC	10098	8967	30	9016	16	-49	14		17	15	61	6	0	5	0.53125	0.333444	0.177148	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	alldifficult	1836261	1444050	3624	1440630	717	3420	2907	45.9459	6142	2263	2066	12	22	678	0.730756	0.250333	0.0497451	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	cds	106915	101618	53	101559	14	59	39	39.7959	112	32	45	1	2	10	0.777778	0.0521289	0.0137832	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	chrX_PAR	5642	4217	81	4602	12	-385	69		98	68	479	3	1	5	0.590361	1.8846	0.260078	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	gc_lt25_or_gt65	487979	452685	483	452344	106	341	377	52.507	719	258	258	1	3	123	0.735926	0.106583	0.023428	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	lowmap_or_segdup	573732	216617	3006	213514	346	3103	2660	46.1565	5079	2204	1508	12	14	482	0.697377	1.36871	0.161788	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	lowmappability	478896	136209	2769	132537	256	3672	2513	40.6306	4591	2165	565	6	10	364	0.679544	1.9924	0.192781	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	notdifficult	5121081	4933412	687	4929501	445	3911	242	5.82711	5047	47	937	4	10	209	0.990773	0.0139235	0.00902647	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	segdups	329072	125506	2614	123989	229	1517	2385	61.1225	3275	2004	1366	11	9	401	0.620383	2.04027	0.184353	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	tandemrepeats_homopolymers	1070663	973191	1555	972409	513	782	1042	57.1272	2160	695	1025	6	13	366	0.756567	0.159529	0.0527278	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	cmrg_genes	25486	21677	29	21610	8	67	21	23.8636	71	17	0	0	2	6	0.806818	0.133604	0.0370062	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_primary_1_22_X	5866763	5374553	3811	5368256	852	6297	2959	31.9685	9556	2252	2537	15	25	747	0.809282	0.070858	0.0158686	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_GL_unplaced	12711	1164	303	3035	0	-1871	303		0	203	1771	0	0	100	0	20.6544	0	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	contig_hs37d5_decoy	71855	7903	2367	30726	1	-22823	2366		0	1015	21472	0	0	1351	0	23.0477	0.00325447	2020
+Lindo300	user	hs37d5	damage_edit_distance	cn1_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	cn1	read_has_deamination	972737	865369	1101	867968	183	-2599	918		1912	605	4194	4	8	325	0.759634	0.127067	0.0210793	2020
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	all	5998732	5422464	2400	5426563	853	-4099	1547		634	614	3800	0	3	936	0.508013	0.0442407	0.0157165	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	alldifficult	1836261	1441069	959	1440630	717	439	242	35.536	522	166	7	0	3	79	0.758721	0.0665036	0.0497451	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	cds	106915	101565	17	101559	14	6	3	33.3333	9	0	0	0	0	3	1	0.0167352	0.0137832	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	chrX_PAR	5642	4607	15	4602	12	5	3	37.5	7	1	0	0	0	2	0.875	0.324535	0.260078	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	gc_lt25_or_gt65	487979	452395	123	452344	106	51	17	25	57	12	1	0	1	6	0.826087	0.0271812	0.023428	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	lowmap_or_segdup	573732	213877	580	213514	346	363	234	39.196	440	162	5	0	1	73	0.730897	0.27045	0.161788	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	lowmappability	478896	132859	469	132537	256	322	213	39.8131	379	159	3	0	1	55	0.704461	0.351764	0.192781	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	notdifficult	5121081	4929612	455	4929501	445	111	10	8.26446	126	3	8	0	0	7	0.976744	0.00922908	0.00902647	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	segdups	329072	124230	423	123989	229	241	194	44.5977	318	121	4	0	0	73	0.724374	0.339342	0.184353	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	tandemrepeats_homopolymers	1070663	972618	619	972409	513	209	106	33.6508	244	72	1	0	3	37	0.772152	0.0636022	0.0527278	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	cmrg_genes	25486	21623	8	21610	8	13	0	0	13	0	0	0	1	1	1	0.036984	0.0370062	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_primary_1_22_X	5866763	5368767	1100	5368256	852	511	248	32.6746	604	168	13	0	3	83	0.782383	0.0204847	0.0158686	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_GL_unplaced	12711	3044	79	3035	0	9	79	89.7727	21	68	1	0	0	11	0.235955	2.52962	0	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	contig_hs37d5_decoy	71855	26098	1221	30726	1	-4628	1220		0	378	3786	0	0	842	0	4.46942	0.00325447	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM	grch38	read_has_deamination	972737	867354	431	867968	183	-614	248		119	113	598	0	0	135	0.512931	0.0496667	0.0210793	1744
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	all	5998732	5422456	2413	5426563	853	-4107	1560		634	619	3800	0	3	944	0.505986	0.0444803	0.0157165	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	alldifficult	1836261	1441068	960	1440630	717	438	243	35.6828	522	166	7	0	3	80	0.758721	0.0665729	0.0497451	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	cds	106915	101565	17	101559	14	6	3	33.3333	9	0	0	0	0	3	1	0.0167352	0.0137832	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	chrX_PAR	5642	4607	15	4602	12	5	3	37.5	7	1	0	0	0	2	0.875	0.324535	0.260078	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	gc_lt25_or_gt65	487979	452395	123	452344	106	51	17	25	57	12	1	0	1	6	0.826087	0.0271812	0.023428	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	lowmap_or_segdup	573732	213876	581	213514	346	362	235	39.3635	440	162	5	0	1	74	0.730897	0.270917	0.161788	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	lowmappability	478896	132859	469	132537	256	322	213	39.8131	379	159	3	0	1	55	0.704461	0.351764	0.192781	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	notdifficult	5121081	4929612	455	4929501	445	111	10	8.26446	126	3	8	0	0	7	0.976744	0.00922908	0.00902647	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	segdups	329072	124229	424	123989	229	240	195	44.8276	318	121	4	0	0	74	0.724374	0.340144	0.184353	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	tandemrepeats_homopolymers	1070663	972617	620	972409	513	208	107	33.9683	244	72	1	0	3	38	0.772152	0.0637049	0.0527278	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	cmrg_genes	25486	21623	8	21610	8	13	0	0	13	0	0	0	1	1	1	0.036984	0.0370062	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_primary_1_22_X	5866763	5368766	1101	5368256	852	510	249	32.8063	604	168	13	0	3	84	0.782383	0.0205033	0.0158686	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_GL_unplaced	12711	3044	79	3035	0	9	79	89.7727	21	68	1	0	0	11	0.235955	2.52962	0	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	contig_hs37d5_decoy	71855	26091	1233	30726	1	-4635	1232		0	383	3786	0	0	849	0	4.51252	0.00325447	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal3	grch38	read_has_deamination	972737	867348	439	867968	183	-620	256		119	115	598	0	0	141	0.508547	0.0505885	0.0210793	1847
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	all	5998732	5422454	2419	5426563	853	-4109	1566		635	622	3800	0	3	947	0.505171	0.0445909	0.0157165	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	alldifficult	1836261	1441069	960	1440630	717	439	243	35.6305	523	166	7	0	3	80	0.759071	0.0665729	0.0497451	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	cds	106915	101565	17	101559	14	6	3	33.3333	9	0	0	0	0	3	1	0.0167352	0.0137832	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	chrX_PAR	5642	4607	15	4602	12	5	3	37.5	7	1	0	0	0	2	0.875	0.324535	0.260078	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	gc_lt25_or_gt65	487979	452395	123	452344	106	51	17	25	57	12	1	0	1	6	0.826087	0.0271812	0.023428	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	lowmap_or_segdup	573732	213876	581	213514	346	362	235	39.3635	440	162	5	0	1	74	0.730897	0.270917	0.161788	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	lowmappability	478896	132859	469	132537	256	322	213	39.8131	379	159	3	0	1	55	0.704461	0.351764	0.192781	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	notdifficult	5121081	4929613	455	4929501	445	112	10	8.19672	127	3	8	0	0	7	0.976923	0.00922908	0.00902647	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	segdups	329072	124229	424	123989	229	240	195	44.8276	318	121	4	0	0	74	0.724374	0.340144	0.184353	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	tandemrepeats_homopolymers	1070663	972618	620	972409	513	209	107	33.8608	245	72	1	0	3	38	0.772871	0.0637049	0.0527278	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	cmrg_genes	25486	21623	8	21610	8	13	0	0	13	0	0	0	1	1	1	0.036984	0.0370062	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_primary_1_22_X	5866763	5368767	1101	5368256	852	511	249	32.7632	605	168	13	0	3	84	0.782665	0.0205033	0.0158686	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_GL_unplaced	12711	3044	79	3035	0	9	79	89.7727	21	68	1	0	0	11	0.235955	2.52962	0	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	contig_hs37d5_decoy	71855	26088	1239	30726	1	-4638	1238		0	386	3786	0	0	852	0	4.53398	0.00325447	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_terminal5	grch38	read_has_deamination	972737	867347	443	867968	183	-621	260		120	117	598	0	0	143	0.506329	0.0510492	0.0210793	1893
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	all	5998732	5422380	2519	5426563	853	-4183	1666		636	647	3800	0	3	1022	0.495713	0.046434	0.0157165	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	MHC	10098	9016	16	9016	16	0	0		0	0	0	0	0	0		0.177148	0.177148	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	alldifficult	1836261	1441066	965	1440630	717	436	248	36.2573	524	167	7	0	3	84	0.758321	0.0669195	0.0497451	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	cds	106915	101565	17	101559	14	6	3	33.3333	9	0	0	0	0	3	1	0.0167352	0.0137832	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	chrX_PAR	5642	4607	15	4602	12	5	3	37.5	7	1	0	0	0	2	0.875	0.324535	0.260078	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	gc_lt25_or_gt65	487979	452392	126	452344	106	48	20	29.4118	57	12	1	0	1	9	0.826087	0.0278442	0.023428	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	lowmap_or_segdup	573732	213873	585	213514	346	359	239	39.9666	440	163	5	0	1	77	0.729685	0.272781	0.161788	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	lowmappability	478896	132858	471	132537	256	321	215	40.1119	379	160	3	0	1	56	0.703154	0.353261	0.192781	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	notdifficult	5121081	4929614	455	4929501	445	113	10	8.13008	128	3	8	0	0	7	0.977099	0.00922908	0.00902647	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	segdups	329072	124226	428	123989	229	237	199	45.6422	318	122	4	0	0	77	0.722727	0.34335	0.184353	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	tandemrepeats_homopolymers	1070663	972617	623	972409	513	208	110	34.5912	246	73	1	0	3	40	0.77116	0.064013	0.0527278	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	cmrg_genes	25486	21623	8	21610	8	13	0	0	13	0	0	0	1	1	1	0.036984	0.0370062	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_primary_1_22_X	5866763	5368764	1106	5368256	852	508	254	33.3333	606	169	13	0	3	88	0.781935	0.0205964	0.0158686	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_GL_unplaced	12711	3044	79	3035	0	9	79	89.7727	21	68	1	0	0	11	0.235955	2.52962	0	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	contig_hs37d5_decoy	71855	26017	1334	30726	1	-4709	1333		0	410	3786	0	0	923	0	4.87734	0.00325447	2312
+Lindo300	user	hs37d5	damage_edit_distance	grch38_to_hs37d5_mq25_hd5_NM_excl_all_CT_GA	grch38	read_has_deamination	972737	867331	462	867968	183	-637	279		120	120	598	0	0	159	0.5	0.0532385	0.0210793	2312

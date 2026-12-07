@@ -11,5 +11,6 @@
 | `mhc/` | reads and mismatches in the MHC, HLA genes, lift without the deferral rule, *HLA-DQA1* | `tables/mhc/` |
 | `pipeline_survey/` | support for T2T references in ancient-DNA pipelines | tables in the directory itself |
 | `review_checks/` | read-level tests of an external critique (lift yield, duplicates in divergence, seed length) | `review_checks/tables/` |
+| `revision/` | referee revision, December 2026, tracks B-G: ancestry controls, lift controls, reference bias, CN1 chains and deferral regions, paralogue screen, sensitivity analyses (index in `revision/README.md`) | `revision/<track>/tables/` |
 
 Each directory has a `README.md` (methods as run), a `RESULTS.md` (findings, including null and negative results) and its code. All tracks start from the BAMs produced by `scripts/run_full.py`.

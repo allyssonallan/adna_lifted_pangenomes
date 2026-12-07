@@ -1,0 +1,10 @@
+rsid	ancestral	derived	grch38_pos	grch38_base	grch38_carries	hs37d5_pos	hs37d5_base	hs37d5_carries	chm13_pos	chm13_base	chm13_carries	cn1_pos	cn1_base	cn1_carries	grch38_feature
+rs9272426	A	G	chr6:32637412	A	ancestral	6:32605189	A	ancestral	chr6:32466427	G	derived	chr6:32698137	A	ancestral	5'UTR
+rs3207966	G	A	chr6:32637420	G	ancestral	6:32605197	G	ancestral	chr6:32466435	A	derived	chr6:32698145	G	ancestral	5'UTR
+rs3187964	G	C	chr6:32637430	C	derived	6:32605207	C	derived	chr6:32466445	G	ancestral	chr6:32698155	C	derived	5'UTR
+rs1047985	G	A	chr6:32637439	G	ancestral	6:32605216	G	ancestral	chr6:32466454	A	derived	chr6:32698164	G	ancestral	5'UTR
+rs1047989	C	A	chr6:32637480	C	ancestral	6:32605257	C	ancestral	chr6:32466495	A	derived	chr6:32698205	C	ancestral	exon1_CDS
+rs1047993	C	T	chr6:32637494	C	ancestral	6:32605271	C	ancestral	chr6:32466509	T	derived	chr6:32698219	C	ancestral	exon1_CDS
+rs10093	G	C	chr6:32641396	C	derived	6:32609173	C	derived	chr6:32470461	C	derived	chr6:32702129	C	derived	exon2_CDS
+rs1129765	T	C	chr6:32641404	C	derived	6:32609181	C	derived	chr6:32470469	C	derived	chr6:32702137	C	derived	exon2_CDS
+rs1142323	A	G	chr6:32641415	A	ancestral	6:32609192	A	ancestral	chr6:32470480	G	derived	chr6:32702148	A	ancestral	exon2_CDS
