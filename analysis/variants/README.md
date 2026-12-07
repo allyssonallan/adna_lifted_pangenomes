@@ -1,8 +1,5 @@
 # analysis/variants/ — Variant calls
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 **Question.** How do call sets differ between direct mapping and the lifted arms, between CHM13-native and GRCh37 calls?
 
 **Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `var_*.tsv` (10 of them are in `tables/var/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/DRYAD.md`), and `RESULTS.md` in this directory. **Environments.** `leviosam` (bcftools, VEP) and `python` (`envs/`). **Code.** `code/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.
@@ -70,8 +67,7 @@ Validation of the port (no change of result):
 
 ### 5. Part D — paralogue-artefact loci (`code/var_25_site_pileup.py`, `var_35_paralogue_site_read_origin.py`)
 
-The ClinVar panel and the follow-up of earlier health-related findings were removed from the study in December 2026.
-Two loci are kept as examples of reference-created paralogue artefacts: *CFH* (GRCh37 1:196716319 and 1:196716337) and
+Two loci serve as examples of reference-created paralogue artefacts: *CFH* (GRCh37 1:196716319 and 1:196716337) and
 *KRT14* (GRCh37 17:39739599), with all-allele read counts per arm (`var_25_site_pileup.py`, same read filters as the caller)
 and the read origin of the CHM13-native calls (`var_35_paralogue_site_read_origin.py`: reads covering the sites in the CHM13
 calling BAMs, split by allele, looked up by name in the hs37d5 direct BAMs and assigned to GENCODE gene loci; aggregate

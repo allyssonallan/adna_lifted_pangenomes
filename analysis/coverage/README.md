@@ -1,8 +1,5 @@
 # analysis/coverage/ — Breadth and depth of coverage by reference and lift route
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 **Question.** What is the performance of a new reference in breadth and depth between the builds? Follow-up: sensitivity to the duplicate-removal rule, and the cause of the chrX PAR and chrY losses after lifting.
 
 **Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `cov_*.tsv` (14 of them are in `tables/cov/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/DRYAD.md`), and `RESULTS.md` in this directory. **Environments.** `leviosam` (samtools, mosdepth, bedtools) and `python` (`envs/`). **Code.** `code/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.

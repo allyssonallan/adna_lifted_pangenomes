@@ -1,8 +1,5 @@
 # Data from: An East Asian telomere-to-telomere reference genome and damage-aware lift-over for ancient Indigenous American DNA
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Derived data for the reproduction of the levioSAM2 experiments under ancient-DNA conditions. The deposit holds the files that cannot be regenerated bit for bit from public inputs with the code alone: lift-over chains built for this study, the region resource pack assembled from third-party releases, and the complete set of result tables. Code: https://github.com/allyssonallan/adna_lifted_pangenomes [archived release DOI to be added]. Article: [citation and DOI to be added].
 
 ## Why these files are deposited

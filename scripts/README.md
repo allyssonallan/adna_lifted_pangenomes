@@ -1,8 +1,5 @@
 # scripts/ — core pipeline (mapping, lift-over, QC, comparison, variant calling)
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 These are the scripts as they were run, with one change: absolute paths of the original machine were replaced by the environment variables `LEVIOSAM2_ADNA_ROOT` and `CONDA_ENVS_DIR` (`config/config.env`). Every script changes to the directory above `scripts/` and reads and writes `refs/`, `chains/`, `chains_full/`, `annot/`, `full/` and `results/` there. Conda environment: `leviosam` (mapping, lift, calling) and `adnaqc` (DamageProfiler, mapDamage, ANGSD); see `envs/`.
 
 ## Order of use

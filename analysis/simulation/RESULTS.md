@@ -1,8 +1,5 @@
 # Simulation track — results (`sim_RESULTS.md`)
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 All numbers are read from the tables named in brackets. Methods, commands and deviations: `sim_METHODS.md`. Primary simulator: gargammel 1.1.4; cross-check: the project's own simulator/ancientiser. Mapping: `bwa aln -l 32 -n 0.01 -o 2` + samse; lift: project wrapper `04_leviosam2_adna.sh` (mapq:25 + hdist:5, deferred reads from the direct target BAM).
 
 ## Summary

@@ -1,8 +1,5 @@
 # Full run (Nov 30 – Dec 1 2026): CN1 vs CHM13 vs GRCh38 vs GRCh37 on the raw American aDNA libraries
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 ## Inputs — only raw reads from `adna_clinical/raw`
 All 238 FASTQs in `raw/` were audited (`results/audit/raw_fastq_audit.tsv`: hs37d5 placement of the first reads, coordinate order, unmapped fraction; `raw_fastq_duplicates.tsv`: read-set overlap).
 * **Primary set (raw reads, 24 libraries, 2.19 billion trimmed reads):** 23 PRJNA288803 Lindo 2016 ancient exomes (Prince Rupert Harbour; 300 = SRR5031485, the raw run — its duplicate SRR6973855 is a sorted export) and PRJEB9733 Enoque65 (3 runs, submitted as FASTQ).

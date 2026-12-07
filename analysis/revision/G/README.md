@@ -19,7 +19,7 @@
 | T01 | `19_qc_summary.py` on the original QC folder (symlinked into `work/qc_old`) | identical to `tables/existing/adna_qc__adna_qc_summary.tsv` (26 x 20 cells) |
 | T02, T04, T25 | `15_pool_compare.py` on the original per-library outputs (`work/full_old`) | pooled_yield, pooled_newseq, pooled_paired, pooled_damage, summary_cohort, summary_per_sample byte-identical |
 | T03 | per-read arrays from `scripts/G20_extract_clip.py` (my extractor), then the original `join_div.py` | Lindo125 and Enoque65: every value identical to wb/T03 at the printed precision. On Lindo125 cn1 group 5, G20 reproduces every field of the original `extract.py` exactly (129,774 reads) |
-| T14–T17 | copied `var_20_compare_arms.py` (ClinVar flag removed) + `var_22_contig_scope.py` on the original genotype tables (`work/var_all`) | `var_arm_site_summary_by_contig_scope`, `var_private_sites_by_contig_class`, `var_library_paired_stats_primary_chromosomes`, `var_arm_pairwise` byte-identical |
+| T14–T17 | copied `var_20_compare_arms.py` + `var_22_contig_scope.py` on the original genotype tables (`work/var_all`) | `var_arm_site_summary_by_contig_scope`, `var_private_sites_by_contig_class`, `var_library_paired_stats_primary_chromosomes`, `var_arm_pairwise` byte-identical |
 
 ## Steps and commands
 ### 1. Enoque65 re-mapping and lifts (`scripts/G01_split_chunks.sh`, `G02_map_lift.sh`, `G03_restart_split_map.sh`)
@@ -32,7 +32,7 @@
 `10_full_compare.py` -> `15_pool_compare.py` (other 25 libraries symlinked from the original outputs) -> T02, T04, T25. `16_adna_qc.sh`, `16b_damage_fixup.sh`, `17_mt_contamination.py`, ANGSD chrX contamination, idxstats sex, then `19_qc_summary.py` -> T01. G20/G21 arrays + `join_div.py` -> T03 rows. Note that preseq was not installed in the original run either (`preseq: command not found` in its log), so no complexity extrapolation is made in either run.
 
 ### 3. Transversion-only variant comparisons (`scripts/G10_tv_filter.py`; `work/tv/code/var_20_compare_arms.py`, `var_22_contig_scope.py`)
-The per-genotype QC tables of the six arms (original `vc/<arm>/<arm>.genotypes.filtered.tsv.gz`) are restricted to biallelic transversion SNVs. The original pass flags are unchanged, so tiers and QC are as published. The comparison scripts are then rerun unchanged except that the health-related ClinVar panel flag is removed.
+The per-genotype QC tables of the six arms (original `vc/<arm>/<arm>.genotypes.filtered.tsv.gz`) are restricted to biallelic transversion SNVs. The original pass flags are unchanged, so tiers and QC are as published. The comparison scripts are then rerun unchanged.
 
 ### 4. 10-bp clip sensitivity
 - Divergence (T03 metric): `G20_extract_clip.py` stores, next to the T03 fields, damage-type mismatches, other mismatches and indels counted only at query positions 10..L-11. `G21_drive_extract.py` covers 24 libraries x 4 direct arms on the paper BAMs (576 tasks, 55 GB of arrays). `G22_join_clip.py` gives T03-style relative differences with the 1-Mb block bootstrap, for clip 0 and clip 10, on all shared reads and after 5′ deduplication on hs37d5.

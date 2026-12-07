@@ -1,8 +1,5 @@
 # levioSAM2 for ancient DNA: reference choice and loci missing from GRCh37
 
-
-> Health-related analyses (ClinVar panel, carrier counts, follow-up of earlier health-related findings) were removed from this study in December 2026; the study makes no health-related inference.
-
 Pilot of the levioSAM2 lift-over workflow (Chen et al. 2024, *Nat Methods*, 10.1038/s41592-023-02069-6) on ancient American DNA from this project. Sources: github.com/milkschen/leviosam2 (v0.5.0, bioconda) and github.com/milkschen/levioSAM2-experiments (chains and BED resources). Two T2T source genomes were tested: **T2T-CHM13v2.0** and **T2T-CN1 v1.0.1** (Han Chinese diploid T2T genome, Yang et al. 2023 *Cell Research*, github.com/T2T-CN1/CN1).
 
 The reasoning on reference choice (cohort studies, Heng Li's 2017 post, nf-core/eager, levioSAM2) is in `docs/REFERENCE_CHOICE.md`.
