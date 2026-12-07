@@ -179,7 +179,7 @@ is not consistent with alternate-allele reads being preferentially deferred.
   pairs only.
 * **Repository issue found (not changed):** `adna_lifted_pangenomes/analysis/variants/code/var_20_compare_arms.py` in the
   repository is truncated at line 62 (the workspace copy that produced T15 has 226 lines, including the genotype
-  concordance block). T15 was rebuilt from the workspace logic. Track A/H should restore the full file.
+  concordance block). T15 was rebuilt from the workspace logic. Track A/H should restore the full file. Restored in commit 42993bf (December 2026).
 
 ## Restart log (5 December 2026)
 

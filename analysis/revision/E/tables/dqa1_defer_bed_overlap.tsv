@@ -14,3 +14,9 @@ grch38	CN1-specific, self-built chain	nine sites	9	0	0.0
 grch38	CN1-specific, official chain	DQA1 exons +-100 bp	2541	0	0.0
 grch38	CN1-specific, official chain	DQA1 CDS (MANE)	765	0	0.0
 grch38	CN1-specific, official chain	nine sites	9	0	0.0
+hs37d5	current (CHM13-derived, shipped)	DQA1 CDS (MANE, projected)	765	762	0.9961
+hs37d5	current (CHM13-derived, shipped)	nine sites	9	9	1.0
+hs37d5	rebuilt CHM13 (this track)	DQA1 CDS (MANE, projected)	765	81	0.1059
+hs37d5	rebuilt CHM13 (this track)	nine sites	9	0	0.0
+hs37d5	CN1-specific, self-built chain	DQA1 CDS (MANE, projected)	765	0	0.0
+hs37d5	CN1-specific, self-built chain	nine sites	9	0	0.0

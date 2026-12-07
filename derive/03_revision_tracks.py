@@ -6,14 +6,15 @@ analysis/revision/README.md). Runs after derive/01_derive_tables_and_numbers.py:
 numbers/N_all.json, appends sheets to wb/ (numbered after the existing ones; key tab_<name>) and copies the track
 plots into fig/ as Supplementary Figs 13-17.
 """
-import json, os, shutil
+import json, math, os, shutil
 import pandas as pd
 
 N = json.load(open('numbers/N_all.json'))
 A = 'analysis/revision/'
 def rd(p, **k): return pd.read_csv(A + p, sep='\t', **k)
 def pct(x, d=2, sign=True): return (f"{x:+.{d}f}" if sign else f"{x:.{d}f}").replace('-', '−')   # as in derive/01
-def num(x): return f"{int(round(x)):,}".replace("-", "\u2212")
+def num(x):                                                       # half away from zero (812.5 -> 813)
+    v = int(math.floor(abs(x) + 0.5)) * (1 if x >= 0 else -1); return f"{v:,}".replace("-", "\u2212")
 
 idx = pd.read_csv('wb/_index.tsv', sep='\t')
 def add(name, df, desc, src):
@@ -70,7 +71,7 @@ add('anc_interaction_test', it, 'Pre-specified interaction test: East Asian (CN1
 # pct(x, d=2, sign=True), num(x), add(name, df, desc, src), N. Simulated profile names: 'user' = exome-like (Lindo300).
 import os
 def _fi(x): return num(int(x))                                                   # 4,133 / −153,316
-def _fs(x): x = int(x); return ('+' if x > 0 else '') + num(x)                   # +2,635 / −78 / 0
+def _fs(x): return ('+' if x >= 0.5 else '') + num(x)                             # +2,635 / −78 / 0
 def _p(x, d=1): return pct(x, d, sign=False)
 
 # ---------- C: simulated controls (same gargammel S1 reads as T10; hs37d5 = GRCh37)
@@ -223,7 +224,7 @@ add('lift_controls_sim', pd.concat([_lc, _eq.assign(kind='equivalence_check')], 
     'Lift controls on simulated reads of known origin (S1 reads; exome-like and no damage with Lindo300 lengths, untreated with Enoque65 lengths; GRCh37 truth; MAPQ>=25): T2T lifts, GRC-to-GRC control lifts, rebuilt commit rule, union of two direct alignments, unmodified levioSAM2 preset, BWA-MEM; net change, newly confident, lost and moved reads, precision of newly confident reads, error rate; plus read-for-read equivalence of the rebuilt rule (kind = equivalence_check). damage_level "user" = exome-like.', 'analysis/revision/C/tables/lift_controls.tsv; lift_equivalence_checks.tsv')
 add('lift_controls_real', _rl.reset_index(), 'Lift controls on the 24 real libraries, pooled: confident reads only after lifting or only after direct mapping, net and after removing reads no other reference places confidently, for the four T2T lifts and the two GRC-to-GRC lifts.', 'analysis/revision/C/tables/lift_controls_real_libraries.tsv')
 add('lift_rule_sweep', pd.concat([_swb, _de.drop(columns=['nm', 'src'])], ignore_index=True),
-    'Commit-rule grid (minimum MAPQ 20/25/30/37 x maximum edit distance 2-10; nm_type NM) and edit distances that ignore C->T/G->A (terminal 3 or 5 bases, or anywhere) on the simulated reads; selected strata.', 'analysis/revision/C/tables/lift_threshold_sweep.tsv.gz (strata subset); lift_damage_edit_distance.tsv')
+    'Commit-rule grid (minimum MAPQ 20-37 x maximum edit distance 2-10; nm_type NM) and edit distances that ignore C->T/G->A (terminal 3 or 5 bases, or anywhere) on the simulated reads; selected strata.', 'analysis/revision/C/tables/lift_threshold_sweep.tsv.gz (strata subset); lift_damage_edit_distance.tsv')
 add('cn1_chain_validation', pd.concat([_er.assign(table='by_arm'), _ep.assign(table='paired_vs_direct')], ignore_index=True),
     'Reads simulated from CN1 v1.0.1 (exome-like = profile user, Lindo300; untreated, Enoque65): confident placements, error rate and sensitivity per arm and stratum (table = by_arm), and lifted-minus-direct gains (table = paired_vs_direct), against a chain-independent truth (ind: 2-kb CN1 tiles aligned to the target), the self-built chain (self) or the published v1.0 chain (official). Arms: cn1 = self-built chain with the distributed deferral regions; cn1d = CN1-derived deferral regions; cn1off = published v1.0 chain.', 'analysis/revision/E/tables/cn1_chain_validation*.tsv')
 add('cn1_defer_regions', rd('E/tables/cn1_defer_bed_comparison.tsv'), 'Deferral regions: recipe check (CHM13 regions rebuilt with the published recipe vs the distributed files) and CN1-derived vs distributed regions; sizes and overlap in bp.', 'analysis/revision/E/tables/cn1_defer_bed_comparison.tsv')
@@ -352,7 +353,7 @@ VP = 'variant_per_library_paired'; NP = 'n_passing_at_high_tier_sites_primary_ch
 for s_, k in (('distinct21', 'effn21'), ('independent18', 'effn18')):
     N[f'{k}_div_cn1_37'] = pct(ev[('divergence_T03', s_, 'cn1 vs hs37d5', 'other_mm', 'median_rel_change_pct')])
     N[f'{k}_div_cn1_chm13'] = pct(ev[('divergence_T03', s_, 'cn1 vs chm13', 'other_mm', 'median_rel_change_pct')])
-    N[f'{k}_cn1_npass'] = f"{ev[(VP, s_, 'hs37d5_from_cn1 - hs37d5_direct', NP, 'median_paired_difference')]:+,.0f}"
+    N[f'{k}_cn1_npass'] = _fs(ev[(VP, s_, 'hs37d5_from_cn1 - hs37d5_direct', NP, 'median_paired_difference')])
     N[f'{k}_cn1_known'] = pct(ev[(VP, s_, 'hs37d5_from_cn1 - hs37d5_direct', KN, 'median_paired_difference')])
 N['effn18_chm13_known'] = pct(ev[(VP, 'independent18', 'hs37d5_from_chm13 - hs37d5_direct', KN, 'median_paired_difference')])
 N['effn18_chm13_known_ci'] = ci(ev[(VP, 'independent18', 'hs37d5_from_chm13 - hs37d5_direct', KN, 'ci95_low')], ev[(VP, 'independent18', 'hs37d5_from_chm13 - hs37d5_direct', KN, 'ci95_high')])
@@ -372,7 +373,7 @@ add('paralogue_lift_survival', pd.concat([rd('F/tables/paralogue_summary_by_refe
     'Reference-private sites and paralogue artefacts by calling reference, paralogue class and lift: surviving as high-tier calls, single-library calls, lost, or without an image in the target build.', 'analysis/revision/F/tables/paralogue_summary_by_reference_class_lift.tsv; paralogue_artefact_lift_survival.tsv')
 add('paralogue_CFH_KRT14', rd('F/tables/paralogue_validation_CFH_KRT14.tsv'), 'The CFH and KRT14 paralogue artefacts as classified by the genome-wide screen (gene and GRCh37 position, copy numbers, read trace, verdict, survival after each lift).', 'analysis/revision/F/tables/paralogue_validation_CFH_KRT14.tsv')
 add('tv_only', rd('G/tables/G_tv_vs_all_key_comparisons.tsv'), 'Variant comparisons on all variants and on biallelic transversion SNVs only (same tiers and filters), both builds.', 'analysis/revision/G/tables/G_tv_vs_all_key_comparisons.tsv')
-add('clip_sensitivity', cl, 'Read-end sensitivity: divergence (24 libraries) and GRCh37 variant calls with 10 bp instead of 3 bp clipped from each read end.', 'analysis/revision/G/tables/clip_sensitivity.tsv')
+add('clip_sensitivity', cl, 'Read-end sensitivity: divergence (24 libraries; no clipping against 10 bp clipped from each read end) and GRCh37 variant calls (3 bp against 10 bp clipped).', 'analysis/revision/G/tables/clip_sensitivity.tsv')
 add('effective_n', en, 'Cohort statistics repeated on the 21 libraries that represent distinct individuals and on the 18 libraries without shared DNA molecules; no library names.', 'analysis/revision/G/tables/G_effective_n_sensitivity.tsv')
 
 
