@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below (details to be completed on publication)."
-title: "adna_lifted_pangenomes: T2T-first mapping and damage-aware lift-over for ancient DNA"
+title: "adna_lifted_pangenomes: reference choice and lift-over for ancient human DNA"
 type: software
 authors:
   - name: "Author list to be completed"
 repository-code: "https://github.com/allyssonallan/adna_lifted_pangenomes"
 preferred-citation:
   type: article
-  title: "An East Asian telomere-to-telomere reference genome and damage-aware lift-over for ancient Indigenous American DNA"
+  title: "Reference choice and lift-over for ancient human DNA: four assemblies tested on Indigenous American libraries"
   authors:
     - name: "Author list to be completed"
   year: 2026

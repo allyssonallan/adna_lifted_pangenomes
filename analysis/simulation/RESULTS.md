@@ -4,8 +4,8 @@ All numbers are read from the tables named in brackets. Methods, commands and de
 
 ## Summary
 
-1. **Mapping accuracy (S1), USER-like damage, hs37d5 coordinates.** Lifting causes no net loss of correctly placed reads on the chromosomes: at MAPQ≥25 the T2T-first arms place slightly *more* reads correctly on chromosomes 1–22 and X (CHM13→hs37d5 +0.073 pp, CN1→hs37d5 +0.108 pp of 5.87 M reads) but with a higher error rate (0.016% direct, 0.036% via CHM13, 0.069% via CN1). Over all contigs sensitivity is lower after lifting (−0.35 pp via CHM13, −0.30 pp via CN1) and this loss comes from reads of the hs37d5 decoy and GL contigs, which map confidently to T2T sequence that has no GRCh37 counterpart and are suppressed by design.
-2. **Variant accuracy (S2), real HG002 exome reads with USER-like damage.** The T2T-first arms are neutral to slightly better than direct mapping. With the project genotype QC minus its depth rule, errors (FP+FN) change by −0.60% (95% CI −1.03 to −0.19) via CHM13 and −0.72% (−1.07 to −0.34) via CN1 on hs37d5 at 46.6× and by −0.96% (−1.55 to −0.42) and −1.05% (−1.67 to −0.45) on GRCh38; the gain is concentrated in low-mappability and segmental-duplication CDS (−3% to −7%). The reductions are FN; FP rise by 7–53 calls in that call set (up to 178 with QUAL≥30 calls). The literal project QC shows no difference on hs37d5 (+0.02% and −0.04%), because its depth rule removes most well-covered sites.
+1. **Mapping accuracy (S1), exome-like damage, hs37d5 coordinates.** Lifting causes no net loss of correctly placed reads on the chromosomes: at MAPQ≥25 the T2T-first arms place slightly *more* reads correctly on chromosomes 1–22 and X (CHM13→hs37d5 +0.073 pp, CN1→hs37d5 +0.108 pp of 5.87 M reads) but with a higher error rate (0.016% direct, 0.036% via CHM13, 0.069% via CN1). Over all contigs sensitivity is lower after lifting (−0.35 pp via CHM13, −0.30 pp via CN1) and this loss comes from reads of the hs37d5 decoy and GL contigs, which map confidently to T2T sequence that has no GRCh37 counterpart and are suppressed by design.
+2. **Variant accuracy (S2), real HG002 exome reads with exome-like damage.** The T2T-first arms are neutral to slightly better than direct mapping. With the project genotype QC minus its depth rule, errors (FP+FN) change by −0.60% (95% CI −1.03 to −0.19) via CHM13 and −0.72% (−1.07 to −0.34) via CN1 on hs37d5 at 46.6× and by −0.96% (−1.55 to −0.42) and −1.05% (−1.67 to −0.45) on GRCh38; the gain is concentrated in low-mappability and segmental-duplication CDS (−3% to −7%). The reductions are FN; FP rise by 7–53 calls in that call set (up to 178 with QUAL≥30 calls). The literal project QC shows no difference on hs37d5 (+0.02% and −0.04%), because its depth rule removes most well-covered sites.
 3. **Untreated damage and short fragments.** With Enoque65-like reads (mean 43 bp, untreated damage, 6.9×) the lifted arms have 1.5–1.7% fewer errors than direct hs37d5 mapping with QUAL≥30 calls (CHM13 −1.65% [−2.01, −1.29]; CN1 −1.53% [−1.89, −1.18]) and 0.3–0.6% fewer with the project QC; without damage the difference is −0.2% and not significant at ≥10×.
 4. **Depth.** Recall falls from 0.89 (46.6×) to 0.21 (2×) for QUAL≥30 calls; the relative advantage of lifting shrinks with depth (−0.06% to −0.25% of errors at 2×); at ≤10× every lifted arm has a point estimate ≤0 (allele-level matching).
 5. **Cost (S3).** The lift step costs 8–9% of the CPU time of mapping the same reads to the T2T reference when the direct target BAM already exists, and 30–32% when deferred reads are re-aligned; the complete T2T-first route costs 2.2–2.3× (default wrapper, needs both mappings) or 1.5–1.6× (re-alignment) the CPU time of direct mapping.
@@ -23,16 +23,16 @@ Donor: 1000 Genomes PEL female HG01566 on hs37d5 (diploid). **Reads come from a 
 | none (Lindo300) | direct hs37d5 | 95.32 | 93.31 | 90.61 | 90.60 | 4.557 | 0.067 | 0.015 | 0.012 |
 | | CHM13→hs37d5 | 94.45 | 92.69 | 90.25 | 90.24 | 4.188 | 0.101 | 0.052 | 0.046 |
 | | CN1→hs37d5 | 94.55 | 92.77 | 90.30 | 90.29 | 4.324 | 0.160 | 0.113 | 0.107 |
-| USER-like (Lindo300) | direct hs37d5 | 95.17 | 93.18 | 90.46 | 90.44 | 4.691 | 0.094 | 0.016 | 0.012 |
+| exome-like (Lindo300) | direct hs37d5 | 95.17 | 93.18 | 90.46 | 90.44 | 4.691 | 0.094 | 0.016 | 0.012 |
 | | CHM13→hs37d5 | 94.30 | 92.56 | 90.11 | 90.09 | 4.322 | 0.127 | 0.053 | 0.046 |
 | | CN1→hs37d5 | 94.41 | 92.64 | 90.16 | 90.14 | 4.459 | 0.186 | 0.113 | 0.106 |
 | untreated (Enoque65) | direct hs37d5 | 89.55 | 86.45 | 81.85 | 81.64 | 10.257 | 0.244 | 0.026 | 0.016 |
 | | CHM13→hs37d5 | 88.86 | 86.04 | 81.74 | 81.53 | 9.739 | 0.278 | 0.069 | 0.051 |
 | | CN1→hs37d5 | 88.95 | 86.09 | 81.75 | 81.54 | 9.907 | 0.319 | 0.111 | 0.093 |
 
-Values in %; 5,998,782 / 5,998,732 / 5,988,595 reads. Counts at MAPQ≥25, USER-like: direct 5,426,563 correct and 853 incorrect; CHM13→hs37d5 5,405,546 and 2,878; CN1→hs37d5 5,408,268 and 6,120.
+Values in %; 5,998,782 / 5,998,732 / 5,988,595 reads. Counts at MAPQ≥25, exome-like: direct 5,426,563 correct and 853 incorrect; CHM13→hs37d5 5,405,546 and 2,878; CN1→hs37d5 5,408,268 and 6,120.
 
-### 1.2 Where the difference is [`sim_mapping_paired.tsv`, gargammel, USER-like, genome-wide, MAPQ≥25]
+### 1.2 Where the difference is [`sim_mapping_paired.tsv`, gargammel, exome-like, genome-wide, MAPQ≥25]
 
 Δ = sensitivity of the lifted arm minus direct, percentage points, 95% CI for paired proportions.
 
@@ -65,7 +65,7 @@ Values in %; 5,998,782 / 5,998,732 / 5,988,595 reads. Counts at MAPQ≥25, USER-
 
 ### 1.3 Read length and damage [`sim_mapping_accuracy.tsv`, gargammel, genome-wide, MAPQ≥25, all contigs]
 
-| Trimmed read length | USER-like: direct / CHM13 / CN1 sensitivity % | untreated: direct / CHM13 / CN1 sensitivity % |
+| Trimmed read length | exome-like: direct / CHM13 / CN1 sensitivity % | untreated: direct / CHM13 / CN1 sensitivity % |
 |---|---|---|
 | 30–39 bp | 78.65 / 78.58 / 78.59 | 78.13 / 78.07 / 78.08 |
 | 40–49 bp | 83.65 / 83.51 / 83.53 | 82.84 / 82.72 / 82.74 |
@@ -74,32 +74,32 @@ Values in %; 5,998,782 / 5,998,732 / 5,988,595 reads. Counts at MAPQ≥25, USER-
 | 80–99 bp | 93.19 / 92.75 / 92.82 | 92.73 / 92.34 / 92.38 |
 | ≥100 bp | 93.84 / 93.36 / 93.42 | 93.28 / 92.83 / 92.97 |
 
-Reads per bin: USER-like 317,176 / 500,036 / 627,723 / 1,506,968 / 1,743,764 / 1,303,065; untreated 2,544,479 / 2,182,867 / 847,821 / 359,897 / 41,345 / 12,186.
+Reads per bin: exome-like 317,176 / 500,036 / 627,723 / 1,506,968 / 1,743,764 / 1,303,065; untreated 2,544,479 / 2,182,867 / 847,821 / 359,897 / 41,345 / 12,186.
 
 * Length dominates sensitivity (no-damage control: 78.95% at 30–39 bp to 93.91% at ≥100 bp for direct mapping); the direct-minus-lifted gap on all contigs grows with length (no damage: 0.08 pp at 30–39 bp, 0.49 pp at ≥100 bp for CHM13), because longer decoy-derived reads are placed on the decoy more often.
-* Damage costs little: direct sensitivity at MAPQ≥25 is 90.61% without damage and 90.46% with USER-like damage (same fragments); with the Enoque65 lengths it is 82.54% without and 81.86% with untreated damage (own simulator, same fragments). The lifted-minus-direct difference is the same with and without damage (USER-like −0.350 vs −0.358 pp via CHM13; −0.305 vs −0.312 pp via CN1).
-* Error rate at MAPQ≥25 across the length bins of the three levels is 0.009–0.037% (direct), 0.027–0.072% (CHM13) and 0.097–0.120% (CN1). For direct mapping the 30–39 bp bin has the highest error rate at the no-damage and USER-like levels (0.018% and 0.021%, against 0.014–0.015% and 0.015–0.018% in the longer bins); at the untreated level the highest is the 80–99 bp bin (0.037%; 41,345 reads). The lifted arms show no consistent trend with length.
+* Damage costs little: direct sensitivity at MAPQ≥25 is 90.61% without damage and 90.46% with exome-like damage (same fragments); with the Enoque65 lengths it is 82.54% without and 81.86% with untreated damage (own simulator, same fragments). The lifted-minus-direct difference is the same with and without damage (exome-like −0.350 vs −0.358 pp via CHM13; −0.305 vs −0.312 pp via CN1).
+* Error rate at MAPQ≥25 across the length bins of the three levels is 0.009–0.037% (direct), 0.027–0.072% (CHM13) and 0.097–0.120% (CN1). For direct mapping the 30–39 bp bin has the highest error rate at the no-damage and exome-like levels (0.018% and 0.021%, against 0.014–0.015% and 0.015–0.018% in the longer bins); at the untreated level the highest is the 80–99 bp bin (0.037%; 41,345 reads). The lifted arms show no consistent trend with length.
 
 ### 1.4 Capture-like reads (fragments from CDS ±100 bp) [`sim_mapping_paired.tsv`, gargammel, MAPQ≥25]
 
 | Level | Reads | Direct sens. % | Δ CHM13→hs37d5 (pp) | Δ CN1→hs37d5 (pp) | Incorrect reads direct / CHM13 / CN1 |
 |---|---|---|---|---|---|
 | none | 1,999,555 | 95.17 | +0.013 [+0.009, +0.016] | +0.042 [+0.037, +0.047] | 153 / 343 / 1,099 |
-| USER-like | 1,999,561 | 95.13 | +0.016 [+0.012, +0.020] | +0.046 [+0.041, +0.051] | 157 / 350 / 1,099 |
+| exome-like | 1,999,561 | 95.13 | +0.016 [+0.012, +0.020] | +0.046 [+0.041, +0.051] | 157 / 350 / 1,099 |
 | untreated | 1,996,049 | 93.06 | +0.060 [+0.056, +0.064] | +0.079 [+0.074, +0.084] | 183 / 400 / 979 |
 
-USER-like, by stratum (direct sens. %, Δ CHM13, Δ CN1): low mappability 25.13, +0.151, +0.946; segdups 38.67, +0.030 (CI −0.013 to +0.072), +0.518; CMRG genes 88.86, +0.149, +0.187; CDS of CMRG genes 88.74, +0.130, +0.175; MHC 90.77, 0.000, −0.185; not-difficult 99.26, +0.011, +0.012. Error rate in low-mappability capture reads: 0.27% direct, 0.63% CHM13, 3.21% CN1.
+exome-like, by stratum (direct sens. %, Δ CHM13, Δ CN1): low mappability 25.13, +0.151, +0.946; segdups 38.67, +0.030 (CI −0.013 to +0.072), +0.518; CMRG genes 88.86, +0.149, +0.187; CDS of CMRG genes 88.74, +0.130, +0.175; MHC 90.77, 0.000, −0.185; not-difficult 99.26, +0.011, +0.012. Error rate in low-mappability capture reads: 0.27% direct, 0.63% CHM13, 3.21% CN1.
 
 ### 1.5 GRCh38 coordinates [`sim_mapping_paired.tsv`, gargammel, MAPQ≥25; reads whose origin lifts to GRCh38]
 
 | Level | Set | Reads | Direct GRCh38 sens. % | Δ CHM13→GRCh38 (pp) | Δ CN1→GRCh38 (pp) | Error rate % direct / CHM13 / CN1 |
 |---|---|---|---|---|---|---|
 | none | genome-wide | 5,878,620 | 91.72 | +0.056 [+0.052, +0.059] | +0.105 [+0.102, +0.109] | 0.025 / 0.041 / 0.073 |
-| USER-like | genome-wide | 5,878,577 | 91.57 | +0.060 [+0.057, +0.063] | +0.109 [+0.106, +0.113] | 0.026 / 0.042 / 0.074 |
+| exome-like | genome-wide | 5,878,577 | 91.57 | +0.060 [+0.057, +0.063] | +0.109 [+0.106, +0.113] | 0.026 / 0.042 / 0.074 |
 | untreated | genome-wide | 5,868,360 | 83.06 | +0.122 [+0.118, +0.125] | +0.155 [+0.151, +0.158] | 0.031 / 0.054 / 0.078 |
-| USER-like | capture-like | 1,985,809 | 95.56 | −0.007 [−0.011, −0.003] | +0.045 [+0.040, +0.050] | 0.014 / 0.025 / 0.065 |
+| exome-like | capture-like | 1,985,809 | 95.56 | −0.007 [−0.011, −0.003] | +0.045 [+0.040, +0.050] | 0.014 / 0.025 / 0.065 |
 
-USER-like genome-wide, GRCh38, by stratum (Δ CHM13 / Δ CN1): segdups −0.452 / +0.567; low mappability +0.198 / +0.648; MHC −0.020 (n.s.) / −0.257; CMRG genes +0.099 / +0.201; CDS −0.011 (n.s.) / +0.052. Caveat: the truth for GRCh38 is the hs37d5 origin lifted with the Ensembl GRCh37→GRCh38 chain; 2.0% of reads are not evaluable.
+exome-like genome-wide, GRCh38, by stratum (Δ CHM13 / Δ CN1): segdups −0.452 / +0.567; low mappability +0.198 / +0.648; MHC −0.020 (n.s.) / −0.257; CMRG genes +0.099 / +0.201; CDS −0.011 (n.s.) / +0.052. Caveat: the truth for GRCh38 is the hs37d5 origin lifted with the Ensembl GRCh37→GRCh38 chain; 2.0% of reads are not evaluable.
 
 ### 1.6 Simulator cross-check [`sim_mapping_accuracy.tsv`, genome-wide, MAPQ≥25, all contigs]
 
@@ -108,22 +108,22 @@ USER-like genome-wide, GRCh38, by stratum (Δ CHM13 / Δ CN1): segdups −0.452 
 | none (Lindo300) | direct | 90.609 / 0.0148 | 90.625 / 0.0150 |
 | | CHM13→hs37d5 | 90.251 / 0.0524 | 90.266 / 0.0526 |
 | | CN1→hs37d5 | 90.297 / 0.1132 | 90.311 / 0.1149 |
-| USER-like | direct | 90.462 / 0.0157 | 90.430 / 0.0163 |
+| exome-like | direct | 90.462 / 0.0157 | 90.430 / 0.0163 |
 | | CHM13→hs37d5 | 90.112 / 0.0532 | 90.084 / 0.0536 |
 | | CN1→hs37d5 | 90.157 / 0.1130 | 90.129 / 0.1147 |
 | untreated | direct | 81.848 / 0.0257 | 81.859 / 0.0251 |
 | | CHM13→hs37d5 | 81.735 / 0.0689 | 81.750 / 0.0649 |
 | | CN1→hs37d5 | 81.748 / 0.1108 | 81.759 / 0.1090 |
 
-The two simulators differ by ≤0.04 pp in sensitivity and ≤0.004 pp in error rate; lifted-minus-direct differences agree to about 0.005 pp (e.g. USER-like CHM13: −0.350 vs −0.347 pp; chromosomes 1–22, X: +0.073 vs +0.078 pp). The gargammel reads additionally carry ART indel errors, adapter read-through and AdapterRemoval trimming (trimmed at the 3′ end: 257,832 of 5,998,732 USER-like reads; adapter remnant: 304 reads).
+The two simulators differ by ≤0.04 pp in sensitivity and ≤0.004 pp in error rate; lifted-minus-direct differences agree to about 0.005 pp (e.g. exome-like CHM13: −0.350 vs −0.347 pp; chromosomes 1–22, X: +0.073 vs +0.078 pp). The gargammel reads additionally carry ART indel errors, adapter read-through and AdapterRemoval trimming (trimmed at the 3′ end: 257,832 of 5,998,732 exome-like reads; adapter remnant: 304 reads).
 
 ## 2. S2 — variant accuracy of ancientised real HG002 exome reads
 
-Reads: read 1 of **all 75,193,388 pairs** of the GIAB Oslo HG002 exome for the USER-like level (cut and damaged with gargammel; 37,593,018 + 37,600,370 reads in two halves; 1.93 M + 1.94 M C>T and 6.02 M + 6.02 M G>A substitutions applied). MAPQ≥25 reads: 70,337,288 (direct hs37d5), 70,179,257 (CHM13→hs37d5), 70,269,498 (CN1→hs37d5). Mean CDS depth after duplicate removal: 46.6× in every arm (46.59–46.66). Truth: GIAB v4.2.1 inside confident regions ∩ CDS ±50 bp (45,983 variants on hs37d5: 42,034 SNV, 3,949 indel; 45,801 on GRCh38).
+Reads: read 1 of **all 75,193,388 pairs** of the GIAB Oslo HG002 exome for the exome-like level (cut and damaged with gargammel; 37,593,018 + 37,600,370 reads in two halves; 1.93 M + 1.94 M C>T and 6.02 M + 6.02 M G>A substitutions applied). MAPQ≥25 reads: 70,337,288 (direct hs37d5), 70,179,257 (CHM13→hs37d5), 70,269,498 (CN1→hs37d5). Mean CDS depth after duplicate removal: 46.6× in every arm (46.59–46.66). Truth: GIAB v4.2.1 inside confident regions ∩ CDS ±50 bp (45,983 variants on hs37d5: 42,034 SNV, 3,949 indel; 45,801 on GRCh38).
 
 **Three call sets** are reported because the project QC behaves differently on a deep modern exome than on shallow ancient ones: `projectqc` (literal project genotype QC), `projectqc_nodepth` (same without the depth-outlier rule) and `qual30` (QUAL≥30 only). The depth rule accepts 0.5–2× the median depth of all records with DP≥3; with HG002 that median is 11–12 at 46.6× (most records are off-target), so sites deeper than 22–24 reads are rejected and recall *falls* from 0.37 at 20× to 0.17 at 46.6×.
 
-### 2.1 USER-like damage, full depth (46.6×), SNV + indel [`sim_variant_accuracy.tsv`, ancientiser gargammel]
+### 2.1 exome-like damage, full depth (46.6×), SNV + indel [`sim_variant_accuracy.tsv`, ancientiser gargammel]
 
 Genotype-level matching (hap.py-like); "Δ errors" = relative change in FP+FN versus direct, 95% bootstrap CI over chromosomes.
 
@@ -153,7 +153,7 @@ Genotype-level matching (hap.py-like); "Δ errors" = relative change in FP+FN ve
 * What changes: in the two call sets without the depth rule the lifted arms recover about 100 more true variants (FN −96 to −110 in both builds) and add FP (hs37d5 qual30: +124 via CHM13, +178 via CN1; GRCh38: +22 and +120). The CN1 arm has the most FP in every comparison.
 * **SNVs vs indels** (genotype level, `projectqc_nodepth`): SNV errors −0.63% [−1.06, −0.15] (CHM13) and −0.26% [−0.65, +0.19] (CN1) on hs37d5, −1.18% [−1.96, −0.43] and −0.50% [−1.06, +0.16] on GRCh38; indel errors +0.15% [−0.04, +0.39] and 0.00% [−0.21, +0.21] on hs37d5 (same on GRCh38). Indel recall is low in every arm (0.36 with `projectqc_nodepth`, 0.50 with `qual30`; precision 0.88–0.92).
 
-### 2.2 By GIAB stratum (CDS ∩ stratum) [`sim_variant_by_stratum.tsv`; USER-like, 46.6×, SNV+indel, allele level, `projectqc_nodepth`]
+### 2.2 By GIAB stratum (CDS ∩ stratum) [`sim_variant_by_stratum.tsv`; exome-like, 46.6×, SNV+indel, allele level, `projectqc_nodepth`]
 
 | Stratum | Truth variants (hs37d5) | Direct recall / precision | Δ errors CHM13→hs37d5 % | Δ errors CN1→hs37d5 % | Δ errors CHM13→GRCh38 % | Δ errors CN1→GRCh38 % |
 |---|---|---|---|---|---|---|
@@ -170,7 +170,7 @@ Genotype-level matching (hap.py-like); "Δ errors" = relative change in FP+FN ve
 
 Strata are CDS without padding, so stratum counts do not add up to the CDS ±50 bp total. VDJ (64 truth variants), KIR and the false-duplication strata have too few variants for a statement (VDJ: 17 FN, 0 FP direct; +23.5% in both lifted arms on hs37d5 = 4 more errors).
 
-### 2.3 Depth series [`sim_depth_series.tsv`; USER-like, v4.2.1 ∩ CDS ±50 bp, SNV+indel, allele level]
+### 2.3 Depth series [`sim_depth_series.tsv`; exome-like, v4.2.1 ∩ CDS ±50 bp, SNV+indel, allele level]
 
 Direct-mapping recall / precision (hs37d5):
 
@@ -199,7 +199,7 @@ Relative change in errors of the lifted arm versus direct, % [95% CI]:
 
 At the depths typical of the ancient exomes (≤10×) every lifted arm has fewer errors than direct mapping or is indistinguishable from it; the absolute size is at most 0.8% of the errors, because at these depths errors are almost all FN caused by missing coverage, which no mapping route changes.
 
-### 2.4 CMRG benchmark [`sim_cmrg_accuracy.tsv`; CMRG v1.00 ∩ CDS ±50 bp, USER-like, SNV+indel, allele level]
+### 2.4 CMRG benchmark [`sim_cmrg_accuracy.tsv`; CMRG v1.00 ∩ CDS ±50 bp, exome-like, SNV+indel, allele level]
 
 | Coordinates | Call set, depth | Direct TP / FN / FP | CHM13 lift TP / FN / FP | CN1 lift TP / FN / FP | Δ errors CHM13 % | Δ errors CN1 % |
 |---|---|---|---|---|---|---|
@@ -235,11 +235,11 @@ All on hs37d5 coordinates, v4.2.1 ∩ CDS ±50 bp, SNV+indel, allele level [`sim
 
 * **The untreated, short-fragment level shows the largest and most consistent benefit of T2T-first mapping**: −1.5 to −1.7% of errors with QUAL≥30 calls, CI excluding zero in every call set and at every depth, against −0.2 to −0.3% with QUAL≥30 calls (CI including zero at ≥10×) without damage. Fragment length and damage are confounded in this level (43 bp vs 77 bp mean), so the experiment does not say which of the two drives the difference.
 * CMRG ∩ CDS ±50 bp, QUAL≥30, full depth: no damage 842 / 415 / 6 (direct), 854 / 403 / 3 (CHM13; −3.6% [−5.9, −0.7]), 855 / 402 / 13 (CN1; −1.4% [−5.6, +4.7]); untreated 601 / 656 / 17, 622 / 635 / 14 (−3.6% [−5.4, −1.1]), 625 / 632 / 19 (−3.3% [−5.8, −0.2]).
-* **Effect of damage at matched depth, direct mapping, QUAL≥30** (TP / FP): 10×: none 30,306 / 107, USER-like 30,280 / 246; 5×: none 21,053 / 58, USER-like 21,064 / 229, untreated 20,960 / 364; 2×: none 9,945 / 14, USER-like 9,868 / 185, untreated 9,724 / 367. Damage leaves recall almost unchanged and adds false positives that survive the 3-bp end clip; the project genotype QC removes most of them (5×, `projectqc`: FP 21 / 35 / 71 for none / USER-like / untreated).
+* **Effect of damage at matched depth, direct mapping, QUAL≥30** (TP / FP): 10×: none 30,306 / 107, exome-like 30,280 / 246; 5×: none 21,053 / 58, exome-like 21,064 / 229, untreated 20,960 / 364; 2×: none 9,945 / 14, exome-like 9,868 / 185, untreated 9,724 / 367. Damage leaves recall almost unchanged and adds false positives that survive the 3-bp end clip; the project genotype QC removes most of them (5×, `projectqc`: FP 21 / 35 / 71 for none / exome-like / untreated).
 
-**Replicate with half of the pairs** (USER-like, gargammel, first 50% of pairs, 26.87×): `projectqc_nodepth` −0.37% [−0.65, +0.01] (CHM13) and −0.34% [−0.64, −0.06] (CN1); `qual30` −0.53% [−1.29, +0.50] and −0.47% [−1.41, +0.47]; `projectqc` −0.01% [−0.10, +0.08] and −0.09% [−0.16, −0.02]. Same direction and size as the all-pairs run.
+**Replicate with half of the pairs** (exome-like, gargammel, first 50% of pairs, 26.87×): `projectqc_nodepth` −0.37% [−0.65, +0.01] (CHM13) and −0.34% [−0.64, −0.06] (CN1); `qual30` −0.53% [−1.29, +0.50] and −0.47% [−1.41, +0.47]; `projectqc` −0.01% [−0.10, +0.08] and −0.09% [−0.16, −0.02]. Same direction and size as the all-pairs run.
 
-**Ancientiser cross-check** (USER-like, project ancientiser `07_ancientise.py`, 25% of pairs, 14.54×) against the gargammel run at the same nominal depths:
+**Ancientiser cross-check** (exome-like, project ancientiser `07_ancientise.py`, 25% of pairs, 14.54×) against the gargammel run at the same nominal depths:
 
 | Call set, depth | gargammel: direct TP / FP; Δ CHM13 %; Δ CN1 % | project ancientiser: direct TP / FP; Δ CHM13 %; Δ CN1 % |
 |---|---|---|
@@ -251,7 +251,7 @@ All on hs37d5 coordinates, v4.2.1 ∩ CDS ±50 bp, SNV+indel, allele level [`sim
 
 The lifted-versus-direct statistic agrees between the two ancientisers within their confidence intervals at every depth. The absolute numbers differ: the project ancientiser applies more deamination per read (0.064 C>T and 0.224 G>A per read, against 0.051 and 0.160 with deamSim), because it keeps the position-25 frequency of the DamageProfiler curve for the whole interior of the fragment whereas the mapDamage table used by deamSim keeps decaying; it therefore yields about twice the false positives (466 vs 246 at 10×) and 0.4–1.0% fewer true positives. `projectqc` rows are not compared between runs, because the depth rule's median differs (9 vs 8 at 14.5×).
 
-## 3. S3 — cost [`sim_runtime.tsv`; 2,000,000 simulated USER-like reads, 16 threads]
+## 3. S3 — cost [`sim_runtime.tsv`; 2,000,000 simulated exome-like reads, 16 threads]
 
 | Step | Wall s | CPU s (user+sys) | Peak RSS GiB |
 |---|---|---|---|
@@ -270,17 +270,17 @@ The lifted-versus-direct statistic agrees between the two ancientisers within th
 
 ## 4. What this means for the project's recommendation
 
-* Mapping to T2T-CHM13 or T2T-CN1 first and lifting to GRCh37/38 with the aDNA wrapper is safe for ancient-DNA-like reads: on the chromosomes there is no net loss of correct placements at MAPQ≥25 under no, USER-like or untreated damage and for 30–100 bp fragments, and variant calls from real ancientised exome reads are as accurate as, or slightly more accurate than, calls from direct mapping, mainly in low-mappability and segmental-duplication coding sequence and in CMRG genes, and most clearly for short, untreated-damage reads.
+* Mapping to T2T-CHM13 or T2T-CN1 first and lifting to GRCh37/38 with the aDNA wrapper is safe for ancient-DNA-like reads: on the chromosomes there is no net loss of correct placements at MAPQ≥25 under no, exome-like or untreated damage and for 30–100 bp fragments, and variant calls from real ancientised exome reads are as accurate as, or slightly more accurate than, calls from direct mapping, mainly in low-mappability and segmental-duplication coding sequence and in CMRG genes, and most clearly for short, untreated-damage reads.
 * The price is a 2–7 times higher (but still ≤0.12%) rate of wrong placements at MAPQ≥25, a few tens to ~180 more false positive calls exome-wide, and 1.5–2.3 times the mapping CPU time. CN1 gives the larger sensitivity gain and the larger error increase; CHM13 is the more conservative of the two.
 * The comparison is biased towards direct mapping in S1 (GRCh37-derived donor) and uses a European-ancestry genome in S2 (HG002), so neither experiment measures the benefit of a reference that is closer to Indigenous American haplotypes.
 
 ## 5. Null, negative and unexpected results
 
 1. Over all hs37d5 contigs the lifted arms have **lower** sensitivity than direct mapping (−0.30 to −0.36 pp at MAPQ≥25 for 77-bp-mean reads, −0.10 to −0.11 pp for 43-bp-mean reads); reads of the decoy and GL contigs are not recoverable through the lift.
-2. Error rates at MAPQ≥25 are higher in the lifted arms in every length bin and damage level, 2–7× overall (USER-like: 0.016% direct; 0.036% / 0.069% on chromosomes 1–22, X and 0.053% / 0.113% over all contigs via CHM13 / CN1), reaching 0.7–2.0% in low-mappability and segmental-duplication regions and 5–20% for the few decoy/GL reads that are lifted.
+2. Error rates at MAPQ≥25 are higher in the lifted arms in every length bin and damage level, 2–7× overall (exome-like: 0.016% direct; 0.036% / 0.069% on chromosomes 1–22, X and 0.053% / 0.113% over all contigs via CHM13 / CN1), reaching 0.7–2.0% in low-mappability and segmental-duplication regions and 5–20% for the few decoy/GL reads that are lifted.
 3. The CN1→hs37d5 lift loses 6.8 pp sensitivity in the chrX PAR and 14.6 pp on GL contigs; both lifts lose in the MHC (−0.09 and −0.50 pp) and, for CHM13, in segmental duplications (−0.11 pp on hs37d5, −0.45 pp on GRCh38).
 4. `-S lifted` does not change the wrapper's output.
 5. With the literal project QC there is **no** accuracy difference between arms on hs37d5 at 46.6× or 20×, and its depth-outlier rule makes recall non-monotonic in depth (0.37 at 20×, 0.17 at 46.6×) and sensitive to a one-read change in the median (GRCh38 direct vs lifted at 46.6×).
 6. At full depth with QUAL≥30 calls, genotype-level errors on hs37d5 are not reduced by lifting (+0.46% CHM13, n.s.; +1.25% [+0.08, +2.52] CN1), because the added FP outweigh the recovered FN.
 7. Indel errors are not reduced by lifting in any arm (0.0 to +0.3%).
-8. In the not-difficult stratum (the bulk of the exome) no lifted arm differs significantly from direct mapping (USER-like, 46.6×, `projectqc_nodepth`: −0.8% to −0.2%, every CI includes zero).
+8. In the not-difficult stratum (the bulk of the exome) no lifted arm differs significantly from direct mapping (exome-like, 46.6×, `projectqc_nodepth`: −0.8% to −0.2%, every CI includes zero).

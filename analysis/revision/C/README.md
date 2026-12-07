@@ -90,7 +90,7 @@ Originals: `revision_tracks/_session/C_scripts_pre_split/`.
 All units ended with rc=0 (`rt-C-real` 6 Dec 02:44, `rt-C-finish` 02:45). Final tables: `lift_controls.tsv`,
 `lift_threshold_sweep.tsv`, `lift_damage_edit_distance.tsv`, `lift_equivalence_checks.tsv`,
 `lift_controls_real_libraries.tsv` (+ `_per_library.tsv`); plots in `plots/`. Simulated reads: three sets with truth
-(Enoque65 length profile, untreated damage; Lindo300 profile, USER-like and no damage), about 8 M reads each.
+(Enoque65 length profile, untreated damage; Lindo300 profile, exome-like and no damage), about 8 M reads each.
 Below, "gained" means net change in confidently placed reads against direct hs37d5 mapping; precision = share of
 newly confident reads that are at the true position.
 

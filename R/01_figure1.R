@@ -10,7 +10,7 @@ arr <- function(x, y, xend, yend, col = "grey35", lt = 1) annotate("segment", x 
 refy <- c(4.15, 3.05, 1.95, 0.85)
 refs <- c("GRCh37 (hs37d5)", "GRCh38", "T2T-CHM13", "T2T-CN1")
 pa <- ggplot() + coord_cartesian(xlim = c(0, 12), ylim = c(0.25, 4.75), expand = FALSE) + theme_void(base_family = fam) +
-  box(1.25, 2.5, 2.4, 4.3, "Ancient Indigenous\nAmerican DNA\n\n23 exome captures\n(as deposited; see\nSupplementary Note 1)\n\n1 shotgun genome\n(untreated)\n\n2.19 B reads", fill = "#F2F2F2") +
+  box(1.25, 2.5, 2.4, 4.3, "Ancient Indigenous\nAmerican DNA\n\n23 exome captures\n(damage: see\nSupplementary Note 1)\n\n1 shotgun genome\n(untreated)\n\n2.19 B reads", fill = "#F2F2F2") +
   arr(2.5, 2.5, 2.95, 2.5) +
   box(3.95, 2.5, 1.9, 2.2, "Adapter trimming\n\nbwa aln\n(aDNA settings)\n\nMAPQ ≥ 25") +
   lapply(seq_along(refs), function(i) list(arr(4.95, 2.5, 5.45, refy[i], col = ref_cols[refs[i]]),

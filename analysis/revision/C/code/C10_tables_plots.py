@@ -36,7 +36,7 @@ LAB = {"chm13_to_hs37d5": "CHM13 â†’ GRCh37 (wrapper)", "cn1_to_hs37d5": "CN1 â†
        "upstream_workflow_bwamem_chm13_to_hs37d5": "upstream levioSAM2, CHM13 (bwa mem)",
        "upstream_workflow_bwamem_cn1_to_hs37d5": "upstream levioSAM2, CN1 (bwa mem)", "direct_hs37d5_bwamem": "direct GRCh37, bwa mem"}
 STR = [("notdifficult", "not difficult"), ("alldifficult", "all difficult"), ("segdups", "segmental duplications")]
-PROF = [("user", "USER-like (Lindo300)"), ("untreated", "untreated (Enoque65)"), ("none", "no damage (Lindo300)")]
+PROF = [("user", "exome-like (Lindo300)"), ("untreated", "untreated (Enoque65)"), ("none", "no damage (Lindo300)")]
 
 # Fig 1: net gained correct / incorrect placements per arm (hs37d5 coordinates), vs direct bwa aln GRCh37
 a = ctrl[(ctrl.coord == "hs37d5") & ctrl.arm.isin(LAB)]

@@ -30,7 +30,7 @@ Run order, arguments and versions are in `../README.md`.
 | `_check_truth.py` | Sanity check of a truth table: compare the first N reads with hs37d5 at their true interval. |
 | `_fix_running_s1.py` | One-off: the own-simulator S1 job was started from an earlier version of run_s1.sh, which was then edited while the job was still inside its mapping step. bash re-reads a script from the byte offset of the last command it parsed,  |
 | `_fix_running_s2.py` | One-off (same reason as _fix_running_s1.py): the S2 smoke test was started from the pre-gargammel run_s2.sh, which was edited while the job was inside 11_s2_variants.py. |
-| `_make_full_and_tail.py` | One-off: (1) derive sim/run_s2_full.sh from run_s2_chain.sh: maps the COMPLEMENT of the 50% read subsample of the USER-like level and merges its MAPQ>=25 BAMs with those of the first half (kept on the RAM disk), so that the USER-l |
+| `_make_full_and_tail.py` | One-off: (1) derive sim/run_s2_full.sh from run_s2_chain.sh: maps the COMPLEMENT of the 50% read subsample of the exome-like level and merges its MAPQ>=25 BAMs with those of the first half (kept on the RAM disk), so that the USER-l |
 | `_patch_garg.py` | One-off patch: add the gargammel switches to run_s1.sh / run_s2.sh and flag_* strata to the scorer. |
 | `_patch_nodepth.py` |  |
 | `_test_garg_s1.sh` | small end-to-end test of the gargammel S1 chain + truth builder (not part of the pipeline) |
@@ -77,4 +77,4 @@ Order of use (see `sim_METHODS.md` for commands and versions):
 | `_*.py`, `_*.sh` | one-off helpers kept for transparency: patches applied during the run, small tests (`_test_garg_s1.sh`, `_check_truth.py`, `_test_slifted.sh`), and `_fix_running_s*.py` (a runner script was edited while a job was executing it; the file was rewritten so that the job continued with the intended remaining steps) |
 
 `run_chain.sh` as saved is the final state of the chain (its tail was extended during the run to add the second half of the
-USER-like read pairs). The own-simulator S1 run (results in `s1/own`) was started with `run_s1.sh` before the gargammel switch.
+exome-like read pairs). The own-simulator S1 run (results in `s1/own`) was started with `run_s1.sh` before the gargammel switch.

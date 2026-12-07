@@ -109,7 +109,7 @@ fragSim (empirical lengths) -> deamSim `-mapdamage <misincorporation.txt> double
 Deviations from S1: the source genome is CN1 v1.0.1 (haploid 'combine' assembly, nuclear chromosomes, maskedY) instead of
 the hs37d5-based diploid donor; the capture-like set is cut from CN1 CDS +-100 bp windows; only the damaged branch was
 simulated (no no-damage control); 4.0 M genome-wide + 1.5 M capture-like fragments per profile (S1: 6 M + 2 M); seeds
-20261204 + slice. Profiles: USER-like = Lindo300 lengths and damage; untreated = Enoque65 lengths and damage.
+20261204 + slice. Profiles: exome-like = Lindo300 lengths and damage; untreated = Enoque65 lengths and damage.
 Truth = CN1 interval of the trimmed read (offset of the trimmed read in the ART read, as in `22_garg_truth.py`).
 Check on a 2,500-read test: read vs CN1 at the truth interval, mismatch rate 0.36% (deamination + ART errors).
 
@@ -182,7 +182,7 @@ differences, mafft alignments. Reference level only: no reads are typed, no indi
 
 Truth below is the chain-independent one (`ind`: 2-kb CN1 tiles aligned to the target with minimap2 asm5) unless stated.
 "Newly confident" = MAPQ >= 25 after the lift but not after direct mapping of the same reads; "net" = lifted minus direct
-count of correct (or incorrect) confident placements. Reads: 5,498,828 (USER-like, Lindo300 profile) and 5,489,521
+count of correct (or incorrect) confident placements. Reads: 5,498,828 (exome-like, Lindo300 profile) and 5,489,521
 (untreated, Enoque65 profile) reads of known CN1 v1.0.1 origin.
 
 **1. The self-built chains are not a source of misplacement.** With the current (CHM13-derived) deferral BED, the CN1 lift

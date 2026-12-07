@@ -1,4 +1,4 @@
-# Data from: An East Asian telomere-to-telomere reference genome and damage-aware lift-over for ancient Indigenous American DNA
+# Data from: Reference choice and lift-over for ancient human DNA: four assemblies tested on Indigenous American libraries
 
 Derived data for the reproduction of the levioSAM2 experiments under ancient-DNA conditions. The deposit holds the files that cannot be regenerated bit for bit from public inputs with the code alone: lift-over chains built for this study, the region resource pack assembled from third-party releases, and the complete set of result tables. Code: https://github.com/allyssonallan/adna_lifted_pangenomes [archived release DOI to be added]. Article: [citation and DOI to be added].
 
@@ -19,7 +19,7 @@ The audit of random steps and seeds is in `docs/REPRODUCIBILITY.md` of the code 
 
 ## Files
 
-### chains/ (20 files, gzip)
+### chains/ (20 files, gzip; 12 more in `par_patched/` and 5 in `cn1_derived_deferral/`)
 
 | File pattern | Content |
 |---|---|
@@ -32,6 +32,8 @@ The audit of random steps and seeds is in `docs/REPRODUCIBILITY.md` of the code 
 | `*.chaingaps.bed.gz`, `chm13-cn1.targetgaps.bed.gz` | Sequence of one assembly without a counterpart in the other (used for the new-sequence analysis). |
 
 The levioSAM2 `.clft` indexes are not deposited; they are rebuilt from the chains with `leviosam2 index`. `par_patched/` holds the chains with blocks added over chrX PAR1 (minimap2 asm5 alignment of the T2T PAR1 to the target PAR1), their commit-source BEDs and patch summaries. Only the CHM13 to GRCh38 and CN1 to hs37d5 patched chains were indexed and tested, and only on reads aligned to the T2T chrX PAR1; the other two were built and not tested.
+
+`cn1_derived_deferral/` holds the deferral regions built in the referee revision with the published levioSAM2 recipe (GenMap 1.3.0, 100-mers with one mismatch, mappability threshold 0.98): `cn1-hs37d5.selfbuilt.cn1_defer_target.bed.gz` and `cn1-grch38.selfbuilt.cn1_defer_target.bed.gz` (regions derived from CN1, used for the control lifts of the CN1 alignments), `cn1-grch38.official.cn1_defer_target.bed.gz` (the same for the published chain) and `chm13v2-*.rebuilt_defer_target.bed.gz` (the recipe applied to CHM13, as a check against the distributed files; the recipe does not reproduce them). The main analyses use the distributed regions (`*.defer_target.bed.gz` above), not these.
 
 ### references/
 
@@ -54,17 +56,18 @@ The masked T2T-CN1 FASTA is not deposited [authors: confirm the redistribution t
 
 ### tables/
 
-Tab-separated, one observation per row. Sub-directories: `existing/` (full run, QC, new sequence, literature validation), `cov/` (coverage, duplicate-rule sensitivity, chrX PAR and chrY losses), `sim/` (simulation), `var/` (variants), `mhc/` (MHC and HLA), `pipe/` (pipeline survey and verified references), and four synthesis tables. Column dictionaries are in the `*_METHODS.md` file of each sub-directory; findings, including null and negative results, in `*_RESULTS.md`.
+Tab-separated, one observation per row. Sub-directories: `existing/` (full run, QC, new sequence, literature validation), `cov/` (coverage, duplicate-rule sensitivity, chrX PAR and chrY losses), `sim/` (simulation), `var/` (variants), `mhc/` (MHC and HLA), `pipe/` (pipeline survey and verified references), `review/` (additional checks: divergence per library, decomposition of the lift gains, seed length in the untreated library), `revision/` (referee revision, one sub-directory per analysis track B to H, each with its aggregate tables and a `*_METHODS_RESULTS.md`; `revision/README.md` lists the tracks), and four files at the top level (`README.md` and three synthesis tables). Column dictionaries are in the `*_METHODS.md` file of each sub-directory; findings, including null and negative results, in `*_RESULTS.md`.
 
 ### simulation_inputs/ and supplementary/
 
-Profiles used by gargammel (`len_freq_*.tsv`, `misincorporation.*.txt`, `profiles.json`); the Supplementary Tables workbook (`leviosam2_aDNA_results_workbook.xlsx`, sheets T01 to T40); `samples.tsv`, `samples_notes.tsv` and `raw_reads_manifest.tsv`.
+Profiles used by gargammel (`len_freq_*.tsv`, `misincorporation.*.txt`, `profiles.json`); the Supplementary Tables workbook (`leviosam2_aDNA_results_workbook.xlsx`, sheets T01 to T62); `samples.tsv`, `samples_notes.tsv` and `raw_reads_manifest.tsv`.
 
 `MANIFEST.tsv` lists every file with its size and sha256.
 
 ## What is not in the deposit, and why
 
 * Alignments (BAM), variant calls (VCF), pile-ups and pseudo-haploid calls of the ancient libraries. The 23 exomes come from ancestors of the Metlakatla and Lax Kw'alaams First Nations; no per-individual genotype is released. Per-library tables hold technical metrics only.
+* The table that maps libraries to individuals, the pairwise comparison of libraries behind it, and the site-level table of the screen of reference-private calls. Only library counts and aggregate tables by reference and class are released (`tables/revision/G/`, `tables/revision/F/`).
 * Raw reads and reference assemblies (public; see the manifests).
 * Simulated reads (regenerated from public inputs with fixed seeds).
 

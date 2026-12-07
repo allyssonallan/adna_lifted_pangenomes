@@ -5,7 +5,7 @@ matplotlib.use("Agg"); import matplotlib.pyplot as plt
 E = "/home/test1/adna_clinical/revision_tracks/E"
 R = pd.concat([pd.read_csv(f, sep="\t") for f in sorted(glob.glob(f"{E}/sim/score/*/score.by_stratum.tsv"))])
 P = pd.concat([pd.read_csv(f, sep="\t") for f in sorted(glob.glob(f"{E}/sim/score/*/score.paired.tsv"))])
-lab = {"user": "USER-like (Lindo300)", "untreated": "untreated (Enoque65)"}
+lab = {"user": "exome-like (Lindo300)", "untreated": "untreated (Enoque65)"}
 R.to_csv(f"{E}/cn1_chain_validation.tsv", sep="\t", index=False); P.to_csv(f"{E}/cn1_chain_validation_paired.tsv", sep="\t", index=False)
 ST = ["all", "notdifficult", "alldifficult", "segdups", "lowmappability", "MHC", "cds", "no_truth(no_homologue)"]
 COL = {"direct": "#257de0", "cn1_to": "#f47230", "cn1off_to": "#00b894", "cn1d": "#6a4ce2"}

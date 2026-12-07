@@ -58,7 +58,7 @@ s3c <- cs %>% filter(region %in% c("false_dup_correct_copy", "false_dup_incorrec
 db <- rd("fig_data/cov_direct_builds.tsv") %>% filter(metric == "bp_ge1x") %>% mutate(cmp = paste0(ref_short[test_arm], "\nvs ", ref_short[ref_arm]))
 s3d <- ggplot(db, aes(fct_reorder(cmp, median_rel_diff_pct), median_rel_diff_pct)) + geom_hline(yintercept = 0, linewidth = 0.25, colour = "grey40") +
   geom_pointrange(aes(ymin = rel_ci95_low, ymax = rel_ci95_high), size = 0.15, linewidth = 0.3, colour = "grey20") + coord_flip() +
-  labs(x = NULL, y = "Absolute bases covered ≥1× (%)", title = "Direct mappings: T2T references cover\n0.2–0.6% more bases; CN1 ≈ CHM13")
+  labs(x = NULL, y = "Difference in bases covered ≥1× (%)", title = "Direct mappings: T2T references cover\n0.2–0.6% more bases; CN1 ≈ CHM13")
 s3 <- (s3a / (s3b | s3c | s3d) ) + plot_layout(heights = c(1, 1.25)) + plot_annotation(tag_levels = "a")
 save_fig(s3, "fig/SuppFig3_coverage", 183, 150)
 
@@ -69,10 +69,10 @@ ac <- c("Direct GRCh37" = "#8A8F98", "CHM13 → GRCh37" = "#0072B2", "CN1 → GR
 s4a <- m %>% filter(read_length_bin_bp == "all", stratum == "all") %>% ggplot(aes(error_rate_pct, sensitivity_pct, colour = arm2)) + geom_path(linewidth = 0.3) + geom_point(aes(shape = factor(mapq_min)), size = 1.1) +
   facet_wrap(~damage, nrow = 1) + scale_x_log10() + scale_colour_manual(values = ac, name = NULL) + scale_shape_manual(values = c(1, 2, 16, 17), name = "MAPQ ≥") +
   labs(x = "Incorrect placements among aligned reads (%)", y = "Correctly placed reads (%)", title = "All contigs: lifted arms trade ≈ 0.3 points of sensitivity (decoy reads) and a higher error rate")
-s4b <- m %>% filter(read_length_bin_bp != "all", stratum == "all", mapq_min == 25) %>% mutate(bin = factor(read_length_bin_bp, levels = c("30-39", "40-49", "50-59", "60-79", "80-99", ">=100"))) %>%
+s4b <- m %>% filter(read_length_bin_bp != "all", stratum == "all", mapq_min == 25) %>% mutate(bin = factor(read_length_bin_bp, levels = c("30-39", "40-49", "50-59", "60-79", "80-99", ">=100"), labels = c("30–39", "40–49", "50–59", "60–79", "80–99", "≥100"))) %>%
   ggplot(aes(bin, sensitivity_pct, colour = arm2, group = arm2)) + geom_line(linewidth = 0.3) + geom_point(size = 0.9) + facet_wrap(~damage, nrow = 1) + scale_colour_manual(values = ac, guide = "none") +
   labs(x = "Read length (bp)", y = "Correctly placed, MAPQ ≥ 25 (%)", title = "Fragment length, not the route, sets sensitivity") + theme(axis.text.x = element_text(angle = 35, hjust = 1))
-s4c <- m %>% filter(read_length_bin_bp != "all", stratum == "all", mapq_min == 25) %>% mutate(bin = factor(read_length_bin_bp, levels = c("30-39", "40-49", "50-59", "60-79", "80-99", ">=100"))) %>%
+s4c <- m %>% filter(read_length_bin_bp != "all", stratum == "all", mapq_min == 25) %>% mutate(bin = factor(read_length_bin_bp, levels = c("30-39", "40-49", "50-59", "60-79", "80-99", ">=100"), labels = c("30–39", "40–49", "50–59", "60–79", "80–99", "≥100"))) %>%
   ggplot(aes(bin, error_rate_pct, colour = arm2, group = arm2)) + geom_line(linewidth = 0.3) + geom_point(size = 0.9) + facet_wrap(~damage, nrow = 1) + scale_y_log10() + scale_colour_manual(values = ac, guide = "none") +
   labs(x = "Read length (bp)", y = "Incorrect, MAPQ ≥ 25 (%)", title = "Lifted arms have a higher error rate at every read length (CN1 lift > CHM13 lift > direct)") + theme(axis.text.x = element_text(angle = 35, hjust = 1))
 s4 <- (s4a / s4b / s4c) + plot_annotation(tag_levels = "a") & theme(legend.position = "right")
@@ -133,14 +133,14 @@ s7 <- (s7a | s7b) + plot_annotation(tag_levels = "a")
 save_fig(s7, "fig/SuppFig7_MHC", 150, 80)
 
 # ===== Supplementary Fig. 8: sequence absent from GRCh37 =====
-ns <- rd(wbs("newseq_per_library")) %>% filter(set == "primary_raw", grepl("chain gaps", region_set)) %>% mutate(ref = ref_short[reference], region_set = str_replace(region_set, " \\(chain gaps >=5kb\\)", "") %>% str_replace("absent_", "absent from "))
+ns <- rd(wbs("newseq_per_library")) %>% filter(set == "primary_raw", grepl("chain gaps", region_set)) %>% mutate(ref = ref_short[reference], region_set = str_replace(region_set, " \\(chain gaps >=5kb\\)", "") %>% str_replace("absent_", "absent from ") %>% str_replace("hs37d5", "GRCh37") %>% str_replace("grch38", "GRCh38") %>% str_replace("chm13", "CHM13") %>% str_replace("cn1", "CN1"))
 s8a <- ggplot(ns, aes(region_set, pct_of_confident, colour = ref)) + geom_quasirandom(size = 0.7, width = 0.2) + scale_y_log10() + scale_colour_manual(values = ref_cols, name = "Mapped to") + facet_wrap(~ref, scales = "free_x") +
   labs(x = NULL, y = "Confident reads in the sequence (%)", title = "0.1–1% of confident CHM13 reads fall in sequence absent from GRCh37 (n = 24)") + theme(axis.text.x = element_text(angle = 30, hjust = 1), legend.position = "none")
 nc <- rd(wbs("newseq_classes")) %>% filter(reference == "CHM13") %>% mutate(grp = case_when(grepl("^censat", seq_class) ~ "Satellite / centromeric", seq_class == "CDS" ~ "CDS", seq_class == "gene (non-CDS)" ~ "Gene (non-CDS)", seq_class == "segdup" ~ "Segmental dup.", TRUE ~ "Other"),
         status = recode(status, gained_both = "Unplaceable in GRCh37 and GRCh38", gained_grch38_only = "Unplaceable in GRCh38 only", gained_hs37d5_only = "Unplaceable in GRCh37 only", placed_in_GRC_chromosome = "Placed on a GRC chromosome", placed_in_GRC_decoy = "Placed on the hs37d5 decoy")) %>%
   group_by(grp, status) %>% summarise(reads = sum(dedup_reads), .groups = "drop")
 s8b <- ggplot(nc, aes(reads / 1e3, fct_reorder(grp, reads, sum), fill = status)) + geom_col(width = 0.7) + scale_fill_met_d("Hokusai3") +
-  labs(fill = "Fate of the same reads on GRC", x = "Deduplicated reads (thousands, 26 libraries pooled)", y = NULL, title = "CHM13-only sequence: mostly satellite; a quarter of its reads\nare misplaced on GRC chromosomes") + theme(legend.position = "right")
+  labs(fill = "Fate of the same reads on GRC", x = "Deduplicated reads (thousands, 26 libraries pooled)", y = NULL, title = "CHM13 sequence absent from GRCh37: mostly satellite; a quarter\nof its reads are placed on GRC chromosomes") + theme(legend.position = "right")
 s8 <- (s8a / s8b) + plot_annotation(tag_levels = "a")
 save_fig(s8, "fig/SuppFig8_new_sequence", 170, 130)
 
