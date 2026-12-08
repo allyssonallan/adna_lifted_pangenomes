@@ -1,7 +1,7 @@
-# Single environment for the "paper" level: derive tables -> figures -> workbook -> manuscript.
-# Top-level pins are the versions used for the submitted figures; transitive packages are solved by conda.
+# Single environment for the results level: derive tables -> figures -> workbook.
+# Top-level pins are the versions used for the figures; transitive packages are solved by conda.
 # Exact linux-64 lock files of the environments actually used are in envs/locks/.
-name: l2a-paper
+name: l2a-results
 channels:
   - conda-forge
 dependencies:
@@ -9,7 +9,6 @@ dependencies:
   - pandas=2.3.3
   - numpy=2.4.6
   - scipy=1.17.1
-  - requests
   - r-base=4.5.3
   - r-tidyverse=2.0.0
   - r-ggplot2=4.0.4
@@ -30,8 +29,4 @@ dependencies:
   - r-data.table
   - r-svglite=2.2.2
   - r-ggsci=5.2.0
-  - pandoc=3.14
-  - weasyprint=70.0
-  - python-docx=1.2.0
-  - pypdf=7.2.0
   - make

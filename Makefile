@@ -1,21 +1,21 @@
 # levioSAM2 for ancient DNA - reproduction entry points.
-#   make paper      rebuild figure data, numbers, figures, workbook and manuscript from tables/   (minutes; tested)
-#   make check      compare the rebuilt outputs with the checksums of the submitted versions
+#   make results    rebuild figure data, summary numbers, figures and workbook from tables/   (minutes; tested)
+#   make check      compare the rebuilt outputs with the stored checksums
 #   make full       re-run everything from raw reads (days of CPU; see workflow/README.md)
-#   make envs-paper / make envs-full   create the conda environments
+#   make envs-results / make envs-full   create the conda environments
 SHELL := /bin/bash
 CONDA ?= $(shell command -v micromamba || command -v mamba || command -v conda)
-PAPER_ENV ?= l2a-paper
-# RUN is the command prefix that puts the paper environment on the PATH; run_all.sh sets it empty because it
+RESULTS_ENV ?= l2a-results
+# RUN is the command prefix that puts the results environment on the PATH; run_all.sh sets it empty because it
 # already runs make inside the environment.
-RUN ?= $(CONDA) run -n $(PAPER_ENV)
+RUN ?= $(CONDA) run -n $(RESULTS_ENV)
 
-.PHONY: paper derive figures workbook manuscript check envs-paper envs-full full clean
+.PHONY: results derive figures workbook check envs-results envs-full full clean
 
-paper: derive figures workbook manuscript check
+results: derive figures workbook check
 
-envs-paper:
-	@$(CONDA) env list | grep -q "$(PAPER_ENV)" || $(CONDA) env create -y -n $(PAPER_ENV) -f envs/paper.yml
+envs-results:
+	@$(CONDA) env list | grep -q "$(RESULTS_ENV)" || $(CONDA) env create -y -n $(RESULTS_ENV) -f envs/results.yml
 
 derive:
 	mkdir -p logs fig_data wb numbers
@@ -32,10 +32,6 @@ figures: derive
 workbook: derive
 	$(RUN) Rscript R/00_make_workbook.R > logs/workbook.log 2>&1
 
-manuscript: derive figures
-	$(RUN) python ms/build.py
-	$(RUN) bash ms/render.sh
-
 check:
 	$(RUN) python tests/check_reproduction.py
 
@@ -47,4 +43,4 @@ full:
 	bash workflow/full_pipeline.sh all
 
 clean:
-	rm -rf fig_data wb logs numbers/N_all.json numbers/N_part*.json ms/Manuscript.* ms/Supplementary_Information.* leviosam2_aDNA_results_workbook.xlsx
+	rm -rf fig_data wb logs numbers/N_all.json numbers/N_part*.json leviosam2_aDNA_results_workbook.xlsx

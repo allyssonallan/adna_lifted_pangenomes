@@ -1,6 +1,6 @@
 # adna_lifted_pangenomes
 
-Code for **"Reference choice and lift-over for ancient human DNA: four assemblies tested on Indigenous American libraries"**: the levioSAM2 experiments (Chen et al. 2024, *Nat. Methods* 21, 41-49) repeated under ancient-DNA conditions. The same reads of 24 ancient Indigenous American libraries are mapped to GRCh37 (hs37d5), GRCh38, T2T-CHM13v2.0 and T2T-CN1 v1.0.1; the T2T alignments are lifted into GRC coordinates with levioSAM2 rules adapted to short, deaminated reads; and the routes are compared for divergence, breadth and depth, accuracy on simulated and benchmark data, variant calls, the MHC, and support in current ancient-DNA pipelines.
+Code for **"The best-fitting complete reference genome for ancient human DNA depends on ancestry"**: the levioSAM2 experiments (Chen et al. 2024, *Nat. Methods* 21, 41-49) repeated under ancient-DNA conditions. The same reads of 24 ancient Indigenous American libraries are mapped to GRCh37 (hs37d5), GRCh38, T2T-CHM13v2.0 and T2T-CN1 v1.0.1; the T2T alignments are lifted into GRC coordinates with levioSAM2 rules adapted to short, deaminated reads; and the routes are compared for divergence, breadth and depth, accuracy on simulated and benchmark data, variant calls, the MHC, and support in current ancient-DNA pipelines.
 
 ## Main results
 
@@ -12,18 +12,18 @@ Code for **"Reference choice and lift-over for ancient human DNA: four assemblie
 * Reference choice creates paralogue-artefact calls (*CFH*, *KRT14* on CHM13; 2,505 in a genome-wide screen of 23,933 reference-private sites) and moves pooled *HLA-DQA1* read fractions from 0.60 to 0.99; in the MHC, CHM13 is better and CN1 worse than GRCh38.
 * None of 13 ancient-DNA pipelines and conventions ships and tests CHM13 or has a lift-over stage.
 
-All numbers, with confidence intervals and the negative results, are in each `analysis/*/RESULTS.md`, in `analysis/revision/` (referee-revision tracks B–H) and in the Supplementary Tables workbook.
+All numbers, with confidence intervals and the negative results, are in each `analysis/*/RESULTS.md`, in `analysis/revision/` (referee-revision tracks B–G) and in the results workbook.
 
-## One-click reproduction
+## Reproduction of the tables and figures
 
 ```
 git clone https://github.com/allyssonallan/adna_lifted_pangenomes && cd adna_lifted_pangenomes
-./run_all.sh            # paper level
+./run_all.sh            # results level
 ```
 
 | Level | Command | What it does | Time |
 |---|---|---|---|
-| Paper | `./run_all.sh` (or `make paper`) | creates the conda environment `l2a-paper` (`envs/paper.yml`), derives figure data, workbook sheets and manuscript numbers from `tables/`, draws Figures 1-4 and the Supplementary Figures in R, writes the Excel workbook, builds the manuscript and Supplementary Information (Markdown, DOCX, PDF), and checks the outputs against the checksums of the submitted versions | minutes |
+| Results | `./run_all.sh` (or `make results`) | creates the conda environment `l2a-results` (`envs/results.yml`), derives figure data, workbook sheets and summary numbers from `tables/`, draws Figures 1-4 and the Supplementary Figures in R, writes the Excel workbook, and checks the outputs against the stored checksums | minutes |
 | Full | `./run_all.sh full` | creates all environments and re-runs the pipeline from raw reads (`workflow/README.md` lists the manual prerequisites) | days of CPU, about 1.3 TB |
 
 Requirements: Linux, and conda, mamba or micromamba. What is deterministic, what is seeded and what had to be deposited is listed in `docs/REPRODUCIBILITY.md`.
@@ -36,13 +36,12 @@ Requirements: Linux, and conda, mamba or micromamba. What is deterministic, what
 | `analysis/` | five analysis tracks: `coverage/`, `simulation/`, `variants/`, `mhc/`, `pipeline_survey/` (methods as run, results, code), `review_checks/` (tests of an external critique) and `revision/` (referee-revision tracks B–G) |
 | `workflow/` | read download and the driver of the full re-run |
 | `config/` | sample sheet, read manifest with checksums, reference sources, settings |
-| `envs/` | conda environments (`paper.yml`, exports and exact lock files of the environments used) |
+| `envs/` | conda environments (`results.yml`, exports and exact lock files of the environments used) |
 | `regions/` | builder and manifest of the region resource pack |
-| `tables/` | result tables read by the paper level |
-| `derive/` | tables to figure data, workbook sheets and manuscript numbers |
+| `tables/` | result tables read by the results level |
+| `derive/` | tables to figure data, workbook sheets and summary numbers |
 | `R/` | figure and workbook scripts (ggplot2, ggstatsplot) |
-| `ms/` | manuscript and Supplementary Information sources and build chain |
-| `numbers/` | manuscript numbers (generated) and reference metadata |
+| `numbers/` | summary numbers derived from the tables (generated) |
 | `fig/` | figures |
 | `tests/` | reproduction check |
 | `docs/` | full-run report, literature validation, reference choice, reproducibility audit, data governance, data deposit |
@@ -51,7 +50,7 @@ Every directory has its own `README.md`.
 
 ## Data
 
-Raw reads are public and are not redistributed here: PRJNA288803 (Lindo et al. 2016), PRJEB9733 (Raghavan et al. 2015), PRJNA883375 (Campelo dos Santos et al. 2022); URLs and md5 sums are in `config/raw_reads_manifest.tsv`. Derived files that cannot be regenerated bit for bit (self-built T2T-CN1 chains, the region pack, the full set of result tables) are in the data deposit described in `docs/DRYAD.md` [Dryad DOI to be added].
+Raw reads are public and are not redistributed here: PRJNA288803 (Lindo et al. 2016), PRJEB9733 (Raghavan et al. 2015), PRJNA883375 (Campelo dos Santos et al. 2022); URLs and md5 sums are in `config/raw_reads_manifest.tsv`. Derived files that cannot be regenerated bit for bit (self-built T2T-CN1 chains, the region pack, the full set of result tables) are in the data deposit described in `docs/ZENODO.md` [Zenodo DOI to be added].
 
 The study makes no health-related inference, and no per-individual genotype is distributed (`docs/DATA_GOVERNANCE.md`).
 

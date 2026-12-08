@@ -2,7 +2,7 @@
 
 **Question.** How do call sets differ between direct mapping and the lifted arms, between CHM13-native and GRCh37 calls?
 
-**Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `var_*.tsv` (10 of them are in `tables/var/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/DRYAD.md`), and `RESULTS.md` in this directory. **Environments.** `leviosam` (bcftools, VEP) and `python` (`envs/`). **Code.** `code/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.
+**Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `var_*.tsv` (10 of them are in `tables/var/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/ZENODO.md`), and `RESULTS.md` in this directory. **Environments.** `leviosam` (bcftools, VEP) and `python` (`envs/`). **Code.** `code/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.
 
 The text below is the methods record written when the analysis was run (commands, versions, filters, deviations and what was not done). Paths of the original machine are shown as `$LEVIOSAM2_ADNA_ROOT`.
 

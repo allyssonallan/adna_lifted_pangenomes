@@ -105,7 +105,7 @@ Each step: `<env>/bin/python code/F_0N_*.py > logs/F_0N_*.log 2>&1` (nohup, back
   maskedY+rCRS).
 * Chains: `chains_full/chm13v2-hs37d5.chain` (md5 d0f3df6d...), `chm13v2-grch38.chain` (1a74b07e...),
   `cn1-hs37d5.selfbuilt.chain` (cc0ec431...), `cn1-grch38.selfbuilt.chain` (d4361172...); `cn1-chm13.selfbuilt.chain.gz`
-  from the Dryad staging copy (`.../workspaces/3891b842-.../dryad_deposit/chains/`, md5 382f9a4e...); GRCh37<->GRCh38:
+  from the staging copy of the data deposit (`.../workspaces/3891b842-.../dryad_deposit/chains/`, md5 382f9a4e...); GRCh37<->GRCh38:
   UCSC `hg19ToHg38.over.chain.gz` already on the machine (`/home/test1/Desktop/.../local_ancestry/`, md5
   35887f73fe5e2231656504d1f6430900; primary chromosomes only, chr prefix removed on the GRCh37 side).
 * Gene names: region pack v1 `genes.bed` per build (GENCODE v35 / v35lift37 on GRC, CAT/Liftoff on CHM13, CN1 GFF),

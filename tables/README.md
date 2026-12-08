@@ -1,4 +1,4 @@
-# tables/ — result tables (inputs of the paper level)
+# tables/ — result tables (inputs of the results level)
 
 | Directory | Produced by |
 |---|---|

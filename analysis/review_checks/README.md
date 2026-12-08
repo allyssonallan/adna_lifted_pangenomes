@@ -7,14 +7,13 @@ directory holds the code that tests the claims which need the BAMs. Claims that 
 files (for example identical defer BEDs, missing segdup annotation in the pilot CN1 variant table, the 26- versus
 24-library gained-loci count) were checked by inspection and are not repeated here.
 
-**Status.** Run on 2 December 2026 on all 24 primary libraries. Verdict per claim, with the manuscript corrections it
-implies, in `RESULTS.md`; tables in `tables/`. The manuscript has not yet been changed.
+**Status.** Run on 2 December 2026 on all 24 primary libraries. Verdict per claim in `RESULTS.md`; tables in `tables/`.
 
 ## Inputs
 * `$LEVIOSAM2_ADNA_ROOT/full/bams/<sample>/` — the eight BAMs per library from `scripts/run_full.py`
   (four direct, four `*-final.bam` lifted); override with `BAMS_DIR`.
 * `$LEVIOSAM2_ADNA_ROOT/chains_full/*.defer_target.bed`, `refs/`.
-* Region pack (`regions/pack`, from `region_pack_v1.tar.gz` in the Dryad deposit); override with `REGION_PACK`.
+* Region pack (`regions/pack`, from `region_pack_v1.tar.gz` in the Zenodo deposit); override with `REGION_PACK`.
 * Outputs go to `$REVIEW_OUT` (default `$LEVIOSAM2_ADNA_ROOT/results/review_checks`).
 * Environment: `envs/leviosam.yml` (pysam 0.22.1, numpy, pandas, bwa, samtools, seqtk).
 

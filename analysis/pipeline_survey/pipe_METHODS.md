@@ -10,8 +10,6 @@ Track: Pipelines (web and literature work; no alignment or variant computation).
 | `pipe_t2t_adna_literature.tsv` | Publications that used T2T assemblies or pangenome graphs with ancient or archaic DNA (16 rows) |
 | `pipe_references.tsv` | Verified reference list for the manuscript (113 rows) |
 | `pipe_references.bib` | BibTeX for the same 113 entries |
-| `pipe_leviosam2_structure_map.md` | levioSAM2 paper structure mapped to an aDNA version |
-| `pipe_natgenet_requirements.md` | Nature Genetics requirements from nature.com |
 | `pipe_RESULTS.md` | Findings |
 
 ## Column definitions
@@ -82,10 +80,6 @@ Evidence extraction. For 29 candidate DOIs the Europe PMC core record was retrie
 Verification of every reference. Each DOI was resolved with the `verify_dois` helper of the literature-review skill (CrossRef REST API, with doi.org fallback), which returns title, authors, year, journal and retraction marks. Titles were read against the intended paper for all entries. Each DOI was then looked up in Europe PMC (PMID/PMCID and publication type) and in OpenAlex (title, year, `is_retracted`). CrossRef and OpenAlex titles were compared programmatically (no mismatch in 100 of 100). DOIs recalled from memory that were wrong or absent were replaced after a CrossRef bibliographic lookup (`crossref_lookup`; among the kept entries: Tsosie 2021). A CPT1A reference set (11 entries) was removed in December 2026 together with all health-related analyses. BibTeX was obtained by CrossRef content negotiation (`/works/<doi>/transform/application/x-bibtex`) and keys were renamed; the arXiv, blog and Dataverse entries were written by hand from the verified records.
 
 Retractions. CrossRef and OpenAlex both flag 10.3390/genes14030727 (Toncheva 2023; retraction notice 10.3390/genes16091026, whose CrossRef title begins "RETRACTED: Toncheva et al.") and 10.1002/ajpa.24714 (Cortez 2023; the mark is in the record's own title, "Retracted: ..."). Both stay in the table only as an exclusion list. No other reference carried a retraction mark in either index.
-
-levioSAM2 structure. `fetch_article_fulltext` for 10.1038/s41592-023-02069-6 returned the bioRxiv preprint PDF; the published structure was therefore parsed from the article HTML on nature.com (h2/h3 headings, figure captions and legends, Extended Data titles, the supplementary inventory line, and the Results text).
-
-Nature Genetics requirements. Eight pages on www.nature.com were fetched with curl (cookie redirect through idp.nature.com) on 2026-12-02 and converted to text; the limits were read from the text.
 
 Software: Python 3 with requests 2.34.2 and pandas 2.3.3; curl 8.5.0; git 2.56.1; samtools (environment `leviosam`).
 

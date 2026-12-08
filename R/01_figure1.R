@@ -1,5 +1,5 @@
 # Main Figures 1-4 and Supplementary Figs 11-12 (split of the former 10-panel Figure 1; referee revision, Dec 2026).
-# Panel titles describe content; the reading of each panel is in its legend (ms/main_template.md, ms/si_template.md).
+# Panel titles describe content; the reading of each panel is in its legend in the paper.
 source("R/theme_adna.R")
 set.seed(20261202)
 # ---------------- a: study design schematic ----------------

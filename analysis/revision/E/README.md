@@ -273,7 +273,7 @@ from `dqa1/` and the new `dqa1_defer_bed_overlap.tsv`:
   confident counts equal the direct counts by construction. Native CN1 gives the same counts because its DQA1 sequence
   equals GRCh37's. Only native CHM13, whose DQA1 is a different haplotype, differs. This is the sequence-level
   explanation asked for in check-map row 25; it is not a data-join artefact.
-* **Track H addendum (7 Dec 2026).** `dqa1_defer_bed_overlap.tsv` now also has the GRCh37 rows for the CDS and the nine
+* **Addendum (7 Dec 2026).** `dqa1_defer_bed_overlap.tsv` now also has the GRCh37 rows for the CDS and the nine
   sites: the GRCh38 MANE CDS and the nine sites were projected to hs37d5 by the constant offset of the nine sites
   (−32,223 bp in this window); the shipped (CHM13-derived) BED covers 762 of 765 CDS bases and 9 of 9 sites, as on GRCh38.
 

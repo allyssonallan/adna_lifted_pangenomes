@@ -7,7 +7,7 @@
 # STATUS: stages were run one by one during the project (commands and versions in each directory's README.md).
 # This driver has been syntax-checked only; it has not been executed end to end as one command.
 # Manual prerequisites (not scripted; see workflow/README.md): reference FASTA downloads into refs/, the T2T-CN1
-# masked reference (or the Dryad copy), clones of levioSAM2-experiments under repos/, CHM13 annotation under annot/chm13/.
+# masked reference (or the Zenodo copy), clones of levioSAM2-experiments under repos/, CHM13 annotation under annot/chm13/.
 set -euo pipefail
 cd "$(dirname "$0")/.."; source config/config.env
 T=${THREADS:-48}

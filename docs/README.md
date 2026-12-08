@@ -8,4 +8,4 @@
 | `PILOT_README.md` | report of the pilot on read subsets that preceded the full run |
 | `REPRODUCIBILITY.md` | audit of random steps and seeds; files that depend on versions; known gaps |
 | `DATA_GOVERNANCE.md` | what is and is not distributed, and why |
-| `DRYAD.md` | content of the data deposit |
+| `ZENODO.md` | content of the data deposit |

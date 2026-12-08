@@ -50,12 +50,6 @@ Three corrections to names used in the task brief follow from the verified recor
 
 The Indigenous data-governance set (14 references, including the CARE Principles, [Alpaslan-Roodenberg 2021](https://doi.org/10.1038/s41586-021-04008-x) and the response by [Tsosie 2021](https://doi.org/10.1038/d41586-021-03542-y)) is complete for the points the manuscript needs; results from the Lindo exomes are reported in aggregate only. (A CPT1A reference set was removed in December 2026 together with all health-related analyses.)
 
-## levioSAM2 structure and journal requirements
-
-The published levioSAM2 article has six Results subsections, six main figures, no main table, six Extended Data figures, two Supplementary Notes, nine Supplementary Figures and 19 Supplementary Tables (`pipe_leviosam2_structure_map.md`). Four of the six subsections transfer to ancient DNA with a changed metric; the truth-set accuracy analyses (F1 against GIAB) and the long-read and structural-variant analyses have no ancient counterpart, because no benchmark genotypes and no long reads exist for ancient individuals.
-
-Nature Genetics allows up to 4,000 words of main text, a 150-word unreferenced abstract, up to 8 display items and about 50 references for an Article, and 5-8 display items and about 60 references for a Technical Report, with at most 10 Extended Data items in either case (`pipe_natgenet_requirements.md`). The pages state no word limit for Methods. Data and code availability statements, a Reporting Summary and, on request, an Ethics & Inclusion statement are required. The verified list of 113 sources exceeds either reference guideline and has to be cut.
-
 ## Negative and null results
 
 1. No aDNA pipeline ships, documents or tests CHM13; the single iGenomes key in nf-core/eager 3.0.0dev is inherited from a template and points to an unmasked, non-rCRS FASTA.

@@ -2,7 +2,7 @@
 
 **Question.** What is the performance of a new reference in breadth and depth between the builds? Follow-up: sensitivity to the duplicate-removal rule, and the cause of the chrX PAR and chrY losses after lifting.
 
-**Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `cov_*.tsv` (14 of them are in `tables/cov/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/DRYAD.md`), and `RESULTS.md` in this directory. **Environments.** `leviosam` (samtools, mosdepth, bedtools) and `python` (`envs/`). **Code.** `code/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.
+**Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `cov_*.tsv` (14 of them are in `tables/cov/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/ZENODO.md`), and `RESULTS.md` in this directory. **Environments.** `leviosam` (samtools, mosdepth, bedtools) and `python` (`envs/`). **Code.** `code/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.
 
 The text below is the methods record written when the analysis was run (commands, versions, filters, deviations and what was not done). Paths of the original machine are shown as `$LEVIOSAM2_ADNA_ROOT`.
 

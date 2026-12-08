@@ -2,7 +2,7 @@
 
 Methods and column dictionaries: `analysis/mhc/README.md`. All files are tab-separated; one observation per row.
 Only the tables read by `derive/01_derive_tables_and_numbers.py` are kept in the repository; the complete set is in the
-data deposit (`docs/DRYAD.md`). Per-library rows hold technical metrics only (`docs/DATA_GOVERNANCE.md`).
+data deposit (`docs/ZENODO.md`). Per-library rows hold technical metrics only (`docs/DATA_GOVERNANCE.md`).
 
 | File | Content | Columns |
 |---|---|---|

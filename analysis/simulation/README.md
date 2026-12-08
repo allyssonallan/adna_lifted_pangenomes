@@ -2,7 +2,7 @@
 
 **Question.** Does lifting lose mapping accuracy on simulated ancient reads of known origin (S1)? Does it change variant errors on real benchmark reads given ancient fragment lengths and damage (S2)? What does it cost (S3)?
 
-**Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `sim_*.tsv` (8 of them are in `tables/sim/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/DRYAD.md`), and `RESULTS.md` in this directory. **Environments.** `gargammel`, `leviosam`, `simbench` (rtg-tools), `adnaqc` (`envs/`). **Code.** `sim/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.
+**Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and chains under the data root, and the region resource pack (`regions/`). **Outputs.** Tables `sim_*.tsv` (8 of them are in `tables/sim/` because the figures and the manuscript read them; the complete set is in the data deposit, `docs/ZENODO.md`), and `RESULTS.md` in this directory. **Environments.** `gargammel`, `leviosam`, `simbench` (rtg-tools), `adnaqc` (`envs/`). **Code.** `sim/` — one line per script in its own `README.md`. **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.
 
 The text below is the methods record written when the analysis was run (commands, versions, filters, deviations and what was not done). Paths of the original machine are shown as `$LEVIOSAM2_ADNA_ROOT`.
 

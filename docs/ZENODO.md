@@ -1,4 +1,4 @@
-# Data from: Reference choice and lift-over for ancient human DNA: four assemblies tested on Indigenous American libraries
+# Data from: The best-fitting complete reference genome for ancient human DNA depends on ancestry
 
 Derived data for the reproduction of the levioSAM2 experiments under ancient-DNA conditions. The deposit holds the files that cannot be regenerated bit for bit from public inputs with the code alone: lift-over chains built for this study, the region resource pack assembled from third-party releases, and the complete set of result tables. Code: https://github.com/allyssonallan/adna_lifted_pangenomes [archived release DOI to be added]. Article: [citation and DOI to be added].
 
@@ -73,8 +73,8 @@ Profiles used by gargammel (`len_freq_*.tsv`, `misincorporation.*.txt`, `profile
 
 ## Sharing and access
 
-Dryad releases data under CC0. Before submission the authors must confirm that the files marked "third-party derived" (chains adapted from levioSAM2-experiments and from CRGD, the levioSAM2 low-mappability BEDs, and the region pack built from GIAB and GENCODE releases) and the chains derived from the T2T-CN1 assembly may be released under CC0, or replace them by the build scripts and checksums.
+The deposit is uploaded to Zenodo as one archive per directory (`chains.tar`, `references.tar`, `regions.tar`, `simulation_inputs.tar`, `supplementary.tar`, `tables.tar.gz`) with this README and `MANIFEST.tsv`, which lists every file inside the archives with its size and SHA-256 checksum. Licence: the one stated on the Zenodo record (proposed: CC BY 4.0). Files marked "third-party derived" (chains adapted from levioSAM2-experiments and from CRGD, the levioSAM2 low-mappability BEDs, the region pack built from GIAB and GENCODE releases, and the chains derived from the T2T-CN1 assembly) remain subject to the terms of their sources; the authors must confirm before publication that these terms allow redistribution under the chosen licence, or replace the files by the build scripts and checksums.
 
 ## Code and software
 
-Analysis code, conda environments and a one-command reproduction of the figures, tables and manuscript are in the GitHub repository named above. Software versions are pinned in its `envs/` directory.
+Analysis code, conda environments and a one-command reproduction of the figures and tables are in the GitHub repository named above. Software versions are pinned in its `envs/` directory.

@@ -5,7 +5,7 @@
 **Inputs.** The BAMs of the full run (`full/bams/<library>/`, four direct and four lifted arms), the references and
 chains under the data root, and the region resource pack (`regions/`).
 **Outputs.** Tables `mhc_*.tsv` (11 of them are in `tables/mhc/` because the figures and
-the manuscript read them; the complete set is in the data deposit, `docs/DRYAD.md`), and `RESULTS.md` in this directory.
+the manuscript read them; the complete set is in the data deposit, `docs/ZENODO.md`), and `RESULTS.md` in this directory.
 **Environments.** `mhc-py`, `mhc-liftoff`, `leviosam` (`envs/`).
 **Code.** `code/` — one line per script in its own `README.md`.
 **Random steps and seeds.** `docs/REPRODUCIBILITY.md`.

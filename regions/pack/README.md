@@ -1,4 +1,4 @@
-# regions/pack/ — subset of the region pack used by the paper level
+# regions/pack/ — subset of the region pack used by the results level
 
 | File | Content |
 |---|---|
