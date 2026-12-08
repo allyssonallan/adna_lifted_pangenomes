@@ -23,8 +23,19 @@ def sh(cmd):
     return subprocess.run(["bash", "-o", "pipefail", "-c", cmd], capture_output=True, text=True, check=True).stdout
 
 def binom_two_sided(k, n, p=0.5):
-    if n == 0: return 1.0
-    pmf = [math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(n + 1)]
+    # Two-sided exact binomial test: total probability of the outcomes no more likely than k (as scipy.stats.binomtest).
+    if n == 0:
+        return 1.0
+    try:
+        pmf = [math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(n + 1)]
+    except OverflowError:
+        # From n = 1030 math.comb(n, i) no longer fits in a float: same test in log space (results below n = 1030
+        # are unchanged, since that path is never taken there).
+        lc = math.lgamma(n + 1)
+        logpmf = [lc - math.lgamma(i + 1) - math.lgamma(n - i + 1) + i * math.log(p) + (n - i) * math.log1p(-p)
+                  for i in range(n + 1)]
+        cut = logpmf[k] + math.log1p(1e-9)
+        return min(1.0, sum(math.exp(x) for x in logpmf if x <= cut))
     return min(1.0, sum(x for x in pmf if x <= pmf[k] * (1 + 1e-9)))
 
 bam = OUT + ".bam"
