@@ -40,17 +40,26 @@ stage_variants() {
 stage_coverage() {      # analysis/coverage/README.md, section "Order of commands"
   cd analysis/coverage
   for B in hs37d5 grch38 chm13 cn1; do run python code/cov_resources.py "$B"; done
-  run python code/cov_run_all.py 48 16 0
+  run python code/cov_run_all.py "$T" 16 0
   run python code/cov_stageb.py hs37d5 3; run python code/cov_stageb.py grch38 3; run python code/cov_stageb.py chm13 1; run python code/cov_stageb.py cn1 1
   for A in hs37d5 grch38 chm13 cn1 chm13_to_hs37d5 cn1_to_hs37d5 chm13_to_grch38 cn1_to_grch38; do
     for G in primary24 exome23; do COV_DMAX=8192 run python code/cov_pool.py "$A" "$G"; done; done
   run python code/cov_aggregate.py; run python code/cov_stats.py; run python code/cov_validate_regions.py; run python code/cov_report.py
   cd ../..
 }
-stage_simulation()    { echo "Simulation: run analysis/simulation/sim/run_chain.sh as described in analysis/simulation/README.md (RAM-disk based runner)."; }
-stage_variants_arms() { echo "Variant arms: follow analysis/variants/README.md (var_12 prep/call per arm, then var_20, var_22, var_27, var_30, var_35, var_40, var_90)."; }
-stage_mhc()           { echo "MHC: follow analysis/mhc/README.md (mhc_00a-00e annotation, mhc_01 ... mhc_09, follow-up mhc_11 ... mhc_15)."; }
+# The next three stages are not scripted: they were run by hand from their README. Reaching one stops the run, so a
+# run that skips them does not look complete; SKIP_MANUAL=1 continues and lists them at the end.
+skipped=()
+manual() {
+  echo "NOT AUTOMATED - $1" >&2
+  [ "${SKIP_MANUAL:-0}" = 1 ] || { echo "Run it by hand, then continue with the next stages (or set SKIP_MANUAL=1)." >&2; exit 1; }
+  skipped+=("${1%%:*}")
+}
+stage_simulation()    { manual "Simulation: run analysis/simulation/sim/run_chain.sh as described in analysis/simulation/README.md (RAM-disk based runner)."; }
+stage_variants_arms() { manual "Variant arms: follow analysis/variants/README.md (var_12 prep/call per arm, then var_20, var_22, var_27, var_30, var_35, var_40, var_90)."; }
+stage_mhc()           { manual "MHC: follow analysis/mhc/README.md (mhc_00a-00e annotation, mhc_01 ... mhc_09, follow-up mhc_11 ... mhc_15)."; }
 
 [ $# -ge 1 ] || { grep '^# ' "$0" | head -12; exit 1; }
 stages=("$@"); [ "$1" = all ] && stages=(reads refs chains map qc compare newregions variants coverage simulation variants_arms mhc)
 for s in "${stages[@]}"; do "stage_$s"; done
+[ ${#skipped[@]} -eq 0 ] || echo "WARNING: stages skipped, not run: ${skipped[*]}" >&2

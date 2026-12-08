@@ -29,4 +29,6 @@ dependencies:
   - r-data.table
   - r-svglite=2.2.2
   - r-ggsci=5.2.0
+  # Liberation Sans, the font of every figure (R/theme_adna.R); without it fontconfig substitutes another sans font
+  - r-fontliberation=0.1.0
   - make

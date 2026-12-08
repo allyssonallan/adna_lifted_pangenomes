@@ -15,8 +15,8 @@ nb <- t36 %>% group_by(metric) %>% summarise(n = n(), r = sum(str_starts(verdict
 pa <- ggplot(ds, aes(markdup, alt)) + geom_abline(slope = 1, intercept = 0, linewidth = 0.25, colour = "grey40") +
   geom_point(aes(shape = rule, colour = robust), size = 1, stroke = 0.35, alpha = 0.85) + facet_wrap(~metric) +
   scale_x_continuous(trans = slog, breaks = c(-30, -3, -0.3, 0, 0.3, 3, 30, 100)) + scale_y_continuous(trans = slog, breaks = c(-30, -3, -0.3, 0, 0.3, 3, 30, 100)) +
-  scale_shape_manual(values = c(`No duplicate removal` = 1, `Fragment-level (start and end)` = 4), name = NULL) +
-  scale_colour_manual(values = c(Robust = "grey35", `Depends on the rule` = "#C0392B"), name = NULL) +
+  scale_shape_manual(values = c(`No duplicate removal` = 1, `Fragment-level (start and end)` = 4), name = NULL, guide = guide_legend(order = 2)) +
+  scale_colour_manual(values = c(Robust = "grey35", `Depends on the rule` = "#C0392B"), name = NULL, guide = guide_legend(order = 1)) +  # fixed legend order (it varied between runs)
   labs(x = "Median change with samtools markdup (%)", y = "Median change with the\nalternative rule (%)",
        title = sprintf("Breadth: %d of %d comparisons are robust to the duplicate rule; aligned bases: %d of %d",
                        nb$r[nb$metric == "bp_ge1x"], nb$n[nb$metric == "bp_ge1x"], nb$r[nb$metric == "aligned_bases_bp"], nb$n[nb$metric == "aligned_bases_bp"])) +
