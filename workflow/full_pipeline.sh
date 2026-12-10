@@ -47,9 +47,9 @@ stage_coverage() {      # analysis/coverage/README.md, section "Order of command
   run python code/cov_aggregate.py; run python code/cov_stats.py; run python code/cov_validate_regions.py; run python code/cov_report.py
   cd ../..
 }
-stage_simulation()    { echo "Simulation: run analysis/simulation/sim/run_chain.sh as described in analysis/simulation/README.md (RAM-disk based runner)."; }
-stage_variants_arms() { echo "Variant arms: follow analysis/variants/README.md (var_12 prep/call per arm, then var_20, var_22, var_27, var_30, var_35, var_40, var_90)."; }
-stage_mhc()           { echo "MHC: follow analysis/mhc/README.md (mhc_00a-00e annotation, mhc_01 ... mhc_09, follow-up mhc_11 ... mhc_15)."; }
+stage_simulation()    { echo "Simulation: run analysis/simulation/sim/run_chain.sh as described in analysis/simulation/README.md (RAM-disk based runner)." >&2; return 1; }
+stage_variants_arms() { echo "Variant arms: follow analysis/variants/README.md (var_12 prep/call per arm, then var_20, var_22, var_27, var_30, var_35, var_40, var_90)." >&2; return 1; }
+stage_mhc()           { echo "MHC: follow analysis/mhc/README.md (mhc_00a-00e annotation, mhc_01 ... mhc_09, follow-up mhc_11 ... mhc_15)." >&2; return 1; }
 
 [ $# -ge 1 ] || { grep '^# ' "$0" | head -12; exit 1; }
 stages=("$@"); [ "$1" = all ] && stages=(reads refs chains map qc compare newregions variants coverage simulation variants_arms mhc)
