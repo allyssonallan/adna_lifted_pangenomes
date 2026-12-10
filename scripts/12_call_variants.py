@@ -103,7 +103,14 @@ def in_iv(iv, c, pos):
 def binom_two_sided(k, n, p=0.5):
     if n == 0:
         return 1.0
-    pmf = [math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(n + 1)]
+    try:
+        pmf = [math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(n + 1)]
+    except OverflowError:
+        lc = math.lgamma(n + 1)
+        logpmf = [lc - math.lgamma(i + 1) - math.lgamma(n - i + 1) + i * math.log(p) + (n - i) * math.log1p(-p)
+                  for i in range(n + 1)]
+        cut = logpmf[k] + math.log1p(1e-9)
+        return min(1.0, sum(math.exp(x) for x in logpmf if x <= cut))
     return min(1.0, sum(x for x in pmf if x <= pmf[k] * (1 + 1e-9)))
 
 
