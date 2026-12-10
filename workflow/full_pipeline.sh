@@ -40,7 +40,7 @@ stage_variants() {
 stage_coverage() {      # analysis/coverage/README.md, section "Order of commands"
   cd analysis/coverage
   for B in hs37d5 grch38 chm13 cn1; do run python code/cov_resources.py "$B"; done
-  run python code/cov_run_all.py 48 16 0
+  run python code/cov_run_all.py "$T" 16 0
   run python code/cov_stageb.py hs37d5 3; run python code/cov_stageb.py grch38 3; run python code/cov_stageb.py chm13 1; run python code/cov_stageb.py cn1 1
   for A in hs37d5 grch38 chm13 cn1 chm13_to_hs37d5 cn1_to_hs37d5 chm13_to_grch38 cn1_to_grch38; do
     for G in primary24 exome23; do COV_DMAX=8192 run python code/cov_pool.py "$A" "$G"; done; done
