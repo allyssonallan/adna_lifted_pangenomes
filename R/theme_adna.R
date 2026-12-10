@@ -1,19 +1,3 @@
-# Every figure uses Liberation Sans (`fam` below; metric-compatible with Arial). The font files ship with
-# r-fontliberation (envs/results.yml) and are added to fontconfig here, before any graphics library starts, so that
-# cairo_pdf and ragg use them on every machine instead of silently substituting a wider sans font (text then overflows
-# boxes and panel edges). A font installed system-wide still works without the package.
-if (!nzchar(Sys.getenv("L2A_FONTCONFIG"))) local({
-  d <- system.file("fonts", "liberation-fonts", package = "fontLiberation")
-  if (!nzchar(d)) return(invisible())
-  base <- Sys.getenv("FONTCONFIG_FILE")
-  if (!nzchar(base)) base <- c(file.path(Sys.getenv("CONDA_PREFIX"), "etc", "fonts", "fonts.conf"), "/etc/fonts/fonts.conf")
-  base <- base[file.exists(base)][1]
-  conf <- file.path(tempdir(), "fonts.conf")
-  writeLines(c('<?xml version="1.0"?>', '<!DOCTYPE fontconfig SYSTEM "fonts.dtd">', "<fontconfig>",
-               if (!is.na(base)) sprintf('  <include ignore_missing="yes">%s</include>', base),
-               sprintf("  <dir>%s</dir>", d), "</fontconfig>"), conf)
-  Sys.setenv(FONTCONFIG_FILE = conf, L2A_FONTCONFIG = conf)
-})
 suppressPackageStartupMessages({library(tidyverse); library(patchwork); library(ggdist); library(ggbeeswarm); library(ggrepel); library(ggtext); library(ggh4x); library(scico); library(MetBrewer); library(ggstatsplot); library(scales)})
 # One colour per reference, reused in every panel (Okabe-Ito based, colour-vision-deficiency safe). CN1 is the focal series.
 ref_cols  <- c("GRCh37 (hs37d5)" = "#8A8F98", "GRCh38" = "#56B4E9", "T2T-CHM13" = "#0072B2", "T2T-CN1" = "#D55E00")

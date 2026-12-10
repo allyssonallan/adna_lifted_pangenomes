@@ -1,9 +1,0 @@
-# Check out code with LF line endings on every platform, including Git for Windows (core.autocrlf=true), so the
-# scripts also run from a Windows clone under WSL. Data files (tables, FASTA, figures) are left as committed.
-*.sh text eol=lf
-*.py text eol=lf
-*.R text eol=lf
-*.yml text eol=lf
-*.env text eol=lf
-*.json text eol=lf
-Makefile text eol=lf

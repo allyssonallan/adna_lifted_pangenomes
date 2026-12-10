@@ -23,8 +23,8 @@ cp $X/chm13-grch38/chm13v2-grch38-lt0.98-map_reduction_k100_e0.01.bed chains/chm
 python3 scripts/rename_hg19_to_b37.py --check \
   chains/chm13v2-hs37d5.chain:refs/hs37d5/hs37d5.fa.fai \
   chains/chm13v2-grch38.chain:refs/grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.fai \
-  chains/chm13v2-hs37d5.chain:refs/chm13v2_maskedY_rCRS/chm13v2.0_maskedY_rCRS.fa.fai:source \
-  chains/chm13v2-grch38.chain:refs/chm13v2_maskedY_rCRS/chm13v2.0_maskedY_rCRS.fa.fai:source
+  chains/chm13v2-hs37d5.chain:refs/chm13v2/chm13v2.0.fa.fai:source \
+  chains/chm13v2-grch38.chain:refs/chm13v2/chm13v2.0.fa.fai:source
 leviosam2 index -c chains/chm13v2-hs37d5.chain -p chains/chm13v2-hs37d5 -F refs/hs37d5/hs37d5.fa.fai
 leviosam2 index -c chains/chm13v2-grch38.chain -p chains/chm13v2-grch38 -F refs/grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.fai
 ls -la chains

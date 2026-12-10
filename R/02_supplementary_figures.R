@@ -8,8 +8,7 @@ lt_cols <- c("Exome capture" = "#1B7837", "Untreated shotgun" = "#762A83", "GRCh
 qc <- rd(wbs("libraries_QC")) %>% mutate(type = case_when(grepl("^Brazil", sample) ~ "GRCh37-ordered export (sensitivity)", sample == "Enoque65" ~ "Untreated shotgun", TRUE ~ "Exome capture"),
         sample = fct_reorder(sample, CtoT_5p_pos1))
 s1a <- qc %>% select(sample, type, `5′ C→T` = CtoT_5p_pos1, `3′ G→A` = GtoA_3p_pos1) %>% pivot_longer(3:4) %>%
-  ggplot(aes(100 * value, sample, colour = type, shape = name)) + geom_point(size = 1.2) + scale_shape_manual(values = c(16, 1), name = NULL, guide = guide_legend(order = 2)) +
-    scale_colour_manual(values = lt_cols, name = NULL, guide = guide_legend(order = 1)) +  # fixed legend order (it varied between runs)
+  ggplot(aes(100 * value, sample, colour = type, shape = name)) + geom_point(size = 1.2) + scale_shape_manual(values = c(16, 1), name = NULL) + scale_colour_manual(values = lt_cols, name = NULL) +
   labs(x = "Terminal misincorporation (%)", y = NULL, title = "5′ C→T: low in the exomes,\nhigh in the untreated shotgun library")
 s1b <- ggplot(qc, aes(median_fragment_len, sample, colour = type)) + geom_point(size = 1.2) + scale_colour_manual(values = lt_cols, guide = "none") + labs(x = "Median fragment length (bp)", y = NULL, title = "Fragment length") + theme(axis.text.y = element_blank())
 s1c <- ggplot(qc, aes(100 * dup_rate, sample, colour = type)) + geom_point(size = 1.2) + scale_colour_manual(values = lt_cols, guide = "none") + labs(x = "Duplicate rate (%)", y = NULL, title = "Duplicate rate") + theme(axis.text.y = element_blank())
@@ -68,8 +67,7 @@ m <- rd("fig_data/sim_s1_accuracy.tsv") %>% mutate(arm2 = factor(recode(arm, dir
        damage = factor(recode(damage_level, none = "No damage", user = "Exome-like profile", untreated = "Untreated profile"), levels = c("No damage", "Exome-like profile", "Untreated profile")))
 ac <- c("Direct GRCh37" = "#8A8F98", "CHM13 → GRCh37" = "#0072B2", "CN1 → GRCh37" = "#D55E00")
 s4a <- m %>% filter(read_length_bin_bp == "all", stratum == "all") %>% ggplot(aes(error_rate_pct, sensitivity_pct, colour = arm2)) + geom_path(linewidth = 0.3) + geom_point(aes(shape = factor(mapq_min)), size = 1.1) +
-  facet_wrap(~damage, nrow = 1) + scale_x_log10() + scale_colour_manual(values = ac, name = NULL, guide = guide_legend(order = 1)) +
-    scale_shape_manual(values = c(1, 2, 16, 17), name = "MAPQ ≥", guide = guide_legend(order = 2)) +  # fixed legend order (it varied between runs)
+  facet_wrap(~damage, nrow = 1) + scale_x_log10() + scale_colour_manual(values = ac, name = NULL) + scale_shape_manual(values = c(1, 2, 16, 17), name = "MAPQ ≥") +
   labs(x = "Incorrect placements among aligned reads (%)", y = "Correctly placed reads (%)", title = "All contigs: lifted arms trade ≈ 0.3 points of sensitivity (decoy reads) and a higher error rate")
 s4b <- m %>% filter(read_length_bin_bp != "all", stratum == "all", mapq_min == 25) %>% mutate(bin = factor(read_length_bin_bp, levels = c("30-39", "40-49", "50-59", "60-79", "80-99", ">=100"), labels = c("30–39", "40–49", "50–59", "60–79", "80–99", "≥100"))) %>%
   ggplot(aes(bin, sensitivity_pct, colour = arm2, group = arm2)) + geom_line(linewidth = 0.3) + geom_point(size = 0.9) + facet_wrap(~damage, nrow = 1) + scale_colour_manual(values = ac, guide = "none") +

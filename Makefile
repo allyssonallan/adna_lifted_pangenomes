@@ -15,7 +15,7 @@ RUN ?= $(CONDA) run -n $(RESULTS_ENV)
 results: derive figures workbook check
 
 envs-results:
-	@$(CONDA) env list | awk '{print $$1}' | grep -qx "$(RESULTS_ENV)" || $(CONDA) env create -y -n $(RESULTS_ENV) -f envs/results.yml
+	@$(CONDA) env list | grep -q "$(RESULTS_ENV)" || $(CONDA) env create -y -n $(RESULTS_ENV) -f envs/results.yml
 
 derive:
 	mkdir -p logs fig_data wb numbers
