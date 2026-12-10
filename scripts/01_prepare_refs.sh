@@ -26,7 +26,7 @@ echo "gzip OK: hs37d5, chm13v2.0"
 # --- decompress + faidx
 [ -s hs37d5/hs37d5.fa ] || { pigz -dc hs37d5/hs37d5.fa.gz > hs37d5/hs37d5.fa.tmp && mv hs37d5/hs37d5.fa.tmp hs37d5/hs37d5.fa; }
 [ -s chm13v2/chm13v2.0.fa ] || pigz -dc chm13v2/chm13v2.0.fa.gz > chm13v2/chm13v2.0.fa
-[ -s grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna ] || pigz -dc grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz > grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna
+[ -s grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna ] || pigz -dc grch38_noalt/GRCh38_no_alt_analysis_set.fna.gz > grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna
 for f in hs37d5/hs37d5.fa chm13v2/chm13v2.0.fa grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna; do samtools faidx "$f"; done
 
 # --- BWA indexes (GRCh38 index is pre-built by NCBI; the other two are built here, ~1 h each, in parallel)
