@@ -31,7 +31,15 @@ for f in hs37d5/hs37d5.fa chm13v2/chm13v2.0.fa grch38_noalt/GCA_000001405.15_GRC
 
 # --- BWA indexes (GRCh38 index is pre-built by NCBI; the other two are built here, ~1 h each, in parallel)
 if [ ! -s grch38_noalt/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.sa ]; then (cd grch38_noalt && tar -xzf bwa_index.tar.gz); fi
-[ -s hs37d5/hs37d5.fa.sa ] || bwa index hs37d5/hs37d5.fa > ../logs/bwa_index_hs37d5.log 2>&1 &
-[ -s chm13v2/chm13v2.0.fa.sa ] || bwa index chm13v2/chm13v2.0.fa > ../logs/bwa_index_chm13v2.log 2>&1 &
-wait
+mkdir -p ../logs
+pids=()
+if [ ! -s hs37d5/hs37d5.fa.sa ]; then
+  bwa index hs37d5/hs37d5.fa > ../logs/bwa_index_hs37d5.log 2>&1 &
+  pids+=("$!")
+fi
+if [ ! -s chm13v2/chm13v2.0.fa.sa ]; then
+  bwa index chm13v2/chm13v2.0.fa > ../logs/bwa_index_chm13v2.log 2>&1 &
+  pids+=("$!")
+fi
+for pid in "${pids[@]}"; do wait "$pid"; done
 ls -la hs37d5 chm13v2 grch38_noalt
