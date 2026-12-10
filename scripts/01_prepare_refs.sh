@@ -19,7 +19,7 @@ for pair in "GRCh38_no_alt_analysis_set.fna.gz:no_alt_analysis_set.fna.gz" "bwa_
   [ "$exp" = "$obs" ]
 done
 cd ..
-gzip -t hs37d5/hs37d5.fa.gz
+awk -F '\t' '$2 == "refs/hs37d5/hs37d5.fa.gz" {print $4 "  hs37d5/hs37d5.fa.gz"}' ../config/references.tsv | md5sum -c -
 gzip -t chm13v2/chm13v2.0.fa.gz
 echo "gzip OK: hs37d5, chm13v2.0"
 
