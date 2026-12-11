@@ -9,7 +9,7 @@ Dependency-aware scheduler with a core budget; every task writes a .done marker 
                collapsed + collapsed.truncated only (merged inserts = complete aDNA molecules)
 Usage: run_full.py samples.tsv outdir [cores] [seed]
 """
-import os, sys, time, subprocess, threading, heapq, csv
+import os, sys, time, subprocess, threading, csv, json, hashlib, shutil
 
 SHEET, OUT = sys.argv[1], sys.argv[2]
 CORES = int(sys.argv[3]) if len(sys.argv) > 3 else 176
@@ -64,6 +64,9 @@ def trim_fn(s):
             sh(f"cat {' '.join(parts)} > {b}.trim.fq.gz", log)
         # split into 10M-read chunks
         cd = os.path.join(OUT, "chunks", s["sample"]); os.makedirs(cd, exist_ok=True)
+        for name in os.listdir(cd):
+            if name.startswith("c") and name.endswith(".fq.gz"):
+                os.unlink(os.path.join(cd, name))
         sh(f"pigz -dc -p 4 {b}.trim.fq.gz | split -l {4 * CHUNK} -d -a 3 --additional-suffix=.fq "
            f"--filter='pigz -p 4 > $FILE.gz' - {cd}/c", log)
         sh(f"rm -f {b}.*truncated.gz {b}.*discarded.gz {b}.collapsed.gz {b}.singleton* {b}.pair*", log)
@@ -100,6 +103,50 @@ def lift_fn(sample, src, tgt, chain):
     return f
 
 
+def check_run_manifest(samples):
+    """Reject stale or unprovenanced caches; use metadata for large input files."""
+    paths = [SHEET, __file__, os.path.join(ROOT, "scripts/04_leviosam2_adna.sh")]
+    for sample in samples:
+        for field in ("fq1", "fq2"):
+            paths.extend(p for p in sample[field].split(",") if p)
+    for ref in REFS.values():
+        paths.extend(ref + ext for ext in ("", ".amb", ".ann", ".bwt", ".pac", ".sa"))
+    for _, _, chain in LIFTS:
+        paths.extend(os.path.join(ROOT, chain + ext) for ext in
+                     (".clft", ".commit_source.bed", ".defer_target.bed"))
+    for tool in ("AdapterRemoval", "pigz", "bwa", "samtools", "leviosam2"):
+        executable = shutil.which(tool)
+        if not executable:
+            raise RuntimeError(f"Missing required executable: {tool}")
+        paths.append(executable)
+    inputs = []
+    for path in sorted(set(paths)):
+        path = os.path.realpath(path)
+        st = os.stat(path)
+        inputs.append([path, st.st_size, st.st_mtime_ns])
+    with open(SHEET, "rb") as sheet:
+        digest = hashlib.sha256(sheet.read()).hexdigest()
+    payload = {"seed": SEED, "chunk": CHUNK, "realign": os.environ.get("REALIGN", "0"),
+               "inputs": inputs, "sheet_sha256": digest}
+    manifest = os.path.join(OUT, "done", "run_manifest.json")
+    if os.path.exists(manifest):
+        with open(manifest) as fh:
+            if json.load(fh) != payload:
+                raise RuntimeError("Inputs/settings changed; use a fresh output directory.")
+    else:
+        if any(n.endswith(".done") for n in os.listdir(os.path.dirname(manifest))):
+            raise RuntimeError("Legacy cache has no provenance; use a fresh output directory.")
+        with open(manifest + ".tmp", "w") as fh:
+            json.dump(payload, fh, sort_keys=True)
+        os.replace(manifest + ".tmp", manifest)
+
+
+def check_bam(path):
+    if not os.path.isfile(path + ".bai"):
+        raise RuntimeError(f"Missing BAM index: {path}; use a fresh output directory.")
+    subprocess.run(["samtools", "quickcheck", path], check=True)
+
+
 def build(samples):
     for s in samples:
         S = s["sample"]; w = int(s["gz_bytes"])
@@ -109,6 +156,8 @@ def build(samples):
 def expand_after_trim(S, w):
     """Chunk list is only known once trimming finished."""
     chunks = sorted(c for c in os.listdir(os.path.join(OUT, "chunks", S)) if c.endswith(".fq.gz"))
+    if not chunks or any(not os.path.getsize(os.path.join(OUT, "chunks", S, c)) for c in chunks):
+        raise RuntimeError(f"No valid FASTQ chunks for {S}")
     new = []
     for ref in REFS:
         cn = []
@@ -123,14 +172,16 @@ def expand_after_trim(S, w):
     for src, tgt, chain in LIFTS:
         n = f"{S}.{src}_to_{tgt}.lift"
         if n not in by_name:
-            new.append(add(Task(n, 17, w, lift_fn(S, src, tgt, chain), deps=[f"{S}.{src}.merge"])).name)
+            new.append(add(Task(n, 17, w, lift_fn(S, src, tgt, chain), deps=[f"{S}.{src}.merge", f"{S}.{tgt}.merge"])).name)
     return new
 
 
 def main():
     for d in ("logs", "done"):
         os.makedirs(os.path.join(OUT, d), exist_ok=True)
-    samples = list(csv.DictReader(open(SHEET), delimiter="\t"))
+    with open(SHEET) as fh:
+        samples = list(csv.DictReader(fh, delimiter="\t"))
+    check_run_manifest(samples)
     weight = {s["sample"]: int(s["gz_bytes"]) for s in samples}
     build(samples)
     done, running, failed, free = set(), {}, {}, [CORES]
@@ -143,12 +194,29 @@ def main():
     for t in tasks:
         if os.path.exists(t.done_flag):
             done.add(t.name)
+    for S in weight:
+        if f"{S}.trim" in done:
+            trimmed = os.path.join(OUT, "trim", S + ".trim.fq.gz")
+            if not os.path.isfile(trimmed) or not os.path.getsize(trimmed):
+                raise RuntimeError(f"Missing trimmed FASTQ: {trimmed}")
+        for ref in REFS:
+            if f"{S}.{ref}.merge" in done:
+                check_bam(os.path.join(OUT, "bams", S, f"{S}.{ref}.bam"))
+        for src, tgt, _ in LIFTS:
+            if f"{S}.{src}_to_{tgt}.lift" in done:
+                check_bam(os.path.join(OUT, "bams", S, f"{S}.{src}_to_{tgt}-final.bam"))
     cv = threading.Condition()
 
     def runner(t):
         t0 = time.time(); err = None
         try:
             t.fn()
+            if t.name.endswith(".trim"):
+                with cv:
+                    S = t.name[:-5]; expand_after_trim(S, weight[S])
+            with open(t.done_flag + ".tmp", "w") as fh:
+                fh.write(f"{time.time() - t0:.0f}\n")
+            os.replace(t.done_flag + ".tmp", t.done_flag)
         except Exception as e:
             err = str(e)
         with cv:
@@ -156,9 +224,7 @@ def main():
             if err:
                 failed[t.name] = err
             else:
-                open(t.done_flag, "w").write(f"{time.time() - t0:.0f}\n"); done.add(t.name)
-                if t.name.endswith(".trim"):
-                    S = t.name[:-5]; expand_after_trim(S, weight[S])
+                done.add(t.name)
             with open(LOG, "a") as lf:
                 lf.write(f"{time.strftime('%F %T')}\t{t.name}\t{'FAIL ' + err if err else 'ok'}\t{time.time() - t0:.0f}s\t"
                          f"done={len(done)}/{len(tasks)}\n")
@@ -180,7 +246,11 @@ def main():
     print(f"finished: {len(done)}/{len(tasks)} done, {len(failed)} failed")
     for k, v in failed.items():
         print("FAILED", k, v)
+    for t in tasks:
+        if t.name not in done and t.name not in failed:
+            print("INCOMPLETE", t.name)
+    return 1 if len(done) != len(tasks) else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

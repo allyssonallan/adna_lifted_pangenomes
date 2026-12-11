@@ -50,9 +50,29 @@ M = pd.read_csv(f"{Q}/mt_contamination.tsv", sep="\t")[["sample", "mt_mean_depth
                                                        "contamination_rCRS_like", "ci95_high"]].rename(
     columns={"contamination_rCRS_like": "mt_contam", "ci95_high": "mt_contam_ci95_high"})
 D = D.merge(X, on="sample", how="left").merge(M, on="sample", how="left")
+# A missing estimate can be expected (e.g. female chrX or no informative
+# mtDNA sites). Missing required authentication metrics must not be called OK.
+required = ("CtoT_5p_pos1", "GtoA_3p_pos1", "median_fragment_len",
+            "mapdamage_DeltaD", "mapdamage_DeltaS", "mapdamage_Lambda",
+            "dedup_mapq25_reads", "sex", "diagnostic_sites", "mt_mean_depth")
+for col in (*required, "dup_rate", "dup_removed_dedup"):
+    if col not in D:
+        D[col] = float("nan")
 flags = []
 for r in D.itertuples():
     f = []
+    missing = [col for col in required if pd.isna(getattr(r, col))]
+    if pd.isna(r.dup_rate) and pd.isna(r.dup_removed_dedup):
+        missing.append("duplication")
+    if r.sex == "M":
+        if pd.isna(r.xcontam_sites):
+            missing.append("xcontam_sites")
+        elif r.xcontam_sites >= 50 and (pd.isna(r.xcontam_MoM) or pd.isna(r.xcontam_SE)):
+            missing.append("xcontam_estimate")
+    if r.diagnostic_sites >= 5 and pd.isna(r.mt_contam_ci95_high):
+        missing.append("mt_contam_estimate")
+    if missing:
+        f.append("QC_INCOMPLETE:" + ",".join(missing))
     if r.xcontam_sites >= 50 and r.xcontam_MoM - 1.96 * r.xcontam_SE > 0.03:
         f.append("chrX_contamination>3%")
     if r.sex == "ambiguous":

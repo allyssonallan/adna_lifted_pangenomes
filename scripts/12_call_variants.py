@@ -88,7 +88,18 @@ def load_iv(paths):
         for l in open(p):
             q = l.split("\t")
             iv[q[0]].append((int(q[1]), int(q[2])))
-    return {c: sorted(v) for c, v in iv.items()}
+    return {c: merge_intervals(v) for c, v in iv.items()}
+
+
+def merge_intervals(intervals):
+    """Merge overlapping/touching BED intervals (0-based, half-open)."""
+    merged = []
+    for start, end in sorted(intervals):
+        if merged and start <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], end))
+        else:
+            merged.append((start, end))
+    return merged
 
 
 def in_iv(iv, c, pos):
@@ -96,8 +107,10 @@ def in_iv(iv, c, pos):
     v = iv.get(c)
     if not v:
         return False
-    i = bisect.bisect_right(v, (pos, float("inf"))) - 1
-    return any(v[j][0] < pos <= v[j][1] for j in range(max(0, i - 50), i + 1))
+    # VCF POS is 1-based; query its 0-based base in the merged BED intervals.
+    base = pos - 1
+    i = bisect.bisect_right(v, (base, float("inf"))) - 1
+    return i >= 0 and v[i][0] <= base < v[i][1]
 
 
 def binom_two_sided(k, n, p=0.5):
