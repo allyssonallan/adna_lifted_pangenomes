@@ -33,9 +33,11 @@ samtools flagstat "$O/$S.dedup.bam" > "$O/$S.dedup.flagstat"
 N=$(samtools view -c "$O/$S.dedup.bam")
 F5=$(python3 -c "print(min(0.999, 5e6/max(1,$N)))"); F1=$(python3 -c "print(min(0.999, 1e6/max(1,$N)))")
 samtools view -@ "$T" -b --subsample "$F5" --subsample-seed 3 -o "$O/$S.dp_sub.bam" "$O/$S.dedup.bam"
-damageprofiler -Xmx16g -i "$O/$S.dp_sub.bam" -r "$REF" -o "$O/damageprofiler" -title "$S" > "$O/damageprofiler.log" 2>&1 || true
+damageprofiler -Xmx16g -i "$O/$S.dp_sub.bam" -r "$REF" -o "$O/damageprofiler" -title "$S" > "$O/damageprofiler.log" 2>&1 || echo "$S: DamageProfiler failed; retry in fixup" >&2
 samtools view -@ "$T" -b --subsample "$F1" --subsample-seed 3 -o "$O/$S.md_sub.bam" "$O/$S.dedup.bam"
-mapDamage -i "$O/$S.md_sub.bam" -r "$REF" -d "$O/mapdamage" --merge-reference-sequences --no-stats > "$O/mapdamage.log" 2>&1 || true
-mapDamage -i "$O/$S.md_sub.bam" -r "$REF" -d "$O/mapdamage" --merge-reference-sequences --stats-only >> "$O/mapdamage.log" 2>&1 || true
+mapDamage -i "$O/$S.md_sub.bam" -r "$REF" -d "$O/mapdamage" --merge-reference-sequences --no-stats > "$O/mapdamage.log" 2>&1 || echo "$S: mapDamage failed; retry in fixup" >&2
+mapDamage -i "$O/$S.md_sub.bam" -r "$REF" -d "$O/mapdamage" --merge-reference-sequences --stats-only >> "$O/mapdamage.log" 2>&1 || echo "$S: mapDamage stats failed; retry in fixup" >&2
 rm -f "$O/$S.dp_sub.bam" "$O/$S.md_sub.bam" "$O/$S.q25.bam" "$O/$S.q25.bam.bai"
-echo -e "$S\tdedup_reads\t$N" > "$O/$S.qc_done.tsv"
+# This marker certifies deduplication, not completion of damage QC.
+echo -e "$S\tdedup_reads\t$N" > "$O/$S.qc_done.tsv.tmp"
+mv "$O/$S.qc_done.tsv.tmp" "$O/$S.qc_done.tsv"
